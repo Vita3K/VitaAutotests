@@ -1,0 +1,26 @@
+by path, a size of -1: 0x8001001C
+by path, a size of -1: the size after, low word: 0x00000004
+by path, a size of -1: the size after, high word: 0x00000000
+by path, the lowest size: 0x8001001C
+by path, the lowest size: the size after, low word: 0x00000004
+by path, the lowest size: the size after, high word: 0x00000000
+by path, a size past the free space: 0x8001001C
+by path, a size past the free space: the size after, low word: 0x00000004
+by path, a size past the free space: the size after, high word: 0x00000000
+by path, a grow to 1 MiB: 0x00000000
+by path, a grow to 1 MiB: the size after, low word: 0x00100000
+by path, a grow to 1 MiB: the size after, high word: 0x00000000
+by descriptor, a size of -1: 0x8001001C
+by descriptor, a size of -1: the size after, low word: 0x00000004
+by descriptor, a size of -1: the size after, high word: 0x00000000
+by descriptor, the lowest size: 0x8001001C
+by descriptor, the lowest size: the size after, low word: 0x00000004
+by descriptor, the lowest size: the size after, high word: 0x00000000
+by descriptor, a size past the free space: 0x8001001C
+by descriptor, a size past the free space: the size after, low word: 0x00000004
+by descriptor, a size past the free space: the size after, high word: 0x00000000
+by descriptor, a grow to 1 MiB: 0x00000000
+by descriptor, a grow to 1 MiB: the size after, low word: 0x00100000
+by descriptor, a grow to 1 MiB: the size after, high word: 0x00000000
+stat the test directory after the cleanup: 0x80010002
+DONE
