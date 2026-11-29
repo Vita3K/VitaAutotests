@@ -1,0 +1,93 @@
+make f read only: 0x00000000
+remove the read only f: 0x00000000
+stat f after the remove: 0x80010002
+make g read only: 0x00000000
+change the size of the read only g to 0: 0x8001000D
+the size of g after: 0x00000004
+change the modification time of g: 0x00000000
+the modification date of g is the new one: 0x00000001
+change the creation time of g: 0x00000000
+the creation date of g is the new one: 0x00000001
+change the access time of g: 0x00000000
+the access date of g is the new one: 0x00000001
+the mode of g after the time changes: 0x00002106
+open the read only g to read: 0x00000000
+read g: 0x00000004
+change the size by a read descriptor of g: 0x8001000D
+the size of g after: 0x00000004
+make g writable: 0x00000000
+the mode of g after: 0x00002186
+open h to write: 0x00000000
+write h: 0x00000004
+make h read only while it is open: 0x00000000
+write h on the open descriptor: 0x8001000D
+pwrite h on the open descriptor: 0x8001000D
+the size of h after the refused writes: 0x00000004
+h still holds abcd: 0x00000001
+make h writable again: 0x00000000
+write h after that: 0x00000004
+the size of h: 0x00000008
+make r2 read only: 0x00000000
+remove the empty read only r2: 0x00000000
+stat r2 after: 0x80010002
+make ro read only: 0x00000000
+the mode of ro: 0x00001106
+remove ro/sub: 0x8001000D
+the mode of ro/sub after: 0x00001186
+remove the missing directory ro/missing: 0x8001000D
+create ro/new: 0x8001000D
+stat ro/new after: 0x80010002
+create ro/new with mode 0: 0x8001000D
+make the directory ro/nd: 0x8001000D
+stat ro/nd after: 0x80010002
+make the existing directory ro/sub: 0x8001000D
+remove ro/f: 0x8001000D
+the size of ro/f after: 0x00000004
+remove the missing file ro/missing: 0x8001000D
+open ro/f with CREAT: 0x00000000
+open ro/f with CREAT and TRUNC: 0x8001000D
+the size of ro/f after: 0x00000004
+open ro/f with TRUNC: 0x00000000
+the size of ro/f after the TRUNC: 0x00000000
+rename the read only a to b: 0x00000000
+the mode of b: 0x00002106
+stat a after: 0x80010002
+rename c into ro: 0x8001000D
+the mode of c after: 0x00002186
+stat ro/c after: 0x80010002
+rename ro/f out of ro: 0x8001000D
+the mode of ro/f after: 0x00002186
+stat f2 after: 0x80010002
+rename the read only directory r3 to r4: 0x00000000
+the mode of r4: 0x00001106
+stat r3 after: 0x80010002
+open the read only ro to list: 0x00000000
+the entries in ro: 0x00000002
+the last dread result: 0x00000000
+ro lists sub: 0x00000001
+ro lists f: 0x00000001
+make ro writable: 0x00000000
+the mode of ro after: 0x00001186
+create ro/new now: 0x00000000
+the mode of ro/new: 0x00002186
+make the directory ro/nd now: 0x00000000
+the mode of ro/nd: 0x00001186
+make the existing directory ro/sub now: 0x80010011
+make a directory in ux0:: 0x8001000D
+stat it after: 0x80010002
+create a file in ux0:: 0x8001000D
+stat it after: 0x80010002
+create under a missing directory with mode 0: 0x80010002
+make r5 read only: 0x00000000
+move the read only r5 into p: 0x00000000
+the mode of p/r5: 0x00001106
+stat .dot: 0x00002186
+the test directory lists .dot: 0x00000001
+change the size of ux0:: 0x8001000D
+change the modification time of ux0: to month 13: 0x8001000D
+the mode of ux0:: 0x00001106
+change the modification time of app0:sce_sys/param.sfo: 0x8001000D
+open app0:eboot.bin to write: 0x8001000D
+create app0:new: 0x8001000D
+the test directory is gone: 0x80010002
+DONE
