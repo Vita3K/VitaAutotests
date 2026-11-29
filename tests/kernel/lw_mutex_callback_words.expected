@@ -1,0 +1,62 @@
+two notifies: W queued: word 0 is the expected owner: 0x00000001
+two notifies: W queued: word 1: 0x00000001
+two notifies: W queued: word 2: 0x00000001
+two notifies: W queued: the waiters: 0x00000001
+two notifies: runs after the first: 0x00000001
+two notifies: after the first notify: word 0 is the expected owner: 0x00000001
+two notifies: after the first notify: word 1: 0x00000002
+two notifies: after the first notify: word 2: 0x00000001
+two notifies: after the first notify: the waiters: 0x00000001
+two notifies: runs after the second: 0x00000002
+two notifies: after the second notify: word 0 is the expected owner: 0x00000001
+two notifies: after the second notify: word 1: 0x00000003
+two notifies: after the second notify: word 2: 0x00000001
+two notifies: after the second notify: the waiters: 0x00000001
+two notifies: the main thread's unlock: 0x00000000
+two notifies: W holds it: word 0 is the expected owner: 0x00000001
+two notifies: W holds it: word 1: 0x00000000
+two notifies: W holds it: word 2: 0x00000001
+two notifies: W holds it: the waiters: 0x00000000
+two notifies: W's lock: 0x00000000
+two notifies: W's unlock: 0x00000000
+two notifies: after W's unlock: word 0 is the expected owner: 0x00000001
+two notifies: after W's unlock: word 1: 0x00000000
+two notifies: after W's unlock: word 2: 0x00000000
+two notifies: after W's unlock: the waiters: 0x00000000
+blocked callback: W waits in the callback: 0x00000001
+blocked callback: while W is out: word 0 is the expected owner: 0x00000001
+blocked callback: while W is out: word 1: 0x00000001
+blocked callback: while W is out: word 2: 0x00000001
+blocked callback: while W is out: the waiters: 0x00000000
+blocked callback: W queued again: word 0 is the expected owner: 0x00000001
+blocked callback: W queued again: word 1: 0x00000002
+blocked callback: W queued again: word 2: 0x00000001
+blocked callback: W queued again: the waiters: 0x00000001
+blocked callback: the main thread's unlock: 0x00000000
+blocked callback: W holds it: word 0 is the expected owner: 0x00000001
+blocked callback: W holds it: word 1: 0x00000000
+blocked callback: W holds it: word 2: 0x00000001
+blocked callback: W holds it: the waiters: 0x00000000
+blocked callback: W's lock: 0x00000000
+blocked callback: W's unlock: 0x00000000
+free when W returns: the main thread's unlock: 0x00000000
+free when W returns: after the unlock: word 0 is the expected owner: 0x00000001
+free when W returns: after the unlock: word 1: 0x00000001
+free when W returns: after the unlock: word 2: 0x00000000
+free when W returns: after the unlock: the waiters: 0x00000000
+free when W returns: W holds it: word 0 is the expected owner: 0x00000001
+free when W returns: W holds it: word 1: 0x00000001
+free when W returns: W holds it: word 2: 0x00000001
+free when W returns: W holds it: the waiters: 0x00000000
+free when W returns: W's lock: 0x00000000
+free when W returns: W's unlock: 0x00000000
+pending after the hand over: the main thread's unlock: 0x00000000
+pending after the hand over: the notify: 0x00000000
+pending after the hand over: runs before W runs: 0x00000000
+pending after the hand over: runs after W's lock: 0x00000001
+pending after the hand over: W's lock returned: word 0 is the expected owner: 0x00000001
+pending after the hand over: W's lock returned: word 1: 0x00000000
+pending after the hand over: W's lock returned: word 2: 0x00000001
+pending after the hand over: W's lock returned: the waiters: 0x00000000
+pending after the hand over: W's lock: 0x00000000
+DONE

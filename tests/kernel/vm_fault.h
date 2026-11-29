@@ -24,7 +24,7 @@ __attribute__((naked, target("arm"), unused)) static int vm_worker_undefined(Sce
     __asm__ volatile(".word 0xe7f000f0\n\tbx lr");
 }
 
-static void vm_fault_run(SceKernelThreadEntry entry) {
+__attribute__((unused)) static void vm_fault_run(SceKernelThreadEntry entry) {
     const SceUID worker = sceKernelCreateThread("worker", entry, SCE_KERNEL_DEFAULT_PRIORITY_USER, 0x4000, THREAD_ATTR_VM, 0, NULL);
     PRINT("create the worker", worker > 0);
     // An undefined instruction ends the process at once, so nothing is printed between the start and

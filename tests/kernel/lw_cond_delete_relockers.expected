@@ -1,0 +1,38 @@
+delete while relocking: signal all: 0x00000000
+delete while relocking: delete the condition variable: 0x00000000
+delete while relocking: a wait on it: 0x800281C1
+delete while relocking: a signal to it: 0x800281C1
+delete while relocking: a signal all to it: 0x800281C1
+delete while relocking: a signal to a waiter: 0x800281C1
+delete while relocking: a signal to this thread: 0x800281C1
+delete while relocking: a signal to an unknown thread: 0x800281C1
+delete while relocking: a signal to thread 0: 0x80028022
+delete while relocking: the main thread's unlock: 0x00000000
+delete while relocking: waiter 1's turn: 0x00000001
+delete while relocking: waiter 1's wait: 0x00000000
+delete while relocking: waiter 1 owns the mutex after it: 0x00000001
+delete while relocking: waiter 1's unlock: 0x00000000
+delete while relocking: waiter 2's turn: 0x00000002
+delete while relocking: waiter 2's wait: 0x00000000
+delete while relocking: waiter 2 owns the mutex after it: 0x00000001
+delete while relocking: waiter 2's unlock: 0x00000000
+delete before they run: signal all: 0x00000000
+delete before they run: delete the condition variable: 0x00000000
+delete before they run: the main thread's unlock: 0x00000000
+delete before they run: waiter 1's turn: 0x00000001
+delete before they run: waiter 1's wait: 0x00000000
+delete before they run: waiter 1 owns the mutex after it: 0x00000000
+delete before they run: waiter 1's unlock: 0x80028186
+delete before they run: waiter 2's turn: 0x00000002
+delete before they run: waiter 2's wait: 0x00000000
+delete before they run: waiter 2 owns the mutex after it: 0x00000000
+delete before they run: waiter 2's unlock: 0x80028186
+delete during a callback: signal: 0x00000000
+delete during a callback: the notify: 0x00000000
+delete during a callback: delete the condition variable: 0x00000000
+delete during a callback: the main thread's unlock: 0x00000000
+delete during a callback: waiter 1's turn: 0x00000001
+delete during a callback: waiter 1's wait: 0x00000000
+delete during a callback: waiter 1 owns the mutex after it: 0x00000001
+delete during a callback: waiter 1's unlock: 0x00000000
+DONE
