@@ -1,0 +1,62 @@
+make the directory: 0x00000000
+open a file: 0x00000000
+write 4 bytes: 0x00000004
+dread with a valid buffer: 0x00000001
+the entry is the file: 0x00000001
+dread at the end with a valid buffer: 0x00000000
+dread at the end with a null buffer: 0x8001000E
+dread at the end with a buffer past the block end: 0x80022005
+dread at the end, mapped bytes changed: 0x00000000
+dread with a null buffer: 0x8001000E
+dread then with a valid buffer: 0x00000001
+dread with a buffer past the block end: 0x80022005
+dread, mapped bytes changed: 0x00000000
+dread then with a valid buffer: 0x00000001
+dread into read only memory: 0x80022005
+dread then with a valid buffer: 0x00000000
+dread on a closed directory with a valid buffer: 0x80010009
+dread on a closed directory with a null buffer: 0x80010009
+dread on a closed directory with a buffer past the block end: 0x80022005
+dread on a closed directory, mapped bytes changed: 0x00000000
+chstat with a valid buffer: 0x00000000
+chstat with a null buffer: 0x80010016
+chstat with a buffer past the block end: 0x80022005
+chstat, mapped bytes changed: 0x00000000
+getstat after the faulting chstat calls: 0x00000000
+the size is still 4: 0x00000001
+chstat from read only memory: 0x00000000
+chstat of a missing path with a valid buffer: 0x80010002
+chstat of a missing path with a null buffer: 0x80010002
+chstat of a missing path with a buffer past the block end: 0x80022005
+chstat of a missing path, mapped bytes changed: 0x00000000
+chstat by descriptor with a valid buffer: 0x00000000
+chstat by descriptor with a null buffer: 0x80010016
+chstat by descriptor with a buffer past the block end: 0x80022005
+chstat by descriptor, mapped bytes changed: 0x00000000
+chstat by a closed descriptor with a valid buffer: 0x80010009
+chstat by a closed descriptor with a null buffer: 0x80010009
+chstat by a closed descriptor with a buffer past the block end: 0x80022005
+chstat by a closed descriptor, mapped bytes changed: 0x00000000
+getstat with a valid buffer: 0x00000000
+the file mode: 0x00002186
+the file size is 4: 0x00000001
+getstat with a null buffer: 0x80010016
+getstat with a buffer past the block end: 0x80022005
+the mapped bytes are the good getstat bytes: 0x00000001
+getstat into read only memory: 0x80022005
+getstat with a path past the block end: 0x80022005
+getstat of a missing path with a valid buffer: 0x80010002
+getstat of a missing path, bytes changed: 0x00000058
+getstat of a missing path with a null buffer: 0x80010002
+getstat of a missing path with a buffer past the block end: 0x80022005
+getstat of a missing path, mapped bytes changed: 0x00000020
+getstat by descriptor with a valid buffer: 0x00000000
+getstat by descriptor with a null buffer: 0x80010016
+getstat by descriptor with a buffer past the block end: 0x80022005
+the mapped bytes are the good getstat bytes: 0x00000001
+getstat by a closed descriptor with a valid buffer: 0x80010009
+getstat by a closed descriptor, bytes changed: 0x00000058
+getstat by a closed descriptor with a null buffer: 0x80010009
+getstat by a closed descriptor with a buffer past the block end: 0x80022005
+getstat by a closed descriptor, mapped bytes changed: 0x00000020
+DONE
