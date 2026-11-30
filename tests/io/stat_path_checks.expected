@@ -1,0 +1,33 @@
+getstat of a null path with a valid buffer: 0x8001000E
+getstat of a null path, bytes changed: 0x00000058
+getstat of a null path with a null buffer: 0x8001000E
+getstat of a null path with a buffer past the block end: 0x80022005
+getstat of a null path, mapped bytes changed: 0x00000020
+chstat of a null path with a valid buffer: 0x8001000E
+chstat of a null path with a null buffer: 0x8001000E
+chstat of a null path with a buffer past the block end: 0x80022005
+getstat of a path with no terminator in 0x400 bytes with a valid buffer: 0x8002710B
+getstat of a path with no terminator in 0x400 bytes, bytes changed: 0x00000000
+getstat of a path with no terminator in 0x400 bytes with a null buffer: 0x8002710B
+getstat of a path with no terminator in 0x400 bytes with a buffer past the block end: 0x8002710B
+getstat of a path with no terminator in 0x400 bytes, mapped bytes changed: 0x00000000
+chstat of a path with no terminator in 0x400 bytes with a valid buffer: 0x8002710B
+chstat of a path with no terminator in 0x400 bytes with a null buffer: 0x8002710B
+chstat of a path with no terminator in 0x400 bytes with a buffer past the block end: 0x8002710B
+getstat of a path of 0x3FF bytes with a valid buffer: 0x80010002
+getstat of a path of 0x3FF bytes, bytes changed: 0x00000058
+getstat of a path of 0x3FF bytes with a null buffer: 0x80010002
+getstat of a path of 0x3FF bytes with a buffer past the block end: 0x80022005
+getstat of a path of 0x3FF bytes, mapped bytes changed: 0x00000020
+chstat of a path of 0x3FF bytes with a valid buffer: 0x80010002
+chstat of a path of 0x3FF bytes with a null buffer: 0x80010002
+chstat of a path of 0x3FF bytes with a buffer past the block end: 0x80022005
+getstat of a path past the block end with a valid buffer: 0x80022005
+getstat of a path past the block end, bytes changed: 0x00000000
+getstat of a path past the block end with a null buffer: 0x80022005
+getstat of a path past the block end with a buffer past the block end: 0x80022005
+getstat of a path past the block end, mapped bytes changed: 0x00000000
+chstat of a path past the block end with a valid buffer: 0x80022005
+chstat of a path past the block end with a null buffer: 0x80022005
+chstat of a path past the block end with a buffer past the block end: 0x80022005
+DONE
