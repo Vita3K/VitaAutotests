@@ -1,0 +1,33 @@
+size 0x40: 0x00000000
+size 0x40: at least half of the bytes changed: 0x00000001
+size 0x40: no byte changed: 0x00000000
+size 0x40: a byte outside the size changed: 0x00000000
+size 0x40 over 0xFF: 0x00000000
+size 0x40 over 0xFF: at least half of the bytes changed: 0x00000001
+size 0x40 over 0xFF: no byte changed: 0x00000000
+size 0x40 over 0xFF: a byte outside the size changed: 0x00000000
+size 8: 0x00000000
+size 8: at least half of the bytes changed: 0x00000001
+size 8: no byte changed: 0x00000000
+size 8: a byte outside the size changed: 0x00000000
+size 0x10: 0x00000000
+size 0x10: at least half of the bytes changed: 0x00000001
+size 0x10: no byte changed: 0x00000000
+size 0x10: a byte outside the size changed: 0x00000000
+size 0x41: 0x8002710B
+size 0x41: at least half of the bytes changed: 0x00000000
+size 0x41: no byte changed: 0x00000001
+size 0x41: a byte outside the size changed: 0x00000000
+size 0x1000: 0x8002710B
+size 0x1000: at least half of the bytes changed: 0x00000000
+size 0x1000: no byte changed: 0x00000001
+size 0x1000: a byte outside the size changed: 0x00000000
+size 0: 0x00000000
+size 0: at least half of the bytes changed: 0x00000000
+size 0: no byte changed: 0x00000001
+size 0: a byte outside the size changed: 0x00000000
+NULL buffer, size 8: 0x80010016
+NULL buffer, size 0x41: 0x80010016
+NULL buffer, size 0: 0x80010016
+unmapped buffer, size 8: 0x80022005
+DONE

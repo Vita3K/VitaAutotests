@@ -337,3 +337,15 @@ int sceKernelResumeThreadForVM(SceUID thid);
 // Calls sceKernelGetThreadRunStatus with the struct as the first argument and no thread ID, where
 // the vitasdk declaration takes a thread ID first
 SceInt32 get_thread_run_status(SceKernelThreadRunStatus *status) __asm__("sceKernelGetThreadRunStatus");
+
+// Returns the ID of the process that created the openable message pipe with this name
+SceInt32 sceKernelGetMsgPipeCreatorId(const char *name);
+
+// Returns 0 when the caller may wait, or an error when it can't
+SceInt32 sceKernelCheckWaitableStatus(void);
+
+// Older exports of calls the vitasdk headers have, which behave like the current ones
+SceInt32 sceKernelWaitThreadEnd_089(SceUID thid, SceInt32 *stat, SceUInt32 *timeout);
+SceInt32 sceKernelWaitThreadEndCB_089(SceUID thid, SceInt32 *stat, SceUInt32 *timeout);
+SceUID sceKernelOpenMutex_089(const char *name);
+SceInt32 sceKernelCloseMutex_089(SceUID id);

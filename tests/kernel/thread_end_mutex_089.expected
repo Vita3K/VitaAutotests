@@ -1,0 +1,52 @@
+WaitThreadEnd: thread 0: 0x80028022
+WaitThreadEnd: thread 0 leaves the status alone: 0x00000001
+WaitThreadEnd: an unknown thread: 0x80028021
+WaitThreadEnd: an unknown thread leaves the status alone: 0x00000001
+WaitThreadEnd: a thread that ended: 0x00000000
+WaitThreadEnd: its status: 0x00000042
+WaitThreadEnd: a live thread with a timeout: 0x80028005
+WaitThreadEnd: it leaves the status alone: 0x00000001
+WaitThreadEnd: the timeout word after: 0x00000000
+WaitThreadEnd_089: thread 0: 0x80028022
+WaitThreadEnd_089: thread 0 leaves the status alone: 0x00000001
+WaitThreadEnd_089: an unknown thread: 0x80028021
+WaitThreadEnd_089: an unknown thread leaves the status alone: 0x00000001
+WaitThreadEnd_089: a thread that ended: 0x00000000
+WaitThreadEnd_089: its status: 0x00000042
+WaitThreadEnd_089: a live thread with a timeout: 0x80028005
+WaitThreadEnd_089: it leaves the status alone: 0x00000001
+WaitThreadEnd_089: the timeout word after: 0x00000000
+WaitThreadEndCB: thread 0: 0x80028022
+WaitThreadEndCB: thread 0 leaves the status alone: 0x00000001
+WaitThreadEndCB: an unknown thread: 0x80028021
+WaitThreadEndCB: an unknown thread leaves the status alone: 0x00000001
+WaitThreadEndCB: a thread that ended: 0x00000000
+WaitThreadEndCB: its status: 0x00000042
+WaitThreadEndCB: a live thread with a timeout: 0x80028005
+WaitThreadEndCB: it leaves the status alone: 0x00000001
+WaitThreadEndCB: the timeout word after: 0x00000000
+WaitThreadEndCB_089: thread 0: 0x80028022
+WaitThreadEndCB_089: thread 0 leaves the status alone: 0x00000001
+WaitThreadEndCB_089: an unknown thread: 0x80028021
+WaitThreadEndCB_089: an unknown thread leaves the status alone: 0x00000001
+WaitThreadEndCB_089: a thread that ended: 0x00000000
+WaitThreadEndCB_089: its status: 0x00000042
+WaitThreadEndCB_089: a live thread with a timeout: 0x80028005
+WaitThreadEndCB_089: it leaves the status alone: 0x00000001
+WaitThreadEndCB_089: the timeout word after: 0x00000000
+create the openable mutex: 0x00000000
+OpenMutex_089: 0x00000000
+OpenMutex: 0x00000000
+OpenMutex_089 again: 0x00000000
+OpenMutex_089 of an unknown name: 0x8002450A
+OpenMutex of an unknown name: 0x8002450A
+OpenMutex_089 of a NULL name: 0x80020006
+OpenMutex of a NULL name: 0x80020006
+CloseMutex_089 of the creating UID: 0x80028141
+CloseMutex_089 of an opened UID: 0x00000000
+CloseMutex_089 of it again: 0x80028141
+CloseMutex of it again: 0x80028141
+CloseMutex of a UID that OpenMutex_089 opened: 0x00000000
+CloseMutex_089 of a UID that OpenMutex opened: 0x00000000
+delete the creating UID: 0x00000000
+DONE
