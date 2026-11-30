@@ -1026,6 +1026,9 @@ vita_test(gxm_color_surface_init_checks gxm/gxm_color_surface_init_checks.c)
 vita_test(gxm_color_surface_wide_stride gxm/gxm_color_surface_wide_stride.c)
 
 vita_test(rtc rtc/rtc.c)
+vita_test(rtc_local_time rtc/rtc_local_time.c)
+vita_test(rtc_format_limits rtc/rtc_format_limits.c)
+vita_test(rtc_parse_forms rtc/rtc_parse_forms.c)
 
 vita_test(strings clib/strings.c)
 vita_test(format clib/format.c)
@@ -1034,6 +1037,9 @@ vita_test(mspace clib/mspace.c)
 vita_test(sysmodule sysmodule/sysmodule.c)
 
 vita_test(audioout audio/audioout.c)
+vita_test(audioout_release_ids audio/audioout_release_ids.c)
+vita_test(audioin_open audio/audioin_open.c)
+vita_test(audioin_state audio/audioin_state.c)
 
 vita_test(display display/display.c)
 vita_test(display_framebuf_blocks display/display_framebuf_blocks.c)
@@ -1055,6 +1061,7 @@ vita_test(display_vblank_callback_registered_twice display/display_vblank_callba
 
 vita_test(savedata_slot_id apputil/savedata_slot_id.c)
 vita_test(cache_mount apputil/cache_mount.c)
+vita_test(system_param_checks apputil/system_param_checks.c)
 
 vita_test(appmgr_system_event appmgr/appmgr_system_event.c)
 vita_test(appmgr_app_param_string appmgr/appmgr_app_param_string.c)
@@ -1135,6 +1142,9 @@ vita_test(msgpipe_notify_walk_senders kernel/msgpipe_notify_walk_senders.c)
 vita_test(event_notify_deleted_wait_outputs kernel/event_notify_deleted_wait_outputs.c)
 vita_test(ceiling_delete_drops_waiting_owner kernel/ceiling_delete_drops_waiting_owner.c)
 vita_test(ceiling_handover_suspended_and_end kernel/ceiling_handover_suspended_and_end.c)
+vita_test(ctrl_args_modes_samples input/ctrl_args_modes_samples.c)
+vita_test(touch_args_panel_state input/touch_args_panel_state.c)
+vita_test(motion_sampling_state input/motion_sampling_state.c)
 
 vita_tests_vpk(VTST00000)
 add_dependencies(vita-autotests probe_lib_stubs probe_lib_a_stubs probe_lib_importer_stubs)

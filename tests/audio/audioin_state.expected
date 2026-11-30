@@ -1,0 +1,22 @@
+adopt of type 0 without a port: 0x00000000
+adopt of type 2 without a port: 0x00000000
+adopt of type 1: 0x80260104
+adopt of type 3: 0x80260104
+open a voice port: 0x00000001
+adopt of type 0 with a port: 0x00000001
+adopt of type 2 with a port: 0x00000001
+the initial mic gain: 0x00001060
+set the mic gain to 0x1234: 0x00000000
+the mic gain after it: 0x00001234
+set the mic gain to 0x12345678: 0x00000000
+the mic gain after it: 0x00005678
+set the mic gain to 0x8001: 0x00000000
+the mic gain after it: 0xBFFF8001
+release the port: 0x00000000
+get the mic gain of the released port: 0x80260104
+set the mic gain of the released port: 0x80260104
+get the mic gain of port 0x1234: 0x80260104
+set the mic gain of port 0x1234: 0x80260104
+the status of select 5 is one of the two errors: 0x00000001
+select the input that is selected: 0x00000000
+DONE

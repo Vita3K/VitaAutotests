@@ -1,0 +1,46 @@
+ticks around the clock of zone 0: 0x00000000
+clock of zone 0: 0x00000000
+clock of zone 0 is the current time shifted by it: 0x00000001
+ticks around the clock of zone 60: 0x00000000
+clock of zone 60: 0x00000000
+clock of zone 60 is the current time shifted by it: 0x00000001
+ticks around the clock of zone 1439: 0x00000000
+clock of zone 1439: 0x00000000
+clock of zone 1439 is the current time shifted by it: 0x00000001
+ticks around the clock of zone -1439: 0x00000000
+clock of zone -1439: 0x00000000
+clock of zone -1439 is the current time shifted by it: 0x00000001
+ticks around the clock of zone 100000: 0x00000000
+clock of zone 100000: 0x00000000
+clock of zone 100000 is the current time shifted by it: 0x00000001
+ticks around the clock of zone -100000: 0x00000000
+clock of zone -100000: 0x00000000
+clock of zone -100000 is the current time shifted by it: 0x00000001
+ticks around the clock of zone 2147483647: 0x00000000
+clock of zone 2147483647: 0x00000000
+convert the current tick to local time: 0x00000000
+convert it back: 0x00000000
+the local time clock: 0x00000000
+the shift is a whole number of minutes: 0x00000001
+the shift is at most the largest zone plus summer time: 0x00000001
+converting back gives the same tick: 0x00000001
+the local time clock is the current time shifted by it: 0x00000001
+the clock of the shift as the zone: 0x00000000
+it is the current time shifted by it: 0x00000001
+RFC 3339 local time and zone results are equal: 0x00000001
+RFC 3339 local time and zone texts are equal: 0x00000001
+RFC 2822 local time and zone results are equal: 0x00000001
+RFC 2822 local time and zone texts are equal: 0x00000001
+convert tick 0 to local time: 0x00000000
+it is shifted by the same amount: 0x00000001
+convert tick 0 from local time: 0x00000000
+it is shifted by the same amount the other way: 0x00000001
+convert a NULL tick to local time: 0x80251001
+convert to a NULL local tick: 0x80251001
+convert two NULL ticks to local time: 0x80251001
+convert a NULL tick from local time: 0x80251001
+convert from local time to a NULL tick: 0x80251001
+convert two NULL ticks from local time: 0x80251001
+the clock into a NULL date: 0x80251001
+the local time clock into a NULL date: 0x80251001
+DONE

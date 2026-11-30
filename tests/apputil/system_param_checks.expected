@@ -1,0 +1,43 @@
+get an int before init: 0x80100601
+get an unknown int before init: 0x80100601
+get a string before init: 0x80100601
+get an unknown string before init: 0x80100601
+init: 0x00000000
+get the language: 0x00000000
+the language is in range: 0x00000001
+get the enter button: 0x00000000
+the enter button is in range: 0x00000001
+get the date format: 0x00000000
+the date format is in range: 0x00000001
+get the time format: 0x00000000
+the time format is in range: 0x00000001
+get the time zone: 0x00000000
+get the daylight savings: 0x00000000
+get ID 0: 0x80100600
+get ID 3: 0x80100600
+get ID 8: 0x80100600
+get ID 9: 0x00000000
+get ID 10: 0x80100600
+get ID 11: 0x00000000
+get ID 12: 0x00000000
+get ID 13: 0x80100600
+get ID 2147483647: 0x80100600
+get the language into a NULL pointer: 0x80100600
+get an unknown ID into a NULL pointer: 0x80100600
+get the string of ID 3 with size 16: 0x80100600
+get the string of ID 3 with size 17: 0x00000000
+its name is at most 16 characters: 0x00000001
+get the string of ID 3 with size 0: 0x80100600
+get the string of ID 8 with size 2: 0x80100600
+get the string of ID 8 with size 3: 0x00000000
+its name is at most 16 characters: 0x00000001
+get the string of ID 10 with size 16: 0x80100600
+get the string of ID 10 with size 17: 0x00000000
+its name is at most 16 characters: 0x00000001
+get the string of ID 100 with size 255: 0x80100600
+get the string of ID 100 with size 256: 0x80100600
+get the string of ID 1 with size 64: 0x80100600
+get the string of ID 0 with size 64: 0x80100600
+get the user name into a NULL buffer: 0x80100600
+shutdown: 0x00000000
+DONE
