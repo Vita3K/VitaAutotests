@@ -1,0 +1,16 @@
+round 1: receives that returned 0: 0x000000FF
+round 1: the first failure's result, 0 if none: 0x80028225
+round 1: blocking sends that returned 0: 0x000000FF
+round 1: wait for the event: 0x00000000
+round 1: every pending receive got its 4 bytes: 0x00000001
+round 2: receives that returned 0: 0x000000FE
+round 2: the first failure's result, 0 if none: 0x80028225
+round 2: blocking sends that returned 0: 0x000000FE
+round 2: wait for the event: 0x00000000
+round 2: every pending receive got its 4 bytes: 0x00000001
+round 3: receives that returned 0: 0x000000FD
+round 3: the first failure's result, 0 if none: 0x80028225
+round 3: blocking sends that returned 0: 0x000000FD
+round 3: wait for the event: 0x00000000
+round 3: every pending receive got its 4 bytes: 0x00000001
+DONE

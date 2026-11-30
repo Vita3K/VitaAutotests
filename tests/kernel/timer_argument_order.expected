@@ -1,0 +1,48 @@
+event of type 2 with an interval: 0x8002000C
+event of type -1 with an interval: 0x8002000C
+event of type 0 on U with an interval: 0x80028241
+the failed events left the interval at 0: 0x00000001
+the failed events left the schedule at 0: 0x00000001
+get the time on U: 0x80028241
+the time it left, low word: 0x00000000
+the time it left, high word: 0x00000000
+get the base on U: 0x80028241
+the base it left, low word: 0x00000000
+the base it left, high word: 0x00000000
+get the remaining time on U: 0x80028241
+the remaining time it left, low word: 0x00000000
+the remaining time it left, high word: 0x00000000
+cancel U: 0x80028241
+the count it left: 0x00000000
+get the remaining time with no event set: 0x80028242
+the remaining time it left with no event set, low word: 0x00000000
+the remaining time it left with no event set, high word: 0x00000000
+info on U with a size of 0x100: 0x8002710B
+info on the timer with a size of 0x100: 0x8002710B
+info on U with a size of 0x64: 0x8002710B
+info on the timer with a size of 0x64: 0x8002710B
+info on U with a size of 0x60: 0x80028241
+info on the timer with a size of 0x60: 0x00000000
+info on U with a size of 0x0: 0x80028241
+info on the timer with a size of 0x0: 0x00000000
+create with an option word of 0x0: 0x00000000
+create with an option word of 0x4: 0x00000000
+create with an option word of 0x5: 0x8002000B
+create with an option word of 0x100: 0x8002000B
+create with an option word of 0xFFFFFFFF: 0x8002000B
+create with attribute 0x1 and an option word of 5: 0x8002000E
+create with a 32 character openable name and an option word of 5: 0x80024002
+event of type 2 with no interval: 0x8002000C
+event of type 0 with no interval: 0x80020006
+event of type 1 with no interval: 0x80020006
+event of type 2 on U with no interval: 0x80028241
+event of type 0 on U with no interval: 0x80028241
+get the time on U with no pointer: 0x80028241
+get the base on U with no pointer: 0x80028241
+get the remaining time on U with no pointer: 0x80028241
+cancel U with no pointer: 0x80028241
+get the remaining time with no pointer: 0x80020006
+set the time on U with no time: 0x80022005
+info on U with no struct: 0x80028241
+create with a NULL name and an option word of 5: 0x80020006
+DONE

@@ -1,0 +1,97 @@
+count word 0: the wait: 0x80028184
+count word 0: the timeout is unchanged: 0x00000001
+count word 0: word 0 is the main thread: 0x00000001
+count word 0: word 0 is T1: 0x00000000
+count word 0: word 0 is T2: 0x00000000
+count word 0: word 0 is 0: 0x00000000
+count word 0: word 1: 0x00000000
+count word 0: word 2: 0x00000000
+count word 0: the unlock after putting the word back: 0x00000000
+owner word 0: the wait: 0x80028186
+owner word 0: the timeout is unchanged: 0x00000001
+owner word 0: word 0 is the main thread: 0x00000000
+owner word 0: word 0 is T1: 0x00000000
+owner word 0: word 0 is T2: 0x00000000
+owner word 0: word 0 is 0: 0x00000001
+owner word 0: word 1: 0x00000000
+owner word 0: word 2: 0x00000001
+owner word 0: the unlock after putting the word back: 0x00000000
+info of the condition variable made with a copy: 0x00000000
+it names the original: 0x00000001
+it names the copy: 0x00000000
+copy: wait with the original held: 0x80028005
+copy: the original's word 0 is the main thread: 0x00000001
+copy: the original's word 2: 0x00000001
+copy: the copy is as it was: 0x00000001
+copy: unlock the original: 0x00000000
+copy: lock the copy: 0x00000000
+copy: wait with only the copy held: 0x80028186
+copy: the copy's word 0 is the main thread: 0x00000001
+copy: the copy's word 2: 0x00000001
+copy: the original's word 0 is 0: 0x00000001
+copy: unlock the copy: 0x00000000
+T2 queued for the mutex: word 0 is the main thread: 0x00000001
+T2 queued for the mutex: word 0 is T1: 0x00000000
+T2 queued for the mutex: word 0 is T2: 0x00000000
+T2 queued for the mutex: word 0 is 0: 0x00000000
+T2 queued for the mutex: word 1: 0x00000001
+T2 queued for the mutex: word 2: 0x00000001
+signal: 0x00000000
+T1 queued behind T2: word 0 is the main thread: 0x00000001
+T1 queued behind T2: word 0 is T1: 0x00000000
+T1 queued behind T2: word 0 is T2: 0x00000000
+T1 queued behind T2: word 0 is 0: 0x00000000
+T1 queued behind T2: word 1: 0x00000002
+T1 queued behind T2: word 2: 0x00000001
+the main thread's unlock: 0x00000000
+right after the unlock: word 0 is the main thread: 0x00000000
+right after the unlock: word 0 is T1: 0x00000000
+right after the unlock: word 0 is T2: 0x00000001
+right after the unlock: word 0 is 0: 0x00000000
+right after the unlock: word 1: 0x00000001
+right after the unlock: word 2: 0x00000001
+T2 holds the mutex: word 0 is the main thread: 0x00000000
+T2 holds the mutex: word 0 is T1: 0x00000000
+T2 holds the mutex: word 0 is T2: 0x00000001
+T2 holds the mutex: word 0 is 0: 0x00000000
+T2 holds the mutex: word 1: 0x00000001
+T2 holds the mutex: word 2: 0x00000001
+T1 holds the mutex: word 0 is the main thread: 0x00000000
+T1 holds the mutex: word 0 is T1: 0x00000001
+T1 holds the mutex: word 0 is T2: 0x00000000
+T1 holds the mutex: word 0 is 0: 0x00000000
+T1 holds the mutex: word 1: 0x00000000
+T1 holds the mutex: word 2: 0x00000001
+both are done: word 0 is the main thread: 0x00000000
+both are done: word 0 is T1: 0x00000000
+both are done: word 0 is T2: 0x00000000
+both are done: word 0 is 0: 0x00000001
+both are done: word 1: 0x00000000
+both are done: word 2: 0x00000000
+T1's wait: 0x00000000
+T1's unlock: 0x00000000
+T2's lock: 0x00000000
+T2's unlock: 0x00000000
+T1 waits, the mutex is free: word 0 is the main thread: 0x00000000
+T1 waits, the mutex is free: word 0 is T1: 0x00000000
+T1 waits, the mutex is free: word 0 is T2: 0x00000000
+T1 waits, the mutex is free: word 0 is 0: 0x00000001
+T1 waits, the mutex is free: word 1: 0x00000000
+T1 waits, the mutex is free: word 2: 0x00000000
+signal by a thread without the mutex: 0x00000000
+right after the signal: word 0 is the main thread: 0x00000000
+right after the signal: word 0 is T1: 0x00000000
+right after the signal: word 0 is T2: 0x00000000
+right after the signal: word 0 is 0: 0x00000001
+right after the signal: word 1: 0x00000000
+right after the signal: word 2: 0x00000000
+signal all with nobody waiting: 0x00000000
+T1 holds the mutex: word 0 is the main thread: 0x00000000
+T1 holds the mutex: word 0 is T1: 0x00000001
+T1 holds the mutex: word 0 is T2: 0x00000000
+T1 holds the mutex: word 0 is 0: 0x00000000
+T1 holds the mutex: word 1: 0x00000000
+T1 holds the mutex: word 2: 0x00000001
+T1's wait: 0x00000000
+T1's unlock: 0x00000000
+DONE

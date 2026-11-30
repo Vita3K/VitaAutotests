@@ -1,0 +1,6 @@
+the error that ended the creates: 0x8002450D
+create with the limit reached and the memory full: 0x80024302
+free a 1 MiB block: 0x00000000
+create with the limit reached and room for the stack: 0x8002450D
+create after everything was freed: 0x00000000
+DONE

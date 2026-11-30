@@ -1,0 +1,91 @@
+count of 2 on a plain mutex: the lock: 0x8002000F
+count of 2 on a plain mutex: after it: word 0 is the expected owner: 0x00000001
+count of 2 on a plain mutex: after it: word 1: 0x00000000
+count of 2 on a plain mutex: after it: word 2: 0x00000001
+count of 2 on a plain mutex: after it: the waiters: 0x00000000
+no attributes: queued: word 0 is the expected owner: 0x00000001
+no attributes: queued: word 1: 0x00000003
+no attributes: queued: word 2: 0x00000001
+no attributes: queued: the waiters: 0x00000003
+no attributes: the main thread's unlock: 0x00000000
+no attributes: the waiter in turn 1: 0x00000000
+no attributes: turn 1: word 0 is the expected owner: 0x00000001
+no attributes: turn 1: word 1: 0x00000002
+no attributes: turn 1: word 2: 0x00000001
+no attributes: turn 1: the waiters: 0x00000002
+no attributes: the waiter in turn 2: 0x00000001
+no attributes: turn 2: word 0 is the expected owner: 0x00000001
+no attributes: turn 2: word 1: 0x00000001
+no attributes: turn 2: word 2: 0x00000001
+no attributes: turn 2: the waiters: 0x00000001
+no attributes: the waiter in turn 3: 0x00000002
+no attributes: turn 3: word 0 is the expected owner: 0x00000001
+no attributes: turn 3: word 1: 0x00000000
+no attributes: turn 3: word 2: 0x00000001
+no attributes: turn 3: the waiters: 0x00000000
+no attributes: the lock of waiter 0: 0x00000000
+no attributes: the unlock of waiter 0: 0x00000000
+no attributes: the lock of waiter 1: 0x00000000
+no attributes: the unlock of waiter 1: 0x00000000
+no attributes: the lock of waiter 2: 0x00000000
+no attributes: the unlock of waiter 2: 0x00000000
+no attributes: after the last unlock: word 0 is the expected owner: 0x00000001
+no attributes: after the last unlock: word 1: 0x00000000
+no attributes: after the last unlock: word 2: 0x00000000
+no attributes: after the last unlock: the waiters: 0x00000000
+priority queue: queued: word 0 is the expected owner: 0x00000001
+priority queue: queued: word 1: 0x00000003
+priority queue: queued: word 2: 0x00000001
+priority queue: queued: the waiters: 0x00000003
+priority queue: the main thread's unlock: 0x00000000
+priority queue: the waiter in turn 1: 0x00000001
+priority queue: turn 1: word 0 is the expected owner: 0x00000001
+priority queue: turn 1: word 1: 0x00000002
+priority queue: turn 1: word 2: 0x00000001
+priority queue: turn 1: the waiters: 0x00000002
+priority queue: the waiter in turn 2: 0x00000000
+priority queue: turn 2: word 0 is the expected owner: 0x00000001
+priority queue: turn 2: word 1: 0x00000001
+priority queue: turn 2: word 2: 0x00000001
+priority queue: turn 2: the waiters: 0x00000001
+priority queue: the waiter in turn 3: 0x00000002
+priority queue: turn 3: word 0 is the expected owner: 0x00000001
+priority queue: turn 3: word 1: 0x00000000
+priority queue: turn 3: word 2: 0x00000001
+priority queue: turn 3: the waiters: 0x00000000
+priority queue: the lock of waiter 0: 0x00000000
+priority queue: the unlock of waiter 0: 0x00000000
+priority queue: the lock of waiter 1: 0x00000000
+priority queue: the unlock of waiter 1: 0x00000000
+priority queue: the lock of waiter 2: 0x00000000
+priority queue: the unlock of waiter 2: 0x00000000
+priority queue: after the last unlock: word 0 is the expected owner: 0x00000001
+priority queue: after the last unlock: word 1: 0x00000000
+priority queue: after the last unlock: word 2: 0x00000000
+priority queue: after the last unlock: the waiters: 0x00000000
+delete with a waiter: W queued: word 0 is the expected owner: 0x00000001
+delete with a waiter: W queued: word 1: 0x00000001
+delete with a waiter: W queued: word 2: 0x00000001
+delete with a waiter: W queued: the waiters: 0x00000001
+delete with a waiter: the delete: 0x00000000
+delete with a waiter: after the delete: word 0 is the expected owner: 0x00000001
+delete with a waiter: after the delete: word 1: 0x00000001
+delete with a waiter: after the delete: word 2: 0x00000001
+delete with a waiter: W's lock: 0x80028006
+delete with a waiter: the create in the same work area: 0x00000000
+delete with a waiter: after the create: word 0 is the expected owner: 0x00000001
+delete with a waiter: after the create: word 1: 0x00000000
+delete with a waiter: after the create: word 2: 0x00000000
+delete with a waiter: after the create: the waiters: 0x00000000
+delete with a waiter: the main thread's lock: 0x00000000
+delete with a waiter: after the lock: word 0 is the expected owner: 0x00000001
+delete with a waiter: after the lock: word 1: 0x00000000
+delete with a waiter: after the lock: word 2: 0x00000001
+delete with a waiter: after the lock: the waiters: 0x00000000
+delete with a waiter: the main thread's unlock: 0x00000000
+delete with a waiter: after the unlock: word 0 is the expected owner: 0x00000001
+delete with a waiter: after the unlock: word 1: 0x00000000
+delete with a waiter: after the unlock: word 2: 0x00000000
+delete with a waiter: after the unlock: the waiters: 0x00000000
+delete with a waiter: the last delete: 0x00000000
+DONE

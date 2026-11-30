@@ -1,0 +1,32 @@
+opened attr: create: 0x00000000
+opened attr: info through the creating UID: 0x00000000
+opened attr: the attribute through the creating UID: 0x00000080
+opened attr: the UID field through the creating UID is the UID of the call: 0x00000001
+opened attr: open: 0x00000000
+opened attr: the opened UID differs from the creating UID: 0x00000001
+opened attr: info through the opened UID: 0x00000000
+opened attr: the attribute through the opened UID: 0x00080080
+opened attr: the UID field through the opened UID is the UID of the call: 0x00000001
+opened attr: close the opened UID: 0x00000000
+opened attr: info through the creating UID after the close: 0x00000000
+opened attr: the attribute through the creating UID after the close: 0x00000080
+opened attr: the UID field through the creating UID after the close is the UID of the call: 0x00000001
+opened attr: delete: 0x00000000
+opened attr auto: create: 0x00000000
+opened attr auto: info through the creating UID: 0x00000000
+opened attr auto: the attribute through the creating UID: 0x00000180
+opened attr auto: the UID field through the creating UID is the UID of the call: 0x00000001
+opened attr auto: open: 0x00000000
+opened attr auto: the opened UID differs from the creating UID: 0x00000001
+opened attr auto: info through the opened UID: 0x00000000
+opened attr auto: the attribute through the opened UID: 0x00080180
+opened attr auto: the UID field through the opened UID is the UID of the call: 0x00000001
+opened attr auto: close the opened UID: 0x00000000
+opened attr auto: info through the creating UID after the close: 0x00000000
+opened attr auto: the attribute through the creating UID after the close: 0x00000180
+opened attr auto: the UID field through the creating UID after the close is the UID of the call: 0x00000001
+opened attr auto: delete: 0x00000000
+plain attr: info through its UID: 0x00000000
+plain attr: the attribute through its UID: 0x00000100
+plain attr: the UID field through its UID is the UID of the call: 0x00000001
+DONE
