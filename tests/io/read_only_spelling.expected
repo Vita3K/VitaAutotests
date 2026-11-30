@@ -1,0 +1,16 @@
+chstat by the plain path: open by the plain path: 0x00000001
+chstat by the plain path: open by the path with sub/..: 0x00000001
+chstat by the plain path: make it read only: 0x00000000
+chstat by the plain path: write by the plain path: 0x8001000D
+chstat by the plain path: write by the path with sub/..: 0x8001000D
+chstat by the path with sub/..: open by the plain path: 0x00000001
+chstat by the path with sub/..: open by the path with sub/..: 0x00000001
+chstat by the path with sub/..: make it read only: 0x00000000
+chstat by the path with sub/..: write by the plain path: 0x8001000D
+chstat by the path with sub/..: write by the path with sub/..: 0x8001000D
+chstat by the plain descriptor: open by the plain path: 0x00000001
+chstat by the plain descriptor: open by the path with sub/..: 0x00000001
+chstat by the plain descriptor: make it read only: 0x00000000
+chstat by the plain descriptor: write by the plain path: 0x8001000D
+chstat by the plain descriptor: write by the path with sub/..: 0x8001000D
+DONE
