@@ -1,0 +1,25 @@
+path to 2, cut by the path: 0x00000000
+path to 2, bytes read after the cut: 0x00000001
+path to 2, first byte read after the cut: 0x00000062
+path to 2, position at the end: 0x00000002
+path to 2, bytes read after the cut: 0x00000001
+path to 2, first byte read after the cut: 0x00000062
+path to 2, position at the end: 0x00000002
+descriptor to 2, cut by the read write descriptor: 0x00000000
+descriptor to 2, bytes read after the cut: 0x00000001
+descriptor to 2, first byte read after the cut: 0x00000062
+descriptor to 2, position at the end: 0x00000002
+descriptor to 2, bytes read after the cut: 0x00000001
+descriptor to 2, first byte read after the cut: 0x00000062
+descriptor to 2, position at the end: 0x00000002
+path to 0, cut by the path: 0x00000000
+path to 0, bytes read after the cut: 0x00000000
+path to 0, position at the end: 0x00000001
+path to 0, bytes read after the cut: 0x00000000
+path to 0, position at the end: 0x00000001
+descriptor to 0, cut by the read write descriptor: 0x00000000
+descriptor to 0, bytes read after the cut: 0x00000000
+descriptor to 0, position at the end: 0x00000001
+descriptor to 0, bytes read after the cut: 0x00000000
+descriptor to 0, position at the end: 0x00000001
+DONE
