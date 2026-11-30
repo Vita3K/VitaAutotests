@@ -1,0 +1,44 @@
+type 2: 0x8002000C
+type 0x400: 0x8002000C
+type 0x101: 0x80028005
+type 0: 0x80028005
+info size 0x19: 0x8002710B
+info size 0x18: 0x80028005
+a waits, the main thread waits: 0x80028321
+wait for a's wait to end: 0x00000000
+a's wait: 0x80028005
+the main thread waits after a: 0x80028005
+create the worker: 0x00000000
+release the worker: 0x00000001
+start the worker: 0x00000000
+the worker's status: 0x00000100
+wait for the worker to end: 0x80028005
+the worker's status after that: 0x00000100
+wait for the data abort: 0x00000000
+the record is of the worker: 0x00000001
+its type: 0x00000001
+its first unknown word is the filler: 0x00000001
+its address: 0x00000004
+its second unknown word is the filler: 0x00000001
+create the worker: 0x00000000
+release the worker: 0x00000001
+start the worker: 0x00000000
+wait for the prefetch abort: 0x00000000
+the record is of the worker: 0x00000001
+its type: 0x00000100
+its first unknown word is the filler: 0x00000001
+its address: 0xDEADBEEF
+its second unknown word is the filler: 0x00000001
+the worker's status: 0x00000100
+create the worker: 0x00000000
+release the worker: 0x00000001
+start the worker: 0x00000000
+the worker's status: 0x00000100
+wait for type 0x101: 0x80028005
+wait for type 0x301: 0x00000000
+the record is of the worker: 0x00000001
+its type: 0x00000200
+its first unknown word is the filler: 0x00000001
+its address: 0xDEADBEEF
+its second unknown word is the filler: 0x00000001
+DONE

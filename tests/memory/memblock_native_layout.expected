@@ -1,0 +1,35 @@
+first fit: allocate block 0: 0x00000000
+first fit: allocate block 1: 0x00000000
+first fit: allocate block 2: 0x00000000
+first fit: the second block is above the first: 0x00000001
+first fit: the third block is above the second: 0x00000001
+first fit: free the first block: 0x00000000
+first fit: free the third block: 0x00000000
+first fit: allocate the fourth block: 0x00000000
+first fit: allocate the fifth block: 0x00000000
+first fit: the fourth block takes the first one's base: 0x00000001
+first fit: the fifth block takes the third one's base: 0x00000001
+0x3000 bytes: allocate: 0x00000000
+0x3000 bytes: the base is aligned to 0x2000: 0x00000001
+0x30000 bytes: allocate: 0x00000000
+0x30000 bytes: the base is aligned to 0x20000: 0x00000001
+0x50000 bytes: allocate: 0x00000000
+0x50000 bytes: the base is aligned to 0x40000: 0x00000001
+0x180000 bytes: allocate: 0x00000000
+0x180000 bytes: the base is aligned to 0x100000: 0x00000001
+0x1000000 bytes: allocate: 0x00000000
+0x1000000 bytes: the base is aligned to 0x100000: 0x00000001
+0x2000000 bytes: allocate: 0x00000000
+0x2000000 bytes: the base is aligned to 0x100000: 0x00000001
+device: allocate 0x1000 bytes: 0x00000000
+device: allocate 0x40000 bytes: 0x00000000
+device: the first block is in the 0x80 region: 0x00000001
+device: the second block is in the 0x80 region: 0x00000001
+device: the first block is at 0x80020000: 0x00000001
+device: the second block is at 0x80040000: 0x00000001
+info of 0x00000000: 0x80022007
+info of 0x40000000: 0x80022007
+info of 0x50000000: 0x80022007
+info of 0x5FFFFFFC: 0x80022007
+info of 0x60000000: 0x80022007
+DONE

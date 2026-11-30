@@ -1,0 +1,25 @@
+getstat of app0:eboot.bin: 0x00000000
+the file is not empty: 0x00000001
+the mode of app0:eboot.bin: 0x00002104
+getstat of app0:EBOOT.BIN: 0x00000000
+it is the same as the lower case one: 0x00000001
+getstat of app0:Eboot.Bin: 0x00000000
+it is the same as the lower case one: 0x00000001
+getstat of app0:ebootx.bin: 0x80010002
+getstat of app0:sce_sys: 0x00000000
+the mode of app0:sce_sys is a directory: 0x00000001
+getstat of app0:SCE_SYS: 0x00000000
+it is the same as the lower case one: 0x00000001
+dopen of app0:SCE_SYS: 0x00000000
+dopen of app0:sce_sys: 0x00000000
+the directory has entries: 0x00000001
+an entry is named param.sfo: 0x00000001
+an entry is named PARAM.SFO: 0x00000000
+getstat of app0:eboot.bin. with a dot at the end: 0x00000000
+it is the same as the plain one: 0x00000001
+getstat of app0:eboot.bin with a space at the end: 0x80010002
+getstat of app0:sce_sys. with a dot at the end: 0x00000000
+getstat of app0:sce_sys with a space at the end: 0x80010016
+getstat of the ux0: file with a dot at the end: 0x00000000
+getstat of the ux0: file with a space at the end: 0x80010002
+DONE

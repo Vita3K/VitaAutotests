@@ -1,0 +1,39 @@
+open async submit: 0x00000001
+open async wait: 0x00000000
+open async pattern: 0x00000001
+open async result is a descriptor: 0x00000001
+open async result high word: 0x00000000
+read an entry: submit: 0x00000001
+read an entry wait: 0x00000000
+read an entry pattern: 0x00000001
+read an entry result: 0x00000001
+read an entry result high word: 0x00000000
+read an entry: the buffer changed: 0x00000001
+read an entry: submit: 0x00000001
+read an entry wait: 0x00000000
+read an entry pattern: 0x00000001
+read an entry result: 0x00000001
+read an entry result high word: 0x00000000
+read an entry: the buffer changed: 0x00000001
+read at the end: submit: 0x00000001
+read at the end wait: 0x00000000
+read at the end pattern: 0x00000001
+read at the end result: 0x00000000
+read at the end result high word: 0x00000000
+read at the end: the buffer changed: 0x00000001
+reads until the end: 0x00000003
+close the directory wait: 0x00000000
+close the directory pattern: 0x00000001
+close the directory result: 0x00000000
+close the directory result high word: 0x00000000
+read a closed descriptor: submit: 0x00000001
+read a closed descriptor wait: 0x00000000
+read a closed descriptor pattern: 0x00000001
+read a closed descriptor result: 0x80010009
+read a closed descriptor result high word: 0xFFFFFFFF
+read a closed descriptor: the buffer changed: 0x00000001
+close it again wait: 0x00000000
+close it again pattern: 0x00000001
+close it again result: 0x80010009
+close it again result high word: 0xFFFFFFFF
+DONE

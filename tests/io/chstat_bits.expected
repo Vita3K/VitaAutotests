@@ -1,0 +1,38 @@
+the new file: stat: 0x00000000
+the new file: mode: 0x00002186
+the new file: attributes: 0x00000000
+the new file: size: 0x00000004
+chstat with the attribute bit: 0x00000000
+after the attribute bit: stat: 0x00000000
+after the attribute bit: mode: 0x00002186
+after the attribute bit: attributes: 0x00000000
+after the attribute bit: size: 0x00000004
+chstat with bit 0x40: 0x00000000
+after bit 0x40: stat: 0x00000000
+after bit 0x40: mode: 0x00002186
+after bit 0x40: attributes: 0x00000000
+after bit 0x40: size: 0x00000004
+chstat with bit 0x10000: 0x00000000
+after bit 0x10000: stat: 0x00000000
+after bit 0x10000: mode: 0x00002186
+after bit 0x10000: attributes: 0x00000000
+after bit 0x10000: size: 0x00000004
+chstat with no bits: 0x00000000
+after no bits: stat: 0x00000000
+after no bits: mode: 0x00002186
+after no bits: attributes: 0x00000000
+after no bits: size: 0x00000004
+chstat with the mode and bit 0x10000: 0x00000000
+after the mode and bit 0x10000: stat: 0x00000000
+after the mode and bit 0x10000: mode: 0x00002106
+after the mode and bit 0x10000: attributes: 0x00000000
+after the mode and bit 0x10000: size: 0x00000004
+chstat with the mode and the attribute bit: 0x00000000
+after the mode and the attribute bit: stat: 0x00000000
+after the mode and the attribute bit: mode: 0x00002186
+after the mode and the attribute bit: attributes: 0x00000000
+after the mode and the attribute bit: size: 0x00000004
+chstat of the size of a directory: 0x80010015
+chstat of the attribute of a directory: 0x00000000
+chstat of the attribute of a missing file: 0x80010002
+DONE
