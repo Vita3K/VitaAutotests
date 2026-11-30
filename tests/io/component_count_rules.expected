@@ -1,0 +1,19 @@
+getstat of 10 components with a dot between them: 0x80010002
+getstat of 11 components with a dot between them: 0x80010016
+getstat of 11 components with a dot after each: 0x80010016
+getstat of 11 components and then a '..': 0x80010002
+getstat of 12 components and then two '..': 0x80010002
+getstat of 11 components: 0x80010016
+getstat of 10 pairs of a name and '..' after the first component: 0x80010002
+getstat of 30 pairs of a name and '..' and a missing name: 0x80010002
+getstat of a '..' with nothing before it and a missing name: 0x80010002
+getstat of 10 components with doubled slashes: 0x80010002
+getstat of 11 components with doubled slashes: 0x80010016
+getstat of 10 components on an unknown device: 0x80010013
+getstat of 11 components on an unknown device: 0x80010013
+getstat of 10 components on app0:: 0x80010002
+getstat of 11 components on app0:: 0x80010016
+getstat of app0:/ and 199 characters: 0x80010002
+getstat of app0:/ and 200 characters: 0x8001005B
+getstat of ux0:/ and 200 characters: 0x80010002
+DONE

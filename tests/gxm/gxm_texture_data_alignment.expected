@@ -1,0 +1,80 @@
+initialize libgxm: 0x00000000
+extension bit 0, base format 0: data mask: 0x0000003F
+extension bit 0, base format 1: data mask: 0x0000003F
+extension bit 0, base format 2: data mask: 0x0000003F
+extension bit 0, base format 3: data mask: 0x0000003F
+extension bit 0, base format 4: data mask: 0x0000003F
+extension bit 0, base format 5: data mask: 0x0000003F
+extension bit 0, base format 6: data mask: 0x0000003F
+extension bit 0, base format 7: data mask: 0x0000003F
+extension bit 0, base format 8: data mask: 0x0000003F
+extension bit 0, base format 9: data mask: 0x0000003F
+extension bit 0, base format 10: data mask: 0x0000003F
+extension bit 0, base format 11: data mask: 0x0000003F
+extension bit 0, base format 12: data mask: 0x0000003F
+extension bit 0, base format 13: data mask: 0x0000003F
+extension bit 0, base format 14: data mask: 0x0000003F
+extension bit 0, base format 15: data mask: 0x0000003F
+extension bit 0, base format 16: data mask: 0x0000003F
+extension bit 0, base format 17: data mask: 0x0000003F
+extension bit 0, base format 18: data mask: 0x0000003F
+extension bit 0, base format 19: data mask: 0x0000003F
+extension bit 0, base format 20: data mask: 0x0000003F
+extension bit 0, base format 21: data mask: 0x0000003F
+extension bit 0, base format 22: data mask: 0x00000010
+extension bit 0, base format 23: data mask: 0x0000003F
+extension bit 0, base format 24: data mask: 0x0000003F
+extension bit 0, base format 25: data mask: 0x0000003F
+extension bit 0, base format 26: data mask: 0x0000003F
+extension bit 0, base format 27: data mask: 0x0000003A
+extension bit 0, base format 28: data mask: 0x0000003A
+extension bit 0, base format 29: data mask: 0x0000003A
+extension bit 0, base format 30: data mask: 0x0000003A
+extension bit 0, base format 31: data mask: 0x0000003A
+extension bit 1, base format 0: data mask: 0x0000003A
+extension bit 1, base format 1: data mask: 0x0000003A
+extension bit 1, base format 2: data mask: 0x0000003A
+extension bit 1, base format 3: data mask: 0x0000003A
+extension bit 1, base format 4: data mask: 0x0000003A
+extension bit 1, base format 5: data mask: 0x0000003A
+extension bit 1, base format 6: data mask: 0x00000038
+extension bit 1, base format 7: data mask: 0x00000038
+extension bit 1, base format 8: data mask: 0x0000003A
+extension bit 1, base format 9: data mask: 0x0000003A
+extension bit 1, base format 10: data mask: 0x00000038
+extension bit 1, base format 11: data mask: 0x00000038
+extension bit 1, base format 12: data mask: 0x00000010
+extension bit 1, base format 13: data mask: 0x00000010
+extension bit 1, base format 14: data mask: 0x00000010
+extension bit 1, base format 15: data mask: 0x00000010
+extension bit 1, base format 16: data mask: 0x0000003F
+extension bit 1, base format 17: data mask: 0x0000003F
+extension bit 1, base format 18: data mask: 0x0000003F
+extension bit 1, base format 19: data mask: 0x00000010
+extension bit 1, base format 20: data mask: 0x0000003F
+extension bit 1, base format 21: data mask: 0x0000003F
+extension bit 1, base format 22: data mask: 0x00000010
+extension bit 1, base format 23: data mask: 0x00000010
+extension bit 1, base format 24: data mask: 0x0000003F
+extension bit 1, base format 25: data mask: 0x0000003F
+extension bit 1, base format 26: data mask: 0x0000003F
+extension bit 1, base format 27: data mask: 0x00000010
+extension bit 1, base format 28: data mask: 0x00000010
+extension bit 1, base format 29: data mask: 0x00000010
+extension bit 1, base format 30: data mask: 0x00000010
+extension bit 1, base format 31: data mask: 0x00000010
+extension bit 0, base format 0, swizzle: data mask: 0x0000003F
+extension bit 1, base format 0, swizzle: data mask: 0x0000003A
+extension bit 1, base format 6, swizzle: data mask: 0x00000038
+extension bit 0, base format 22, swizzle: data mask: 0x00000010
+base format 0, data 1 byte in: 0x805B0005
+base format 22, data 1 byte in: 0x805B0005
+those calls changed nothing: 0x00000001
+a NULL texture: 0x805B0004
+initialize a disabled surface: 0x00000000
+a disabled surface: data at the base: 0x805B0009
+a disabled surface: data 2 bytes in: 0x805B0009
+a disabled surface: it didn't change: 0x00000001
+a NULL surface: 0x805B0004
+terminate libgxm: 0x00000000
+DONE

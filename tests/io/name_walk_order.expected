@@ -1,0 +1,47 @@
+make the test directory: 0x00000000
+create a name that begins with a dot: 0x00000000
+getstat of a name that begins with a dot: 0x00000000
+getstat of a name that begins with a dot without it: 0x80010002
+remove a name that begins with a dot: 0x00000000
+create a name with a space inside: 0x00000000
+getstat of a name with a space inside: 0x00000000
+getstat of a name with a space inside without it: 0x80010002
+remove a name with a space inside: 0x00000000
+create a name with a space after an extension: 0x00000000
+getstat of a name with a space after an extension: 0x00000000
+getstat of a name with a space after an extension without it: 0x80010002
+remove a name with a space after an extension: 0x00000000
+create a name with a dot and a space inside: 0x00000000
+getstat of a name with a dot and a space inside: 0x00000000
+remove a name with a dot and a space inside: 0x00000000
+create a name with two dots inside: 0x00000000
+getstat of a name with two dots inside: 0x00000000
+remove a name with two dots inside: 0x00000000
+create a name with three spaces in front: 0x00000000
+getstat of a name with three spaces in front: 0x00000000
+remove a name with three spaces in front: 0x00000000
+create a name with one space in front: 0x00000000
+getstat of a name with one space in front: 0x00000000
+remove a name with one space in front: 0x00000000
+create a name that begins with a dot and has one letter: 0x00000000
+getstat of a name that begins with a dot and has one letter: 0x00000000
+remove a name that begins with a dot and has one letter: 0x00000000
+create a name that begins with two dots: 0x00000000
+getstat of a name that begins with two dots: 0x00000000
+remove a name that begins with two dots: 0x00000000
+create a name with a space inside and a letter after it: 0x00000000
+getstat of a name with a space inside and a letter after it: 0x00000000
+remove a name with a space inside and a letter after it: 0x00000000
+create a name with a dot and a space at the end: 0x80010016
+create a name with two spaces at the end: 0x80010016
+create a name with a space and a dot at the end: 0x80010016
+mkdir of a name with a space at the end: 0x80010016
+mkdir of a name with a dot at the end: 0x00000000
+getstat of the name without the dot: 0x00000000
+rmdir of the name with the dot: 0x00000000
+getstat of the name without the dot after: 0x80010002
+mkdir of a name with one space: 0x80010016
+getstat of a directory with one space in the middle: 0x8001000C
+getstat of a missing directory and then a name with ':': 0x80010016
+getstat of a name with ':' and then a missing name: 0x80010016
+DONE

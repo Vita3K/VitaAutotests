@@ -1,0 +1,63 @@
+lightweight mutex: info by work area: 0x00000000
+lightweight condition variable: info by work area: 0x00000000
+lightweight mutex: the info reports a UID: 0x00000001
+lightweight condition variable: the info reports a UID: 0x00000001
+lightweight mutex by UID with a size word of 0x0: 0x00000000
+lightweight mutex by UID bytes written with a size word of 0x0: 0x00000000
+lightweight mutex by UID with a size word of 0x4: 0x00000000
+lightweight mutex by UID bytes written with a size word of 0x4: 0x00000000
+lightweight mutex by UID with a size word of 0x3C: 0x00000000
+lightweight mutex by UID bytes written with a size word of 0x3C: 0x0000003C
+lightweight mutex by UID with a size word of 0x40: 0x00000000
+lightweight mutex by UID bytes written with a size word of 0x40: 0x00000040
+lightweight mutex by UID with a size word of 0x41: 0x8002710B
+lightweight mutex by UID bytes written with a size word of 0x41: 0x00000000
+lightweight mutex by UID with a size word of 0x44: 0x8002710B
+lightweight mutex by UID bytes written with a size word of 0x44: 0x00000000
+lightweight mutex by UID with a size word of 0x100: 0x8002710B
+lightweight mutex by UID bytes written with a size word of 0x100: 0x00000000
+lightweight mutex by UID with a size word of 0xFFFFFFFF: 0x8002710B
+lightweight mutex by UID bytes written with a size word of 0xFFFFFFFF: 0x00000000
+lightweight condition variable by UID with a size word of 0x0: 0x00000000
+lightweight condition variable by UID bytes written with a size word of 0x0: 0x00000000
+lightweight condition variable by UID with a size word of 0x4: 0x00000000
+lightweight condition variable by UID bytes written with a size word of 0x4: 0x00000000
+lightweight condition variable by UID with a size word of 0x34: 0x00000000
+lightweight condition variable by UID bytes written with a size word of 0x34: 0x00000034
+lightweight condition variable by UID with a size word of 0x38: 0x00000000
+lightweight condition variable by UID bytes written with a size word of 0x38: 0x00000038
+lightweight condition variable by UID with a size word of 0x39: 0x8002710B
+lightweight condition variable by UID bytes written with a size word of 0x39: 0x00000000
+lightweight condition variable by UID with a size word of 0x3C: 0x8002710B
+lightweight condition variable by UID bytes written with a size word of 0x3C: 0x00000000
+lightweight condition variable by UID with a size word of 0x100: 0x8002710B
+lightweight condition variable by UID bytes written with a size word of 0x100: 0x00000000
+lightweight condition variable by UID with a size word of 0xFFFFFFFF: 0x8002710B
+lightweight condition variable by UID bytes written with a size word of 0xFFFFFFFF: 0x00000000
+lightweight condition variable by work area with a size word of 0x0: 0x00000000
+lightweight condition variable by work area bytes written with 0x0: 0x00000008
+lightweight condition variable by work area size word left with 0x0: 0x00000000
+lightweight condition variable by work area with a size word of 0x4: 0x00000000
+lightweight condition variable by work area bytes written with 0x4: 0x00000008
+lightweight condition variable by work area size word left with 0x4: 0x00000038
+lightweight condition variable by work area with a size word of 0x20: 0x00000000
+lightweight condition variable by work area bytes written with 0x20: 0x00000020
+lightweight condition variable by work area size word left with 0x20: 0x00000038
+lightweight condition variable by work area with a size word of 0x38: 0x00000000
+lightweight condition variable by work area bytes written with 0x38: 0x00000038
+lightweight condition variable by work area size word left with 0x38: 0x00000038
+lightweight condition variable by work area with a size word of 0x39: 0x8002000B
+lightweight condition variable by work area bytes written with 0x39: 0x00000000
+lightweight condition variable by work area size word left with 0x39: 0x00000039
+lightweight condition variable by work area with a size word of 0x100: 0x8002000B
+lightweight condition variable by work area bytes written with 0x100: 0x00000000
+lightweight condition variable by work area size word left with 0x100: 0x00000100
+deleted lightweight mutex by UID with a size word of 0x40: 0x80028181
+deleted lightweight mutex by UID bytes written with a size word of 0x40: 0x00000000
+deleted lightweight mutex by UID with a size word of 0x41: 0x8002710B
+deleted lightweight mutex by UID bytes written with a size word of 0x41: 0x00000000
+deleted lightweight condition variable by UID with a size word of 0x38: 0x800281C1
+deleted lightweight condition variable by UID bytes written with a size word of 0x38: 0x00000000
+deleted lightweight condition variable by UID with a size word of 0x39: 0x8002710B
+deleted lightweight condition variable by UID bytes written with a size word of 0x39: 0x00000000
+DONE

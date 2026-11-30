@@ -1,0 +1,18 @@
+initialize libgxm: 0x00000000
+the ring buffer block: 0x00000001
+the USSE block: 0x00000001
+map the ring buffers: 0x00000000
+map the USSE ring buffers: 0x00000000
+first round: contexts made: 0x00000040
+first round: the error of the one that failed: 0x805B0002
+destroy the context in slot 10: 0x00000000
+create in its place: 0x00000000
+create past the limit again: 0x805B0002
+first round: every destroy works: 0x00000001
+second round: contexts made: 0x00000040
+second round: the error of the one that failed: 0x805B0002
+second round: every destroy works: 0x00000001
+unmap the USSE ring buffers: 0x00000000
+unmap the ring buffers: 0x00000000
+terminate libgxm: 0x00000000
+DONE

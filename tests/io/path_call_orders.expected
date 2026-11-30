@@ -1,0 +1,12 @@
+make the test directory: 0x00000000
+dopen of a path of 259 characters: 0x80010002
+dopen of a path of 263 characters: 0x8001005B
+dopen of a path of 0x3FF characters: 0x8001005B
+make the directory ro: 0x00000000
+make ro read only: 0x00000000
+open a missing file in ro: 0x80010002
+sync of ro: 0x00000000
+sync of a missing path: 0x80010002
+sync of a path with 11 components: 0x80010016
+make ro writable again: 0x00000000
+DONE
