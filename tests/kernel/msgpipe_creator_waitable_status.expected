@@ -1,0 +1,18 @@
+create the openable pipe: 0x00000000
+create the other pipe: 0x00000000
+open the pipe: 0x00000000
+creator ID of the openable pipe is the process ID: 0x00000001
+creator ID in another thread is the process ID: 0x00000001
+creator ID of a pipe that isn't openable: 0x8002450A
+creator ID of a name nothing has: 0x8002450A
+creator ID of a name that differs in case: 0x8002450A
+waitable status in the main thread: 0x00000000
+waitable status in another thread: 0x00000000
+waitable status in a callback: 0x00000000
+waitable status in a thread event handler: 0x00000000
+delete the creating UID: 0x00000000
+creator ID while an opened UID is held is the process ID: 0x00000001
+close the opened UID: 0x00000000
+creator ID after the pipe is gone: 0x8002450A
+creator ID of a NULL name: 0x80020006
+DONE

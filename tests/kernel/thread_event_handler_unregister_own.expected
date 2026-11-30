@@ -1,0 +1,14 @@
+register the first handler: 0x00000000
+register the second handler: 0x00000000
+the wait for the end: 0x00000000
+START run: unregister its own UID: 0x80027101
+START run: unregister the other handler: 0x80027101
+EXIT run: unregister its own UID: 0x80027101
+EXIT run: unregister the other handler: 0x80027101
+first handler START runs: 0x00000001
+first handler EXIT runs: 0x00000001
+second handler START runs: 0x00000001
+second handler EXIT runs: 0x00000001
+unregister the first handler from the main thread: 0x00000000
+unregister the second handler from the main thread: 0x00000000
+DONE

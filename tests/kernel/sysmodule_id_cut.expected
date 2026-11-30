@@ -1,0 +1,41 @@
+is loaded 0x10001: 0x805A1001
+is loaded 0x80000001: 0x805A1001
+is loaded 0x10000: 0x805A1000
+is loaded 0x1FFFF: 0x805A1000
+unload 0x10001 while not loaded: 0x805A1001
+load 0x10001: 0x00000000
+is loaded 1: 0x00000000
+is loaded 0x80000001 after the load: 0x00000000
+load 0x80000001: 0x00000000
+unload 0x10001: 0x00000000
+is loaded 1 after one unload: 0x00000000
+unload 0x80000001: 0x00000000
+is loaded 1 after two unloads: 0x805A1001
+load 0x10000: 0x805A1000
+unload 0x1FFFF: 0x805A1000
+internal is loaded 0x10001: 0x805A1001
+internal load 1: 0x00000000
+internal is loaded 0x40000001: 0x00000000
+is loaded 1 after the internal load: 0x00000000
+internal load 0x40000001: 0x00000000
+internal unload 0x10001: 0x00000000
+internal unload 1: 0x00000000
+internal is loaded 1 after two unloads: 0x805A1001
+with arg load 0x80000001 flags 1: 0x805A10FE
+with arg load 0x80000001 flags 0x20: 0x805A10FE
+with arg load 0x80000001 flags 0x100: 0x805A10FE
+with arg load 1 flags 0x20: 0x805A10FE
+internal is loaded 0x80000001: 0x805A1001
+with arg unload 0x80000001 flags 1: 0x805A10FE
+with arg unload 0x80000001 flags 0x10: 0x805A10FE
+with arg unload 0x80000001 flags 0: 0x805A1001
+with arg load 1 with no option block: 0x80022005
+with arg unload 1 with no option block: 0x80022005
+with arg load 1 flags 0: 0x00000000
+is loaded 1 after the with arg load: 0x00000000
+with arg unload 1 flags 1: 0x805A10FE
+is loaded 1 after the refused unload: 0x00000000
+with arg unload 1 flags 0: 0x00000000
+is loaded 1 after the with arg unload: 0x805A1001
+with arg unload 1 flags 0 again: 0x805A1001
+DONE

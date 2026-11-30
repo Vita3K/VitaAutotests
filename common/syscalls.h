@@ -37,6 +37,8 @@ SceUID syscall_load_start_module(const char *path, SceSize args, const void *arg
 SceInt32 syscall_start_module(SceUID module, SceSize args, const void *argp, const ModuleCallBlock *block) __asm__("_sceKernelStartModule");
 SceInt32 syscall_stop_module(SceUID module, SceSize args, const void *argp, const ModuleCallBlock *block) __asm__("_sceKernelStopModule");
 SceInt32 syscall_stop_unload_module(SceUID module, SceSize args, const void *argp, const ModuleCallBlock *block) __asm__("_sceKernelStopUnloadModule");
+SceUID syscall_open_module(const char *path, SceSize args, const void *argp, const ModuleCallBlock *block) __asm__("_sceKernelOpenModule");
+SceInt32 syscall_close_module(SceUID module, SceSize args, const void *argp, const ModuleCallBlock *block) __asm__("_sceKernelCloseModule");
 
 // File calls. The option blocks libkernel passes are never filled in.
 typedef struct IoOptBlock {

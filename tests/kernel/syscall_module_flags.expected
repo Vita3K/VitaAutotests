@@ -1,0 +1,32 @@
+load and start: 0x00000000
+load and start: runs: 0x00000001
+start with flags 0x20: 0x8002000A
+start with flags 0x20: runs: 0x00000001
+stop with flags 0x20: 0x8002000A
+stop with flags 0x20: runs: 0x00000001
+stop and unload with flags 0x20: 0x8002000A
+stop and unload with flags 0x20: runs: 0x00000001
+start with flags 0x8000000: 0x8002000A
+start with flags 0x8000000: runs: 0x00000001
+stop with flags 0x8000000: 0x8002000A
+stop with flags 0x8000000: runs: 0x00000001
+stop and unload with flags 0x8000000: 0x8002000A
+stop and unload with flags 0x8000000: runs: 0x00000001
+start with flags 0x80000000: 0x8002000A
+start with flags 0x80000000: runs: 0x00000001
+stop with flags 0x80000000: 0x8002000A
+stop with flags 0x80000000: runs: 0x00000001
+stop and unload with flags 0x80000000: 0x8002000A
+stop and unload with flags 0x80000000: runs: 0x00000001
+close with flags 0x1: 0x8002000A
+close with flags 0x20: 0x8002000A
+stop and unload: 0x00000000
+stop and unload: runs: 0x00000002
+close of an unknown module: 0x80024501
+close of an unknown module with flags 0x1: 0x80024501
+close of an unknown module with flags 0x20: 0x80024501
+open with flags 0x1: 0x8002000A
+open with flags 0x20: 0x8002000A
+open with flags 0x8000000: 0x8002000A
+open of a missing path with flags 0x20: 0x8002000A
+DONE
