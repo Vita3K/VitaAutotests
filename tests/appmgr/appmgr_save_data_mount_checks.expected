@@ -1,0 +1,9 @@
+get the own title ID: 0x00000000
+add mount with the own title ID: 0x8080000B
+add mount with a title ID that isn't listed: 0x8080000B
+add mount with a null block: 0x80800001
+unmount a name that was never mounted: 0x80800002
+save data unmount of it: 0x8002710B
+save data unmount of it again: 0x8002710B
+stat savedata1:: 0x80010013
+DONE

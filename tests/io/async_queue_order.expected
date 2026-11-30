@@ -1,0 +1,33 @@
+write the 8 MiB file: 0x00800000
+set priority 2 on the long read's descriptor: 0x00000000
+set priority 1 on the short read's descriptor: 0x00000000
+the short read wait: 0x00000000
+the short read pattern: 0x00000001
+the short read result: 0x00000010
+the short read result high word: 0x00000000
+poll the long read right after: 0x80028202
+the long read wait: 0x00000000
+the long read pattern: 0x00000001
+the long read result: 0x00800000
+the long read result high word: 0x00000000
+the long read got the file: 0x00000001
+set priority 2 on the short read's descriptor: 0x00000000
+the short read behind the 1 MiB read wait: 0x00000000
+the short read behind the 1 MiB read pattern: 0x00000001
+the short read behind the 1 MiB read result: 0x00000010
+the short read behind the 1 MiB read result high word: 0x00000000
+poll the 1 MiB read right after: 0x00000000
+the polled pattern: 0x00000001
+the polled result: 0x00100000
+a cancel of the short read either removes it or leaves it to finish: 0x00000001
+a cancel of the long read either removes it or leaves it to finish: 0x00000001
+the write wait: 0x00000000
+the write pattern: 0x00000001
+the write result: 0x00000004
+the write result high word: 0x00000000
+the read after the write wait: 0x00000000
+the read after the write pattern: 0x00000001
+the read after the write result: 0x00000004
+the read after the write result high word: 0x00000000
+the read got the written bytes: 0x00000001
+DONE

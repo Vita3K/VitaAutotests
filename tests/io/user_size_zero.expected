@@ -1,0 +1,27 @@
+make the directory: 0x00000000
+open a file: 0x00000000
+write 8 bytes: 0x00000008
+seek to the start: 0x00000000
+read of 0 bytes into a null buffer: 0x00000000
+position after the read into a null buffer: 0x00000000
+write of 0 bytes from a null buffer: 0x00000000
+position after the write from a null buffer: 0x00000000
+read of 0 bytes into the first page: 0x00000000
+position after the read into the first page: 0x00000000
+write of 0 bytes from the first page: 0x00000000
+position after the write from the first page: 0x00000000
+read of 0 bytes into 0x40000000: 0x00000000
+position after the read into 0x40000000: 0x00000000
+write of 0 bytes from 0x40000000: 0x00000000
+position after the write from 0x40000000: 0x00000000
+read of 0 bytes into 0x5FFFFFFC: 0x00000000
+position after the read into 0x5FFFFFFC: 0x00000000
+write of 0 bytes from 0x5FFFFFFC: 0x00000000
+position after the write from 0x5FFFFFFC: 0x00000000
+read of 1 byte into a null buffer: 0x8001000E
+position after it: 0x00000000
+write of 1 byte from a null buffer: 0x8001000E
+position after it: 0x00000000
+the size: 0x00000008
+close it: 0x00000000
+DONE
