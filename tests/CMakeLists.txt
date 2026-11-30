@@ -917,6 +917,7 @@ vita_test(async_param_block io/async_param_block.c)
 vita_test(io_priority io/io_priority.c)
 vita_test(devctl_ioctl io/devctl_ioctl.c)
 vita_test(sync_chstat_pread_dread io/sync_chstat_pread_dread.c)
+vita_test(chstat_size_limits io/chstat_size_limits.c)
 
 vita_test(fios_overlay_table fios/overlay_table.c)
 vita_test(fios_overlay_resolve fios/overlay_resolve.c)
