@@ -1,0 +1,11 @@
+allocate 1 MiB: 0x00000000
+get the base: 0x00000000
+sync from 4 KiB below the block, 4 KiB: 0x80024B09
+sync 8 KiB from 4 KiB below the end: 0x80024B09
+sync 1 MiB and 4 KiB from the base: 0x80024B09
+sync 1 MiB from 4 KiB above the base: 0x80024B09
+sync the whole block: 0x00000000
+sync the first 4 KiB: 0x00000000
+sync the last 4 KiB: 0x00000000
+free the block: 0x00000000
+DONE

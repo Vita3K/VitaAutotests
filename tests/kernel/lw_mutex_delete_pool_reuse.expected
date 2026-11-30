@@ -1,0 +1,19 @@
+W waits on the condition: 0x00000001
+signal: 0x00000000
+delete the mutex: 0x00000000
+W is still in its wait: 0x00000001
+create the second mutex: 0x00000000
+second mutex: lock: 0x00000000
+second mutex: unlock: 0x00000000
+second mutex: info: 0x00000000
+second mutex: word 0 is 0: 0x00000001
+second mutex: word 0 is W: 0x00000000
+second mutex: word 1: 0x00000000
+second mutex: word 2: 0x00000000
+second mutex: the waiters: 0x00000000
+W's wait returned within 5 s: 0x00000001
+W's wait: 0x00000000
+W's unlock: 0x80028186
+delete the second mutex: 0x00000000
+delete the condition: 0x00000000
+DONE

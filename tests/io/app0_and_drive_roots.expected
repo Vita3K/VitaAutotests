@@ -1,0 +1,50 @@
+remove a missing name: 0x8001000D
+rename a missing name: 0x8001000D
+chstat of a missing name: 0x80010002
+mkdir of a new directory: 0x8001000D
+open the eboot.bin to read with the create flag: 0x00000000
+open sce_sys as a file: 0x80010015
+open app0:: 0x00000000
+the listing has files: 0x00000001
+the listing has directories: 0x00000001
+entries that are not mode 0x2104 or 0x1104 with attributes 0: 0x00000000
+directories of size 0x8000 are all of them: 0x00000001
+stat EBOOT.BIN: 0x00000000
+EBOOT.BIN mode: 0x00002104
+stat SCE_SYS: 0x00000000
+SCE_SYS mode: 0x00001104
+open Eboot.bin to read: 0x00000000
+stat ur0:: 0x00000000
+ur0: mode: 0x00001106
+ur0: attributes: 0x00000000
+stat vs0:: 0x00000000
+vs0: mode: 0x00001106
+vs0: attributes: 0x00000000
+stat os0:: 0x00000000
+os0: mode: 0x00001106
+os0: attributes: 0x00000000
+stat sa0:: 0x00000000
+sa0: mode: 0x00001106
+sa0: attributes: 0x00000000
+stat pd0:: 0x00000000
+pd0: mode: 0x00001106
+pd0: attributes: 0x00000000
+stat ux0:: 0x00000000
+ux0: mode: 0x00001106
+ux0: attributes: 0x00000000
+mount id 100: 0x00000000
+stat photo0:: 0x00000000
+photo0: mode: 0x00001106
+photo0: attributes: 0x00000000
+unmount id 100: 0x00000000
+mount id 105: 0x00000000
+stat music0:: 0x00000000
+music0: mode: 0x00001106
+music0: attributes: 0x00000000
+unmount id 105: 0x00000000
+mount id 109: 0x00000000
+stat video0:: 0x00000000
+video0: mode: 0x00001106
+video0: attributes: 0x00000000
+unmount id 109: 0x00000000
+DONE

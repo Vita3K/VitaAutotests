@@ -1,0 +1,13 @@
+ioctl async 0x1001 with no buffers: 0x80020004
+ioctl async 0x1002 with an output: 0x80020004
+ioctl async with a command that is unknown: 0x80020004
+devctl async 0x3001 on ux0:: 0x80020004
+devctl async 0x3001 with no output: 0x80020004
+devctl async with a command that is unknown: 0x80020004
+devctl async on a missing device: 0x80020004
+the output is untouched: 0x00000001
+ioctl async on a bad descriptor: 0x80010009
+devctl async with a name of 1: 0x80022005
+ioctl async on a closed descriptor: 0x80010009
+ioctl async 0x8000 on a closed descriptor: 0x80010009
+DONE

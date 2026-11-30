@@ -1,0 +1,22 @@
+model capability, bit 7 is 0 or 1: 0x00000001
+model capability, bit 10 is 0 or 1: 0x00000001
+model capability, bit 0: 0x80020005
+model capability, bit 1: 0x80020005
+model capability, bit 6: 0x80020005
+model capability, bit 8: 0x80020005
+model capability, bit 9: 0x80020005
+model capability, bit 11: 0x80020005
+model capability, bit 31: 0x80020005
+model capability, bit 32: 0x80020005
+model capability, bit -1: 0x80020005
+subbudget, id 0: 0x80020012
+subbudget, id 1: 0x80020012
+subbudget, id 2: 0x80020012
+subbudget, id -1: 0x80020012
+subbudget, id 0, size 0: 0x80020012
+subbudget, id 0, size 8: 0x80020012
+subbudget, id 0, size 0x10: 0x80020012
+subbudget, id 0, a NULL pointer: 0x80020012
+unmap block, a NULL name: 0x80020006
+unmap block, a size of 0x1000: 0x80024B05
+DONE

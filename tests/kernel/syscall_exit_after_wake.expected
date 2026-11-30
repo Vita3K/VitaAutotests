@@ -1,0 +1,22 @@
+sceKernelSignalSema that wakes a better thread: the call: 0x00000000
+sceKernelSignalSema that wakes a better thread: H woke: 0x00000001
+sceKernelSignalSema that wakes a better thread: steps recorded: 0x00000004
+sceKernelSignalSema that wakes a better thread: step 0: 0x00000000
+sceKernelSignalSema that wakes a better thread: step 1: 0x00000001
+sceKernelSignalSema that wakes a better thread: step 2: 0x00000002
+sceKernelSignalSema that wakes a better thread: step 3: 0x00000003
+sceKernelDelayThread(0): the call: 0x80020005
+sceKernelDelayThread(0): H woke: 0x00000000
+sceKernelDelayThread(0): steps recorded: 0x00000004
+sceKernelDelayThread(0): step 0: 0x00000000
+sceKernelDelayThread(0): step 1: 0x00000001
+sceKernelDelayThread(0): step 2: 0x00000002
+sceKernelDelayThread(0): step 3: 0x00000003
+sceKernelDelayThreadCB(0): the call: 0x80020005
+sceKernelDelayThreadCB(0): H woke: 0x00000000
+sceKernelDelayThreadCB(0): steps recorded: 0x00000004
+sceKernelDelayThreadCB(0): step 0: 0x00000000
+sceKernelDelayThreadCB(0): step 1: 0x00000001
+sceKernelDelayThreadCB(0): step 2: 0x00000002
+sceKernelDelayThreadCB(0): step 3: 0x00000003
+DONE

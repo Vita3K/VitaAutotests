@@ -1,0 +1,31 @@
+H1 woke once: 0x00000001
+H2 woke once: 0x00000001
+H3 woke once: 0x00000001
+H4 woke once: 0x00000001
+H5 woke once: 0x00000001
+a semaphore signal that wakes a waiter with no timeout: the result: 0x00000000
+a semaphore signal that wakes a waiter with no timeout: the d registers that kept their marker, one bit each: 0x0000FF0C
+a semaphore signal that wakes a waiter with no timeout: the other registers all hold one value: 0x00000001
+a semaphore signal that wakes a waiter with no timeout: that value's high word: 0x7FF8DEAD
+a semaphore signal that wakes a waiter with no timeout: that value's low word: 0x7F80DEAD
+an event flag set that wakes a waiter with a timeout: the result: 0x00000000
+an event flag set that wakes a waiter with a timeout: the d registers that kept their marker, one bit each: 0x0000FF0C
+an event flag set that wakes a waiter with a timeout: the other registers all hold one value: 0x00000001
+an event flag set that wakes a waiter with a timeout: that value's high word: 0x7FF8DEAD
+an event flag set that wakes a waiter with a timeout: that value's low word: 0x7F80DEAD
+an event flag set that wakes a waiter with no timeout: the result: 0x00000000
+an event flag set that wakes a waiter with no timeout: the d registers that kept their marker, one bit each: 0x0000FF0C
+an event flag set that wakes a waiter with no timeout: the other registers all hold one value: 0x00000001
+an event flag set that wakes a waiter with no timeout: that value's high word: 0x7FF8DEAD
+an event flag set that wakes a waiter with no timeout: that value's low word: 0x7F80DEAD
+a message pipe cancel that wakes a receiver with a timeout: the result: 0x00000000
+a message pipe cancel that wakes a receiver with a timeout: the d registers that kept their marker, one bit each: 0x0000FF0C
+a message pipe cancel that wakes a receiver with a timeout: the other registers all hold one value: 0x00000001
+a message pipe cancel that wakes a receiver with a timeout: that value's high word: 0x7FF8DEAD
+a message pipe cancel that wakes a receiver with a timeout: that value's low word: 0x7F80DEAD
+a message pipe cancel that wakes a receiver with no timeout: the result: 0x00000000
+a message pipe cancel that wakes a receiver with no timeout: the d registers that kept their marker, one bit each: 0x0000FF0C
+a message pipe cancel that wakes a receiver with no timeout: the other registers all hold one value: 0x00000001
+a message pipe cancel that wakes a receiver with no timeout: that value's high word: 0x7FF8DEAD
+a message pipe cancel that wakes a receiver with no timeout: that value's low word: 0x7F80DEAD
+DONE

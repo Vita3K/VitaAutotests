@@ -1,0 +1,12 @@
+signal the condition once: 0x00000000
+A waits for the mutex: 0x00400000
+B waits on the condition: 0x00200000
+delete the condition: 0x00000000
+main unlocks the mutex: 0x00000000
+A's wait: 0x00000000
+A's unlock of the mutex: 0x00000000
+B's wait: 0x800281C3
+B's unlock of the mutex: 0x80028186
+main locks the mutex again: 0x00000000
+main unlocks it: 0x00000000
+DONE

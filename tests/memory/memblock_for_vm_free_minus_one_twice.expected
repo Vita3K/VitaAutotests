@@ -1,0 +1,10 @@
+allocate 1 MiB: 0x00000000
+free it: 0x00000000
+free the UID -1: 0x80020005
+free the UID -1 again: 0x80020005
+allocate 16 MiB: 0x00000000
+allocate 2 MiB with the 16 MiB live: 0x00000000
+allocate 1 MiB with both live: 0x80024B0B
+free the 16 MiB block: 0x00000000
+free the 2 MiB block: 0x00000000
+DONE
