@@ -1,0 +1,35 @@
+the main thread's stack: info by address: 0x00000000
+the main thread's stack: the size is a multiple of a page: 0x00000001
+the main thread's stack: the block is larger than a page: 0x00000001
+the main thread's stack: the size is the size the thread reports: 0x00000001
+the main thread's stack: find the base, size 0: 0x80024501
+the main thread's stack: find the middle, size 0: 0x80024501
+the main thread's stack: find the last byte, size 0: 0x80024501
+the main thread's stack: find the base, the whole size: 0x80020001
+the main thread's stack: find the base, a page less: 0x80020001
+the main thread's stack: find the base, size 1: 0x80020001
+the main thread's stack: find the next page, the whole size less a page: 0x80020001
+the main thread's stack: find the last byte, size 1: 0x80020001
+the main thread's stack: find the last two bytes, size 2: 0x80020001
+the main thread's stack: info by range, the base, size 1: 0x00000000
+the main thread's stack: info by range, the base, the whole size: 0x00000000
+the main thread's stack: info by range, the last page: 0x00000000
+the code: info by address: 0x00000000
+the code: the size is a multiple of a page: 0x00000001
+the code: the block is larger than a page: 0x00000001
+the code: find the base, size 0: 0x80024501
+the code: find the middle, size 0: 0x80024501
+the code: find the last byte, size 0: 0x80024501
+the code: find the base, the whole size: 0x80020001
+the code: find the base, a page less: 0x80020001
+the code: find the base, size 1: 0x80020001
+the code: find the next page, the whole size less a page: 0x80020001
+the code: find the last byte, size 1: 0x80020001
+the code: find the last two bytes, size 2: 0x80020001
+the code: info by range, the base, size 1: 0x00000000
+the code: info by range, the base, the whole size: 0x00000000
+the code: info by range, the last page: 0x00000000
+the stack's last page, one page: 0x00000000
+the stack's last page, two pages, is refused: 0x00000001
+the stack's last page, the whole stack, is refused: 0x00000001
+DONE

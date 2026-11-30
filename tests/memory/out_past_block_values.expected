@@ -1,0 +1,22 @@
+find the base of a freed spacer: 0x80022007
+exit status, all of it fits: 0x00000000
+exit status, all of it fits: the bytes it changed: 0x0000000F
+exit status, 3 bytes before the end: 0x80022005
+exit status, 3 bytes before the end: the bytes it changed: 0x00000007
+exit status, 1 byte before the end: 0x80022005
+exit status, 1 byte before the end: the bytes it changed: 0x00000001
+timer time, all of it fits: 0x00000000
+timer time, all of it fits: the bytes it changed: 0x000000FF
+timer time, 6 bytes before the end: 0x80022005
+timer time, 6 bytes before the end: the bytes it changed: 0x0000003F
+timer time, 2 bytes before the end: 0x80022005
+timer time, 2 bytes before the end: the bytes it changed: 0x00000003
+poll that misses, all of it fits: 0x800280E3
+poll that misses, all of it fits: the bytes it changed: 0x0000000F
+poll that misses, 2 bytes before the end: 0x80022005
+poll that misses, 2 bytes before the end: the bytes it changed: 0x00000003
+cancel of a deleted semaphore, all of it fits: 0x80028101
+cancel of a deleted semaphore, all of it fits: the bytes it changed: 0x0000000F
+cancel of a deleted semaphore, 2 bytes before the end: 0x80022005
+cancel of a deleted semaphore, 2 bytes before the end: the bytes it changed: 0x00000003
+DONE
