@@ -1,0 +1,59 @@
+getstat of 259 characters: 0x8001005B
+mkdir of 259 characters: 0x8001005B
+create of 259 characters: 0x8001005B
+getstat of 260 characters: 0x8001005B
+mkdir of 260 characters: 0x8001005B
+create of 260 characters: 0x8001005B
+getstat of 259 characters with a '/' after the colon: 0x80010002
+mkdir of 259 characters with a '/' after the colon: 0x00000000
+rmdir of 259 characters with a '/' after the colon: 0x00000000
+create of 259 characters with a '/' after the colon: 0x00000000
+remove of 259 characters with a '/' after the colon: 0x00000000
+getstat of 260 characters with a '/' after the colon: 0x8001005B
+mkdir of 260 characters with a '/' after the colon: 0x8001005B
+create of 260 characters with a '/' after the colon: 0x8001005B
+getstat of 0x3FF characters with a '/' after the colon: 0x8001005B
+getstat of 259 two byte characters: 0x8001005B
+mkdir of 259 two byte characters: 0x8001005B
+getstat of 259 two byte characters with a '/' after the colon: 0x80010002
+mkdir of 259 two byte characters with a '/' after the colon: 0x00000000
+rmdir of 259 two byte characters with a '/' after the colon: 0x00000000
+getstat of a name of 255 characters under ux0:: 0x8001005B
+mkdir of a name of 255 characters under ux0:: 0x8001005B
+create of a name of 255 characters under ux0:: 0x8001005B
+getstat of a name of 256 characters under ux0:: 0x8001005B
+mkdir of a name of 256 characters under ux0:: 0x8001005B
+create of a name of 256 characters under ux0:: 0x8001005B
+getstat of a device name of 30 characters: 0x80010013
+getstat of a device name of 31 characters: 0x8001005B
+getstat of ux0:missing and 2 components: 0x80010002
+getstat of ux0:missing and 10 components: 0x80010002
+getstat of ux0:missing and 11 components: 0x80010016
+getstat of ux0:missing and 12 components: 0x80010016
+getstat of ux0:missing and 15 components: 0x80010016
+getstat of ux0:missing and 16 components: 0x80010016
+getstat of ux0:missing and 11 components and a '/' at the end: 0x80010016
+getstat of ux0:missing and 16 components and a '/' at the end: 0x80010016
+getstat of ux0:/missing and 2 components: 0x80010002
+getstat of ux0:/missing and 10 components: 0x80010002
+getstat of ux0:/missing and 11 components: 0x80010016
+getstat of ux0:/missing and 12 components: 0x80010016
+getstat of ux0:/missing and 15 components: 0x80010016
+getstat of ux0:/missing and 16 components: 0x80010016
+getstat of ux0:/missing and 11 components and a '/' at the end: 0x80010016
+getstat of ux0:/missing and 16 components and a '/' at the end: 0x80010016
+create of a dot at the end: 0x00000000
+getstat of a dot at the end without it: 0x00000000
+create of a space at the end: 0x80010016
+getstat of a space at the end without it: 0x80010002
+create of two dots at the end: 0x00000000
+getstat of two dots at the end without it: 0x00000000
+getstat of a name with ':': 0x80010016
+getstat of a name with '*': 0x80010016
+getstat of a name with '?': 0x80010016
+getstat of a name with '"': 0x80010016
+getstat of a name with '<': 0x80010016
+getstat of a name with '|': 0x80010016
+getstat of a name with a control character: 0x80010016
+getstat of an existing file named with a backslash as the separator: 0x00000000
+DONE
