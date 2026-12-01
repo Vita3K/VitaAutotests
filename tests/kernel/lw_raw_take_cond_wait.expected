@@ -1,0 +1,18 @@
+plain: create the mutex: 0x00000000
+plain: create the condition: 0x00000000
+plain: the wait: 0x80028005
+plain: after the wait word 0 is the main thread: 0x00000001
+plain: after the wait word 2: 0x00000001
+plain: the unlock: 0x00000000
+plain: word 0 after the unlock: 0x00000000
+recursive: create the mutex: 0x00000000
+recursive: create the condition: 0x00000000
+recursive: the wait: 0x80028005
+recursive: during the wait word 0 is 0: 0x00000000
+recursive: during the wait word 0 is the main thread: 0x00000001
+recursive: during the wait word 2: 0x00000001
+recursive: after the wait word 0 is the main thread: 0x00000001
+recursive: after the wait word 2: 0x00000002
+recursive: the unlock: 0x00000000
+recursive: word 0 after the unlock: 0x00000000
+DONE

@@ -1,0 +1,18 @@
+create: 0x00000000
+info: 0x00000000
+info owner is the main thread: 0x00000001
+info count: 0x00000001
+W's lock: 0x80028005
+after W: word 0 is the owner's UID: 0x00000001
+after W: word 0 is 0: 0x00000000
+after W: word 1: 0x00000001
+after W: word 2: 0x00000001
+the main thread's unlock: 0x00000000
+after the unlock: word 0 is the owner's UID: 0x00000000
+after the unlock: word 0 is 0: 0x00000001
+after the unlock: word 1: 0x00000001
+after the unlock: word 2: 0x00000000
+W2's lock: 0x00000000
+W2's unlock: 0x00000000
+delete: 0x00000000
+DONE

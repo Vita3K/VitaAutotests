@@ -1,0 +1,10 @@
+lock: 0x00000000
+T's lock: 0x00000000
+word 0 named T while it held the mutex: 0x00000001
+T's unlock: 0x00000000
+the main thread's unlock: 0x80028186
+info: 0x00000000
+info owner: 0x00000000
+info count: 0x00000000
+word 0 at the end: 0x00000000
+DONE
