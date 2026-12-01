@@ -1,0 +1,49 @@
+the arguments are good: bad : 0x00000000
+without the name: bad attr: 0x8002000E
+without the name: bad opt size: 0x8002000B
+without the name: bad attr, opt size: 0x8002000E
+without the name: bad size: 0x8002000B
+without the name: bad attr, size: 0x8002000E
+without the name: bad opt size, size: 0x8002000B
+without the name: bad attr, opt size, size: 0x8002000E
+without the name: bad type: 0x8002000C
+without the name: bad attr, type: 0x8002000E
+without the name: bad opt size, type: 0x8002000B
+without the name: bad attr, opt size, type: 0x8002000E
+without the name: bad size, type: 0x8002000B
+without the name: bad attr, size, type: 0x8002000E
+without the name: bad opt size, size, type: 0x8002000B
+without the name: bad attr, opt size, size, type: 0x8002000E
+with a long name: bad name: 0x00000000
+with a long name: bad name, attr: 0x8002000E
+with a long name: bad name, opt size: 0x8002000B
+with a long name: bad name, attr, opt size: 0x8002000E
+with a long name: bad name, size: 0x8002000B
+with a long name: bad name, attr, size: 0x8002000E
+with a long name: bad name, opt size, size: 0x8002000B
+with a long name: bad name, attr, opt size, size: 0x8002000E
+with a long name: bad name, type: 0x8002000C
+with a long name: bad name, attr, type: 0x8002000E
+with a long name: bad name, opt size, type: 0x8002000B
+with a long name: bad name, attr, opt size, type: 0x8002000E
+with a long name: bad name, size, type: 0x8002000B
+with a long name: bad name, attr, size, type: 0x8002000E
+with a long name: bad name, opt size, size, type: 0x8002000B
+with a long name: bad name, attr, opt size, size, type: 0x8002000E
+with an unmapped name: bad name: 0x80022005
+with an unmapped name: bad name, attr: 0x80022005
+with an unmapped name: bad name, opt size: 0x80022005
+with an unmapped name: bad name, attr, opt size: 0x80022005
+with an unmapped name: bad name, size: 0x80022005
+with an unmapped name: bad name, attr, size: 0x80022005
+with an unmapped name: bad name, opt size, size: 0x80022005
+with an unmapped name: bad name, attr, opt size, size: 0x80022005
+with an unmapped name: bad name, type: 0x80022005
+with an unmapped name: bad name, attr, type: 0x80022005
+with an unmapped name: bad name, opt size, type: 0x80022005
+with an unmapped name: bad name, attr, opt size, type: 0x80022005
+with an unmapped name: bad name, size, type: 0x80022005
+with an unmapped name: bad name, attr, size, type: 0x80022005
+with an unmapped name: bad name, opt size, size, type: 0x80022005
+with an unmapped name: bad name, attr, opt size, size, type: 0x80022005
+DONE

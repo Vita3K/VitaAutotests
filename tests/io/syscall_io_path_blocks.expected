@@ -1,0 +1,68 @@
+make the test directory: 0x00000000
+make the subdirectory: 0x00000000
+open a file: 0x00000000
+write 10 bytes: 0x0000000A
+sync a missing device: 0x80010013
+sync ux0:: 0x00000000
+sync ux0:data: 0x00000000
+lseek to 4 with a block: 0x00000004
+open with a block: 0x00000000
+dopen with a block: 0x00000000
+open with no block: 0x80022005
+dopen with no block: 0x80022005
+getstat with no block: 0x80022005
+chstat with no block: 0x80022005
+mkdir with no block: 0x80022005
+the directory exists after mkdir with no block: 0x00000000
+rmdir with no block: 0x80022005
+the subdirectory exists after rmdir with no block: 0x00000001
+rename with no block: 0x80022005
+a.bin exists after rename with no block: 0x00000001
+b.bin exists after rename with no block: 0x00000000
+remove with no block: 0x80022005
+a.bin exists after remove with no block: 0x00000001
+sync with no block: 0x80022005
+open with an unmapped block: 0x80022005
+dopen with an unmapped block: 0x80022005
+getstat with an unmapped block: 0x80022005
+chstat with an unmapped block: 0x80022005
+mkdir with an unmapped block: 0x80022005
+the directory exists after mkdir with an unmapped block: 0x00000000
+rmdir with an unmapped block: 0x80022005
+the subdirectory exists after rmdir with an unmapped block: 0x00000001
+rename with an unmapped block: 0x80022005
+a.bin exists after rename with an unmapped block: 0x00000001
+b.bin exists after rename with an unmapped block: 0x00000000
+remove with an unmapped block: 0x80022005
+a.bin exists after remove with an unmapped block: 0x00000001
+sync with an unmapped block: 0x80022005
+open of an unmapped path with no block: 0x80022005
+dopen of an unmapped path with no block: 0x80022005
+getstat of an unmapped path with no block: 0x80022005
+chstat of an unmapped path with no block: 0x80022005
+mkdir of an unmapped path with no block: 0x80022005
+remove of an unmapped path with no block: 0x80022005
+rmdir of an unmapped path with no block: 0x80022005
+rename of an unmapped path with no block: 0x80022005
+rename to an unmapped path with no block: 0x80022005
+sync of an unmapped path with no block: 0x80022005
+open of an unmapped path with an unmapped block: 0x80022005
+rename of an unmapped path with an unmapped block: 0x80022005
+sync of an unmapped path with an unmapped block: 0x80022005
+a.bin still exists: 0x00000001
+rename with the block 8 bytes from the end: 0x80022005
+a.bin exists after it: 0x00000001
+b.bin exists after it: 0x00000000
+rename with the block 0x10 from the end: 0x00000000
+a.bin exists after that: 0x00000000
+b.bin exists after that: 0x00000001
+lseek with no block: 0x80022005
+lseek with an unmapped block: 0x80022005
+lseek on a closed descriptor with a block: 0x80010009
+lseek on a closed descriptor with no block: 0x80022005
+lseek on a closed descriptor with an unmapped block: 0x80022005
+getstat of a file with an unmapped stat: 0x80022005
+getstat of a missing file with an unmapped stat: 0x80022005
+getstat of a file with no stat: 0x80010016
+getstat of a missing file with no stat: 0x80010002
+DONE

@@ -1,0 +1,55 @@
+create the semaphore: 0x00000000
+create the condition: 0x00000000
+create the event flag: 0x00000000
+create the simple event: 0x00000000
+create the mutex: 0x00000000
+semaphore info, size 0x40, an id of no object: 0x8002710B
+semaphore info, size 0x40, a deleted id: 0x8002710B
+condition info, size 0x38, an id of no object: 0x8002710B
+condition info, size 0x38, a deleted id: 0x8002710B
+event flag info, size 0x100, an id of no object: 0x8002710B
+event flag info, size 0x100, a deleted id: 0x8002710B
+simple event info, size 0x100, an id of no object: 0x8002710B
+simple event info, size 0x100, a deleted id: 0x8002710B
+mutex info, size 0x100, an id of no object: 0x8002710B
+mutex info, size 0x100, a deleted id: 0x8002710B
+thread info, an id of no object, block 0x84, size word 0x84: 0x8002710B
+thread info, an id of no object, block 0x84, size word 0x84, bytes written: 0x00000000
+thread info, an id of no object, block 0x84, size word 0x84, size left: 0x00000084
+thread info, an id of no object, block 0x80, size word 0x80: 0x80028021
+thread info, an id of no object, block 0x80, size word 0x80, bytes written: 0x00000000
+thread info, an id of no object, block 0x80, size word 0x80, size left: 0x00000080
+thread info, an id of no object, block 0x20, size word 0x84: 0x80028021
+thread info, an id of no object, block 0x20, size word 0x84, bytes written: 0x00000000
+thread info, an id of no object, block 0x20, size word 0x84, size left: 0x00000084
+thread info, the calling thread, block 0x20, size word 0x80: 0x00000000
+thread info, the calling thread, block 0x20, size word 0x80, bytes written: 0x00000020
+thread info, the calling thread, block 0x20, size word 0x80, size left: 0x00000080
+thread info, the calling thread, block 0x80, size word 0x20: 0x00000000
+thread info, the calling thread, block 0x80, size word 0x20, bytes written: 0x00000020
+thread info, the calling thread, block 0x80, size word 0x20, size left: 0x00000080
+thread info, the calling thread, block 0x84, size word 0x80: 0x8002710B
+thread info, the calling thread, block 0x84, size word 0x80, bytes written: 0x00000000
+thread info, the calling thread, block 0x84, size word 0x80, size left: 0x00000080
+thread info, an id of no object, NULL info: 0x80028021
+thread info, the calling thread, NULL info: 0x80020006
+lw cond info, a semaphore area, size word 0x39: 0x8002000B
+lw cond info, a semaphore area, size word 0x39, bytes written: 0x00000000
+lw cond info, a semaphore area, size word 0x39, size left: 0x00000039
+lw cond info, a semaphore area, size word 0x38: 0x800281C1
+lw cond info, a semaphore area, size word 0x38, bytes written: 0x00000000
+lw cond info, a semaphore area, size word 0x38, size left: 0x00000038
+lw cond info, a live condition, size word 0x39: 0x8002000B
+lw cond info, a live condition, size word 0x39, bytes written: 0x00000000
+lw cond info, a live condition, size word 0x39, size left: 0x00000039
+lw cond syscall, a semaphore area, size word 0x39: 0x8002000B
+lw cond syscall, a semaphore area, size word 0x39, bytes written: 0x00000000
+lw cond syscall, a semaphore area, size word 0x39, size left: 0x00000039
+lw cond syscall, a live condition, size word 0x39: 0x8002000B
+lw cond syscall, a live condition, size word 0x39, bytes written: 0x00000000
+lw cond syscall, a live condition, size word 0x39, size left: 0x00000039
+mutex info, an id of no object, 0x10 bytes mapped: 0x80022005
+mutex info, a live mutex, 0x10 bytes mapped: 0x80022005
+condition info, an id of no object, 0x10 bytes mapped: 0x80022005
+condition info, a live condition, 0x10 bytes mapped: 0x80022005
+DONE

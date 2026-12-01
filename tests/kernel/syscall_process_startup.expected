@@ -1,0 +1,50 @@
+register with size 0x18: 0x80020005
+register with size 0x20: 0x80020005
+register with size 0: 0x80020005
+register again with other addresses: 0x00000000
+the time base word is unwritten: 0x00000001
+the pm user enable word is unwritten: 0x00000001
+register again: 0x00000000
+the time base word is still unwritten: 0x00000001
+find SceLibKernel: 0x00000000
+create the thread: 0x00000000
+get the thread info: 0x00000000
+lowest stack word is the thread id before the start: 0x00000000
+start the thread: 0x00000000
+lowest stack word is the thread id after the start: 0x00000000
+a thread entry returns into a module: 0x00000001
+a thread entry returns into SceLibKernel: 0x00000001
+create the callback: 0x00000000
+notify the callback: 0x00000000
+run the callbacks: 0x00000001
+a callback returns into a module: 0x00000001
+a callback returns into SceLibKernel: 0x00000001
+backtrace of thread 0: 0x80020008
+backtrace of thread 0 wrote the count: 0x00000000
+backtrace of the calling thread: 0x80020008
+backtrace of the calling thread wrote the count: 0x00000000
+backtrace with NULL frames and size 0: 0x80020008
+that wrote the count: 0x00000000
+backtrace with size 4: 0x80020008
+that wrote the count: 0x00000000
+backtrace with mode 4: 0x80020008
+that wrote the count: 0x00000000
+get the timer registers: 0x00000000
+get the timer registers again: 0x00000000
+the same address both times: 0x00000001
+the address is not NULL: 0x00000001
+find the base of a freed spacer: 0x80022007
+backtrace syscall with a block: 0x80020008
+backtrace syscall with no block: 0x80022005
+backtrace syscall with an unmapped block: 0x80022005
+backtrace syscall with a block cut short: 0x80022005
+backtrace syscall with a block 0x10 from the end: 0x80020008
+backtrace syscall with an unmapped count: 0x80020008
+register with no block: 0x80022005
+register with an unmapped block: 0x80022005
+register with a block cut short: 0x80022005
+register with a block at the end: 0x00000000
+get the timer registers with no pointer: 0x80022005
+get the timer registers with an unmapped pointer: 0x80022005
+read offsets 8 to 0x1C of the timer registers: 0x00000000
+DONE

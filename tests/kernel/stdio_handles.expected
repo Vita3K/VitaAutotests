@@ -1,0 +1,12 @@
+stdout is valid: 0x00000001
+stdout twice gives the same id: 0x00000001
+stdin is valid: 0x00000001
+stdin twice gives the same id: 0x00000001
+stderr is valid: 0x00000001
+stderr twice gives the same id: 0x00000001
+stdout and stdin differ: 0x00000001
+stdout and stderr differ: 0x00000001
+stdin and stderr differ: 0x00000001
+write 0 bytes to stdout: 0x00000000
+write 0 bytes to stdout again: 0x00000000
+DONE

@@ -1,0 +1,51 @@
+allocate the original: 0x00000000
+open it read only: 0x00000000
+create the timer: 0x00000000
+create the pulse timer: 0x00000000
+create the unarmed timer: 0x00000000
+create the second timer: 0x00000000
+create the third timer: 0x00000000
+find the base of a freed spacer: 0x80022007
+event of type 0 with a read only interval: 0x00000000
+the read only interval of type 0, interval is as expected: 0x00000001
+the read only interval of type 0, schedule is as expected: 0x00000001
+the read only interval of type 0, type: 0x00000000
+event of type 1 with a read only interval: 0x00000000
+the read only interval of type 1, interval is as expected: 0x00000001
+the read only interval of type 1, schedule is as expected: 0x00000001
+the read only interval of type 1, type: 0x00000001
+event of type 0 on U with a read only interval: 0x80028241
+event of type 2 with a read only interval: 0x8002000C
+event of type 0 on U with an interval at 0x10: 0x80022005
+event of type 0 with an interval at 0x10: 0x80022005
+event of type 1 with an interval at 0x10: 0x80022005
+event of type 2 with an interval at 0x10: 0x80022005
+at 0x10, interval is as expected: 0x00000001
+at 0x10, schedule is as expected: 0x00000001
+at 0x10, type: 0x00000000
+event of type 0 on U with an interval past the block end: 0x80022005
+event of type 0 with an interval past the block end: 0x80022005
+event of type 1 with an interval past the block end: 0x80022005
+event of type 2 with an interval past the block end: 0x80022005
+past the block end, interval is as expected: 0x00000001
+past the block end, schedule is as expected: 0x00000001
+past the block end, type: 0x00000000
+event of type 0 on U with an interval half past the block end: 0x80022005
+event of type 0 with an interval half past the block end: 0x80022005
+event of type 1 with an interval half past the block end: 0x80022005
+event of type 2 with an interval half past the block end: 0x80022005
+half past the block end, interval is as expected: 0x00000001
+half past the block end, schedule is as expected: 0x00000001
+half past the block end, type: 0x00000000
+get the time on U into at 0x10: 0x80022005
+get the base on U into at 0x10: 0x80022005
+get the time on U into past the block end: 0x80022005
+get the base on U into past the block end: 0x80022005
+get the time on U into half past the block end: 0x80022005
+get the base on U into half past the block end: 0x80022005
+get the time on U into read only memory: 0x80022005
+get the base on U into read only memory: 0x80022005
+the read only words changed: 0x00000000
+get the time after the failures: 0x00000000
+get the base after the failures: 0x00000000
+DONE
