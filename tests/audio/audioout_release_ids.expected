@@ -1,0 +1,36 @@
+release the never opened id 0x100: 0x80260001
+release the never opened id 0x200: 0x80260001
+release the id 0x300: 0x8026000A
+release the id 0x7F00: 0x8026000A
+release the id 9: 0x80260003
+main: open a port: 0x00000001
+main: set the length to 512 with mode -1: 0x00000000
+main: its length after it: 0x00000200
+main: set the length to 512 and keep the frequency: 0x00000000
+main: its length after that: 0x00000200
+main: set the frequency to 44100 and keep the length: 0x80260008
+main: its frequency after that: 0x0000BB80
+main: set mono and keep the rest: 0x00000000
+main: its mode after that: 0x00000000
+main: release it: 0x00000000
+bgm: open a port: 0x00000001
+bgm: set the length to 512 with mode -1: 0x00000000
+bgm: its length after it: 0x00000200
+bgm: set the length to 512 and keep the frequency: 0x00000000
+bgm: its length after that: 0x00000200
+bgm: set the frequency to 44100 and keep the length: 0x00000000
+bgm: its frequency after that: 0x0000AC44
+bgm: set mono and keep the rest: 0x00000000
+bgm: its mode after that: 0x00000000
+bgm: release it: 0x00000000
+voice: open a port: 0x00000001
+voice: set the length to 512 with mode -1: 0x00000000
+voice: its length after it: 0x00000200
+voice: set the length to 512 and keep the frequency: 0x00000000
+voice: its length after that: 0x00000200
+voice: set the frequency to 44100 and keep the length: 0x00000000
+voice: its frequency after that: 0x0000AC44
+voice: set mono and keep the rest: 0x00000000
+voice: its mode after that: 0x00000000
+voice: release it: 0x00000000
+DONE

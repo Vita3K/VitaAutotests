@@ -1,0 +1,95 @@
+peek positive with count 0: 0x80340001
+peek positive with count 65: 0x80340001
+peek positive on port 5: 0x80340001
+peek positive on port -1: 0x80340001
+peek positive 2 with count 0: 0x80340001
+peek positive 2 with count 65: 0x80340001
+peek positive 2 on port 5: 0x80340001
+peek positive 2 on port -1: 0x80340001
+peek positive ext with count 0: 0x80340001
+peek positive ext with count 65: 0x80340001
+peek positive ext on port 5: 0x80340001
+peek positive ext on port -1: 0x80340001
+peek positive ext 2 with count 0: 0x80340001
+peek positive ext 2 with count 65: 0x80340001
+peek positive ext 2 on port 5: 0x80340001
+peek positive ext 2 on port -1: 0x80340001
+peek negative with count 0: 0x80340001
+peek negative with count 65: 0x80340001
+peek negative on port 5: 0x80340001
+peek negative on port -1: 0x80340001
+peek negative 2 with count 0: 0x80340001
+peek negative 2 with count 65: 0x80340001
+peek negative 2 on port 5: 0x80340001
+peek negative 2 on port -1: 0x80340001
+read positive with count 0: 0x80340001
+read positive with count 65: 0x80340001
+read positive on port 5: 0x80340001
+read positive on port -1: 0x80340001
+read positive 2 with count 0: 0x80340001
+read positive 2 with count 65: 0x80340001
+read positive 2 on port 5: 0x80340001
+read positive 2 on port -1: 0x80340001
+read positive ext with count 0: 0x80340001
+read positive ext with count 65: 0x80340001
+read positive ext on port 5: 0x80340001
+read positive ext on port -1: 0x80340001
+read positive ext 2 with count 0: 0x80340001
+read positive ext 2 with count 65: 0x80340001
+read positive ext 2 on port 5: 0x80340001
+read positive ext 2 on port -1: 0x80340001
+read negative with count 0: 0x80340001
+read negative with count 65: 0x80340001
+read negative on port 5: 0x80340001
+read negative on port -1: 0x80340001
+read negative 2 with count 0: 0x80340001
+read negative 2 with count 65: 0x80340001
+read negative 2 on port 5: 0x80340001
+read negative 2 on port -1: 0x80340001
+peek positive on port 1: 0x00000001
+peek positive on port 2: 0x00000001
+peek positive on port 3: 0x00000001
+peek positive on port 4: 0x00000001
+get mode: 0x00000000
+mode after setting digital: 0x00000000
+get mode, bytes changed: 0x00000004
+get mode, first changed byte from the mode word: 0x00000000
+get mode, last changed byte from the mode word: 0x00000003
+set mode 1: 0x00000000
+set mode 2: 0x00000001
+get mode: 0x00000000
+mode after setting 2: 0x00000002
+set mode 3: 0x00000002
+set mode 4: 0x80340001
+set mode -1: 0x80340001
+get mode: 0x00000000
+mode after the refused modes: 0x00000003
+set ext mode 5: 0x80340001
+set mode 0: 0x00000003
+get mode: 0x00000000
+mode after setting 0: 0x00000000
+read of 1 sample: 0x00000001
+peek positive of 2: 0x00000002
+peek negative of 2: 0x00000002
+negative buttons are the positive ones inverted: 0x00000001
+sticks are 0x80 in the digital mode: 0x00000001
+the 16 bytes after the sticks are 0: 0x00000001
+older time stamp is not newer: 0x00000001
+newest time stamp is not past the process time: 0x00000001
+newest time stamp is less than a second old: 0x00000001
+two peeks give the same time stamp: 0x00000001
+peek positive with no buffer: 0x80340001
+peek positive 2 with no buffer: 0x80340001
+peek positive ext with no buffer: 0x80340001
+peek positive ext 2 with no buffer: 0x80340001
+peek negative with no buffer: 0x80340001
+peek negative 2 with no buffer: 0x80340001
+read positive with no buffer: 0x80340001
+read positive 2 with no buffer: 0x80340001
+read positive ext with no buffer: 0x80340001
+read positive ext 2 with no buffer: 0x80340001
+read negative with no buffer: 0x80340001
+read negative 2 with no buffer: 0x80340001
+port info with no buffer: 0x80340001
+get mode with no buffer: 0x80340001
+DONE

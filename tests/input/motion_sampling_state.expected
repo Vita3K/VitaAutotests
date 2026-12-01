@@ -1,0 +1,12 @@
+state before the start: 0x80360206
+state with no buffer before the start: 0x80360206
+stop before the start: 0x80360206
+start: 0x00000000
+second start: 0x80360207
+state with no buffer: 0x80360209
+200 state calls all gave 0: 0x00000001
+they took less than a second: 0x00000001
+stop: 0x00000000
+second stop: 0x80360206
+state after the stop: 0x80360206
+DONE

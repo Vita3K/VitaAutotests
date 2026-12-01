@@ -1,0 +1,62 @@
+read on port 2: 0x80350001
+read on port -1: 0x80350001
+read with count 0: 0x80350001
+read with count 65: 0x80350001
+peek on port 2: 0x80350001
+peek on port -1: 0x80350001
+peek with count 0: 0x80350001
+peek with count 65: 0x80350001
+panel info of port 0: 0x00000000
+port 0 min active x: 0x00000000
+port 0 min active y: 0x00000000
+port 0 max active x: 0x0000077F
+port 0 max active y: 0x0000043F
+port 0 min display x: 0x00000000
+port 0 min display y: 0x00000000
+port 0 max display x: 0x0000077F
+port 0 max display y: 0x0000043F
+port 0 min force: 0x00000001
+port 0 max force: 0x00000080
+port 0 reserved bytes are 0: 0x00000001
+panel info of port 1: 0x00000000
+port 1 min active x: 0x00000000
+port 1 min active y: 0x0000006C
+port 1 max active x: 0x0000077F
+port 1 max active y: 0x00000379
+port 1 min display x: 0x00000000
+port 1 min display y: 0x00000000
+port 1 max display x: 0x0000077F
+port 1 max display y: 0x0000043F
+port 1 min force: 0x00000001
+port 1 max force: 0x00000080
+port 1 reserved bytes are 0: 0x00000001
+panel info of port 2: 0x80350001
+get state of port 0: 0x00000000
+get state of port 2: 0x80350001
+set state 2: 0x80350001
+set state on port 2: 0x80350001
+stop on port 0 returns the old state: 0x00000001
+start on port 0: 0x00000000
+start on port 0 again: 0x00000001
+get state of port 0: 0x00000000
+state of port 0: 0x00000001
+peek of 8 samples with sampling stopped: 0x00000008
+reports in them: 0x00000000
+read of 1 sample: 0x00000001
+reports in it: 0x00000000
+time stamp is not past the process time: 0x00000001
+time stamp is less than a second old: 0x00000001
+peek of 8 samples with sampling started: 0x00000008
+reports in them: 0x00000000
+stop on port 0: 0x00000001
+get state of port 0: 0x00000000
+state of port 0: 0x00000000
+enable force on port 0: 0x00000000
+disable force on port 0: 0x00000000
+enable force on port 1: 0x00000000
+disable force on port 1: 0x00000000
+read with no buffer: 0x80350001
+peek with no buffer: 0x80350001
+panel info with no buffer: 0x80350001
+get state with no buffer: 0x80350001
+DONE

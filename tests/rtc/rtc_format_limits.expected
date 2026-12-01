@@ -1,0 +1,51 @@
+get the tick of the date: 0x00000000
+RFC 3339 of the date at zone 1439: 2026-10-12T12:33:56.78+23:59: 0x00000000
+RFC 2822 of the date at zone 1439: Mon, 12 Oct 2026 12:33:56 +2359: 0x00000000
+RFC 3339 of the date at zone -1439: 2026-10-10T12:35:56.78-23:59: 0x00000000
+RFC 2822 of the date at zone -1439: Sat, 10 Oct 2026 12:35:56 -2359: 0x00000000
+RFC 3339 of the date at zone 1440: 0x80251000
+RFC 2822 of the date at zone 1440: 0x80251000
+RFC 3339 of the date at zone -1440: 0x80251000
+RFC 2822 of the date at zone -1440: 0x80251000
+RFC 3339 of the date at zone 2147483647: 0x80251000
+RFC 2822 of the date at zone 2147483647: 0x80251000
+RFC 3339 of the date at zone -2147483648: 0x80251000
+RFC 2822 of the date at zone -2147483648: 0x80251000
+RFC 3339 of tick 0 at zone 0: 0001-01-01T00:00:00.00Z: 0x00000000
+RFC 2822 of tick 0 at zone 0: Mon, 01 Jan 0001 00:00:00 +0000: 0x00000000
+RFC 3339 of tick 0 at zone 1: 0001-01-01T00:01:00.00+00:01: 0x00000000
+RFC 2822 of tick 0 at zone 1: Mon, 01 Jan 0001 00:01:00 +0001: 0x00000000
+RFC 3339 of tick 0 at zone -1: 0x80251000
+RFC 2822 of tick 0 at zone -1: 0x80251000
+RFC 3339 into a NULL buffer with a bad zone: 0x80251001
+RFC 2822 into a NULL buffer with a bad zone: 0x80251001
+RFC 2822 into a NULL buffer: 0x80251001
+RFC 3339 of tick 0 with a bad zone: 0x80251000
+RFC 2822 of tick 0 with a bad zone: 0x80251000
+RFC 3339 of a NULL tick with a bad zone: 0x80251000
+RFC 2822 of a NULL tick with a bad zone: 0x80251000
+RFC 3339 of a NULL tick: 0x00000000
+its length: 0x00000017
+its year is the year of the clock: 0x00000001
+RFC 2822 of a NULL tick: 0x00000000
+its length: 0x0000001F
+its year is the year of the clock: 0x00000001
+get the tick with microsecond 0: 0x00000000
+RFC 3339 with microsecond 0: 2026-10-11T12:34:56.00Z: 0x00000000
+get the tick with microsecond 1: 0x00000000
+RFC 3339 with microsecond 1: 2026-10-11T12:34:56.00Z: 0x00000000
+get the tick with microsecond 9: 0x00000000
+RFC 3339 with microsecond 9: 2026-10-11T12:34:56.00Z: 0x00000000
+get the tick with microsecond 9999: 0x00000000
+RFC 3339 with microsecond 9999: 2026-10-11T12:34:56.00Z: 0x00000000
+get the tick with microsecond 10000: 0x00000000
+RFC 3339 with microsecond 10000: 2026-10-11T12:34:56.01Z: 0x00000000
+get the tick with microsecond 19999: 0x00000000
+RFC 3339 with microsecond 19999: 2026-10-11T12:34:56.01Z: 0x00000000
+get the tick with microsecond 999999: 0x00000000
+RFC 3339 with microsecond 999999: 2026-10-11T12:34:56.99Z: 0x00000000
+RFC 3339 for the overrun check: 0x00000000
+the byte after the NUL is untouched: 0x00000001
+RFC 2822 for the overrun check: 0x00000000
+the byte after the NUL is untouched: 0x00000001
+DONE
