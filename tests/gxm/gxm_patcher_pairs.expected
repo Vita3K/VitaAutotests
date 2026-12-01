@@ -1,0 +1,50 @@
+initialize libgxm: 0x00000000
+the block for the regions: 0x00000001
+buffer: both callbacks: 0x00000000
+buffer: both callbacks: destroy it: 0x00000000
+buffer: both callbacks and a region: 0x805B0003
+buffer: the allocation callback alone: 0x805B0003
+buffer: the free callback alone: 0x805B0003
+buffer: a region with no callbacks: 0x00000000
+buffer: a region with no callbacks: destroy it: 0x00000000
+buffer: no callbacks and a region of size 0: 0x805B0003
+buffer: no callbacks and a size with a NULL base: 0x805B0003
+buffer: no callbacks and no region: 0x805B0003
+buffer: both callbacks and a size only: 0x805B0003
+buffer: both callbacks and a base only: 0x805B0003
+vertex USSE: both callbacks: 0x00000000
+vertex USSE: both callbacks: destroy it: 0x00000000
+vertex USSE: both callbacks and a region: 0x805B0003
+vertex USSE: the allocation callback alone: 0x805B0003
+vertex USSE: the free callback alone: 0x805B0003
+vertex USSE: a region with no callbacks: 0x00000000
+vertex USSE: a region with no callbacks: destroy it: 0x00000000
+vertex USSE: no callbacks and a region of size 0: 0x805B0003
+vertex USSE: no callbacks and a size with a NULL base: 0x805B0003
+vertex USSE: no callbacks and no region: 0x805B0003
+vertex USSE: both callbacks and a size only: 0x805B0003
+vertex USSE: both callbacks and a base only: 0x805B0003
+fragment USSE: both callbacks: 0x00000000
+fragment USSE: both callbacks: destroy it: 0x00000000
+fragment USSE: both callbacks and a region: 0x805B0003
+fragment USSE: the allocation callback alone: 0x805B0003
+fragment USSE: the free callback alone: 0x805B0003
+fragment USSE: a region with no callbacks: 0x00000000
+fragment USSE: a region with no callbacks: destroy it: 0x00000000
+fragment USSE: no callbacks and a region of size 0: 0x805B0003
+fragment USSE: no callbacks and a size with a NULL base: 0x805B0003
+fragment USSE: no callbacks and no region: 0x805B0003
+fragment USSE: both callbacks and a size only: 0x805B0003
+fragment USSE: both callbacks and a base only: 0x805B0003
+buffer and vertex regions at the same place: 0x805B0003
+vertex and fragment regions at the same place: 0x00000000
+vertex and fragment regions at the same place: destroy it: 0x00000000
+vertex and fragment regions with the same start and a smaller size: 0x805B0003
+vertex and fragment regions overlapping: 0x805B0003
+vertex and fragment regions touching: 0x00000000
+vertex and fragment regions touching: destroy it: 0x00000000
+buffer and fragment regions overlapping: 0x805B0003
+buffer, vertex and fragment regions apart: 0x00000000
+buffer, vertex and fragment regions apart: destroy it: 0x00000000
+terminate libgxm: 0x00000000
+DONE

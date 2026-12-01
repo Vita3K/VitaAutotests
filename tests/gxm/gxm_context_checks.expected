@@ -1,0 +1,56 @@
+before initializing: all zero parameters: 0x805B0000
+before initializing: NULL parameters: 0x805B0000
+before initializing: a NULL context pointer: 0x805B0000
+initialize libgxm: 0x00000000
+the ring buffer block: 0x00000001
+the USSE block: 0x00000001
+map the ring buffers: 0x00000000
+map the USSE ring buffer: 0x00000000
+the valid parameters: 0x00000000
+the valid parameters: destroy it: 0x00000000
+host memory 2 bytes in with size 0: 0x805B0005
+host memory NULL with size 0: 0x805B0004
+host memory of size 2: 0x805B0003
+host memory of size 2 KiB plus 2: 0x805B0005
+VDM ring buffer of size 2: 0x805B0003
+VDM ring buffer of size 4 KiB plus 2: 0x805B0005
+fragment USSE ring buffer of size 4 KiB less 2: 0x805B0003
+fragment USSE ring buffer of size 4 KiB plus 2: 0x805B0005
+host memory of size 2 and a NULL VDM ring buffer: 0x805B0003
+a NULL VDM ring buffer and fragment ring buffer of size 0: 0x805B0004
+VDM ring buffer of size 0 and a NULL vertex ring buffer: 0x805B0003
+a NULL fragment ring buffer and fragment USSE ring buffer of size 0: 0x805B0004
+offset top byte 0: 0x805B0004
+offset top byte 1: 0x805B0004
+offset top byte 2: 0x805B0004
+offset top byte 3: 0x805B0004
+offset top byte 4: 0x00000000
+offset top byte 4: destroy it: 0x00000000
+offset top byte 5: 0x00000000
+offset top byte 5: destroy it: 0x00000000
+offset top byte 6: 0x00000000
+offset top byte 6: destroy it: 0x00000000
+offset top byte 7: 0x00000000
+offset top byte 7: destroy it: 0x00000000
+offset top byte 8: 0x805B0004
+offset top byte 9: 0x00000000
+offset top byte 9: destroy it: 0x00000000
+offset top byte 10: 0x805B0004
+offset top byte 3 and host memory of size 2: 0x805B0003
+offset top byte 3 and an overlap: 0x805B0004
+VDM and vertex ring buffers touching: 0x00000000
+VDM and vertex ring buffers touching: destroy it: 0x00000000
+vertex and fragment ring buffers touching: 0x00000000
+vertex and fragment ring buffers touching: destroy it: 0x00000000
+VDM and fragment ring buffers touching: 0x00000000
+VDM and fragment ring buffers touching: destroy it: 0x00000000
+VDM and vertex ring buffers overlapping by 4 bytes: 0x805B0003
+VDM and fragment ring buffers overlapping by 4 bytes: 0x805B0003
+vertex and fragment ring buffers overlapping by 4 bytes: 0x805B0003
+fragment USSE ring buffer in the CPU memory of the VDM ring buffer: 0x805B0003
+an overlap with a NULL context pointer: 0x805B0003
+the valid parameters with a NULL context pointer: 0x805B0004
+unmap the USSE ring buffer: 0x00000000
+unmap the ring buffers: 0x00000000
+terminate libgxm: 0x00000000
+DONE

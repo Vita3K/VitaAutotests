@@ -1,0 +1,23 @@
+main thread: thread info: 0x00000000
+main thread: the stack base and size are page aligned: 0x00000001
+main thread: info by address of B - 0x1000: 0x80022007
+main thread: info by address of B - 1: 0x80022007
+main thread: info by address of B: 0x00000000
+main thread: find B - 0x1000 with a size of 0: 0x80022007
+main thread: find B - 0x1000 with a size of S + 0x1000: 0x80022007
+main thread: info by range of B - 0x1000 and 0x1000: 0x80022007
+main thread: info by range of B - 0x1000 and 1: 0x80022007
+main thread: info by range of B and S: 0x00000000
+create the second thread: 0x00000000
+dormant thread: thread info: 0x00000000
+dormant thread: the stack base and size are page aligned: 0x00000001
+dormant thread: info by address of B - 0x1000: 0x80022007
+dormant thread: info by address of B - 1: 0x80022007
+dormant thread: info by address of B: 0x00000000
+dormant thread: find B - 0x1000 with a size of 0: 0x80022007
+dormant thread: find B - 0x1000 with a size of S + 0x1000: 0x80022007
+dormant thread: info by range of B - 0x1000 and 0x1000: 0x80022007
+dormant thread: info by range of B - 0x1000 and 1: 0x80022007
+dormant thread: info by range of B and S: 0x00000000
+delete the second thread: 0x00000000
+DONE

@@ -1,0 +1,22 @@
+save data unmount with a size word of 0x15: 0x8002710B
+save data unmount with a size word of 0x100: 0x8002710B
+save data unmount with a size word of 0xFFFFFFFF: 0x8002710B
+save data unmount with a NULL pointer: 0x80800001
+save data unmount with a size word of 0: 0x80800001
+save data unmount with a size word of 4: 0x80800001
+save data unmount with a size word of 0x10: 0x80800001
+save data unmount with a size word of 0x13: 0x80800001
+save data unmount with a size word of 0x14 and savedata1:: 0x80801081
+save data unmount with a size word of 0x14 and savedata1: again: 0x80801081
+save data unmount with a size word of 0x14 and vatests:: 0x80801081
+save data mount with a size word of 0x3D: 0x8002710B
+save data mount with a size word of 0x100: 0x8002710B
+save data mount with a size word of 0xFFFFFFFF: 0x8002710B
+save data mount with a NULL pointer: 0x80800001
+save data mount with a size word of 0: 0x80800001
+save data mount with a size word of 4: 0x80800001
+save data mount with a size word of 0x14: 0x80800001
+save data mount with a size word of 0x3B: 0x80800001
+stat savedata1:: 0x80010013
+stat vatests:: 0x80010013
+DONE

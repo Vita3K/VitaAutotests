@@ -1,0 +1,16 @@
+the block has a base: 0x00000001
+write the 8 MiB file: 0x00800000
+open the long file: 0x00000000
+open the short file: 0x00000000
+cancel the queued short read: 0x00000000
+poll the cancelled request: 0x80028201
+wait for the cancelled request: 0x80028201
+complete the cancelled request: 0x80028201
+the long read wait: 0x00000000
+the long read pattern: 0x00000001
+the long read result: 0x00800000
+the long read result high word: 0x00000000
+complete the long read: 0x00000000
+the buffer of the short read is untouched: 0x00000001
+the long read got the file: 0x00000001
+DONE
