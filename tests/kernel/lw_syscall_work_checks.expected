@@ -1,0 +1,20 @@
+lock with no work area: 0x80020006
+unlock with no work area: 0x80020006
+lock of the copy: 0x80020006
+unlock of the copy: 0x80020006
+the copy's word 0: 0x00000000
+the copy's word 2: 0x00000000
+the original's word 0: 0x00000000
+lock with count 0: 0x8002000F
+lock with count 2: 0x8002000F
+lock of the free mutex: 0x00000000
+word 0 is the main thread: 0x00000001
+word 2: 0x00000001
+unlock of 2: 0x8002000F
+unlock of 0: 0x8002000F
+unlock of 1: 0x00000000
+word 0 after it: 0x00000000
+unlock of the free mutex: 0x80028186
+unlock of the mutex T holds: 0x80028186
+word 0 still names T: 0x00000001
+DONE
