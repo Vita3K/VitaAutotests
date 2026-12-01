@@ -1,0 +1,88 @@
+NULL list, 65 events, mode 4: 0x80020006
+NULL list, 65 events, mode 4 with callbacks: 0x80020006
+65 events, mode 4: 0x8002000B
+65 events, mode 4 with callbacks: 0x8002000B
+NULL list, 2 events, mode 4: 0x80020006
+NULL list, 2 events, mode 4 with callbacks: 0x80020006
+2 events, mode 4: 0x80020010
+2 events, mode 4 with callbacks: 0x80020010
+OR with the second result entry past the page: 0x80022005
+OR with the second result entry past the page: nothing was written: 0x00000000
+OR with the second result entry past the page with callbacks: 0x80022005
+OR with the second result entry past the page with callbacks: nothing was written: 0x00000000
+AND with the second result entry past the page: 0x80022005
+AND with the second result entry past the page: nothing was written: 0x00000000
+AND with the second result entry past the page with callbacks: 0x80022005
+AND with the second result entry past the page with callbacks: nothing was written: 0x00000000
+one result entry cut by the page end: 0x80022005
+one result entry cut by the page end: nothing was written: 0x00000000
+one result entry cut by the page end with callbacks: 0x80022005
+one result entry cut by the page end with callbacks: nothing was written: 0x00000000
+the event keeps its bit: 0x00000000
+syscall with the block: 0x00000002
+syscall with the block with callbacks: 0x00000002
+syscall with the block at the page end: 0x80022005
+syscall with the block at the page end with callbacks: 0x80022005
+syscall with the block 0x10 from the page end, no timeout: 0x00000000
+syscall with the block 0x10 from the page end, no timeout with callbacks: 0x00000000
+syscall with a NULL list and the block at the page end: 0x80022005
+syscall with a NULL list and the block at the page end with callbacks: 0x80022005
+syscall with 65 events and the block at the page end: 0x80022005
+syscall with 65 events and the block at the page end with callbacks: 0x80022005
+syscall with 65 events: 0x8002000B
+syscall with 65 events with callbacks: 0x8002000B
+syscall with an unmapped timeout: 0x80022005
+syscall with an unmapped timeout with callbacks: 0x80022005
+syscall with an unmapped result array: 0x80022005
+syscall with an unmapped result array with callbacks: 0x80022005
+syscall with a NULL list: 0x80020006
+syscall with a NULL list with callbacks: 0x80020006
+OR on 0 events, no results, timeout 0: 0x00000000
+the timeout after it: 0x00000000
+OR on 0 events with callbacks, no results, timeout 0: 0x00000000
+the timeout after it: 0x00000000
+OR on 0 events, results, timeout 0: 0x00000000
+OR on 0 events, no results, timeout 1000: 0x00000000
+the timeout after it: 0x000003E8
+OR on 0 events with callbacks, no results, timeout 1000: 0x00000000
+the timeout after it: 0x000003E8
+OR on 0 events, results, timeout 1000: 0x00000000
+AND on 0 events, no results, timeout 0: 0x00000000
+the timeout after it: 0x00000000
+AND on 0 events with callbacks, no results, timeout 0: 0x00000000
+the timeout after it: 0x00000000
+AND on 0 events, results, timeout 0: 0x00000000
+AND on 0 events, no results, timeout 1000: 0x00000000
+the timeout after it: 0x000003E8
+AND on 0 events with callbacks, no results, timeout 1000: 0x00000000
+the timeout after it: 0x000003E8
+AND on 0 events, results, timeout 1000: 0x00000000
+1 set event with no results: 0x00000000
+the results are left alone: 0x00000001
+OR, the first deleted: the wait: 0x00000001
+OR, the first deleted: runs of the callback: 0x00000001
+OR, the first deleted: entry 0 is for the deleted event: 0x00000001
+OR, the first deleted: entry 0 is for the other event: 0x00000000
+OR, the first deleted: entry 0 result: 0x80028201
+OR, the first deleted: entry 0 bits: 0x00000010
+OR, the first deleted: entry 1 is for the deleted event: 0x00000000
+OR, the first deleted: entry 1 is for the other event: 0x00000000
+OR, the first deleted and the second set: the wait: 0x00000002
+OR, the first deleted and the second set: runs of the callback: 0x00000001
+OR, the first deleted and the second set: entry 0 is for the deleted event: 0x00000001
+OR, the first deleted and the second set: entry 0 is for the other event: 0x00000000
+OR, the first deleted and the second set: entry 0 result: 0x80028201
+OR, the first deleted and the second set: entry 0 bits: 0x00000010
+OR, the first deleted and the second set: entry 1 is for the deleted event: 0x00000000
+OR, the first deleted and the second set: entry 1 is for the other event: 0x00000001
+OR, the first deleted and the second set: entry 1 result: 0x00000000
+OR, the first deleted and the second set: entry 1 bits: 0x01000000
+AND, the second deleted: the wait: 0x80028005
+AND, the second deleted: runs of the callback: 0x00000001
+AND, the second deleted: entry 0 is for the deleted event: 0x00000001
+AND, the second deleted: entry 0 is for the other event: 0x00000000
+AND, the second deleted: entry 0 result: 0x80028201
+AND, the second deleted: entry 0 bits: 0x00000010
+AND, the second deleted: entry 1 is for the deleted event: 0x00000000
+AND, the second deleted: entry 1 is for the other event: 0x00000000
+DONE

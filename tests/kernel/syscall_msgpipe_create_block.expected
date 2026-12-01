@@ -1,0 +1,15 @@
+create with the block 12 bytes from the end: 0x80022005
+create with the block 0x10 from the end: 0x00000000
+create with garbage in the unused word: 0x00000000
+create with garbage as the return address: 0x00000000
+create with an unmapped return address: 0x00000000
+create with an option of size 4 in the last 8 bytes: 0x80022005
+create with an option of size 4 0x14 from the end: 0x00000000
+create with an option of size 0x0: 0x00000000
+create with an option of size 0x10: 0x00000000
+create with an option of size 0x14: 0x00000000
+create with an option of size 0x18: 0x8002000B
+create with no block: 0x80022005
+create with an unmapped block: 0x80022005
+create with an unmapped option: 0x80022005
+DONE

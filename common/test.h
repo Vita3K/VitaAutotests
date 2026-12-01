@@ -118,3 +118,12 @@ static inline void test_skip(const char *reason) {
     test_output(line, len);
     test_exit();
 }
+
+// Ends a test whose precondition doesn't hold after it printed other lines. The runner takes only a
+// SKIP line on its own as a skip, so this ends the test as a failure with the reason.
+static inline void test_skip_late(const char *reason) {
+    char line[160];
+    const int len = sceClibSnprintf(line, sizeof(line), "SKIP AFTER OUTPUT: %.120s\n", reason);
+    test_output(line, len);
+    test_exit();
+}

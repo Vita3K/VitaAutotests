@@ -1,0 +1,74 @@
+attribute 0, count 1 of 1 with the plain create: 0x00000000
+attribute 0, count 1 of 1 with the 16XX create: 0x00000000
+maximum 0 with count 0 with the plain create: 0x8002000F
+maximum 0 with count 0 with the 16XX create: 0x00000000
+maximum 0 with count 1 with the plain create: 0x8002000F
+maximum 0 with count 1 with the 16XX create: 0x8002000F
+maximum -1 with count 0 with the plain create: 0x8002000F
+maximum -1 with count 0 with the 16XX create: 0x8002000F
+count -1 with maximum 0 with the plain create: 0x8002000F
+count -1 with maximum 0 with the 16XX create: 0x8002000F
+count -1 with maximum 1 with the plain create: 0x8002000F
+count -1 with maximum 1 with the 16XX create: 0x8002000F
+count 2 with maximum 1 with the plain create: 0x8002000F
+count 2 with maximum 1 with the 16XX create: 0x8002000F
+attribute 0x2000 with the plain create: 0x00000000
+attribute 0x2000 with the 16XX create: 0x00000000
+attribute 0x80 with the plain create: 0x00000000
+attribute 0x80 with the 16XX create: 0x00000000
+attribute 0x8000 with the plain create: 0x8002000E
+attribute 0x8000 with the 16XX create: 0x00000000
+attribute 0x4000 with the plain create: 0x8002000E
+attribute 0x4000 with the 16XX create: 0x8002000E
+attribute 0x8080 with the plain create: 0x8002000E
+attribute 0x8080 with the 16XX create: 0x00000000
+attribute 0x80000000 with the plain create: 0x8002000E
+attribute 0x80000000 with the 16XX create: 0x8002000E
+attribute 0x80000000 with count -1 with the plain create: 0x8002000E
+attribute 0x80000000 with count -1 with the 16XX create: 0x8002000E
+attribute 0x8000 with maximum 0 with the plain create: 0x8002000E
+attribute 0x8000 with maximum 0 with the 16XX create: 0x00000000
+option size 4 with the plain create: 0x00000000
+option size 4 with the 16XX create: 0x00000000
+option size 8 with the plain create: 0x8002000B
+option size 8 with the 16XX create: 0x8002000B
+option size 8 with maximum 0 with the plain create: 0x8002000F
+option size 8 with maximum 0 with the 16XX create: 0x8002000B
+option size 8 with attribute 0x80000000 with the plain create: 0x8002000E
+option size 8 with attribute 0x80000000 with the 16XX create: 0x8002000E
+syscall with maximum 0: 0x00000000
+syscall with attribute 0x8000: 0x00000000
+syscall with maximum 1: 0x00000000
+create the semaphore with maximum 0: 0x00000000
+maximum 0: info: 0x00000000
+maximum 0: initial count: 0x00000000
+maximum 0: current count: 0x00000000
+maximum 0: maximum count: 0x00000000
+maximum 0: waiting threads: 0x00000000
+poll for 0: 0x8002000F
+poll for 1: 0x8002000F
+wait for 0: 0x8002000F
+wait for 1: 0x8002000F
+wait for 0 with callbacks: 0x8002000F
+wait for 1 with callbacks: 0x8002000F
+signal 0: 0x00000000
+signal 1: 0x80028103
+after the calls: info: 0x00000000
+after the calls: initial count: 0x00000000
+after the calls: current count: 0x00000000
+after the calls: maximum count: 0x00000000
+after the calls: waiting threads: 0x00000000
+the waiter for 0: 0x8002000F
+delete it: 0x00000000
+create the semaphore with attribute 0x8000: 0x00000000
+signal it: 0x00000000
+signal it past the maximum: 0x80028103
+wait for it: 0x00000000
+poll it empty: 0x80028102
+delete it: 0x00000000
+syscall with no block: 0x80022005
+syscall with an unmapped block: 0x80022005
+syscall with an unmapped option: 0x80022005
+syscall with a NULL name: 0x80020006
+export with a NULL name: 0x80020006
+DONE

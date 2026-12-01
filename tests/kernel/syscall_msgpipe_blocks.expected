@@ -1,0 +1,279 @@
+open the read only view: 0x00000000
+make the pipes: 0x00000001
+find the base of a freed spacer: 0x80022007
+send, valid block: 0x00000000
+send, valid block: bytes left in the pipe: 0x00000004
+send, garbage in the unused words: 0x00000000
+send, garbage in the unused words: bytes left in the pipe: 0x00000004
+send, block 0x10 bytes from the end: 0x00000000
+send, block 0x10 bytes from the end: bytes left in the pipe: 0x00000004
+send with callbacks, valid block: 0x00000000
+send with callbacks, valid block: bytes left in the pipe: 0x00000004
+send with callbacks, garbage in the unused words: 0x00000000
+send with callbacks, garbage in the unused words: bytes left in the pipe: 0x00000004
+send with callbacks, block 0x10 bytes from the end: 0x00000000
+send with callbacks, block 0x10 bytes from the end: bytes left in the pipe: 0x00000004
+try send, valid block: 0x00000000
+try send, valid block: bytes left in the pipe: 0x00000004
+try send, garbage in the unused words: 0x00000000
+try send, garbage in the unused words: bytes left in the pipe: 0x00000004
+try send, block 0x10 bytes from the end: 0x00000000
+try send, block 0x10 bytes from the end: bytes left in the pipe: 0x00000004
+receive, valid block: 0x00000000
+receive, valid block: the buffer got the bytes: 0x00000001
+receive, valid block: bytes left in the pipe: 0x00000000
+receive, garbage in the unused words: 0x00000000
+receive, garbage in the unused words: the buffer got the bytes: 0x00000001
+receive, garbage in the unused words: bytes left in the pipe: 0x00000000
+receive, block 0x10 bytes from the end: 0x00000000
+receive, block 0x10 bytes from the end: the buffer got the bytes: 0x00000001
+receive, block 0x10 bytes from the end: bytes left in the pipe: 0x00000000
+receive with callbacks, valid block: 0x00000000
+receive with callbacks, valid block: the buffer got the bytes: 0x00000001
+receive with callbacks, valid block: bytes left in the pipe: 0x00000000
+receive with callbacks, garbage in the unused words: 0x00000000
+receive with callbacks, garbage in the unused words: the buffer got the bytes: 0x00000001
+receive with callbacks, garbage in the unused words: bytes left in the pipe: 0x00000000
+receive with callbacks, block 0x10 bytes from the end: 0x00000000
+receive with callbacks, block 0x10 bytes from the end: the buffer got the bytes: 0x00000001
+receive with callbacks, block 0x10 bytes from the end: bytes left in the pipe: 0x00000000
+try receive, valid block: 0x00000000
+try receive, valid block: the buffer got the bytes: 0x00000001
+try receive, valid block: bytes left in the pipe: 0x00000000
+try receive, garbage in the unused words: 0x00000000
+try receive, garbage in the unused words: the buffer got the bytes: 0x00000001
+try receive, garbage in the unused words: bytes left in the pipe: 0x00000000
+try receive, block 0x10 bytes from the end: 0x00000000
+try receive, block 0x10 bytes from the end: the buffer got the bytes: 0x00000001
+try receive, block 0x10 bytes from the end: bytes left in the pipe: 0x00000000
+receive, peek with the second element unmapped: 0x80022005
+receive, peek with the second element unmapped: the buffer got the bytes: 0x00000000
+receive, peek with the second element unmapped: bytes left in the pipe: 0x00000004
+receive, peek with the array unmapped: 0x80022005
+receive, peek with the array unmapped: the buffer got the bytes: 0x00000000
+receive, peek with the array unmapped: bytes left in the pipe: 0x00000004
+receive, peek: 0x00000000
+receive, peek: the buffer got the bytes: 0x00000001
+receive, peek: bytes left in the pipe: 0x00000004
+receive, mode 0x110: 0x00000000
+receive, mode 0x110: wait for the event: 0x00000000
+receive, mode 0x110: its result word: 0x0000DEAD
+receive, mode 0x110: the buffer got the bytes: 0x00000001
+receive, mode 0x110: bytes left in the pipe: 0x00000004
+receive with callbacks, peek with the second element unmapped: 0x80022005
+receive with callbacks, peek with the second element unmapped: the buffer got the bytes: 0x00000000
+receive with callbacks, peek with the second element unmapped: bytes left in the pipe: 0x00000004
+receive with callbacks, peek with the array unmapped: 0x80022005
+receive with callbacks, peek with the array unmapped: the buffer got the bytes: 0x00000000
+receive with callbacks, peek with the array unmapped: bytes left in the pipe: 0x00000004
+receive with callbacks, peek: 0x00000000
+receive with callbacks, peek: the buffer got the bytes: 0x00000001
+receive with callbacks, peek: bytes left in the pipe: 0x00000004
+receive with callbacks, mode 0x110: 0x00000000
+receive with callbacks, mode 0x110: wait for the event: 0x00000000
+receive with callbacks, mode 0x110: its result word: 0x0000DEAD
+receive with callbacks, mode 0x110: the buffer got the bytes: 0x00000001
+receive with callbacks, mode 0x110: bytes left in the pipe: 0x00000004
+try receive, peek with the second element unmapped: 0x80022005
+try receive, peek with the second element unmapped: the buffer got the bytes: 0x00000000
+try receive, peek with the second element unmapped: bytes left in the pipe: 0x00000004
+try receive, peek with the array unmapped: 0x80022005
+try receive, peek with the array unmapped: the buffer got the bytes: 0x00000000
+try receive, peek with the array unmapped: bytes left in the pipe: 0x00000004
+try receive, peek: 0x00000000
+try receive, peek: the buffer got the bytes: 0x00000001
+try receive, peek: bytes left in the pipe: 0x00000004
+try receive, mode 0x110: 0x80020010
+try receive, mode 0x110: its result word: 0x0000DEAD
+try receive, mode 0x110: the buffer got the bytes: 0x00000000
+try receive, mode 0x110: bytes left in the pipe: 0x00000004
+send, result word: 0x00000000
+send, result word: bytes left in the pipe: 0x00000004
+send, result word: its value: 0x00000004
+send, unmapped result word: 0x80022005
+send, unmapped result word: bytes left in the pipe: 0x00000004
+send, read only result word: 0x80022005
+send, read only result word: bytes left in the pipe: 0x00000004
+send, read only result word: the word changed: 0x00000000
+send with callbacks, result word: 0x00000000
+send with callbacks, result word: bytes left in the pipe: 0x00000004
+send with callbacks, result word: its value: 0x00000004
+send with callbacks, unmapped result word: 0x80022005
+send with callbacks, unmapped result word: bytes left in the pipe: 0x00000004
+send with callbacks, read only result word: 0x80022005
+send with callbacks, read only result word: bytes left in the pipe: 0x00000004
+send with callbacks, read only result word: the word changed: 0x00000000
+try send, result word: 0x00000000
+try send, result word: bytes left in the pipe: 0x00000004
+try send, result word: its value: 0x00000004
+try send, unmapped result word: 0x80022005
+try send, unmapped result word: bytes left in the pipe: 0x00000004
+try send, read only result word: 0x80022005
+try send, read only result word: bytes left in the pipe: 0x00000004
+try send, read only result word: the word changed: 0x00000000
+receive, result word: 0x00000000
+receive, result word: the buffer got the bytes: 0x00000001
+receive, result word: bytes left in the pipe: 0x00000000
+receive, result word: its value: 0x00000004
+receive, unmapped result word: 0x80022005
+receive, unmapped result word: the buffer got the bytes: 0x00000001
+receive, unmapped result word: bytes left in the pipe: 0x00000000
+receive, read only result word: 0x80022005
+receive, read only result word: the buffer got the bytes: 0x00000001
+receive, read only result word: bytes left in the pipe: 0x00000000
+receive, read only result word: the word changed: 0x00000000
+receive with callbacks, result word: 0x00000000
+receive with callbacks, result word: the buffer got the bytes: 0x00000001
+receive with callbacks, result word: bytes left in the pipe: 0x00000000
+receive with callbacks, result word: its value: 0x00000004
+receive with callbacks, unmapped result word: 0x80022005
+receive with callbacks, unmapped result word: the buffer got the bytes: 0x00000001
+receive with callbacks, unmapped result word: bytes left in the pipe: 0x00000000
+receive with callbacks, read only result word: 0x80022005
+receive with callbacks, read only result word: the buffer got the bytes: 0x00000001
+receive with callbacks, read only result word: bytes left in the pipe: 0x00000000
+receive with callbacks, read only result word: the word changed: 0x00000000
+try receive, result word: 0x00000000
+try receive, result word: the buffer got the bytes: 0x00000001
+try receive, result word: bytes left in the pipe: 0x00000000
+try receive, result word: its value: 0x00000004
+try receive, unmapped result word: 0x80022005
+try receive, unmapped result word: the buffer got the bytes: 0x00000001
+try receive, unmapped result word: bytes left in the pipe: 0x00000000
+try receive, read only result word: 0x80022005
+try receive, read only result word: the buffer got the bytes: 0x00000001
+try receive, read only result word: bytes left in the pipe: 0x00000000
+try receive, read only result word: the word changed: 0x00000000
+send, block at the end: 0x80022005
+send, block at the end: bytes left in the pipe: 0x00000000
+send, no block: 0x80022005
+send, no block: bytes left in the pipe: 0x00000000
+send, unmapped block: 0x80022005
+send, unmapped block: bytes left in the pipe: 0x00000000
+send, no block with an id of no object: 0x80022005
+send with callbacks, block at the end: 0x80022005
+send with callbacks, block at the end: bytes left in the pipe: 0x00000000
+send with callbacks, no block: 0x80022005
+send with callbacks, no block: bytes left in the pipe: 0x00000000
+send with callbacks, unmapped block: 0x80022005
+send with callbacks, unmapped block: bytes left in the pipe: 0x00000000
+send with callbacks, no block with an id of no object: 0x80022005
+try send, block at the end: 0x80022005
+try send, block at the end: bytes left in the pipe: 0x00000000
+try send, no block: 0x80022005
+try send, no block: bytes left in the pipe: 0x00000000
+try send, unmapped block: 0x80022005
+try send, unmapped block: bytes left in the pipe: 0x00000000
+try send, no block with an id of no object: 0x80022005
+receive, block at the end: 0x80022005
+receive, block at the end: the buffer got the bytes: 0x00000000
+receive, block at the end: bytes left in the pipe: 0x00000004
+receive, no block: 0x80022005
+receive, no block: the buffer got the bytes: 0x00000000
+receive, no block: bytes left in the pipe: 0x00000004
+receive, unmapped block: 0x80022005
+receive, unmapped block: the buffer got the bytes: 0x00000000
+receive, unmapped block: bytes left in the pipe: 0x00000004
+receive, no block with an id of no object: 0x80022005
+receive with callbacks, block at the end: 0x80022005
+receive with callbacks, block at the end: the buffer got the bytes: 0x00000000
+receive with callbacks, block at the end: bytes left in the pipe: 0x00000004
+receive with callbacks, no block: 0x80022005
+receive with callbacks, no block: the buffer got the bytes: 0x00000000
+receive with callbacks, no block: bytes left in the pipe: 0x00000004
+receive with callbacks, unmapped block: 0x80022005
+receive with callbacks, unmapped block: the buffer got the bytes: 0x00000000
+receive with callbacks, unmapped block: bytes left in the pipe: 0x00000004
+receive with callbacks, no block with an id of no object: 0x80022005
+try receive, block at the end: 0x80022005
+try receive, block at the end: the buffer got the bytes: 0x00000000
+try receive, block at the end: bytes left in the pipe: 0x00000004
+try receive, no block: 0x80022005
+try receive, no block: the buffer got the bytes: 0x00000000
+try receive, no block: bytes left in the pipe: 0x00000004
+try receive, unmapped block: 0x80022005
+try receive, unmapped block: the buffer got the bytes: 0x00000000
+try receive, unmapped block: bytes left in the pipe: 0x00000004
+try receive, no block with an id of no object: 0x80022005
+send, unmapped timeout with an id of no object: 0x80028221
+send, unmapped timeout with a semaphore: 0x80028221
+send, unmapped timeout with a pipe: 0x80022005
+send, unmapped timeout with a pipe: bytes left in the pipe: 0x00000000
+send with callbacks, unmapped timeout with an id of no object: 0x80028221
+send with callbacks, unmapped timeout with a semaphore: 0x80028221
+send with callbacks, unmapped timeout with a pipe: 0x80022005
+send with callbacks, unmapped timeout with a pipe: bytes left in the pipe: 0x00000000
+receive, unmapped timeout with an id of no object: 0x80028221
+receive, unmapped timeout with a semaphore: 0x80028221
+receive, unmapped timeout with a pipe: 0x80022005
+receive, unmapped timeout with a pipe: the buffer got the bytes: 0x00000000
+receive, unmapped timeout with a pipe: bytes left in the pipe: 0x00000004
+receive with callbacks, unmapped timeout with an id of no object: 0x80028221
+receive with callbacks, unmapped timeout with a semaphore: 0x80028221
+receive with callbacks, unmapped timeout with a pipe: 0x80022005
+receive with callbacks, unmapped timeout with a pipe: the buffer got the bytes: 0x00000000
+receive with callbacks, unmapped timeout with a pipe: bytes left in the pipe: 0x00000004
+send, second element unmapped, first with a NULL base: 0x80020006
+send, second element unmapped, first with a NULL base: bytes left in the pipe: 0x00000000
+send, second element unmapped, first valid: 0x80022005
+send, second element unmapped, first valid: bytes left in the pipe: 0x00000000
+send, array unmapped: 0x80022005
+send, array unmapped: bytes left in the pipe: 0x00000000
+send with callbacks, second element unmapped, first with a NULL base: 0x80020006
+send with callbacks, second element unmapped, first with a NULL base: bytes left in the pipe: 0x00000000
+send with callbacks, second element unmapped, first valid: 0x80022005
+send with callbacks, second element unmapped, first valid: bytes left in the pipe: 0x00000000
+send with callbacks, array unmapped: 0x80022005
+send with callbacks, array unmapped: bytes left in the pipe: 0x00000000
+try send, second element unmapped, first with a NULL base: 0x80020006
+try send, second element unmapped, first with a NULL base: bytes left in the pipe: 0x00000000
+try send, second element unmapped, first valid: 0x80022005
+try send, second element unmapped, first valid: bytes left in the pipe: 0x00000000
+try send, array unmapped: 0x80022005
+try send, array unmapped: bytes left in the pipe: 0x00000000
+receive, second element unmapped, first with a NULL base: 0x80020006
+receive, second element unmapped, first with a NULL base: the buffer got the bytes: 0x00000000
+receive, second element unmapped, first with a NULL base: bytes left in the pipe: 0x00000004
+receive, second element unmapped, first valid: 0x80022005
+receive, second element unmapped, first valid: the buffer got the bytes: 0x00000000
+receive, second element unmapped, first valid: bytes left in the pipe: 0x00000004
+receive, array unmapped: 0x80022005
+receive, array unmapped: the buffer got the bytes: 0x00000000
+receive, array unmapped: bytes left in the pipe: 0x00000004
+receive with callbacks, second element unmapped, first with a NULL base: 0x80020006
+receive with callbacks, second element unmapped, first with a NULL base: the buffer got the bytes: 0x00000000
+receive with callbacks, second element unmapped, first with a NULL base: bytes left in the pipe: 0x00000004
+receive with callbacks, second element unmapped, first valid: 0x80022005
+receive with callbacks, second element unmapped, first valid: the buffer got the bytes: 0x00000000
+receive with callbacks, second element unmapped, first valid: bytes left in the pipe: 0x00000004
+receive with callbacks, array unmapped: 0x80022005
+receive with callbacks, array unmapped: the buffer got the bytes: 0x00000000
+receive with callbacks, array unmapped: bytes left in the pipe: 0x00000004
+try receive, second element unmapped, first with a NULL base: 0x80020006
+try receive, second element unmapped, first with a NULL base: the buffer got the bytes: 0x00000000
+try receive, second element unmapped, first with a NULL base: bytes left in the pipe: 0x00000004
+try receive, second element unmapped, first valid: 0x80022005
+try receive, second element unmapped, first valid: the buffer got the bytes: 0x00000000
+try receive, second element unmapped, first valid: bytes left in the pipe: 0x00000004
+try receive, array unmapped: 0x80022005
+try receive, array unmapped: the buffer got the bytes: 0x00000000
+try receive, array unmapped: bytes left in the pipe: 0x00000004
+send with callbacks, valid block: 0x00000000
+send with callbacks, valid block: bytes left in the pipe: 0x00000004
+send with callbacks, valid block: callback runs by the end of the call: 0x00000001
+send with callbacks, valid block: callback runs after a check: 0x00000001
+send with callbacks, no block: 0x80022005
+send with callbacks, no block: bytes left in the pipe: 0x00000000
+send with callbacks, no block: callback runs by the end of the call: 0x00000000
+send with callbacks, no block: callback runs after a check: 0x00000001
+receive with callbacks, valid block: 0x00000000
+receive with callbacks, valid block: the buffer got the bytes: 0x00000001
+receive with callbacks, valid block: bytes left in the pipe: 0x00000000
+receive with callbacks, valid block: callback runs by the end of the call: 0x00000001
+receive with callbacks, valid block: callback runs after a check: 0x00000001
+receive with callbacks, no block: 0x80022005
+receive with callbacks, no block: the buffer got the bytes: 0x00000000
+receive with callbacks, no block: bytes left in the pipe: 0x00000004
+receive with callbacks, no block: callback runs by the end of the call: 0x00000000
+receive with callbacks, no block: callback runs after a check: 0x00000001
+DONE

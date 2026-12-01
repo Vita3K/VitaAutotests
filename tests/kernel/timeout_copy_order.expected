@@ -1,0 +1,91 @@
+allocate the original: 0x00000000
+open it read only: 0x00000000
+mutex lock with an unknown id and a writable timeout: 0x80028141
+mutex lock with a live object that times out and a writable timeout: 0x80028005
+mutex lock: the writable timeout was written back: 0x00000001
+mutex lock with callbacks with an unknown id and a writable timeout: 0x80028141
+mutex lock with callbacks with a live object that times out and a writable timeout: 0x80028005
+mutex lock with callbacks: the writable timeout was written back: 0x00000001
+semaphore wait with an unknown id and a writable timeout: 0x80028101
+semaphore wait with a live object that times out and a writable timeout: 0x80028005
+semaphore wait: the writable timeout was written back: 0x00000001
+semaphore wait with callbacks with an unknown id and a writable timeout: 0x80028101
+semaphore wait with callbacks with a live object that times out and a writable timeout: 0x80028005
+semaphore wait with callbacks: the writable timeout was written back: 0x00000001
+condition wait with an unknown id and a writable timeout: 0x800281A1
+condition wait with a live object that times out and a writable timeout: 0x80028005
+condition wait: the writable timeout was written back: 0x00000001
+condition wait with callbacks with an unknown id and a writable timeout: 0x800281A1
+condition wait with callbacks with a live object that times out and a writable timeout: 0x80028005
+condition wait with callbacks: the writable timeout was written back: 0x00000001
+read lock with an unknown id and a writable timeout: 0x800281E1
+read lock with a live object that times out and a writable timeout: 0x80028005
+read lock: the writable timeout was written back: 0x00000001
+read lock with callbacks with an unknown id and a writable timeout: 0x800281E1
+read lock with callbacks with a live object that times out and a writable timeout: 0x80028005
+read lock with callbacks: the writable timeout was written back: 0x00000001
+write lock with an unknown id and a writable timeout: 0x800281E1
+write lock with a live object that times out and a writable timeout: 0x80028005
+write lock: the writable timeout was written back: 0x00000001
+write lock with callbacks with an unknown id and a writable timeout: 0x800281E1
+write lock with callbacks with a live object that times out and a writable timeout: 0x80028005
+write lock with callbacks: the writable timeout was written back: 0x00000001
+mutex lock with an unknown id and a read only timeout: 0x80022005
+mutex lock with a live object that times out and a read only timeout: 0x80022005
+mutex lock: the read only timeout changed: 0x00000000
+mutex lock with callbacks with an unknown id and a read only timeout: 0x80022005
+mutex lock with callbacks with a live object that times out and a read only timeout: 0x80022005
+mutex lock with callbacks: the read only timeout changed: 0x00000000
+semaphore wait with an unknown id and a read only timeout: 0x80022005
+semaphore wait with a live object that times out and a read only timeout: 0x80022005
+semaphore wait: the read only timeout changed: 0x00000000
+semaphore wait with callbacks with an unknown id and a read only timeout: 0x80022005
+semaphore wait with callbacks with a live object that times out and a read only timeout: 0x80022005
+semaphore wait with callbacks: the read only timeout changed: 0x00000000
+condition wait with an unknown id and a read only timeout: 0x80022005
+condition wait with a live object that times out and a read only timeout: 0x80022005
+condition wait: the read only timeout changed: 0x00000000
+condition wait with callbacks with an unknown id and a read only timeout: 0x80022005
+condition wait with callbacks with a live object that times out and a read only timeout: 0x80022005
+condition wait with callbacks: the read only timeout changed: 0x00000000
+read lock with an unknown id and a read only timeout: 0x80022005
+read lock with a live object that times out and a read only timeout: 0x80022005
+read lock: the read only timeout changed: 0x00000000
+read lock with callbacks with an unknown id and a read only timeout: 0x80022005
+read lock with callbacks with a live object that times out and a read only timeout: 0x80022005
+read lock with callbacks: the read only timeout changed: 0x00000000
+write lock with an unknown id and a read only timeout: 0x80022005
+write lock with a live object that times out and a read only timeout: 0x80022005
+write lock: the read only timeout changed: 0x00000000
+write lock with callbacks with an unknown id and a read only timeout: 0x80022005
+write lock with callbacks with a live object that times out and a read only timeout: 0x80022005
+write lock with callbacks: the read only timeout changed: 0x00000000
+mutex lock with an unknown id and an unmapped timeout: 0x80022005
+mutex lock with a live object and an unmapped timeout: 0x80022005
+mutex lock with a live object and an unmapped timeout: its count after: 0x00000000
+mutex lock with callbacks with an unknown id and an unmapped timeout: 0x80022005
+mutex lock with callbacks with a live object and an unmapped timeout: 0x80022005
+mutex lock with callbacks with a live object and an unmapped timeout: its count after: 0x00000000
+semaphore wait with an unknown id and an unmapped timeout: 0x80022005
+semaphore wait with a live object and an unmapped timeout: 0x80022005
+semaphore wait with a live object and an unmapped timeout: its count after: 0x00000001
+semaphore wait with callbacks with an unknown id and an unmapped timeout: 0x80022005
+semaphore wait with callbacks with a live object and an unmapped timeout: 0x80022005
+semaphore wait with callbacks with a live object and an unmapped timeout: its count after: 0x00000001
+condition wait with an unknown id and an unmapped timeout: 0x80022005
+condition wait with a live object and an unmapped timeout: 0x80022005
+condition wait with callbacks with an unknown id and an unmapped timeout: 0x80022005
+condition wait with callbacks with a live object and an unmapped timeout: 0x80022005
+read lock with an unknown id and an unmapped timeout: 0x80022005
+read lock with a live object and an unmapped timeout: 0x80022005
+read lock with a live object and an unmapped timeout: its count after: 0x00000000
+read lock with callbacks with an unknown id and an unmapped timeout: 0x80022005
+read lock with callbacks with a live object and an unmapped timeout: 0x80022005
+read lock with callbacks with a live object and an unmapped timeout: its count after: 0x00000000
+write lock with an unknown id and an unmapped timeout: 0x80022005
+write lock with a live object and an unmapped timeout: 0x80022005
+write lock with a live object and an unmapped timeout: its count after: 0x00000000
+write lock with callbacks with an unknown id and an unmapped timeout: 0x80022005
+write lock with callbacks with a live object and an unmapped timeout: 0x80022005
+write lock with callbacks with a live object and an unmapped timeout: its count after: 0x00000000
+DONE

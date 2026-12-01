@@ -1,0 +1,50 @@
+find the base of a freed spacer: 0x80022007
+get the system time: 0x00000000
+the system time is not before the wide time read before: 0x00000001
+the system time is not after the wide time read after: 0x00000001
+get the system time again: 0x00000000
+the second system time is not before the first: 0x00000001
+info of size 0x48, size word 0x48: 0x00000000
+info of size 0x48, size word 0x48: the size word after: 0x00000048
+info of size 0x48, size word 0x48: the active CPU mask: 0x000F0000
+info of size 0x48, size word 0x48: where the bytes it wrote end: 0x00000048
+info of size 0x48, size word 0x4C: 0x8002000B
+info of size 0x48, size word 0x4C: the size word after: 0x0000004C
+info of size 0x48, size word 0x4C: the active CPU mask: 0xA5A5A5A5
+info of size 0x48, size word 0x4C: where the bytes it wrote end: 0x00000000
+info of size 0x48, size word 0: 0x00000000
+info of size 0x48, size word 0: the size word after: 0x00000000
+info of size 0x48, size word 0: the active CPU mask: 0xA5A5A5A5
+info of size 0x48, size word 0: where the bytes it wrote end: 0x00000000
+info of size 0x4C, size word 0x48: 0x8002710B
+info of size 0x4C, size word 0x48: the size word after: 0x00000048
+info of size 0x4C, size word 0x48: the active CPU mask: 0xA5A5A5A5
+info of size 0x4C, size word 0x48: where the bytes it wrote end: 0x00000000
+info of size 0x44, size word 0x48: 0x00000000
+info of size 0x44, size word 0x48: the size word after: 0x00000048
+info of size 0x44, size word 0x48: the active CPU mask: 0x000F0000
+info of size 0x44, size word 0x48: where the bytes it wrote end: 0x00000044
+info of size 0, size word 0x48: 0x00000000
+info of size 0, size word 0x48: the size word after: 0x00000048
+info of size 0, size word 0x48: the active CPU mask: 0xA5A5A5A5
+info of size 0, size word 0x48: where the bytes it wrote end: 0x00000000
+time with 8 bytes before the end: 0x00000000
+time with 8 bytes before the end: it wrote: 0x00000001
+time with 4 bytes before the end: 0x80022005
+time with 4 bytes before the end: it wrote: 0x00000001
+info of size 0x48 with 0x48 bytes before the end: 0x00000000
+info of size 0x48 with 0x48 bytes before the end: where the bytes it wrote end: 0x00000048
+info of size 0x44 with 0x44 bytes before the end: 0x00000000
+info of size 0x44 with 0x44 bytes before the end: where the bytes it wrote end: 0x00000044
+info of size 0x44 with 0x48 bytes before the end: 0x00000000
+info with the size block 8 bytes before the end: 0x00000000
+info with the size block 4 bytes before the end: 0x80022005
+time at an unmapped address: 0x80022005
+info at an unmapped address: 0x80022005
+info with an unmapped size block: 0x80022005
+info with an unmapped size block: the bytes it changed: 0x00000000
+time with no place to write: 0x80020006
+info with no buffer: 0x80020006
+info with no size block: 0x80022005
+info with neither: 0x80022005
+DONE

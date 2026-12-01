@@ -1,0 +1,55 @@
+create the mutex: 0x00000000
+create: 0x00000000
+create with an option of size 4: 0x00000000
+create with a bad attr: 0x8002000E
+create with an unknown mutex: 0x80028141
+create with a bad attr and an unknown mutex: 0x80028141
+create with an option size above the struct: 0x8002000B
+create with an option size above the struct and a bad attr: 0x8002000E
+create with an option size above the struct and an unknown mutex: 0x80028141
+lw create: 0x00000000
+lw create with an option of size 4: 0x00000000
+lw create with an option size above the struct: 0x8002000B
+lw create with a bad attr: 0x8002000E
+create a thread: 0x00000000
+create with a bad affinity: 0x80028025
+create with a data entry: 0x80020006
+create with a bad affinity and a data entry: 0x80028025
+call create with a bad affinity: 0x80028025
+call create with a data entry: 0x80020006
+call create with a bad affinity and a data entry: 0x80028025
+create with a bad option size: 0x8002000B
+create with a bad option size and a bad affinity: 0x8002000B
+create with an unmapped option: 0x80022005
+create with an unmapped option and a bad affinity: 0x80022005
+create the thread to start: 0x00000000
+start with a size above the stack: 0x80020005
+start with a size above the stack and an unmapped argp: 0x80020005
+start with an unmapped argp: 0x80022005
+start with thread 0 and an unmapped argp: 0x80028022
+start with an unknown thread and an unmapped argp: 0x80028021
+start with a NULL argp and a size: 0x00000000
+create with an unmapped option: 0x80022005
+create with an unmapped option, a bad attr and an unknown mutex: 0x80022005
+create with a NULL name: 0x80020006
+create with a NULL name and an unknown mutex: 0x80020006
+create with an unmapped name: 0x80022005
+create with an unmapped name and an unknown mutex: 0x80022005
+lw create with a NULL name and a NULL mutex: 0x80020006
+lw create with a NULL name: 0x80020006
+lw create with a NULL mutex: 0x80020006
+lw create with an unmapped name and a NULL mutex: 0x80022005
+lw create with an unmapped mutex: 0x80022005
+lw create with an unmapped mutex and a NULL name: 0x80022005
+lw create with an unmapped mutex and a bad attr: 0x80022005
+lw create with an unmapped option: 0x80022005
+lw create with a NULL work area: 0x80020006
+lw create with a NULL block: 0x80022005
+lw create with an unmapped block: 0x80022005
+create with an unreadable name: 0x80022005
+create with an unreadable name and a bad option size: 0x80022005
+create with a NULL name: 0x80022005
+create with a NULL block: 0x80022005
+create with an unmapped block: 0x80022005
+create with an unmapped block and an unreadable name: 0x80022005
+DONE
