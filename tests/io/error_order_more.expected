@@ -1,0 +1,24 @@
+make the directory: 0x00000000
+make F: 0x00000000
+write to F: 0x00000004
+close F: 0x00000000
+open F again: 0x00000000
+close it: 0x00000000
+write of 1 byte to the closed descriptor: 0x80010009
+write of 1 byte to -1: 0x80010009
+open of F/a:b: 0x80010016
+getstat of F/a:b: 0x80010016
+open of F/a: 0x80010014
+getstat of F/a: 0x80010014
+open of F/a*: 0x80010016
+getstat of F/a*: 0x80010016
+open of F with a second device name: 0x80010016
+getstat of F with a second device name: 0x80010016
+mkdir of F/a:b: 0x80010016
+mkdir of F/sub: 0x80010014
+write of 1 byte from a null buffer to the closed descriptor: 0x80010009
+write of 1 byte from a null buffer to -1: 0x80010009
+read of 1 byte into a null buffer from the closed descriptor: 0x80010009
+getstat of F at the end: 0x00000000
+the size of F at the end: 0x00000004
+DONE
