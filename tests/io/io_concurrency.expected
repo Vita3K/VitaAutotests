@@ -1,0 +1,11 @@
+open the shared descriptor: 0x00000000
+both threads made a call: 0x00000000
+close while they call: 0x00000000
+the writer ends: 0x00000000
+the reader ends: 0x00000000
+the writer made calls: 0x00000001
+the reader made calls: 0x00000001
+read after the close: 0x80010009
+write after the close: 0x80010009
+seek after the close: 0x80010009
+DONE
