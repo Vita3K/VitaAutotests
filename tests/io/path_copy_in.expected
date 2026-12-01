@@ -1,0 +1,32 @@
+make the file: 0x00000000
+open of a null path to read: 0x8001000E
+open of a null path to create: 0x8001000E
+remove of a null path: 0x8001000E
+mkdir of a null path: 0x8001000E
+rmdir of a null path: 0x8001000E
+dopen of a null path: 0x8001000E
+rename of a null path to a good name: 0x8001000E
+rename of a file to a null path: 0x8001000E
+rename of a null path to another bad name: 0x80022005
+the file is still there after the cases of a null path: 0x00000000
+open of a path with no terminator in 0x400 bytes to read: 0x8002710B
+open of a path with no terminator in 0x400 bytes to create: 0x8002710B
+remove of a path with no terminator in 0x400 bytes: 0x8002710B
+mkdir of a path with no terminator in 0x400 bytes: 0x8002710B
+rmdir of a path with no terminator in 0x400 bytes: 0x8002710B
+dopen of a path with no terminator in 0x400 bytes: 0x8002710B
+rename of a path with no terminator in 0x400 bytes to a good name: 0x8002710B
+rename of a file to a path with no terminator in 0x400 bytes: 0x8002710B
+rename of a path with no terminator in 0x400 bytes to another bad name: 0x8002710B
+the file is still there after the cases of a path with no terminator in 0x400 bytes: 0x00000000
+open of a path past the block end to read: 0x80022005
+open of a path past the block end to create: 0x80022005
+remove of a path past the block end: 0x80022005
+mkdir of a path past the block end: 0x80022005
+rmdir of a path past the block end: 0x80022005
+dopen of a path past the block end: 0x80022005
+rename of a path past the block end to a good name: 0x80022005
+rename of a file to a path past the block end: 0x80022005
+rename of a path past the block end to another bad name: 0x80022005
+the file is still there after the cases of a path past the block end: 0x00000000
+DONE
