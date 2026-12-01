@@ -1,0 +1,6 @@
+get the timer registers: 0x00000000
+the address isn't 0: 0x00000001
+the count rises by 9 to 100 ms across a 10 ms delay: 0x00000001
+the count minus the process time stays within 1 ms: 0x00000001
+the process time rises by 9 to 100 ms across a 10 ms delay: 0x00000001
+DONE
