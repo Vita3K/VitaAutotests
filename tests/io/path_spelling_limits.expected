@@ -1,0 +1,32 @@
+259 code points: code points: 0x00000103
+259 code points: bytes: 0x00000103
+259 code points: getstat: 0x80010002
+259 code points with a doubled '/': code points: 0x00000103
+259 code points with a doubled '/': bytes: 0x00000104
+259 code points with a doubled '/': getstat: 0x80010002
+258 code points with a doubled '/': code points: 0x00000102
+258 code points with a doubled '/': bytes: 0x00000103
+258 code points with a doubled '/': getstat: 0x80010002
+260 code points: code points: 0x00000104
+260 code points: bytes: 0x00000104
+260 code points: getstat: 0x8001005B
+259 code points of two byte characters: code points: 0x00000103
+259 code points of two byte characters: bytes: 0x000001D5
+259 code points of two byte characters: getstat: 0x80010002
+app0:/ and 199 code points of two byte characters: code points after app0:/: 0x000000C7
+app0:/ and 199 code points of two byte characters: bytes after app0:/: 0x00000185
+app0:/ and 199 code points of two byte characters: getstat: 0x80010002
+app0:/ and 200 code points of two byte characters: code points after app0:/: 0x000000C8
+app0:/ and 200 code points of two byte characters: bytes after app0:/: 0x00000186
+app0:/ and 200 code points of two byte characters: getstat: 0x8001005B
+259 code points with no colon: code points: 0x00000103
+259 code points with no colon: bytes: 0x00000103
+259 code points with no colon: getstat: 0x80010016
+260 code points with no colon: code points: 0x00000104
+260 code points with no colon: bytes: 0x00000104
+260 code points with no colon: getstat: 0x80010016
+a name with a stray 0x80 byte: bytes: 0x00000034
+a name with a stray 0x80 byte: getstat: 0x80010016
+a name that ends in 0xC3: bytes: 0x00000033
+a name that ends in 0xC3: getstat: 0x80010016
+DONE
