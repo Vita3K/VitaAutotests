@@ -1,0 +1,16 @@
+find the base of a freed spacer: 0x80022007
+semaphore info of size 0x30, 0x30 bytes before the end: 0x00000000
+semaphore info of size 0x30, 0x30 bytes before the end: the words it changed: 0x00000FFF
+semaphore info of size 0x30, 0x2C bytes before the end: 0x80022005
+semaphore info of size 0x30, 0x2C bytes before the end: the words it changed: 0x00000000
+deleted semaphore info, all of it fits: 0x80028101
+deleted semaphore info, all of it fits: the words it changed: 0x00000000
+deleted semaphore info, 0x10 bytes before the end: 0x80022005
+deleted semaphore info, 0x10 bytes before the end: the words it changed: 0x00000000
+lightweight condition variable info by UID of size 0x34, 0x34 bytes before the end: 0x00000000
+lightweight condition variable info by UID of size 0x34, 0x34 bytes before the end: the words it changed: 0x00001FFF
+lightweight condition variable info of size 0x38, 0x34 bytes before the end: 0x80022005
+lightweight condition variable info of size 0x38, 0x34 bytes before the end: the words it changed: 0x00000000
+lightweight condition variable info of size 0x34, 0x34 bytes before the end: 0x80022005
+lightweight condition variable info of size 0x34, 0x34 bytes before the end: the words it changed: 0x00000000
+DONE

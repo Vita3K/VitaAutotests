@@ -1,0 +1,71 @@
+the block's base, size 0: find: 0x00000000
+the block's base, size 0: info by range: 0x00000000
+the block's last byte, size 0: find: 0x00000000
+the block's last byte, size 0: info by range: 0x00000000
+the block's base, the block's size: find: 0x00000000
+the block's base, the block's size: info by range: 0x00000000
+the block's last byte, size 1: find: 0x80020001
+the block's last byte, size 1: info by range: 0x00000000
+address 0xFFFFF000: info by address: 0x80022007
+address 0xFFFFFFFF: info by address: 0x80022007
+address 0x0: info by address: 0x80022007
+address 0x4: info by address: 0x80022007
+address 0xFFC: info by address: 0x80022007
+address 0x7FFFF000: info by address: 0x80022007
+address 0x80000000: info by address: 0x80022007
+address 0x81000000: info by address: 0x80022007
+address 0xE0000000: info by address: 0x80022007
+the block's base, size 0xFFFFFFFF: find: 0x80020005
+the block's base, size 0xFFFFFFFF: info by range: 0x80020005
+the block's base, to the end of the address space: find: 0x80020005
+the block's base, to the end of the address space: info by range: 0x80020005
+the block's base, to a byte before the end: find: 0x80022007
+the block's base, to a byte before the end: info by range: 0x80022007
+address 0x1000, size 0xFFFFF000: find: 0x80020005
+address 0x1000, size 0xFFFFF000: info by range: 0x80020005
+address 0x1000, size 0xFFFFEFFF: find: 0x80022007
+address 0x1000, size 0xFFFFEFFF: info by range: 0x80022007
+address 0x1000, size 0xFFFFFFFF: find: 0x80020005
+address 0x1000, size 0xFFFFFFFF: info by range: 0x80020005
+address 0x1000, size 0xFFFFF001: find: 0x80020005
+address 0x1000, size 0xFFFFF001: info by range: 0x80020005
+address 0xFFFFF000, size 0x1000: find: 0x80020005
+address 0xFFFFF000, size 0x1000: info by range: 0x80020005
+address 0xFFFFF000, size 0x1001: find: 0x80020005
+address 0xFFFFF000, size 0x1001: info by range: 0x80020005
+address 0xFFFFF000, size 0x0: find: 0x80022007
+address 0xFFFFF000, size 0x0: info by range: 0x80022007
+address 0xFFFFF000, size 0x1: find: 0x80022007
+address 0xFFFFF000, size 0x1: info by range: 0x80022007
+address 0xFFFFFFFF, size 0x1: find: 0x80020005
+address 0xFFFFFFFF, size 0x1: info by range: 0x80020005
+address 0xFFFFFFFF, size 0x0: find: 0x80022007
+address 0xFFFFFFFF, size 0x0: info by range: 0x80022007
+address 0x0, size 0xFFFFFFFF: find: 0x80022007
+address 0x0, size 0xFFFFFFFF: info by range: 0x80022007
+address 0x0, size 0x0: find: 0x80022007
+address 0x0, size 0x0: info by range: 0x80022007
+address 0x0, size 0x1: find: 0x80022007
+address 0x0, size 0x1: info by range: 0x80022007
+address 0x4, size 0x0: find: 0x80022007
+address 0x4, size 0x0: info by range: 0x80022007
+address 0x4, size 0x1: find: 0x80022007
+address 0x4, size 0x1: info by range: 0x80022007
+address 0xFFC, size 0x0: find: 0x80022007
+address 0xFFC, size 0x0: info by range: 0x80022007
+address 0xFFC, size 0x4: find: 0x80022007
+address 0xFFC, size 0x4: info by range: 0x80022007
+address 0x7FFFF000, size 0x0: find: 0x80022007
+address 0x7FFFF000, size 0x0: info by range: 0x80022007
+address 0x80000000, size 0x0: find: 0x80022007
+address 0x80000000, size 0x0: info by range: 0x80022007
+address 0x80000000, size 0x1: find: 0x80022007
+address 0x80000000, size 0x1: info by range: 0x80022007
+address 0x81000000, size 0x0: find: 0x80022007
+address 0x81000000, size 0x0: info by range: 0x80022007
+address 0x81000000, size 0x1: find: 0x80022007
+address 0x81000000, size 0x1: info by range: 0x80022007
+address 0xE0000000, size 0x0: find: 0x80022007
+address 0xE0000000, size 0x0: info by range: 0x80022007
+free: 0x00000000
+DONE

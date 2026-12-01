@@ -1,0 +1,66 @@
+info by address, an address in no block: a good struct: 0x80022007
+info by address, an address in no block: a good struct: the words it changed: 0x00000000
+info by range, an address in no block: a good struct: 0x80022007
+info by range, an address in no block: a good struct: the words it changed: 0x00000000
+info by address, an address in no block: size word 0x20: 0x80022007
+info by address, an address in no block: size word 0x20: the words it changed: 0x00000000
+info by range, an address in no block: size word 0x20: 0x80022007
+info by range, an address in no block: size word 0x20: the words it changed: 0x00000000
+info by address, an address in no block: size word 0: 0x80022007
+info by address, an address in no block: size word 0: the words it changed: 0x00000000
+info by range, an address in no block: size word 0: 0x80022007
+info by range, an address in no block: size word 0: the words it changed: 0x00000000
+info by address, the block's base: a good struct: 0x00000000
+info by address, the block's base: a good struct: the words it changed: 0x0000003E
+info by range, the block's base: a good struct: 0x00000000
+info by range, the block's base: a good struct: the words it changed: 0x0000003E
+info by address, the block's base: size word 0x20: 0x80020005
+info by address, the block's base: size word 0x20: the words it changed: 0x00000000
+info by range, the block's base: size word 0x20: 0x80020005
+info by range, the block's base: size word 0x20: the words it changed: 0x00000000
+info by address, the block's base: size word 0: 0x80020005
+info by address, the block's base: size word 0: the words it changed: 0x00000000
+info by range, the block's base: size word 0: 0x80020005
+info by range, the block's base: size word 0: the words it changed: 0x00000000
+info by range, the whole block: a good struct: 0x00000000
+info by range, the whole block: a good struct: the words it changed: 0x0000003E
+info by address, an address in no block: NULL: 0x80022007
+info by range, an address in no block: NULL: 0x80022007
+info by address, an address in no block: a kernel address: 0x80022007
+info by range, an address in no block: a kernel address: 0x80022007
+info by address, an address in no block: size word 0xFFFFFFFF: 0x80022007
+info by address, an address in no block: size word 0xFFFFFFFF: the words it changed: 0x00000000
+info by range, an address in no block: size word 0xFFFFFFFF: 0x80022007
+info by range, an address in no block: size word 0xFFFFFFFF: the words it changed: 0x00000000
+info by address, the block's base: NULL: 0x80022005
+info by range, the block's base: NULL: 0x80022005
+info by address, the block's base: a kernel address: 0x80022005
+info by range, the block's base: a kernel address: 0x80022005
+info by address, the block's base: size word 0xFFFFFFFF: 0x80020005
+info by address, the block's base: size word 0xFFFFFFFF: the words it changed: 0x00000000
+info by range, the block's base: size word 0xFFFFFFFF: 0x80020005
+info by range, the block's base: size word 0xFFFFFFFF: the words it changed: 0x00000000
+info by range, the block's base, size 0: NULL: 0x80022005
+info by range, the whole block: NULL: 0x80022005
+info by range, the block's base, wrapping: a good struct: 0x80020005
+info by range, the block's base, wrapping: a good struct: the words it changed: 0x00000000
+info by range, the null pages, wrapping: a good struct: 0x80020005
+info by range, the null pages, wrapping: a good struct: the words it changed: 0x00000000
+info by range, the block's base, wrapping: size word 0x20: 0x80020005
+info by range, the block's base, wrapping: size word 0x20: the words it changed: 0x00000000
+info by range, the null pages, wrapping: size word 0x20: 0x80020005
+info by range, the null pages, wrapping: size word 0x20: the words it changed: 0x00000000
+info by range, the block's base, wrapping: size word 0: 0x80020005
+info by range, the block's base, wrapping: size word 0: the words it changed: 0x00000000
+info by range, the null pages, wrapping: size word 0: 0x80020005
+info by range, the null pages, wrapping: size word 0: the words it changed: 0x00000000
+info by range, the block's base, wrapping: NULL: 0x80020005
+info by range, the null pages, wrapping: NULL: 0x80020005
+info by range, the block's base, wrapping: a kernel address: 0x80020005
+info by range, the null pages, wrapping: a kernel address: 0x80020005
+info by range, the block's base, wrapping: size word 0xFFFFFFFF: 0x80020005
+info by range, the block's base, wrapping: size word 0xFFFFFFFF: the words it changed: 0x00000000
+info by range, the null pages, wrapping: size word 0xFFFFFFFF: 0x80020005
+info by range, the null pages, wrapping: size word 0xFFFFFFFF: the words it changed: 0x00000000
+free: 0x00000000
+DONE

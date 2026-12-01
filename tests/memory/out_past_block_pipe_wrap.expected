@@ -1,0 +1,12 @@
+find the base of a freed spacer: 0x80022007
+receive of 16 bytes with room for them: 0x00000000
+receive of 16 bytes with room for them: the bytes it changed: 0x0000FFFF
+receive of 16 bytes with room for them: they are the start of the data: 0x00000001
+receive of 16 bytes with room for them: the bytes left in the pipe: 0x00000000
+receive of 16 bytes, 12 bytes before the end: 0x80022005
+receive of 16 bytes, 12 bytes before the end: the bytes it changed: 0x00000FFF
+receive of 16 bytes, 12 bytes before the end: they are the start of the data: 0x00000001
+receive of 16 bytes, 12 bytes before the end: the bytes left in the pipe: 0x00000008
+receive of 16 bytes, 12 bytes before the end: receive them: 0x00000000
+receive of 16 bytes, 12 bytes before the end: they are the end of the data: 0x00000001
+DONE
