@@ -974,6 +974,7 @@ vita_test(name_walk_order io/name_walk_order.c)
 vita_test(component_count_rules io/component_count_rules.c)
 vita_test(path_call_orders io/path_call_orders.c)
 vita_test(path_spelling_limits io/path_spelling_limits.c)
+vita_test(path_utf8_forms io/path_utf8_forms.c)
 vita_test(error_order_more io/error_order_more.c)
 vita_test(async_cancel_queued io/async_cancel_queued.c)
 

@@ -1,0 +1,15 @@
+two byte character: 0x80010002
+three byte character: 0x80010002
+four byte character: 0x80010002
+overlong C0 80: 0x80010016
+overlong C1 81: 0x80010016
+surrogate ED A0 80: 0x80010002
+above U+10FFFF, F4 90 80 80: 0x80010002
+five byte form F8 88 80 80 80: 0x80010002
+six byte form FC 84 80 80 80 80: 0x80010002
+lead byte FE: 0x80010016
+lead byte FF: 0x80010016
+E3 then a byte that isn't a continuation: 0x80010016
+E3 81 at the end: 0x80010016
+E3 81 at the end of the path: 0x80010016
+DONE
