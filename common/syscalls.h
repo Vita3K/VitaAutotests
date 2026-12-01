@@ -25,6 +25,8 @@ SceInt32 syscall_wait_event_cb(SceUID id, SceUInt32 pattern, SceUInt32 *result, 
 
 // Lightweight mutex lock, the last argument says whether callbacks run during the wait
 SceInt32 syscall_lock_lw_mutex(SceKernelLwMutexWork *work, SceInt32 count, SceUInt32 *timeout, SceInt32 callbacks) __asm__("_sceKernelLockLwMutex");
+// Lightweight mutex unlock
+SceInt32 syscall_unlock_lw_mutex(SceKernelLwMutexWork *work, SceInt32 count) __asm__("_sceKernelUnlockLwMutex");
 
 // Module calls: {flags, the option pointer, the status pointer}
 typedef struct ModuleCallBlock {

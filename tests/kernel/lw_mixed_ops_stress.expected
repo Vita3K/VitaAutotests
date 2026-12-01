@@ -1,0 +1,21 @@
+FIFO: the counter equals the sections: 0x00000001
+FIFO: every worker ran sections: 0x00000001
+FIFO: never two inside the section: 0x00000001
+FIFO: word 0 always named the thread inside: 0x00000001
+FIFO: no call gave another result: 0x00000001
+FIFO: the info: 0x00000000
+FIFO: word 0 is 0: 0x00000001
+FIFO: word 2 is 0: 0x00000001
+FIFO: no owner: 0x00000001
+FIFO: no waiters: 0x00000001
+recursive, priority queue: the counter equals the sections: 0x00000001
+recursive, priority queue: every worker ran sections: 0x00000001
+recursive, priority queue: never two inside the section: 0x00000001
+recursive, priority queue: word 0 always named the thread inside: 0x00000001
+recursive, priority queue: no call gave another result: 0x00000001
+recursive, priority queue: the info: 0x00000000
+recursive, priority queue: word 0 is 0: 0x00000001
+recursive, priority queue: word 2 is 0: 0x00000001
+recursive, priority queue: no owner: 0x00000001
+recursive, priority queue: no waiters: 0x00000001
+DONE
