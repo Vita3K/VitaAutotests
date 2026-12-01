@@ -27,6 +27,10 @@ SceInt32 syscall_wait_event_cb(SceUID id, SceUInt32 pattern, SceUInt32 *result, 
 SceInt32 syscall_lock_lw_mutex(SceKernelLwMutexWork *work, SceInt32 count, SceUInt32 *timeout, SceInt32 callbacks) __asm__("_sceKernelLockLwMutex");
 // Lightweight mutex unlock
 SceInt32 syscall_unlock_lw_mutex(SceKernelLwMutexWork *work, SceInt32 count) __asm__("_sceKernelUnlockLwMutex");
+// Lightweight condition signal to one thread
+SceInt32 syscall_signal_lw_cond_to(SceKernelLwCondWork *work, SceUID thread) __asm__("_sceKernelSignalLwCondTo");
+// The address of the process timer registers
+SceInt32 syscall_get_timer5_reg(void **registers) __asm__("_sceKernelGetTimer5Reg");
 
 // Module calls: {flags, the option pointer, the status pointer}
 typedef struct ModuleCallBlock {

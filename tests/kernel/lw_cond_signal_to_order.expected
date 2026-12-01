@@ -1,0 +1,24 @@
+the area at 0x10 and thread 0, libkernel call: 0x80022005
+the area at 0x10 and thread 0, syscall: 0x80022005
+the -1 area and thread 0, libkernel call: 0x80028022
+the -1 area and thread 0, syscall: 0x80028022
+the -1 area and an id of no object, libkernel call: 0x800281C1
+the -1 area and an id of no object, syscall: 0x800281C1
+the condition and an id of no object, libkernel call: 0x80028021
+the condition and an id of no object, syscall: 0x80028021
+the condition and the main thread, libkernel call: 0x80028022
+the condition and the main thread, syscall: 0x80028022
+the condition and the semaphore, libkernel call: 0x80028021
+the condition and the semaphore, syscall: 0x80028021
+the condition and T, which doesn't wait on it, libkernel call: 0x80028022
+the condition and T, which doesn't wait on it, syscall: 0x80028022
+the semaphore area and the main thread, libkernel call: 0x80028022
+the semaphore area and the main thread, syscall: 0x80028022
+the semaphore area and T, libkernel call: 0x800281C1
+the semaphore area and T, syscall: 0x800281C1
+W still waits: 0x00000001
+a NULL area and thread 0, libkernel call: 0x80020006
+a NULL area and thread 0, syscall: 0x80020006
+the condition and W, libkernel call: 0x00000000
+W's wait: 0x00000000
+DONE
