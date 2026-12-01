@@ -1,0 +1,16 @@
+lock: 0x00000000
+word 1 while W waits: 0x00000001
+the unlock: 0x00000000
+W still waits: 0x00000001
+info waiters: 0x00000001
+word 0 after the unlock: 0x00000000
+word 1 after the unlock: 0x00000000
+word 2 after the unlock: 0x00000000
+the main thread's try lock: 0x00000000
+word 0 is the main thread: 0x00000001
+the main thread's unlock: 0x00000000
+W still waits after it: 0x00000001
+W's lock: 0x80028005
+word 0 at the end: 0x00000000
+word 1 at the end: 0x00000000
+DONE
