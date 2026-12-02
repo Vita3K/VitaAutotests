@@ -1,0 +1,51 @@
+a receiver's buffer freed: the waiter waits on the pipe: 0x00000001
+a receiver's buffer freed: free the block: 0x00000000
+a receiver's buffer freed: the main call's result: 0x80022005
+a receiver's buffer freed: the main call's size: 0x0000DEAD
+a receiver's buffer freed: the waiter's result: 0x80028005
+a receiver's buffer freed: the waiter's size: 0x00000000
+a receiver's buffer freed: the try receive of what is left: 0x00000000
+a receiver's buffer freed: its size: 0x00000008
+a receiver's buffer freed: its bytes other than '.': 0x00000008
+a receiver's buffer freed: the first of them: 0x00000061
+a receiver's buffer freed: the eighth of them: 0x00000068
+a sender's buffer freed: the waiter waits on the pipe: 0x00000001
+a sender's buffer freed: free the block: 0x00000000
+a sender's buffer freed: the main call's result: 0x80022005
+a sender's buffer freed: the main call's size: 0x0000DEAD
+a sender's buffer freed: bytes of the 8 the main call wrote: 0x00000008
+a sender's buffer freed: how many of them are the pipe's '.': 0x00000008
+a sender's buffer freed: the first of them: 0x0000002E
+a sender's buffer freed: the waiter's result: 0x80028005
+a sender's buffer freed: the waiter's size: 0x00000000
+a sender's buffer freed: the try receive of what is left: 0x00000000
+a sender's buffer freed: its size: 0x00000FF8
+a sender's buffer freed: its bytes other than '.': 0x00000000
+a sender's buffer freed: the first of them: 0x00000000
+a sender's buffer freed: the eighth of them: 0x00000000
+a receiver's result word freed: the waiter waits on the pipe: 0x00000001
+a receiver's result word freed: free the block: 0x00000000
+a receiver's result word freed: the main call's result: 0x80022005
+a receiver's result word freed: the main call's size: 0x0000DEAD
+a receiver's result word freed: the waiter's result: 0x80028005
+a receiver's result word freed: the receiver's first byte: 0x00000061
+a receiver's result word freed: the receiver's eighth byte: 0x00000068
+a receiver's result word freed: the try receive of what is left: 0x80028223
+a receiver's result word freed: its size: 0x00000000
+a receiver's result word freed: its bytes other than '.': 0x00000000
+a receiver's result word freed: the first of them: 0x00000000
+a receiver's result word freed: the eighth of them: 0x00000000
+a sender's result word freed: the waiter waits on the pipe: 0x00000001
+a sender's result word freed: free the block: 0x00000000
+a sender's result word freed: the main call's result: 0x80022005
+a sender's result word freed: the main call's size: 0x0000DEAD
+a sender's result word freed: bytes of the 8 the main call wrote: 0x00000008
+a sender's result word freed: how many of them are the pipe's '.': 0x00000008
+a sender's result word freed: the first of them: 0x0000002E
+a sender's result word freed: the waiter's result: 0x80028005
+a sender's result word freed: the try receive of what is left: 0x00000000
+a sender's result word freed: its size: 0x00001000
+a sender's result word freed: its bytes other than '.': 0x00000008
+a sender's result word freed: the first of them: 0x00000053
+a sender's result word freed: the eighth of them: 0x00000053
+DONE

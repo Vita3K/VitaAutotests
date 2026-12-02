@@ -1,0 +1,219 @@
+make the pipes: 0x00000001
+find the base of a freed spacer: 0x80022007
+send FULL, mapped piece, then unmapped piece: 0x80022005
+send FULL, mapped piece, then unmapped piece: the result word: 0xA5A5A5A5
+send FULL, mapped piece, then unmapped piece: bytes in the pipe after: 0x00000004
+send FULL, mapped piece, then unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+send ASAP, mapped piece, then unmapped piece: 0x80022005
+send ASAP, mapped piece, then unmapped piece: the result word: 0xA5A5A5A5
+send ASAP, mapped piece, then unmapped piece: bytes in the pipe after: 0x00000004
+send ASAP, mapped piece, then unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send FULL, mapped piece, then unmapped piece: 0x80022005
+try send FULL, mapped piece, then unmapped piece: the result word: 0xA5A5A5A5
+try send FULL, mapped piece, then unmapped piece: bytes in the pipe after: 0x00000004
+try send FULL, mapped piece, then unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send ASAP, mapped piece, then unmapped piece: 0x80022005
+try send ASAP, mapped piece, then unmapped piece: the result word: 0xA5A5A5A5
+try send ASAP, mapped piece, then unmapped piece: bytes in the pipe after: 0x00000004
+try send ASAP, mapped piece, then unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+receive FULL, mapped piece, then unmapped piece: 0x80022005
+receive FULL, mapped piece, then unmapped piece: the result word: 0xA5A5A5A5
+receive FULL, mapped piece, then unmapped piece: the first piece got its bytes: 0x00000001
+receive FULL, mapped piece, then unmapped piece: bytes in the pipe after: 0x0000000C
+receive FULL, mapped piece, then unmapped piece: the bytes left are the end of the 16: 0x00000001
+receive ASAP, mapped piece, then unmapped piece: 0x80022005
+receive ASAP, mapped piece, then unmapped piece: the result word: 0xA5A5A5A5
+receive ASAP, mapped piece, then unmapped piece: the first piece got its bytes: 0x00000001
+receive ASAP, mapped piece, then unmapped piece: bytes in the pipe after: 0x0000000C
+receive ASAP, mapped piece, then unmapped piece: the bytes left are the end of the 16: 0x00000001
+try receive FULL, mapped piece, then unmapped piece: 0x80022005
+try receive FULL, mapped piece, then unmapped piece: the result word: 0xA5A5A5A5
+try receive FULL, mapped piece, then unmapped piece: the first piece got its bytes: 0x00000001
+try receive FULL, mapped piece, then unmapped piece: bytes in the pipe after: 0x0000000C
+try receive FULL, mapped piece, then unmapped piece: the bytes left are the end of the 16: 0x00000001
+try receive ASAP, mapped piece, then unmapped piece: 0x80022005
+try receive ASAP, mapped piece, then unmapped piece: the result word: 0xA5A5A5A5
+try receive ASAP, mapped piece, then unmapped piece: the first piece got its bytes: 0x00000001
+try receive ASAP, mapped piece, then unmapped piece: bytes in the pipe after: 0x0000000C
+try receive ASAP, mapped piece, then unmapped piece: the bytes left are the end of the 16: 0x00000001
+send FULL, unmapped piece, then mapped piece: 0x80022005
+send FULL, unmapped piece, then mapped piece: the result word: 0xA5A5A5A5
+send FULL, unmapped piece, then mapped piece: bytes in the pipe after: 0x00000000
+send FULL, unmapped piece, then mapped piece: the bytes in the pipe are the ones sent: 0x00000001
+send ASAP, unmapped piece, then mapped piece: 0x80022005
+send ASAP, unmapped piece, then mapped piece: the result word: 0xA5A5A5A5
+send ASAP, unmapped piece, then mapped piece: bytes in the pipe after: 0x00000000
+send ASAP, unmapped piece, then mapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send FULL, unmapped piece, then mapped piece: 0x80022005
+try send FULL, unmapped piece, then mapped piece: the result word: 0xA5A5A5A5
+try send FULL, unmapped piece, then mapped piece: bytes in the pipe after: 0x00000000
+try send FULL, unmapped piece, then mapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send ASAP, unmapped piece, then mapped piece: 0x80022005
+try send ASAP, unmapped piece, then mapped piece: the result word: 0xA5A5A5A5
+try send ASAP, unmapped piece, then mapped piece: bytes in the pipe after: 0x00000000
+try send ASAP, unmapped piece, then mapped piece: the bytes in the pipe are the ones sent: 0x00000001
+receive FULL, unmapped piece, then mapped piece: 0x80022005
+receive FULL, unmapped piece, then mapped piece: the result word: 0xA5A5A5A5
+receive FULL, unmapped piece, then mapped piece: the second piece got its bytes: 0x00000000
+receive FULL, unmapped piece, then mapped piece: bytes in the pipe after: 0x00000010
+receive FULL, unmapped piece, then mapped piece: the bytes left are the end of the 16: 0x00000001
+receive ASAP, unmapped piece, then mapped piece: 0x80022005
+receive ASAP, unmapped piece, then mapped piece: the result word: 0xA5A5A5A5
+receive ASAP, unmapped piece, then mapped piece: the second piece got its bytes: 0x00000000
+receive ASAP, unmapped piece, then mapped piece: bytes in the pipe after: 0x00000010
+receive ASAP, unmapped piece, then mapped piece: the bytes left are the end of the 16: 0x00000001
+try receive FULL, unmapped piece, then mapped piece: 0x80022005
+try receive FULL, unmapped piece, then mapped piece: the result word: 0xA5A5A5A5
+try receive FULL, unmapped piece, then mapped piece: the second piece got its bytes: 0x00000000
+try receive FULL, unmapped piece, then mapped piece: bytes in the pipe after: 0x00000010
+try receive FULL, unmapped piece, then mapped piece: the bytes left are the end of the 16: 0x00000001
+try receive ASAP, unmapped piece, then mapped piece: 0x80022005
+try receive ASAP, unmapped piece, then mapped piece: the result word: 0xA5A5A5A5
+try receive ASAP, unmapped piece, then mapped piece: the second piece got its bytes: 0x00000000
+try receive ASAP, unmapped piece, then mapped piece: bytes in the pipe after: 0x00000010
+try receive ASAP, unmapped piece, then mapped piece: the bytes left are the end of the 16: 0x00000001
+send FULL, mapped piece, then empty unmapped piece: 0x00000000
+send FULL, mapped piece, then empty unmapped piece: the result word: 0x00000004
+send FULL, mapped piece, then empty unmapped piece: bytes in the pipe after: 0x00000004
+send FULL, mapped piece, then empty unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+send ASAP, mapped piece, then empty unmapped piece: 0x00000000
+send ASAP, mapped piece, then empty unmapped piece: the result word: 0x00000004
+send ASAP, mapped piece, then empty unmapped piece: bytes in the pipe after: 0x00000004
+send ASAP, mapped piece, then empty unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send FULL, mapped piece, then empty unmapped piece: 0x00000000
+try send FULL, mapped piece, then empty unmapped piece: the result word: 0x00000004
+try send FULL, mapped piece, then empty unmapped piece: bytes in the pipe after: 0x00000004
+try send FULL, mapped piece, then empty unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send ASAP, mapped piece, then empty unmapped piece: 0x00000000
+try send ASAP, mapped piece, then empty unmapped piece: the result word: 0x00000004
+try send ASAP, mapped piece, then empty unmapped piece: bytes in the pipe after: 0x00000004
+try send ASAP, mapped piece, then empty unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+receive FULL, mapped piece, then empty unmapped piece: 0x00000000
+receive FULL, mapped piece, then empty unmapped piece: the result word: 0x00000004
+receive FULL, mapped piece, then empty unmapped piece: the first piece got its bytes: 0x00000001
+receive FULL, mapped piece, then empty unmapped piece: bytes in the pipe after: 0x0000000C
+receive FULL, mapped piece, then empty unmapped piece: the bytes left are the end of the 16: 0x00000001
+receive ASAP, mapped piece, then empty unmapped piece: 0x00000000
+receive ASAP, mapped piece, then empty unmapped piece: the result word: 0x00000004
+receive ASAP, mapped piece, then empty unmapped piece: the first piece got its bytes: 0x00000001
+receive ASAP, mapped piece, then empty unmapped piece: bytes in the pipe after: 0x0000000C
+receive ASAP, mapped piece, then empty unmapped piece: the bytes left are the end of the 16: 0x00000001
+try receive FULL, mapped piece, then empty unmapped piece: 0x00000000
+try receive FULL, mapped piece, then empty unmapped piece: the result word: 0x00000004
+try receive FULL, mapped piece, then empty unmapped piece: the first piece got its bytes: 0x00000001
+try receive FULL, mapped piece, then empty unmapped piece: bytes in the pipe after: 0x0000000C
+try receive FULL, mapped piece, then empty unmapped piece: the bytes left are the end of the 16: 0x00000001
+try receive ASAP, mapped piece, then empty unmapped piece: 0x00000000
+try receive ASAP, mapped piece, then empty unmapped piece: the result word: 0x00000004
+try receive ASAP, mapped piece, then empty unmapped piece: the first piece got its bytes: 0x00000001
+try receive ASAP, mapped piece, then empty unmapped piece: bytes in the pipe after: 0x0000000C
+try receive ASAP, mapped piece, then empty unmapped piece: the bytes left are the end of the 16: 0x00000001
+send FULL, empty unmapped piece, then mapped piece: 0x00000000
+send FULL, empty unmapped piece, then mapped piece: the result word: 0x00000004
+send FULL, empty unmapped piece, then mapped piece: bytes in the pipe after: 0x00000004
+send FULL, empty unmapped piece, then mapped piece: the bytes in the pipe are the ones sent: 0x00000001
+send ASAP, empty unmapped piece, then mapped piece: 0x00000000
+send ASAP, empty unmapped piece, then mapped piece: the result word: 0x00000004
+send ASAP, empty unmapped piece, then mapped piece: bytes in the pipe after: 0x00000004
+send ASAP, empty unmapped piece, then mapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send FULL, empty unmapped piece, then mapped piece: 0x00000000
+try send FULL, empty unmapped piece, then mapped piece: the result word: 0x00000004
+try send FULL, empty unmapped piece, then mapped piece: bytes in the pipe after: 0x00000004
+try send FULL, empty unmapped piece, then mapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send ASAP, empty unmapped piece, then mapped piece: 0x00000000
+try send ASAP, empty unmapped piece, then mapped piece: the result word: 0x00000004
+try send ASAP, empty unmapped piece, then mapped piece: bytes in the pipe after: 0x00000004
+try send ASAP, empty unmapped piece, then mapped piece: the bytes in the pipe are the ones sent: 0x00000001
+receive FULL, empty unmapped piece, then mapped piece: 0x00000000
+receive FULL, empty unmapped piece, then mapped piece: the result word: 0x00000004
+receive FULL, empty unmapped piece, then mapped piece: the second piece got its bytes: 0x00000001
+receive FULL, empty unmapped piece, then mapped piece: bytes in the pipe after: 0x0000000C
+receive FULL, empty unmapped piece, then mapped piece: the bytes left are the end of the 16: 0x00000001
+receive ASAP, empty unmapped piece, then mapped piece: 0x00000000
+receive ASAP, empty unmapped piece, then mapped piece: the result word: 0x00000004
+receive ASAP, empty unmapped piece, then mapped piece: the second piece got its bytes: 0x00000001
+receive ASAP, empty unmapped piece, then mapped piece: bytes in the pipe after: 0x0000000C
+receive ASAP, empty unmapped piece, then mapped piece: the bytes left are the end of the 16: 0x00000001
+try receive FULL, empty unmapped piece, then mapped piece: 0x00000000
+try receive FULL, empty unmapped piece, then mapped piece: the result word: 0x00000004
+try receive FULL, empty unmapped piece, then mapped piece: the second piece got its bytes: 0x00000001
+try receive FULL, empty unmapped piece, then mapped piece: bytes in the pipe after: 0x0000000C
+try receive FULL, empty unmapped piece, then mapped piece: the bytes left are the end of the 16: 0x00000001
+try receive ASAP, empty unmapped piece, then mapped piece: 0x00000000
+try receive ASAP, empty unmapped piece, then mapped piece: the result word: 0x00000004
+try receive ASAP, empty unmapped piece, then mapped piece: the second piece got its bytes: 0x00000001
+try receive ASAP, empty unmapped piece, then mapped piece: bytes in the pipe after: 0x0000000C
+try receive ASAP, empty unmapped piece, then mapped piece: the bytes left are the end of the 16: 0x00000001
+send FULL, single empty unmapped piece: 0x00000000
+send FULL, single empty unmapped piece: the result word: 0x00000000
+send FULL, single empty unmapped piece: bytes in the pipe after: 0x00000000
+send FULL, single empty unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+send ASAP, single empty unmapped piece: 0x00000000
+send ASAP, single empty unmapped piece: the result word: 0x00000000
+send ASAP, single empty unmapped piece: bytes in the pipe after: 0x00000000
+send ASAP, single empty unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send FULL, single empty unmapped piece: 0x00000000
+try send FULL, single empty unmapped piece: the result word: 0x00000000
+try send FULL, single empty unmapped piece: bytes in the pipe after: 0x00000000
+try send FULL, single empty unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+try send ASAP, single empty unmapped piece: 0x80028222
+try send ASAP, single empty unmapped piece: the result word: 0x00000000
+try send ASAP, single empty unmapped piece: bytes in the pipe after: 0x00000000
+try send ASAP, single empty unmapped piece: the bytes in the pipe are the ones sent: 0x00000001
+receive FULL, single empty unmapped piece: 0x00000000
+receive FULL, single empty unmapped piece: the result word: 0x00000000
+receive FULL, single empty unmapped piece: bytes in the pipe after: 0x00000010
+receive FULL, single empty unmapped piece: the bytes left are the end of the 16: 0x00000001
+receive ASAP, single empty unmapped piece: 0x00000000
+receive ASAP, single empty unmapped piece: the result word: 0x00000000
+receive ASAP, single empty unmapped piece: bytes in the pipe after: 0x00000010
+receive ASAP, single empty unmapped piece: the bytes left are the end of the 16: 0x00000001
+try receive FULL, single empty unmapped piece: 0x00000000
+try receive FULL, single empty unmapped piece: the result word: 0x00000000
+try receive FULL, single empty unmapped piece: bytes in the pipe after: 0x00000010
+try receive FULL, single empty unmapped piece: the bytes left are the end of the 16: 0x00000001
+try receive ASAP, single empty unmapped piece: 0x80028223
+try receive ASAP, single empty unmapped piece: the result word: 0x00000000
+try receive ASAP, single empty unmapped piece: bytes in the pipe after: 0x00000010
+try receive ASAP, single empty unmapped piece: the bytes left are the end of the 16: 0x00000001
+send FULL, piece half mapped: 0x80022005
+send FULL, piece half mapped: the result word: 0xA5A5A5A5
+send FULL, piece half mapped: bytes in the pipe after: 0x00000000
+send FULL, piece half mapped: the bytes in the pipe are the ones sent: 0x00000001
+send ASAP, piece half mapped: 0x80022005
+send ASAP, piece half mapped: the result word: 0xA5A5A5A5
+send ASAP, piece half mapped: bytes in the pipe after: 0x00000000
+send ASAP, piece half mapped: the bytes in the pipe are the ones sent: 0x00000001
+try send FULL, piece half mapped: 0x80022005
+try send FULL, piece half mapped: the result word: 0xA5A5A5A5
+try send FULL, piece half mapped: bytes in the pipe after: 0x00000000
+try send FULL, piece half mapped: the bytes in the pipe are the ones sent: 0x00000001
+try send ASAP, piece half mapped: 0x80022005
+try send ASAP, piece half mapped: the result word: 0xA5A5A5A5
+try send ASAP, piece half mapped: bytes in the pipe after: 0x00000000
+try send ASAP, piece half mapped: the bytes in the pipe are the ones sent: 0x00000001
+receive FULL, piece half mapped: 0x80022005
+receive FULL, piece half mapped: the result word: 0xA5A5A5A5
+receive FULL, piece half mapped: bytes the mapped half got: 0x00000008
+receive FULL, piece half mapped: the mapped half got the first bytes: 0x00000001
+receive FULL, piece half mapped: bytes in the pipe after: 0x00000010
+receive FULL, piece half mapped: the bytes left are the end of the 16: 0x00000001
+receive ASAP, piece half mapped: 0x80022005
+receive ASAP, piece half mapped: the result word: 0xA5A5A5A5
+receive ASAP, piece half mapped: bytes the mapped half got: 0x00000008
+receive ASAP, piece half mapped: the mapped half got the first bytes: 0x00000001
+receive ASAP, piece half mapped: bytes in the pipe after: 0x00000010
+receive ASAP, piece half mapped: the bytes left are the end of the 16: 0x00000001
+try receive FULL, piece half mapped: 0x80022005
+try receive FULL, piece half mapped: the result word: 0xA5A5A5A5
+try receive FULL, piece half mapped: bytes the mapped half got: 0x00000008
+try receive FULL, piece half mapped: the mapped half got the first bytes: 0x00000001
+try receive FULL, piece half mapped: bytes in the pipe after: 0x00000010
+try receive FULL, piece half mapped: the bytes left are the end of the 16: 0x00000001
+try receive ASAP, piece half mapped: 0x80022005
+try receive ASAP, piece half mapped: the result word: 0xA5A5A5A5
+try receive ASAP, piece half mapped: bytes the mapped half got: 0x00000008
+try receive ASAP, piece half mapped: the mapped half got the first bytes: 0x00000001
+try receive ASAP, piece half mapped: bytes in the pipe after: 0x00000010
+try receive ASAP, piece half mapped: the bytes left are the end of the 16: 0x00000001
+DONE

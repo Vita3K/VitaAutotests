@@ -1,0 +1,223 @@
+make the pipes: 0x00000001
+find the base of a freed spacer: 0x80022007
+send, a normal call that can end at once: clear the prefill's event: 0x00000000
+send, a normal call that can end at once: the call: 0x00000000
+send, a normal call that can end at once: wait for an event: 0x00000000
+send, a normal call that can end at once: the event's bits: 0x00000001
+send, a normal call that can end at once: bytes in the pipe: 0x00000004
+send, a normal call that can end at once: threads waiting to send: 0x00000000
+send, a normal call that can end at once: threads waiting to receive: 0x00000000
+send, a normal call that can end at once: the result word: 0x0000DEAD
+send, a normal call that can end at once: empty the pipe: 0x00000000
+send, a normal call that can end at once: the bytes it took: 0x00000004
+send, a normal call that can end at once: a later DONT_WAIT send: 0x00000000
+send, a normal call that can end at once: the later send ended: 0x00000001
+send, a normal call that can end at once: receive it: 0x00000000
+send, a normal call that can end at once: it got the bytes: 0x00000001
+send, a normal call that can end at once: delete the pipe: 0x00000000
+receive, a normal call that can end at once: clear the prefill's event: 0x00000000
+receive, a normal call that can end at once: the call: 0x00000000
+receive, a normal call that can end at once: wait for an event: 0x00000000
+receive, a normal call that can end at once: the event's bits: 0x00000002
+receive, a normal call that can end at once: bytes in the pipe: 0x00000000
+receive, a normal call that can end at once: threads waiting to send: 0x00000000
+receive, a normal call that can end at once: threads waiting to receive: 0x00000000
+receive, a normal call that can end at once: the result word: 0x0000DEAD
+receive, a normal call that can end at once: the buffer got the bytes: 0x00000001
+receive, a normal call that can end at once: empty the pipe: 0x80028223
+receive, a normal call that can end at once: the bytes it took: 0x00000000
+receive, a normal call that can end at once: a later DONT_WAIT send: 0x00000000
+receive, a normal call that can end at once: the later send ended: 0x00000001
+receive, a normal call that can end at once: receive it: 0x00000000
+receive, a normal call that can end at once: it got the bytes: 0x00000001
+receive, a normal call that can end at once: delete the pipe: 0x00000000
+send, an unmapped timeout, call that can end at once: clear the prefill's event: 0x00000000
+send, an unmapped timeout, call that can end at once: the call: 0x00000000
+send, an unmapped timeout, call that can end at once: wait for an event: 0x00000000
+send, an unmapped timeout, call that can end at once: the event's bits: 0x00000010
+send, an unmapped timeout, call that can end at once: bytes in the pipe: 0x00000000
+send, an unmapped timeout, call that can end at once: threads waiting to send: 0x00000000
+send, an unmapped timeout, call that can end at once: threads waiting to receive: 0x00000000
+send, an unmapped timeout, call that can end at once: the result word: 0x0000DEAD
+send, an unmapped timeout, call that can end at once: empty the pipe: 0x80028223
+send, an unmapped timeout, call that can end at once: the bytes it took: 0x00000000
+send, an unmapped timeout, call that can end at once: a later DONT_WAIT send: 0x00000000
+send, an unmapped timeout, call that can end at once: the later send ended: 0x00000001
+send, an unmapped timeout, call that can end at once: receive it: 0x00000000
+send, an unmapped timeout, call that can end at once: it got the bytes: 0x00000001
+send, an unmapped timeout, call that can end at once: delete the pipe: 0x00000000
+receive, an unmapped timeout, call that can end at once: clear the prefill's event: 0x00000000
+receive, an unmapped timeout, call that can end at once: the call: 0x00000000
+receive, an unmapped timeout, call that can end at once: wait for an event: 0x00000000
+receive, an unmapped timeout, call that can end at once: the event's bits: 0x00000010
+receive, an unmapped timeout, call that can end at once: bytes in the pipe: 0x00000004
+receive, an unmapped timeout, call that can end at once: threads waiting to send: 0x00000000
+receive, an unmapped timeout, call that can end at once: threads waiting to receive: 0x00000000
+receive, an unmapped timeout, call that can end at once: the result word: 0x0000DEAD
+receive, an unmapped timeout, call that can end at once: the buffer got the bytes: 0x00000000
+receive, an unmapped timeout, call that can end at once: empty the pipe: 0x00000000
+receive, an unmapped timeout, call that can end at once: the bytes it took: 0x00000004
+receive, an unmapped timeout, call that can end at once: a later DONT_WAIT send: 0x00000000
+receive, an unmapped timeout, call that can end at once: the later send ended: 0x00000001
+receive, an unmapped timeout, call that can end at once: receive it: 0x00000000
+receive, an unmapped timeout, call that can end at once: it got the bytes: 0x00000001
+receive, an unmapped timeout, call that can end at once: delete the pipe: 0x00000000
+send, a normal call that has to wait: clear the prefill's event: 0x00000000
+send, a normal call that has to wait: the call: 0x00000000
+send, a normal call that has to wait: wait for an event: 0x80028005
+send, a normal call that has to wait: the event's bits: 0x00000000
+send, a normal call that has to wait: bytes in the pipe: 0x00001000
+send, a normal call that has to wait: threads waiting to send: 0x00000001
+send, a normal call that has to wait: threads waiting to receive: 0x00000000
+send, a normal call that has to wait: the result word: 0x0000DEAD
+send, a normal call that has to wait: delete the pipe: 0x00000000
+receive, a normal call that has to wait: clear the prefill's event: 0x00000000
+receive, a normal call that has to wait: the call: 0x00000000
+receive, a normal call that has to wait: wait for an event: 0x80028005
+receive, a normal call that has to wait: the event's bits: 0x00000000
+receive, a normal call that has to wait: bytes in the pipe: 0x00000000
+receive, a normal call that has to wait: threads waiting to send: 0x00000000
+receive, a normal call that has to wait: threads waiting to receive: 0x00000001
+receive, a normal call that has to wait: the result word: 0x0000DEAD
+receive, a normal call that has to wait: the buffer got the bytes: 0x00000000
+receive, a normal call that has to wait: delete the pipe: 0x00000000
+send, an unmapped timeout, call that has to wait: clear the prefill's event: 0x00000000
+send, an unmapped timeout, call that has to wait: the call: 0x00000000
+send, an unmapped timeout, call that has to wait: wait for an event: 0x00000000
+send, an unmapped timeout, call that has to wait: the event's bits: 0x00000010
+send, an unmapped timeout, call that has to wait: bytes in the pipe: 0x00001000
+send, an unmapped timeout, call that has to wait: threads waiting to send: 0x00000000
+send, an unmapped timeout, call that has to wait: threads waiting to receive: 0x00000000
+send, an unmapped timeout, call that has to wait: the result word: 0x0000DEAD
+send, an unmapped timeout, call that has to wait: delete the pipe: 0x00000000
+receive, an unmapped timeout, call that has to wait: clear the prefill's event: 0x00000000
+receive, an unmapped timeout, call that has to wait: the call: 0x00000000
+receive, an unmapped timeout, call that has to wait: wait for an event: 0x00000000
+receive, an unmapped timeout, call that has to wait: the event's bits: 0x00000010
+receive, an unmapped timeout, call that has to wait: bytes in the pipe: 0x00000000
+receive, an unmapped timeout, call that has to wait: threads waiting to send: 0x00000000
+receive, an unmapped timeout, call that has to wait: threads waiting to receive: 0x00000000
+receive, an unmapped timeout, call that has to wait: the result word: 0x0000DEAD
+receive, an unmapped timeout, call that has to wait: the buffer got the bytes: 0x00000000
+receive, an unmapped timeout, call that has to wait: delete the pipe: 0x00000000
+send, an unmapped vector array: clear the prefill's event: 0x00000000
+send, an unmapped vector array: the call: 0x80022005
+send, an unmapped vector array: wait for an event: 0x80028005
+send, an unmapped vector array: the event's bits: 0x00000000
+send, an unmapped vector array: bytes in the pipe: 0x00000000
+send, an unmapped vector array: threads waiting to send: 0x00000000
+send, an unmapped vector array: threads waiting to receive: 0x00000000
+send, an unmapped vector array: the result word: 0x0000DEAD
+send, an unmapped vector array: empty the pipe: 0x80028223
+send, an unmapped vector array: the bytes it took: 0x00000000
+send, an unmapped vector array: a later DONT_WAIT send: 0x00000000
+send, an unmapped vector array: the later send ended: 0x00000001
+send, an unmapped vector array: receive it: 0x00000000
+send, an unmapped vector array: it got the bytes: 0x00000001
+send, an unmapped vector array: delete the pipe: 0x00000000
+receive, an unmapped vector array: clear the prefill's event: 0x00000000
+receive, an unmapped vector array: the call: 0x80022005
+receive, an unmapped vector array: wait for an event: 0x80028005
+receive, an unmapped vector array: the event's bits: 0x00000000
+receive, an unmapped vector array: bytes in the pipe: 0x00000004
+receive, an unmapped vector array: threads waiting to send: 0x00000000
+receive, an unmapped vector array: threads waiting to receive: 0x00000000
+receive, an unmapped vector array: the result word: 0x0000DEAD
+receive, an unmapped vector array: the buffer got the bytes: 0x00000000
+receive, an unmapped vector array: empty the pipe: 0x00000000
+receive, an unmapped vector array: the bytes it took: 0x00000004
+receive, an unmapped vector array: a later DONT_WAIT send: 0x00000000
+receive, an unmapped vector array: the later send ended: 0x00000001
+receive, an unmapped vector array: receive it: 0x00000000
+receive, an unmapped vector array: it got the bytes: 0x00000001
+receive, an unmapped vector array: delete the pipe: 0x00000000
+send, an unmapped piece buffer: clear the prefill's event: 0x00000000
+send, an unmapped piece buffer: the call: 0x00000000
+send, an unmapped piece buffer: wait for an event: 0x00000000
+send, an unmapped piece buffer: the event's bits: 0x00000010
+send, an unmapped piece buffer: bytes in the pipe: 0x00000000
+send, an unmapped piece buffer: threads waiting to send: 0x00000000
+send, an unmapped piece buffer: threads waiting to receive: 0x00000000
+send, an unmapped piece buffer: the result word: 0x0000DEAD
+send, an unmapped piece buffer: empty the pipe: 0x80028223
+send, an unmapped piece buffer: the bytes it took: 0x00000000
+send, an unmapped piece buffer: a later DONT_WAIT send: 0x00000000
+send, an unmapped piece buffer: the later send ended: 0x00000001
+send, an unmapped piece buffer: receive it: 0x00000000
+send, an unmapped piece buffer: it got the bytes: 0x00000001
+send, an unmapped piece buffer: delete the pipe: 0x00000000
+receive, an unmapped piece buffer: clear the prefill's event: 0x00000000
+receive, an unmapped piece buffer: the call: 0x00000000
+receive, an unmapped piece buffer: wait for an event: 0x00000000
+receive, an unmapped piece buffer: the event's bits: 0x00000010
+receive, an unmapped piece buffer: bytes in the pipe: 0x00000004
+receive, an unmapped piece buffer: threads waiting to send: 0x00000000
+receive, an unmapped piece buffer: threads waiting to receive: 0x00000000
+receive, an unmapped piece buffer: the result word: 0x0000DEAD
+receive, an unmapped piece buffer: the buffer got the bytes: 0x00000000
+receive, an unmapped piece buffer: empty the pipe: 0x00000000
+receive, an unmapped piece buffer: the bytes it took: 0x00000004
+receive, an unmapped piece buffer: a later DONT_WAIT send: 0x00000000
+receive, an unmapped piece buffer: the later send ended: 0x00000001
+receive, an unmapped piece buffer: receive it: 0x00000000
+receive, an unmapped piece buffer: it got the bytes: 0x00000001
+receive, an unmapped piece buffer: delete the pipe: 0x00000000
+send, an unmapped result word: clear the prefill's event: 0x00000000
+send, an unmapped result word: the call: 0x00000000
+send, an unmapped result word: wait for an event: 0x00000000
+send, an unmapped result word: the event's bits: 0x00000001
+send, an unmapped result word: bytes in the pipe: 0x00000004
+send, an unmapped result word: threads waiting to send: 0x00000000
+send, an unmapped result word: threads waiting to receive: 0x00000000
+send, an unmapped result word: empty the pipe: 0x00000000
+send, an unmapped result word: the bytes it took: 0x00000004
+send, an unmapped result word: a later DONT_WAIT send: 0x00000000
+send, an unmapped result word: the later send ended: 0x00000001
+send, an unmapped result word: receive it: 0x00000000
+send, an unmapped result word: it got the bytes: 0x00000001
+send, an unmapped result word: delete the pipe: 0x00000000
+receive, an unmapped result word: clear the prefill's event: 0x00000000
+receive, an unmapped result word: the call: 0x00000000
+receive, an unmapped result word: wait for an event: 0x00000000
+receive, an unmapped result word: the event's bits: 0x00000002
+receive, an unmapped result word: bytes in the pipe: 0x00000000
+receive, an unmapped result word: threads waiting to send: 0x00000000
+receive, an unmapped result word: threads waiting to receive: 0x00000000
+receive, an unmapped result word: the buffer got the bytes: 0x00000001
+receive, an unmapped result word: empty the pipe: 0x80028223
+receive, an unmapped result word: the bytes it took: 0x00000000
+receive, an unmapped result word: a later DONT_WAIT send: 0x00000000
+receive, an unmapped result word: the later send ended: 0x00000001
+receive, an unmapped result word: receive it: 0x00000000
+receive, an unmapped result word: it got the bytes: 0x00000001
+receive, an unmapped result word: delete the pipe: 0x00000000
+send, a NULL result word: clear the prefill's event: 0x00000000
+send, a NULL result word: the call: 0x00000000
+send, a NULL result word: wait for an event: 0x00000000
+send, a NULL result word: the event's bits: 0x00000001
+send, a NULL result word: bytes in the pipe: 0x00000004
+send, a NULL result word: threads waiting to send: 0x00000000
+send, a NULL result word: threads waiting to receive: 0x00000000
+send, a NULL result word: empty the pipe: 0x00000000
+send, a NULL result word: the bytes it took: 0x00000004
+send, a NULL result word: a later DONT_WAIT send: 0x00000000
+send, a NULL result word: the later send ended: 0x00000001
+send, a NULL result word: receive it: 0x00000000
+send, a NULL result word: it got the bytes: 0x00000001
+send, a NULL result word: delete the pipe: 0x00000000
+receive, a NULL result word: clear the prefill's event: 0x00000000
+receive, a NULL result word: the call: 0x00000000
+receive, a NULL result word: wait for an event: 0x00000000
+receive, a NULL result word: the event's bits: 0x00000002
+receive, a NULL result word: bytes in the pipe: 0x00000000
+receive, a NULL result word: threads waiting to send: 0x00000000
+receive, a NULL result word: threads waiting to receive: 0x00000000
+receive, a NULL result word: the buffer got the bytes: 0x00000001
+receive, a NULL result word: empty the pipe: 0x80028223
+receive, a NULL result word: the bytes it took: 0x00000000
+receive, a NULL result word: a later DONT_WAIT send: 0x00000000
+receive, a NULL result word: the later send ended: 0x00000001
+receive, a NULL result word: receive it: 0x00000000
+receive, a NULL result word: it got the bytes: 0x00000001
+receive, a NULL result word: delete the pipe: 0x00000000
+DONE
