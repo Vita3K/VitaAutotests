@@ -1,0 +1,17 @@
+terminate before initialize: 0x805B0000
+initialize with NULL params: 0x805B0004
+initialize: 0x00000000
+initialize again: 0x805B0001
+after the second initialize: add an entry: 0x00000000
+after the second initialize: the finish returned within a second: 0x00000001
+after the second initialize: the finish: 0x00000000
+after the second initialize: callback runs: 0x00000001
+terminate: 0x00000000
+terminate again: 0x805B0000
+initialize after the terminate: 0x00000000
+after initializing again: add an entry: 0x00000000
+after initializing again: the finish returned within a second: 0x00000001
+after initializing again: the finish: 0x00000000
+after initializing again: callback runs: 0x00000001
+terminate the last time: 0x00000000
+DONE
