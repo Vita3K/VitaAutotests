@@ -1,0 +1,174 @@
+make the pipes, the threads and the blocks: 0x00000001
+find the base of a freed spacer: 0x80022007
+receive, ASAP, mapped result: W waits: 0x00000001
+receive, ASAP, mapped result: W's return: 0x00000000
+receive, ASAP, mapped result: W timed out: 0x00000000
+receive, ASAP, mapped result: W's buffer got the 8 bytes: 0x00000001
+receive, ASAP, mapped result: W's result: 0x00000008
+receive, ASAP, mapped result: the main thread's return: 0x00000000
+receive, ASAP, mapped result: the main thread's result: 0x00000008
+receive, ASAP, mapped result: bytes the pipe holds after: 0x00000000
+receive, FULL, mapped result: W waits: 0x00000001
+receive, FULL, mapped result: W's return: 0x00000000
+receive, FULL, mapped result: W timed out: 0x00000000
+receive, FULL, mapped result: W's buffer got the 8 bytes: 0x00000001
+receive, FULL, mapped result: W's result: 0x00000008
+receive, FULL, mapped result: the main thread's return: 0x00000000
+receive, FULL, mapped result: the main thread's result: 0x00000008
+receive, FULL, mapped result: bytes the pipe holds after: 0x00000000
+send, ASAP, mapped result: W waits: 0x00000001
+send, ASAP, mapped result: W's return: 0x00000000
+send, ASAP, mapped result: W timed out: 0x00000000
+send, ASAP, mapped result: W's result: 0x00000008
+send, ASAP, mapped result: the main thread's return: 0x00000000
+send, ASAP, mapped result: the main thread's result: 0x00000008
+send, ASAP, mapped result: bytes of the 8 the main thread's receive wrote: 0x00000008
+send, ASAP, mapped result: how many of them are the pipe's 'x': 0x00000008
+send, ASAP, mapped result: bytes the pipe holds after: 0x00001000
+send, FULL, mapped result: W waits: 0x00000001
+send, FULL, mapped result: W's return: 0x00000000
+send, FULL, mapped result: W timed out: 0x00000000
+send, FULL, mapped result: W's result: 0x00000008
+send, FULL, mapped result: the main thread's return: 0x00000000
+send, FULL, mapped result: the main thread's result: 0x00000008
+send, FULL, mapped result: bytes of the 8 the main thread's receive wrote: 0x00000008
+send, FULL, mapped result: how many of them are the pipe's 'x': 0x00000008
+send, FULL, mapped result: bytes the pipe holds after: 0x00001000
+receive, ASAP, result at the block end: W waits: 0x00000000
+receive, ASAP, result at the block end: W's return: 0x80022005
+receive, ASAP, result at the block end: W timed out: 0x00000000
+receive, ASAP, result at the block end: W's buffer got the 8 bytes: 0x00000000
+receive, ASAP, result at the block end: bytes changed in the result area: 0x00000000
+receive, ASAP, result at the block end: the main thread's return: 0x00000000
+receive, ASAP, result at the block end: the main thread's result: 0x00000008
+receive, ASAP, result at the block end: bytes the pipe holds after: 0x00000008
+receive, FULL, result at the block end: W waits: 0x00000000
+receive, FULL, result at the block end: W's return: 0x80022005
+receive, FULL, result at the block end: W timed out: 0x00000000
+receive, FULL, result at the block end: W's buffer got the 8 bytes: 0x00000000
+receive, FULL, result at the block end: bytes changed in the result area: 0x00000000
+receive, FULL, result at the block end: the main thread's return: 0x00000000
+receive, FULL, result at the block end: the main thread's result: 0x00000008
+receive, FULL, result at the block end: bytes the pipe holds after: 0x00000008
+send, ASAP, result at the block end: W waits: 0x00000000
+send, ASAP, result at the block end: W's return: 0x80022005
+send, ASAP, result at the block end: W timed out: 0x00000000
+send, ASAP, result at the block end: bytes changed in the result area: 0x00000000
+send, ASAP, result at the block end: the main thread's return: 0x00000000
+send, ASAP, result at the block end: the main thread's result: 0x00000008
+send, ASAP, result at the block end: bytes of the 8 the main thread's receive wrote: 0x00000008
+send, ASAP, result at the block end: how many of them are the pipe's 'x': 0x00000008
+send, ASAP, result at the block end: bytes the pipe holds after: 0x00000FF8
+send, FULL, result at the block end: W waits: 0x00000000
+send, FULL, result at the block end: W's return: 0x80022005
+send, FULL, result at the block end: W timed out: 0x00000000
+send, FULL, result at the block end: bytes changed in the result area: 0x00000000
+send, FULL, result at the block end: the main thread's return: 0x00000000
+send, FULL, result at the block end: the main thread's result: 0x00000008
+send, FULL, result at the block end: bytes of the 8 the main thread's receive wrote: 0x00000008
+send, FULL, result at the block end: how many of them are the pipe's 'x': 0x00000008
+send, FULL, result at the block end: bytes the pipe holds after: 0x00000FF8
+receive, ASAP, half mapped result: W waits: 0x00000000
+receive, ASAP, half mapped result: W's return: 0x80022005
+receive, ASAP, half mapped result: W timed out: 0x00000000
+receive, ASAP, half mapped result: W's buffer got the 8 bytes: 0x00000000
+receive, ASAP, half mapped result: which of the 2 mapped bytes changed: 0x00000003
+receive, ASAP, half mapped result: bytes changed before them: 0x00000000
+receive, ASAP, half mapped result: the main thread's return: 0x00000000
+receive, ASAP, half mapped result: the main thread's result: 0x00000008
+receive, ASAP, half mapped result: bytes the pipe holds after: 0x00000008
+receive, FULL, half mapped result: W waits: 0x00000000
+receive, FULL, half mapped result: W's return: 0x80022005
+receive, FULL, half mapped result: W timed out: 0x00000000
+receive, FULL, half mapped result: W's buffer got the 8 bytes: 0x00000000
+receive, FULL, half mapped result: which of the 2 mapped bytes changed: 0x00000003
+receive, FULL, half mapped result: bytes changed before them: 0x00000000
+receive, FULL, half mapped result: the main thread's return: 0x00000000
+receive, FULL, half mapped result: the main thread's result: 0x00000008
+receive, FULL, half mapped result: bytes the pipe holds after: 0x00000008
+send, ASAP, half mapped result: W waits: 0x00000000
+send, ASAP, half mapped result: W's return: 0x80022005
+send, ASAP, half mapped result: W timed out: 0x00000000
+send, ASAP, half mapped result: which of the 2 mapped bytes changed: 0x00000003
+send, ASAP, half mapped result: bytes changed before them: 0x00000000
+send, ASAP, half mapped result: the main thread's return: 0x00000000
+send, ASAP, half mapped result: the main thread's result: 0x00000008
+send, ASAP, half mapped result: bytes of the 8 the main thread's receive wrote: 0x00000008
+send, ASAP, half mapped result: how many of them are the pipe's 'x': 0x00000008
+send, ASAP, half mapped result: bytes the pipe holds after: 0x00000FF8
+send, FULL, half mapped result: W waits: 0x00000000
+send, FULL, half mapped result: W's return: 0x80022005
+send, FULL, half mapped result: W timed out: 0x00000000
+send, FULL, half mapped result: which of the 2 mapped bytes changed: 0x00000003
+send, FULL, half mapped result: bytes changed before them: 0x00000000
+send, FULL, half mapped result: the main thread's return: 0x00000000
+send, FULL, half mapped result: the main thread's result: 0x00000008
+send, FULL, half mapped result: bytes of the 8 the main thread's receive wrote: 0x00000008
+send, FULL, half mapped result: how many of them are the pipe's 'x': 0x00000008
+send, FULL, half mapped result: bytes the pipe holds after: 0x00000FF8
+receive, ASAP, result freed while it waits: W waits: 0x00000001
+receive, ASAP, result freed while it waits: W's return: 0x80028005
+receive, ASAP, result freed while it waits: W timed out: 0x00000001
+receive, ASAP, result freed while it waits: W's buffer got the 8 bytes: 0x00000001
+receive, ASAP, result freed while it waits: the main thread's return: 0x80022005
+receive, ASAP, result freed while it waits: the main thread's result: 0x0000DEAD
+receive, ASAP, result freed while it waits: bytes the pipe holds after: 0x00000000
+receive, FULL, result freed while it waits: W waits: 0x00000001
+receive, FULL, result freed while it waits: W's return: 0x80028005
+receive, FULL, result freed while it waits: W timed out: 0x00000001
+receive, FULL, result freed while it waits: W's buffer got the 8 bytes: 0x00000001
+receive, FULL, result freed while it waits: the main thread's return: 0x80022005
+receive, FULL, result freed while it waits: the main thread's result: 0x0000DEAD
+receive, FULL, result freed while it waits: bytes the pipe holds after: 0x00000000
+send, ASAP, result freed while it waits: W waits: 0x00000001
+send, ASAP, result freed while it waits: W's return: 0x80028005
+send, ASAP, result freed while it waits: W timed out: 0x00000001
+send, ASAP, result freed while it waits: the main thread's return: 0x80022005
+send, ASAP, result freed while it waits: the main thread's result: 0x0000DEAD
+send, ASAP, result freed while it waits: bytes of the 8 the main thread's receive wrote: 0x00000008
+send, ASAP, result freed while it waits: how many of them are the pipe's 'x': 0x00000008
+send, ASAP, result freed while it waits: bytes the pipe holds after: 0x00001000
+send, FULL, result freed while it waits: W waits: 0x00000001
+send, FULL, result freed while it waits: W's return: 0x80028005
+send, FULL, result freed while it waits: W timed out: 0x00000001
+send, FULL, result freed while it waits: the main thread's return: 0x80022005
+send, FULL, result freed while it waits: the main thread's result: 0x0000DEAD
+send, FULL, result freed while it waits: bytes of the 8 the main thread's receive wrote: 0x00000008
+send, FULL, result freed while it waits: how many of them are the pipe's 'x': 0x00000008
+send, FULL, result freed while it waits: bytes the pipe holds after: 0x00001000
+receive with the bytes there, ASAP, result at the block end: W waits: 0x00000000
+receive with the bytes there, ASAP, result at the block end: W's return: 0x80022005
+receive with the bytes there, ASAP, result at the block end: W timed out: 0x00000000
+receive with the bytes there, ASAP, result at the block end: W's buffer got the 8 bytes: 0x00000001
+receive with the bytes there, ASAP, result at the block end: bytes changed in the result area: 0x00000000
+receive with the bytes there, ASAP, result at the block end: bytes the pipe holds after: 0x00000000
+receive with the bytes there, FULL, result at the block end: W waits: 0x00000000
+receive with the bytes there, FULL, result at the block end: W's return: 0x80022005
+receive with the bytes there, FULL, result at the block end: W timed out: 0x00000000
+receive with the bytes there, FULL, result at the block end: W's buffer got the 8 bytes: 0x00000001
+receive with the bytes there, FULL, result at the block end: bytes changed in the result area: 0x00000000
+receive with the bytes there, FULL, result at the block end: bytes the pipe holds after: 0x00000000
+send with room, ASAP, result at the block end: W waits: 0x00000000
+send with room, ASAP, result at the block end: W's return: 0x80022005
+send with room, ASAP, result at the block end: W timed out: 0x00000000
+send with room, ASAP, result at the block end: bytes changed in the result area: 0x00000000
+send with room, ASAP, result at the block end: bytes the pipe holds after: 0x00000008
+send with room, FULL, result at the block end: W waits: 0x00000000
+send with room, FULL, result at the block end: W's return: 0x80022005
+send with room, FULL, result at the block end: W timed out: 0x00000000
+send with room, FULL, result at the block end: bytes changed in the result area: 0x00000000
+send with room, FULL, result at the block end: bytes the pipe holds after: 0x00000008
+receive with the bytes there, ASAP, half mapped result: W waits: 0x00000000
+receive with the bytes there, ASAP, half mapped result: W's return: 0x80022005
+receive with the bytes there, ASAP, half mapped result: W timed out: 0x00000000
+receive with the bytes there, ASAP, half mapped result: W's buffer got the 8 bytes: 0x00000001
+receive with the bytes there, ASAP, half mapped result: which of the 2 mapped bytes changed: 0x00000003
+receive with the bytes there, ASAP, half mapped result: bytes changed before them: 0x00000000
+receive with the bytes there, ASAP, half mapped result: bytes the pipe holds after: 0x00000000
+send with room, ASAP, half mapped result: W waits: 0x00000000
+send with room, ASAP, half mapped result: W's return: 0x80022005
+send with room, ASAP, half mapped result: W timed out: 0x00000000
+send with room, ASAP, half mapped result: which of the 2 mapped bytes changed: 0x00000003
+send with room, ASAP, half mapped result: bytes changed before them: 0x00000000
+send with room, ASAP, half mapped result: bytes the pipe holds after: 0x00000008
+DONE
