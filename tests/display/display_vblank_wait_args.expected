@@ -1,0 +1,83 @@
+allocate the framebuffer block: 0x00000000
+set a framebuffer: 0x00000000
+wait for it to take effect: returned within a second: 0x00000001
+wait for it to take effect: 0x00000000
+vblank start count 0x1: returned within a second: 0x00000001
+vblank start count 0x1: the result: 0x00000000
+vblank start count 0x1: at least 1 vblanks passed: 0x00000001
+vblank start CB count 0x1: returned within a second: 0x00000001
+vblank start CB count 0x1: the result: 0x00000000
+vblank start CB count 0x1: at least 1 vblanks passed: 0x00000001
+vblank start multi count 0x1: returned within a second: 0x00000001
+vblank start multi count 0x1: the result: 0x00000000
+vblank start multi count 0x1: at least 1 vblanks passed: 0x00000001
+vblank start multi count 0x2: returned within a second: 0x00000001
+vblank start multi count 0x2: the result: 0x00000000
+vblank start multi count 0x2: at least 2 vblanks passed: 0x00000001
+vblank start multi CB count 0x1: returned within a second: 0x00000001
+vblank start multi CB count 0x1: the result: 0x00000000
+vblank start multi CB count 0x1: at least 1 vblanks passed: 0x00000001
+vblank start multi CB count 0x2: returned within a second: 0x00000001
+vblank start multi CB count 0x2: the result: 0x00000000
+vblank start multi CB count 0x2: at least 2 vblanks passed: 0x00000001
+set framebuf multi after a next frame set, count 0x1: returned within a second: 0x00000001
+set framebuf multi after a next frame set, count 0x1: the result: 0x00000000
+set framebuf multi after a next frame set, count 0x1: at least 1 vblanks passed: 0x00000001
+set framebuf multi after a next frame set, count 0x2: returned within a second: 0x00000001
+set framebuf multi after a next frame set, count 0x2: the result: 0x00000000
+set framebuf multi after a next frame set, count 0x2: at least 2 vblanks passed: 0x00000001
+set framebuf multi CB after a next frame set, count 0x1: returned within a second: 0x00000001
+set framebuf multi CB after a next frame set, count 0x1: the result: 0x00000000
+set framebuf multi CB after a next frame set, count 0x1: at least 1 vblanks passed: 0x00000001
+set framebuf multi CB after a next frame set, count 0x2: returned within a second: 0x00000001
+set framebuf multi CB after a next frame set, count 0x2: the result: 0x00000000
+set framebuf multi CB after a next frame set, count 0x2: at least 2 vblanks passed: 0x00000001
+set framebuf after a next frame set, count 0x1: returned within a second: 0x00000001
+set framebuf after a next frame set, count 0x1: the result: 0x00000000
+set framebuf after a next frame set, count 0x1: returned in the same vblank: 0x00000000
+set framebuf after a next frame set, count 0x1: returned in the next vblank: 0x00000001
+set framebuf after an immediate set, count 0x1: returned within a second: 0x00000001
+set framebuf after an immediate set, count 0x1: the result: 0x00000000
+set framebuf after an immediate set, count 0x1: returned in the same vblank: 0x00000001
+set framebuf after an immediate set, count 0x1: returned in the next vblank: 0x00000000
+set framebuf 3 vblanks after a next frame set, count 0x1: returned within a second: 0x00000001
+set framebuf 3 vblanks after a next frame set, count 0x1: the result: 0x00000000
+set framebuf 3 vblanks after a next frame set, count 0x1: returned in the same vblank: 0x00000001
+set framebuf 3 vblanks after a next frame set, count 0x1: returned in the next vblank: 0x00000000
+vblank start multi count 0x0: returned within a second: 0x00000001
+vblank start multi count 0x0: the result: 0x80290001
+vblank start multi CB count 0x0: returned within a second: 0x00000001
+vblank start multi CB count 0x0: the result: 0x80290001
+set framebuf multi after a next frame set, count 0x0: returned within a second: 0x00000001
+set framebuf multi after a next frame set, count 0x0: the result: 0x80290001
+set framebuf multi CB after a next frame set, count 0x0: returned within a second: 0x00000001
+set framebuf multi CB after a next frame set, count 0x0: the result: 0x80290001
+vblank start multi count 0x10000: returned within a second: 0x00000001
+vblank start multi count 0x10000: the result: 0x80290001
+vblank start multi CB count 0x10000: returned within a second: 0x00000001
+vblank start multi CB count 0x10000: the result: 0x80290001
+set framebuf multi after a next frame set, count 0x10000: returned within a second: 0x00000001
+set framebuf multi after a next frame set, count 0x10000: the result: 0x80290001
+set framebuf multi CB after a next frame set, count 0x10000: returned within a second: 0x00000001
+set framebuf multi CB after a next frame set, count 0x10000: the result: 0x80290001
+vblank start multi count 0xFFFFFFFF: returned within a second: 0x00000001
+vblank start multi count 0xFFFFFFFF: the result: 0x80290001
+vblank start multi CB count 0xFFFFFFFF: returned within a second: 0x00000001
+vblank start multi CB count 0xFFFFFFFF: the result: 0x80290001
+set framebuf multi after a next frame set, count 0xFFFFFFFF: returned within a second: 0x00000001
+set framebuf multi after a next frame set, count 0xFFFFFFFF: the result: 0x80290001
+set framebuf multi CB after a next frame set, count 0xFFFFFFFF: returned within a second: 0x00000001
+set framebuf multi CB after a next frame set, count 0xFFFFFFFF: the result: 0x80290001
+vblank start multi count 0x80000000: returned within a second: 0x00000001
+vblank start multi count 0x80000000: the result: 0x80290001
+vblank start multi CB count 0x80000000: returned within a second: 0x00000001
+vblank start multi CB count 0x80000000: the result: 0x80290001
+set framebuf multi after a next frame set, count 0x80000000: returned within a second: 0x00000001
+set framebuf multi after a next frame set, count 0x80000000: the result: 0x80290001
+set framebuf multi CB after a next frame set, count 0x80000000: returned within a second: 0x00000001
+set framebuf multi CB after a next frame set, count 0x80000000: the result: 0x80290001
+vblank start multi count 0xFFFF: returned within a second: 0x00000000
+vblank start multi CB count 0xFFFF: returned within a second: 0x00000000
+set framebuf multi after a next frame set, count 0xFFFF: returned within a second: 0x00000000
+set framebuf multi CB after a next frame set, count 0xFFFF: returned within a second: 0x00000000
+DONE
