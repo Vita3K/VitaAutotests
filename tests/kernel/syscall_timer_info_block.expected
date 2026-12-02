@@ -1,0 +1,125 @@
+allocate the original: 0x00000000
+open it read only: 0x00000000
+create the timer: 0x00000000
+find the base of a freed spacer: 0x80022007
+both sizes 0x60, result: 0x00000000
+both sizes 0x60, bytes changed after the UID word: 0x00000058
+both sizes 0x60, size word after: 0x00000060
+both sizes 0x60 on U, result: 0x80028241
+both sizes 0x60 on U, bytes changed after the UID word: 0x00000000
+both sizes 0x60 on U, size word after: 0x00000060
+block 0, result: 0x00000000
+block 0, bytes changed after the UID word: 0x00000000
+block 0, size word after: 0x00000060
+block 8, result: 0x00000000
+block 8, bytes changed after the UID word: 0x00000000
+block 8, size word after: 0x00000060
+block 0x20, result: 0x00000000
+block 0x20, bytes changed after the UID word: 0x00000018
+block 0x20, size word after: 0x00000060
+block 0 on U, result: 0x80028241
+block 0 on U, bytes changed after the UID word: 0x00000000
+block 0 on U, size word after: 0x00000060
+block 8 on U, result: 0x80028241
+block 8 on U, bytes changed after the UID word: 0x00000000
+block 8 on U, size word after: 0x00000060
+size word 0x100, result: 0x8002000B
+size word 0x100, bytes changed after the UID word: 0x00000000
+size word 0x100, size word after: 0x00000100
+size word 0x61, result: 0x8002000B
+size word 0x61, bytes changed after the UID word: 0x00000000
+size word 0x61, size word after: 0x00000061
+size word 0, result: 0x00000000
+size word 0, bytes changed after the UID word: 0x00000000
+size word 0, size word after: 0x00000000
+size word 0x100 on U, result: 0x80028241
+size word 0x100 on U, bytes changed after the UID word: 0x00000000
+size word 0x100 on U, size word after: 0x00000100
+size word 0x61 on U, result: 0x80028241
+size word 0x61 on U, bytes changed after the UID word: 0x00000000
+size word 0x61 on U, size word after: 0x00000061
+size word 0 on U, result: 0x80028241
+size word 0 on U, bytes changed after the UID word: 0x00000000
+size word 0 on U, size word after: 0x00000000
+block 0x61, result: 0x8002710B
+block 0x61, bytes changed after the UID word: 0x00000000
+block 0x61, size word after: 0x00000060
+block 0xFFFFFFFF, result: 0x8002710B
+block 0xFFFFFFFF, bytes changed after the UID word: 0x00000000
+block 0xFFFFFFFF, size word after: 0x00000060
+block 0x61 on U, result: 0x8002710B
+block 0x61 on U, bytes changed after the UID word: 0x00000000
+block 0x61 on U, size word after: 0x00000060
+block 0xFFFFFFFF on U, result: 0x8002710B
+block 0xFFFFFFFF on U, bytes changed after the UID word: 0x00000000
+block 0xFFFFFFFF on U, size word after: 0x00000060
+block 0x61 with size word 0x100, result: 0x8002710B
+block 0x61 with size word 0x100, bytes changed after the UID word: 0x00000000
+block 0x61 with size word 0x100, size word after: 0x00000100
+block 0x61 with a NULL info, result: 0x80020006
+block 0x61 with a NULL info on U, result: 0x80028241
+block 0xFFFFFFFF with a NULL info, result: 0x80020006
+NULL info, result: 0x80020006
+NULL info on U, result: 0x80028241
+half block, size 0, result: 0x80022005
+half block, size 0, bytes changed after the UID word: 0x00000000
+half block, size 0, size word after: 0x00000060
+half block, size 0x60, result: 0x80022005
+half block, size 0x60, bytes changed after the UID word: 0x00000000
+half block, size 0x60, size word after: 0x00000060
+half block, size 0x20, result: 0x80022005
+half block, size 0x20, bytes changed after the UID word: 0x00000000
+half block, size 0x20, size word after: 0x00000060
+half block on U, result: 0x80022005
+half block on U, bytes changed after the UID word: 0x00000000
+half block on U, size word after: 0x00000060
+block past the end, result: 0x80022005
+block past the end, bytes changed after the UID word: 0x00000000
+block past the end, size word after: 0x00000060
+block past the end on U, result: 0x80022005
+block past the end on U, bytes changed after the UID word: 0x00000000
+block past the end on U, size word after: 0x00000060
+block at 0x10, result: 0x80022005
+block at 0x10, bytes changed after the UID word: 0x00000000
+block at 0x10, size word after: 0x00000060
+block at 0x10 with a NULL info, result: 0x80022005
+block at 0x10 with a NULL info on U, result: 0x80022005
+info ending past the end, block 0x60, result: 0x80022005
+info ending past the end, block 0x60, bytes changed after the UID word: 0x00000000
+info ending past the end, block 0x60, size word after: 0x00000060
+info ending past the end, block 0x60, on U, result: 0x80022005
+info ending past the end, block 0x60, on U, bytes changed after the UID word: 0x00000000
+info ending past the end, block 0x60, on U, size word after: 0x00000060
+info ending past the end, block 0x30, size word 0x30, result: 0x00000000
+info ending past the end, block 0x30, size word 0x30, bytes changed after the UID word: 0x00000028
+info ending past the end, block 0x30, size word 0x30, size word after: 0x00000060
+info ending past the end, block 0x30, size word 0x60, result: 0x00000000
+info ending past the end, block 0x30, size word 0x60, bytes changed after the UID word: 0x00000028
+info ending past the end, block 0x30, size word 0x60, size word after: 0x00000060
+info ending past the end, block 0x30, on U, result: 0x80028241
+info ending past the end, block 0x30, on U, bytes changed after the UID word: 0x00000000
+info ending past the end, block 0x30, on U, size word after: 0x00000060
+info past the end, result: 0x80022005
+info past the end on U, result: 0x80022005
+info at 0x10, result: 0x80022005
+NULL block, result: 0x80022005
+NULL block, bytes changed after the UID word: 0x00000000
+NULL block, size word after: 0x00000060
+NULL block on U, result: 0x80022005
+NULL block on U, bytes changed after the UID word: 0x00000000
+NULL block on U, size word after: 0x00000060
+NULL block with a NULL info, result: 0x80022005
+NULL block with a NULL info on U, result: 0x80022005
+read only info, result: 0x80022005
+read only info, bytes changed after the UID word: 0x00000000
+read only info, size word after: 0x00000060
+read only info on U, result: 0x80022005
+read only info on U, bytes changed after the UID word: 0x00000000
+read only info on U, size word after: 0x00000060
+read only info, block 0, result: 0x00000000
+read only info, block 0, bytes changed after the UID word: 0x00000000
+read only info, block 0, size word after: 0x00000060
+read only info, block 0, on U, result: 0x80028241
+read only info, block 0, on U, bytes changed after the UID word: 0x00000000
+read only info, block 0, on U, size word after: 0x00000060
+DONE

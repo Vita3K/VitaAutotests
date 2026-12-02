@@ -102,6 +102,8 @@ SceInt32 sceKernelBacktraceSelf(void *frames, SceSize size, SceUInt32 *count, Sc
 SceInt32 syscall_set_timer_event(SceUID timer, SceInt32 type, const SceUInt64 *interval, SceInt32 repeat) __asm__("_sceKernelSetTimerEvent");
 SceInt32 syscall_get_timer_time(SceUID timer, SceUInt64 *time) __asm__("_sceKernelGetTimerTime");
 SceInt32 syscall_get_timer_base(SceUID timer, SceUInt64 *base) __asm__("_sceKernelGetTimerBase");
+SceInt32 syscall_get_timer_event_remaining_time(SceUID timer, SceUInt64 *remaining) __asm__("_sceKernelGetTimerEventRemainingTime");
+SceInt32 syscall_cancel_timer(SceUID timer, SceUInt32 *count) __asm__("_sceKernelCancelTimer");
 
 // Message pipe waits: {the mode, the result pointer, the timeout pointer, an unused word}
 typedef struct MsgPipeWaitBlock {
@@ -148,6 +150,7 @@ typedef struct InfoSizeBlock {
 } InfoSizeBlock;
 
 SceInt32 syscall_get_thread_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetThreadInfo");
+SceInt32 syscall_get_timer_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetTimerInfo");
 // Takes the lightweight condition work area and no size block
 SceInt32 syscall_get_lw_cond_info(SceKernelLwCondWork *work, void *info) __asm__("_sceKernelGetLwCondInfo");
 // Creates a lightweight condition: {the lightweight mutex work area pointer, the option pointer}
