@@ -1,0 +1,175 @@
+get the time of a stopped timer: 0x00000000
+get the time of a stopped timer: the output is untouched: 0x00000000
+get the time of a stopped timer: the output is 0: 0x00000001
+get the time of a stopped timer: the output is below the bound: 0x00000001
+get the time of a stopped timer with an event: 0x00000000
+get the time of a stopped timer with an event: the output is untouched: 0x00000000
+get the time of a stopped timer with an event: the output is 0: 0x00000001
+get the time of a stopped timer with an event: the output is below the bound: 0x00000001
+get the time of a started timer: 0x00000000
+get the time of a started timer: the output is untouched: 0x00000000
+get the time of a started timer: the output is 0: 0x00000000
+get the time of a started timer: the output is below the bound: 0x00000001
+get the time of a started timer with an event: 0x00000000
+get the time of a started timer with an event: the output is untouched: 0x00000000
+get the time of a started timer with an event: the output is 0: 0x00000000
+get the time of a started timer with an event: the output is below the bound: 0x00000001
+get the time of a timer that ran and stopped: 0x00000000
+get the time of a timer that ran and stopped: the output is untouched: 0x00000000
+get the time of a timer that ran and stopped: the output is 0: 0x00000000
+get the time of a timer that ran and stopped: the output is below the bound: 0x00000001
+get the time of a deleted timer: 0x80028241
+get the time of a deleted timer: the output is untouched: 0x00000000
+get the time of a deleted timer: the output is 0: 0x00000001
+get the time of a deleted timer: the output is below the bound: 0x00000001
+get the time of U: 0x80028241
+get the time of U: the output is untouched: 0x00000000
+get the time of U: the output is 0: 0x00000001
+get the time of U: the output is below the bound: 0x00000001
+get the base of a stopped timer: 0x00000000
+get the base of a stopped timer: the output is untouched: 0x00000000
+get the base of a stopped timer: the output is 0: 0x00000001
+get the base of a stopped timer with an event: 0x00000000
+get the base of a stopped timer with an event: the output is untouched: 0x00000000
+get the base of a stopped timer with an event: the output is 0: 0x00000001
+get the base of a started timer: 0x00000000
+get the base of a started timer: the output is untouched: 0x00000000
+get the base of a started timer: the output is 0: 0x00000000
+get the base of a started timer with an event: 0x00000000
+get the base of a started timer with an event: the output is untouched: 0x00000000
+get the base of a started timer with an event: the output is 0: 0x00000000
+get the base of a timer that ran and stopped: 0x00000000
+get the base of a timer that ran and stopped: the output is untouched: 0x00000000
+get the base of a timer that ran and stopped: the output is 0: 0x00000001
+get the base of a deleted timer: 0x80028241
+get the base of a deleted timer: the output is untouched: 0x00000000
+get the base of a deleted timer: the output is 0: 0x00000001
+get the base of U: 0x80028241
+get the base of U: the output is untouched: 0x00000000
+get the base of U: the output is 0: 0x00000001
+get the remaining time of a stopped timer: 0x80028242
+get the remaining time of a stopped timer: the output is untouched: 0x00000000
+get the remaining time of a stopped timer: the output is 0: 0x00000001
+get the remaining time of a stopped timer: the output is below the bound: 0x00000001
+get the remaining time of a stopped timer with an event: 0x00000000
+get the remaining time of a stopped timer with an event: the output is untouched: 0x00000000
+get the remaining time of a stopped timer with an event: the output is 0: 0x00000000
+get the remaining time of a stopped timer with an event: the output is below the bound: 0x00000001
+get the remaining time of a started timer: 0x80028242
+get the remaining time of a started timer: the output is untouched: 0x00000000
+get the remaining time of a started timer: the output is 0: 0x00000001
+get the remaining time of a started timer: the output is below the bound: 0x00000001
+get the remaining time of a started timer with an event: 0x00000000
+get the remaining time of a started timer with an event: the output is untouched: 0x00000000
+get the remaining time of a started timer with an event: the output is 0: 0x00000000
+get the remaining time of a started timer with an event: the output is below the bound: 0x00000001
+get the remaining time of a timer that ran and stopped: 0x80028242
+get the remaining time of a timer that ran and stopped: the output is untouched: 0x00000000
+get the remaining time of a timer that ran and stopped: the output is 0: 0x00000001
+get the remaining time of a timer that ran and stopped: the output is below the bound: 0x00000001
+get the remaining time of a deleted timer: 0x80028241
+get the remaining time of a deleted timer: the output is untouched: 0x00000000
+get the remaining time of a deleted timer: the output is 0: 0x00000001
+get the remaining time of a deleted timer: the output is below the bound: 0x00000001
+get the remaining time of U: 0x80028241
+get the remaining time of U: the output is untouched: 0x00000000
+get the remaining time of U: the output is 0: 0x00000001
+get the remaining time of U: the output is below the bound: 0x00000001
+cancel of a stopped timer: 0x00000000
+cancel of a stopped timer: the output is untouched: 0x00000000
+cancel of a stopped timer: the output is 0: 0x00000001
+cancel of a started timer: 0x00000000
+cancel of a started timer: the output is untouched: 0x00000000
+cancel of a started timer: the output is 0: 0x00000001
+cancel of a started timer with an event: 0x00000000
+cancel of a started timer with an event: the output is untouched: 0x00000000
+cancel of a started timer with an event: the output is 0: 0x00000001
+cancel of a timer that ran and stopped: 0x00000000
+cancel of a timer that ran and stopped: the output is untouched: 0x00000000
+cancel of a timer that ran and stopped: the output is 0: 0x00000001
+cancel of a deleted timer: 0x80028241
+cancel of a deleted timer: the output is untouched: 0x00000000
+cancel of a deleted timer: the output is 0: 0x00000001
+cancel of U: 0x80028241
+cancel of U: the output is untouched: 0x00000000
+cancel of U: the output is 0: 0x00000001
+find the base of a freed spacer: 0x80022007
+get the time of a stopped timer with an event, room for all of it: 0x00000000
+get the time of a stopped timer with an event, room for all of it: the bytes it changed: 0x000000FF
+get the time of a stopped timer with an event, 6 bytes before the end: 0x80022005
+get the time of a stopped timer with an event, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the time of a stopped timer with an event, 2 bytes before the end: 0x80022005
+get the time of a stopped timer with an event, 2 bytes before the end: the bytes it changed: 0x00000003
+get the time of a deleted timer, room for all of it: 0x80028241
+get the time of a deleted timer, room for all of it: the bytes it changed: 0x000000FF
+get the time of a deleted timer, 6 bytes before the end: 0x80022005
+get the time of a deleted timer, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the time of a deleted timer, 2 bytes before the end: 0x80022005
+get the time of a deleted timer, 2 bytes before the end: the bytes it changed: 0x00000003
+get the time of U, room for all of it: 0x80028241
+get the time of U, room for all of it: the bytes it changed: 0x000000FF
+get the time of U, 6 bytes before the end: 0x80022005
+get the time of U, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the time of U, 2 bytes before the end: 0x80022005
+get the time of U, 2 bytes before the end: the bytes it changed: 0x00000003
+get the base of a stopped timer with an event, room for all of it: 0x00000000
+get the base of a stopped timer with an event, room for all of it: the bytes it changed: 0x000000FF
+get the base of a stopped timer with an event, 6 bytes before the end: 0x80022005
+get the base of a stopped timer with an event, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the base of a stopped timer with an event, 2 bytes before the end: 0x80022005
+get the base of a stopped timer with an event, 2 bytes before the end: the bytes it changed: 0x00000003
+get the base of a deleted timer, room for all of it: 0x80028241
+get the base of a deleted timer, room for all of it: the bytes it changed: 0x000000FF
+get the base of a deleted timer, 6 bytes before the end: 0x80022005
+get the base of a deleted timer, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the base of a deleted timer, 2 bytes before the end: 0x80022005
+get the base of a deleted timer, 2 bytes before the end: the bytes it changed: 0x00000003
+get the base of U, room for all of it: 0x80028241
+get the base of U, room for all of it: the bytes it changed: 0x000000FF
+get the base of U, 6 bytes before the end: 0x80022005
+get the base of U, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the base of U, 2 bytes before the end: 0x80022005
+get the base of U, 2 bytes before the end: the bytes it changed: 0x00000003
+get the remaining time of a stopped timer with an event, room for all of it: 0x00000000
+get the remaining time of a stopped timer with an event, room for all of it: the bytes it changed: 0x000000FF
+get the remaining time of a stopped timer with an event, 6 bytes before the end: 0x80022005
+get the remaining time of a stopped timer with an event, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the remaining time of a stopped timer with an event, 2 bytes before the end: 0x80022005
+get the remaining time of a stopped timer with an event, 2 bytes before the end: the bytes it changed: 0x00000003
+get the remaining time of a deleted timer, room for all of it: 0x80028241
+get the remaining time of a deleted timer, room for all of it: the bytes it changed: 0x000000FF
+get the remaining time of a deleted timer, 6 bytes before the end: 0x80022005
+get the remaining time of a deleted timer, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the remaining time of a deleted timer, 2 bytes before the end: 0x80022005
+get the remaining time of a deleted timer, 2 bytes before the end: the bytes it changed: 0x00000003
+get the remaining time of U, room for all of it: 0x80028241
+get the remaining time of U, room for all of it: the bytes it changed: 0x000000FF
+get the remaining time of U, 6 bytes before the end: 0x80022005
+get the remaining time of U, 6 bytes before the end: the bytes it changed: 0x0000003F
+get the remaining time of U, 2 bytes before the end: 0x80022005
+get the remaining time of U, 2 bytes before the end: the bytes it changed: 0x00000003
+cancel of a deleted timer, room for all of it: 0x80028241
+cancel of a deleted timer, room for all of it: the bytes it changed: 0x0000000F
+cancel of a deleted timer, 2 bytes before the end: 0x80022005
+cancel of a deleted timer, 2 bytes before the end: the bytes it changed: 0x00000003
+cancel of U, room for all of it: 0x80028241
+cancel of U, room for all of it: the bytes it changed: 0x0000000F
+cancel of U, 2 bytes before the end: 0x80022005
+cancel of U, 2 bytes before the end: the bytes it changed: 0x00000003
+get the time of a stopped timer into a NULL pointer: 0x80020006
+get the time of a started timer into a NULL pointer: 0x80020006
+get the time of a deleted timer into a NULL pointer: 0x80028241
+get the time of U into a NULL pointer: 0x80028241
+get the base of a stopped timer into a NULL pointer: 0x80020006
+get the base of a started timer into a NULL pointer: 0x80020006
+get the base of a deleted timer into a NULL pointer: 0x80028241
+get the base of U into a NULL pointer: 0x80028241
+get the remaining time of a stopped timer into a NULL pointer: 0x80020006
+get the remaining time of a started timer into a NULL pointer: 0x80020006
+get the remaining time of a deleted timer into a NULL pointer: 0x80028241
+get the remaining time of U into a NULL pointer: 0x80028241
+cancel of a stopped timer into a NULL pointer: 0x00000000
+cancel of a started timer into a NULL pointer: 0x00000000
+cancel of a deleted timer into a NULL pointer: 0x80028241
+cancel of U into a NULL pointer: 0x80028241
+DONE

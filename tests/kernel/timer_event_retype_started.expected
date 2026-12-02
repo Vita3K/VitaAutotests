@@ -1,0 +1,46 @@
+set to pulse: the set of a one shot set event of 5 s: 0x00000000
+set to pulse: start: 0x00000000
+set to pulse: the set of a one shot pulse event of 30 s: 0x00000000
+set to pulse: the info call: 0x00000000
+set to pulse: the info type: 0x00000001
+set to pulse: the info repeat setting: 0x00000000
+set to pulse: the info interval is 30 s: 0x00000001
+set to pulse: the info says the timer is active: 0x00000001
+set to pulse: the schedule is at least the time before the set plus 30 s: 0x00000001
+set to pulse: the schedule is at most the time after the set plus 30 s: 0x00000001
+repeat cleared: the set of a repeating set event of 5 s: 0x00000000
+repeat cleared: start: 0x00000000
+repeat cleared: the info call before: 0x00000000
+repeat cleared: the info repeat setting before: 0x00000001
+repeat cleared: the set of a one shot pulse event of 30 s: 0x00000000
+repeat cleared: the info call: 0x00000000
+repeat cleared: the info type: 0x00000001
+repeat cleared: the info repeat setting: 0x00000000
+repeat cleared: the info interval is 30 s: 0x00000001
+pulse to set: the set of a repeating pulse event of 300 ms: 0x00000000
+pulse to set: start: 0x00000000
+pulse to set: the first wait with a 3 s timeout: 0x00000000
+pulse to set: the set of a one shot set event of 300 ms: 0x00000000
+pulse to set: the second wait with a 3 s timeout: 0x00000000
+pulse to set: the second wait's bits: 0x00008000
+pulse to set: a poll right after the second wait: 0x00000000
+pulse to set: the clear: 0x00000000
+pulse to set: the third wait with a 2 s timeout: 0x80028005
+repeat to one shot: the set of a repeating set event of 300 ms: 0x00000000
+repeat to one shot: start: 0x00000000
+repeat to one shot: the first wait with a 3 s timeout: 0x00000000
+repeat to one shot: the set of a one shot set event of 1 s: 0x00000000
+repeat to one shot: the info call: 0x00000000
+repeat to one shot: the info repeat setting: 0x00000000
+repeat to one shot: the clear before the second wait: 0x00000000
+repeat to one shot: the second wait with a 3 s timeout: 0x00000000
+repeat to one shot: it returned over 700 ms after the set: 0x00000001
+repeat to one shot: it returned under 2 s after the set: 0x00000001
+repeat to one shot: the clear after the second wait: 0x00000000
+repeat to one shot: the third wait with a 3 s timeout: 0x80028005
+short to long: the set of a one shot set event of 300 ms: 0x00000000
+short to long: start: 0x00000000
+short to long: the set of a one shot set event of 5 s: 0x00000000
+short to long: the wait with a 1 s timeout: 0x80028005
+short to long: a poll right after the wait: 0x80028202
+DONE
