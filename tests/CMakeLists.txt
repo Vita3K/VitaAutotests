@@ -874,6 +874,7 @@ vita_create_stubs(probe_lib_importer_stubs probe_lib_importer ${CMAKE_CURRENT_SO
 
 vita_test(memblock memory/memblock.c)
 vita_test(memblock_native_layout memory/memblock_native_layout.c)
+vita_test(memblock_kernel_half memory/memblock_kernel_half.c)
 vita_test(memblock_contents memory/memblock_contents.c)
 vita_test(memblock_opt_attrs memory/memblock_opt_attrs.c)
 vita_test(memblock_opt_effects memory/memblock_opt_effects.c)

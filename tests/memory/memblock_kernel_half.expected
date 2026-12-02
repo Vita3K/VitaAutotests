@@ -1,0 +1,9 @@
+info by addr at 0x00100000: 0x80022007
+info by addr: the same up to 0x5FFFFFFC: 0x00000001
+find by addr, size 0 at 0x00100000: 0x80022007
+find by addr, size 0: the same up to 0x5FFFFFFC: 0x00000001
+find by addr, size 4 at 0x00100000: 0x80022007
+find by addr, size 4: the same up to 0x5FFFFFFC: 0x00000001
+info by range, size 4 at 0x00100000: 0x80022007
+info by range, size 4: the same up to 0x5FFFFFFC: 0x00000001
+DONE
