@@ -1,0 +1,17 @@
+getstat of app0:sce_sys/param.sfo: 0x00000000
+open of app0:sce_sys/param.sfo: 0x00000000
+getstat of APP0:sce_sys/param.sfo: 0x80010013
+open of APP0:sce_sys/param.sfo: 0x80010013
+getstat of app0:APP0:sce_sys/param.sfo: 0x80010016
+open of app0:APP0:sce_sys/param.sfo: 0x80010016
+getstat of app0:app0:sce_sys/param.sfo: 0x80010016
+open of app0:app0:sce_sys/param.sfo: 0x80010016
+getstat of app0:APP0:/sce_sys/param.sfo: 0x80010016
+open of app0:APP0:/sce_sys/param.sfo: 0x80010016
+getstat of app0:/app0:/sce_sys/param.sfo: 0x80010016
+open of app0:/app0:/sce_sys/param.sfo: 0x80010016
+getstat of ux0:/ux0:/data: 0x80010016
+open of ux0:/ux0:/data: 0x80010016
+getstat of ux0:ux0:/data: 0x80010016
+open of ux0:ux0:/data: 0x80010016
+DONE
