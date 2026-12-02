@@ -1,0 +1,5 @@
+size 0x40: pairs of calls that gave the same bytes: 0x00000000
+size 0x40: every pair differs in more than half of its bytes: 0x00000001
+size 0x8: pairs of calls that gave the same bytes: 0x00000000
+size 0x8: every pair differs in more than half of its bytes: 0x00000001
+DONE
