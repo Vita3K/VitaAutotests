@@ -1,0 +1,38 @@
+create the dormant thread: 0x00000000
+create the event flag: 0x00000000
+the main thread: wait sema, count 0: 0x8002000F
+the main thread: wait sema CB, count 0: 0x8002000F
+the main thread: poll sema, count 0: 0x8002000F
+the main thread: signal sema, count -1: 0x8002000F
+the main thread: cancel rwlock, flag 2: 0x8002000A
+the main thread: send msgpipe vector, mode 0xFF: 0x80020010
+the main thread: unregister vblank start callback: 0x800280A3
+the main thread: threadmgr UID class: 0x00000001
+a dormant thread: wait sema, count 0: 0x8002000F
+a dormant thread: wait sema CB, count 0: 0x8002000F
+a dormant thread: poll sema, count 0: 0x8002000F
+a dormant thread: signal sema, count -1: 0x8002000F
+a dormant thread: cancel rwlock, flag 2: 0x8002000A
+a dormant thread: send msgpipe vector, mode 0xFF: 0x80020010
+a dormant thread: unregister vblank start callback: 0x800280A3
+a dormant thread: threadmgr UID class: 0x00000001
+an event flag: wait sema, count 0: 0x8002000F
+an event flag: wait sema CB, count 0: 0x8002000F
+an event flag: poll sema, count 0: 0x8002000F
+an event flag: signal sema, count -1: 0x8002000F
+an event flag: cancel rwlock, flag 2: 0x8002000A
+an event flag: send msgpipe vector, mode 0xFF: 0x80020010
+an event flag: unregister vblank start callback: 0x800280A3
+an event flag: threadmgr UID class: 0x00000003
+a UID nothing has: wait sema, count 0: 0x80028101
+a UID nothing has: wait sema CB, count 0: 0x80028101
+a UID nothing has: poll sema, count 0: 0x80028101
+a UID nothing has: signal sema, count -1: 0x80028101
+a UID nothing has: cancel rwlock, flag 2: 0x800281E1
+a UID nothing has: send msgpipe vector, mode 0xFF: 0x80028221
+a UID nothing has: unregister vblank start callback: 0x800280A1
+a UID nothing has: threadmgr UID class: 0x80024501
+the exiting thread signalled: 0x00000000
+after exit delete: threadmgr UID class: 0x80024501
+after exit delete: wait sema, count 0: 0x80028101
+DONE
