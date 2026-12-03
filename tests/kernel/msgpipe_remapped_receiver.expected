@@ -1,0 +1,18 @@
+the waiter waits on the pipe: 0x00000001
+free the block: 0x00000000
+the first send's result: 0x80022005
+the first send's size: 0x0000DEAD
+the new block has the same address: 0x00000001
+the second send's result: 0x00000000
+the second send's size: 0x00000008
+the waiter's result: 0x80028005
+the waiter's size: 0x00000008
+the waiter's byte 1: 0x00000061
+the waiter's byte 8: 0x00000068
+the waiter's byte 9: 0x0000002E
+the waiter's byte 16: 0x0000002E
+the try receive of what is left: 0x00000000
+its size: 0x00000008
+its first byte: 0x00000069
+its eighth byte: 0x00000070
+DONE
