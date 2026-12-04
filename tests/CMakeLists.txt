@@ -764,6 +764,7 @@ vita_test(multi_events_cb_passes kernel/multi_events_cb_passes.c)
 vita_test(multi_events_suspend kernel/multi_events_suspend.c)
 vita_test(multi_events_uid_map kernel/multi_events_uid_map.c)
 vita_test(multi_events_cancel_kinds kernel/multi_events_cancel_kinds.c)
+vita_test(event_cancel_pipe_waiters kernel/event_cancel_pipe_waiters.c)
 vita_test(multi_events_delete_bit kernel/multi_events_delete_bit.c)
 vita_test(multi_events_pulse_notify kernel/multi_events_pulse_notify.c)
 
