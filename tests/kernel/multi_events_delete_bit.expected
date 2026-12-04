@@ -1,0 +1,58 @@
+timer: delete: 0x00000000
+timer: M1 call: 0x00000001
+timer: M1 entry 0 is X (1) or F (2): 0x00000001
+timer: M1 entry 0 result: 0x00000000
+timer: M1 entry 0 bits: 0x00000008
+timer: M1 entry 0 user data high half is the main thread: 0x00000001
+timer: M1 entry 0 user data low half is the process: 0x00000001
+timer: M2 call: 0x00000001
+timer: M2 entry 0 is X (1) or F (2): 0x00000001
+timer: M2 entry 0 result: 0x80028006
+timer: M2 entry 0 bits: 0x00000010
+timer: M2 entry 0 user data high half is the main thread: 0x00000000
+timer: M2 entry 0 user data low half is the process: 0x00000000
+timer: M2 entry 0 user data: 0x00000000
+pipe: delete: 0x00000000
+pipe: M1 call: 0x00000001
+pipe: M1 entry 0 is X (1) or F (2): 0x00000001
+pipe: M1 entry 0 result: 0x00000000
+pipe: M1 entry 0 bits: 0x00000008
+pipe: M1 entry 0 user data high half is the main thread: 0x00000001
+pipe: M1 entry 0 user data low half is the process: 0x00000001
+pipe: M2 call: 0x00000001
+pipe: M2 entry 0 is X (1) or F (2): 0x00000001
+pipe: M2 entry 0 result: 0x80028006
+pipe: M2 entry 0 bits: 0x00000010
+pipe: M2 entry 0 user data high half is the main thread: 0x00000000
+pipe: M2 entry 0 user data low half is the process: 0x00000000
+pipe: M2 entry 0 user data: 0x00000000
+simple event: delete: 0x00000000
+simple event: M1 call: 0x00000001
+simple event: M1 entry 0 is X (1) or F (2): 0x00000001
+simple event: M1 entry 0 result: 0x00000000
+simple event: M1 entry 0 bits: 0x00000008
+simple event: M1 entry 0 user data high half is the main thread: 0x00000001
+simple event: M1 entry 0 user data low half is the process: 0x00000001
+simple event: M2 call: 0x00000001
+simple event: M2 entry 0 is X (1) or F (2): 0x00000001
+simple event: M2 entry 0 result: 0x80028006
+simple event: M2 entry 0 bits: 0x00000010
+simple event: M2 entry 0 user data high half is the main thread: 0x00000000
+simple event: M2 entry 0 user data low half is the process: 0x00000000
+simple event: M2 entry 0 user data: 0x00000000
+timer, AND: DeleteTimer: 0x00000000
+timer, AND: still waits: 0x00000001
+timer, AND: set F: 0x00000000
+timer, AND: M1 call: 0x00000002
+timer, AND: M1 entry 0 is X (1) or F (2): 0x00000001
+timer, AND: M1 entry 0 result: 0x00000000
+timer, AND: M1 entry 0 bits: 0x00000008
+timer, AND: M1 entry 0 user data high half is the main thread: 0x00000001
+timer, AND: M1 entry 0 user data low half is the process: 0x00000001
+timer, AND: M1 entry 1 is X (1) or F (2): 0x00000002
+timer, AND: M1 entry 1 result: 0x00000000
+timer, AND: M1 entry 1 bits: 0x01000000
+timer, AND: M1 entry 1 user data high half is the main thread: 0x00000000
+timer, AND: M1 entry 1 user data low half is the process: 0x00000000
+timer, AND: M1 entry 1 user data: 0x00000022
+DONE

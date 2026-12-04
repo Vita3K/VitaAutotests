@@ -1,0 +1,35 @@
+no match: the set of E with B: 0x00000000
+no match: T still waits: 0x00000001
+no match: E's waiters: 0x00000001
+no match: the pulse of E with C: 0x00000000
+no match: T still waits after the pulse: 0x00000001
+no match: the call: 0x00000001
+no match: entry 0 is for F: 0x00000001
+no match: entry 0 bits: 0x02000000
+no match: entry 0 user data: 0x00000022
+no match: E's pattern after: 0x02000004
+scan consume: the call: 0x00000001
+scan consume: entry 0 bits: 0x01000000
+scan consume: E's pattern after: 0x08000004
+set consume: the call: 0x00000001
+set consume: entry 0 bits: 0x01000000
+set consume: entry 0 user data: 0x00000033
+set consume: E's pattern after: 0x08000004
+delete then timeout: T still waits after the delete: 0x00000001
+delete then timeout: the call: 0x80028005
+delete then timeout: entry 0 is for a: 0x00000001
+delete then timeout: entry 0 result: 0x80028006
+delete then timeout: entry 0 bits: 0x00000010
+delete then timeout: entry 0 user data: 0x00000000
+counts after one wait: after A ends: E1 waiting threads: 0x00000002
+counts after one wait: after A ends: E2 waiting threads: 0x00000000
+counts after one wait: after B ends: E1 waiting threads: 0x00000000
+pattern bits: set 0x10000: 0x8002000D
+pattern bits: pulse 0x10000: 0x8002000D
+pattern bits: cancel with set pattern 0x10000: 0x8002000D
+pattern bits: cancel with set pattern 0x10000: the count it wrote: 0x00000000
+pattern bits: set 0x20000: 0x8002000D
+pattern bits: set 0x80000: 0x8002000D
+pattern bits: set 0x00800000: 0x8002000D
+pattern bits: E's pattern after: 0x00000004
+DONE

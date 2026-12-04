@@ -1,0 +1,64 @@
+set pattern, plain cancel: the cancel: 0x00000000
+set pattern, plain cancel: the count: 0x00000001
+set pattern, plain cancel: M's call: 0x00000001
+set pattern, plain cancel: entry 0 is for: 0x00000001
+set pattern, plain cancel: entry 0 result: 0x80028007
+set pattern, plain cancel: entry 0 bits: 0x00000010
+set pattern, plain cancel: entry 0 user data: 0x00000000
+set pattern, plain cancel: E's pattern after: 0x02000004
+set pattern, plain cancel: the poll of B: 0x00000000
+set pattern, plain cancel: the poll's user data: 0x00000011
+set pattern, C: the cancel: 0x00000000
+set pattern, C: the count: 0x00000001
+set pattern, C: M's call: 0x00000001
+set pattern, C: entry 0 is for: 0x00000001
+set pattern, C: entry 0 result: 0x80028007
+set pattern, C: entry 0 bits: 0x00000010
+set pattern, C: entry 0 user data: 0x00000000
+set pattern, C: E's pattern after: 0x04000000
+set pattern, C: the poll of C: 0x00000000
+set pattern, C: the poll's user data: 0x00000055
+set pattern, the waited bit, AND: the cancel: 0x00000000
+set pattern, the waited bit, AND: the count: 0x00000001
+set pattern, the waited bit, AND: M still waits after the cancel: 0x00000001
+set pattern, the waited bit, AND: E's pattern after: 0x01000000
+set pattern, the waited bit, AND: E's waiting threads after: 0x00000000
+set pattern, the waited bit, AND: the set of F: 0x00000000
+set pattern, the waited bit, AND: M's call: 0x00000002
+set pattern, the waited bit, AND: entry 0 is for: 0x00000001
+set pattern, the waited bit, AND: entry 0 result: 0x80028007
+set pattern, the waited bit, AND: entry 0 bits: 0x00000010
+set pattern, the waited bit, AND: entry 0 user data: 0x00000000
+set pattern, the waited bit, AND: entry 1 is for: 0x00000002
+set pattern, the waited bit, AND: entry 1 result: 0x00000000
+set pattern, the waited bit, AND: entry 1 bits: 0x01000000
+set pattern, the waited bit, AND: entry 1 user data: 0x00000022
+pipe cancel, node only: the cancel: 0x00000000
+pipe cancel, node only: senders counted: 0x00000000
+pipe cancel, node only: receivers counted: 0x00000000
+pipe cancel, node only: M still waits after the cancel: 0x00000001
+pipe cancel, node only: the try send: 0x00000000
+pipe cancel, node only: M's call: 0x00000001
+pipe cancel, node only: entry 0 is for: 0x00000001
+pipe cancel, node only: entry 0 result: 0x00000000
+pipe cancel, node only: entry 0 bits: 0x00000001
+pipe cancel, node only: entry 0 user data high half: 0x00000004
+pipe cancel, receiver and node: the cancel: 0x00000000
+pipe cancel, receiver and node: senders counted: 0x00000000
+pipe cancel, receiver and node: receivers counted: 0x00000001
+pipe cancel, receiver and node: R's result: 0x80028007
+pipe cancel, receiver and node: M still waits after the cancel: 0x00000001
+pipe cancel, receiver and node: M's call: 0x00000001
+pipe cancel, receiver and node: entry 0 is for: 0x00000002
+pipe cancel, receiver and node: entry 0 bits: 0x01000000
+pipe cancel, receiver and node: entry 0 user data: 0x00000022
+pipe cancel, data exist bit: the cancel: 0x00000000
+pipe cancel, data exist bit: the data exist bit after the cancel: 0x00000000
+pipe cancel, data exist bit: the sent bit after the cancel: 0x00000001
+pipe cancel, data exist bit: M waits: 0x00000001
+pipe cancel, data exist bit: the second try send: 0x00000000
+pipe cancel, data exist bit: M's call: 0x00000001
+pipe cancel, data exist bit: entry 0 is for: 0x00000001
+pipe cancel, data exist bit: entry 0 bits: 0x00010000
+pipe cancel, data exist bit: entry 0 user data high half: 0x00000004
+DONE

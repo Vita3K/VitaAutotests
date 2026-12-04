@@ -1,0 +1,45 @@
+M queued ahead: M still waits after the first set: 0x00000000
+M queued ahead: S still waits after the first set: 0x00000001
+M queued ahead: L still waits after the first set: 0x00000001
+M queued ahead: M's call: 0x00000001
+M queued ahead: M's entry 0 is for E: 0x00000001
+M queued ahead: S still waits after the second set: 0x00000000
+M queued ahead: L still waits after the second set: 0x00000001
+M queued ahead: L's wait: 0x80028007
+M behind an equal: S still waits after the first set: 0x00000000
+M behind an equal: M still waits after the first set: 0x00000001
+M behind an equal: M still waits after the second set: 0x00000000
+M behind an equal: M's call: 0x00000001
+M raised to equal S: raise M: 0x00000000
+M raised to equal S: S still waits after the first set: 0x00000000
+M raised to equal S: M still waits after the first set: 0x00000001
+M raised to equal S: L still waits after the first set: 0x00000001
+M raised to equal S: M still waits after the second set: 0x00000000
+M raised to equal S: L still waits after the second set: 0x00000001
+M raised to equal S: M's call: 0x00000001
+M raised to equal S: M's entry 0 is for E: 0x00000001
+M raised to equal S: L's wait: 0x80028007
+M lowered: lower M: 0x00000000
+M lowered: S still waits after the first set: 0x00000000
+M lowered: M still waits after the first set: 0x00000001
+M lowered: M still waits after the second set: 0x00000000
+A twice, M raised: M still waits after the first set: 0x00000001
+A twice, M raised: S still waits after the first set: 0x00000001
+A twice, M raised: M still waits after the second set: 0x00000000
+A twice, M raised: S still waits after the second set: 0x00000001
+A twice, M raised: M's call: 0x00000002
+A twice, M raised: S's wait: 0x80028007
+FIFO, M queued ahead: L still waits after the first set: 0x00000000
+FIFO, M queued ahead: M still waits after the first set: 0x00000001
+AND, E ended, M raised: M still waits after E: 0x00000001
+AND, E ended, M raised: raise M: 0x00000000
+AND, E ended, M raised: E waiting: 0x00000000
+AND, E ended, M raised: F waiting: 0x00000002
+AND, E ended, M raised: M still waits after F: 0x00000000
+AND, E ended, M raised: S still waits: 0x00000001
+AND, E ended, M raised: M's call: 0x00000002
+AND, E ended, M raised: entry 0 is for E: 0x00000001
+AND, E ended, M raised: entry 1 is for F: 0x00000001
+AND, E ended, M raised: M priority: 0x00000080
+AND, E ended, M raised: S's wait: 0x80028007
+DONE

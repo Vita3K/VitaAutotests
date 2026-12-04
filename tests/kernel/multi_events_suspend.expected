@@ -1,0 +1,12 @@
+set while suspended: W's call returned before the resume: 0x00000000
+set while suspended: W's status while suspended: 0x00000100
+set while suspended: the results are untouched: 0x00000000
+W's call: 0x00000001
+entry 0 is for E1: 0x00000001
+entry 0 user data: 0x00000011
+no set: W's wait type while suspended: 0x00020000
+no set: W's status while suspended: 0x00000008
+W waits again after the resume: 0x00000001
+W's call: 0x00000001
+entry 0 is for E2: 0x00000001
+DONE
