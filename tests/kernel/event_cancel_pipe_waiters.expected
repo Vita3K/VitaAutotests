@@ -1,0 +1,28 @@
+receiver: event waiters before the cancel: 0x00000003
+receiver: the event cancel: 0x00000000
+receiver: the count: 0x00000002
+receiver: R still receives after the cancel: 0x00000001
+receiver: P still waits after the cancel: 0x00000000
+receiver: M still waits after the cancel: 0x00000000
+receiver: event waiters after the cancel: 0x00000001
+receiver: the pipe cancel: 0x00000000
+receiver: receivers the pipe cancel counted: 0x00000001
+receiver: R's receive: 0x80028007
+receiver: P's wait: 0x80028007
+receiver: M's call: 0x00000001
+receiver: M's entry 0 is for the pipe: 0x00000001
+receiver: M's entry 0 result: 0x80028007
+sender: a try send was refused: 0x00000000
+sender: S blocked before the cancel: 0x00000001
+sender: event waiters before the cancel: 0x00000002
+sender: the event cancel: 0x00000000
+sender: the count: 0x00000001
+sender: S still sends after the cancel: 0x00000001
+sender: P still waits after the cancel: 0x00000000
+sender: event waiters after the cancel: 0x00000001
+sender: the pattern after the cancel: 0x00000000
+sender: the pipe cancel: 0x00000000
+sender: senders the pipe cancel counted: 0x00000001
+sender: S's send: 0x80028007
+sender: P's wait: 0x80028007
+DONE
