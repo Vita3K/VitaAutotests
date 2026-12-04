@@ -1,0 +1,37 @@
+deadline shared: the notify: 0x00000000
+deadline shared: the call: 0x80028005
+deadline shared: runs of the callback: 0x00000001
+deadline shared: it returned before 1.4 s: 0x00000001
+deadline shared: the time left: 0x00000000
+deadline during the top callback: the call: 0x80028005
+deadline during the top callback: the time left: 0x00000000
+deadline during the top callback: runs of the callback: 0x00000001
+deadline during the top callback: it returned right after the callback: 0x00000001
+count 0: the call: 0x00000000
+count 0: runs of the callback when it returned: 0x00000001
+count 0: the time left is the one passed: 0x00000001
+count 0: the wait type inside the callback: 0x00000000
+count 0: runs after a check: 0x00000001
+set wake: the wait type: 0x80020000
+set wake: the wait UID is 0x80000000: 0x00000001
+set wake: runs of the callback before the set: 0x00000001
+set wake: the call: 0x00000001
+set wake: entry 0 user data: 0x00000066
+set wake: runs of the callback when it returned: 0x00000002
+set wake: runs after a check: 0x00000002
+two notifies: first notify: T waits again: 0x00000001
+two notifies: second notify: the notify: 0x00000000
+two notifies: T waits again: 0x00000001
+two notifies: runs of the callback: 0x00000002
+two notifies: T's call: 0x00000001
+two notifies: entry 0 is for F: 0x00000001
+callback returns negative: the call: 0x80028005
+callback returns negative: runs of the callback: 0x00000001
+callback returns negative: the call waited out its timeout: 0x00000001
+callback returns negative: a notify of C after: 0x800280A1
+non CB: the notify: 0x00000000
+non CB: T still waits after the notify: 0x00000001
+non CB: T's call: 0x00000001
+non CB: runs of the callback when it returned: 0x00000000
+non CB: runs after a check: 0x00000001
+DONE

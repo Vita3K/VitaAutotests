@@ -1,0 +1,69 @@
+pulse, node then plain: the pulse: 0x00000000
+pulse, node then plain: E1's pattern after the pulse: 0x00000004
+pulse, node then plain: E1's waiting threads after the pulse: 0x00000000
+pulse, node then plain: T's call: 0x00000001
+pulse, node then plain: T's entry 0 is for the event: 0x00000001
+pulse, node then plain: T's entry 0 bits: 0x01000000
+pulse, node then plain: T's entry 0 user data: 0x00000022
+pulse, node then plain: P's call: 0x00000000
+pulse, node then plain: P's bits: 0x01000000
+pulse, node then plain: P's user data: 0x00000022
+plain then node: the pulse: 0x00000000
+plain then node: E1's pattern after the pulse: 0x00000004
+plain then node: E1's waiting threads after the pulse: 0x00000000
+plain then node: T's call: 0x00000001
+plain then node: T's entry 0 is for the event: 0x00000001
+plain then node: T's entry 0 bits: 0x01000000
+plain then node: T's entry 0 user data: 0x00000022
+plain then node: P's call: 0x00000000
+plain then node: P's bits: 0x01000000
+plain then node: P's user data: 0x00000022
+auto reset, node then plain: E1's pattern after the pulse: 0x00000004
+auto reset, node then plain: E1's waiting threads after the pulse: 0x00000001
+auto reset, node then plain: P still waits after the pulse: 0x00000001
+auto reset, node then plain: T's entry 0 is for the event: 0x00000001
+auto reset, node then plain: T's entry 0 bits: 0x01000000
+auto reset, node then plain: T's entry 0 user data: 0x00000022
+auto reset, node then plain: P's user data: 0x00000033
+auto reset, node then plain: E1's pattern at the end: 0x00000004
+auto reset, plain then node: T still waits after the pulse: 0x00000001
+auto reset, plain then node: P's user data: 0x00000022
+auto reset, plain then node: T's entry 0 is for the event: 0x00000001
+auto reset, plain then node: T's entry 0 bits: 0x01000000
+auto reset, plain then node: T's entry 0 user data: 0x00000044
+pulse notify completes: E's pattern after the pulse: 0x00000004
+pulse notify completes: E's waiting threads after the pulse: 0x00000000
+pulse notify completes: the callback's notifications after the pulse: 0x00000001
+pulse notify completes: T's status after the pulse: 0x00000002
+pulse notify completes: T's wait type after the pulse: 0x00000000
+pulse notify completes: runs of the callback: 0x00000001
+pulse notify completes: the callback's argument: 0x00000044
+pulse notify completes: E's pattern in the callback: 0x00000004
+pulse notify completes: T's call: 0x00000001
+pulse notify completes: T's entry 0 is for the event: 0x00000001
+pulse notify completes: T's entry 0 bits: 0x01000000
+pulse notify completes: T's entry 0 user data: 0x00000066
+pulse notify completes: runs of the callback when the call returned: 0x00000001
+pulse notify other bit: E's waiting threads after the pulse: 0x00000001
+pulse notify other bit: the callback's notifications after the pulse: 0x00000001
+pulse notify other bit: runs of the callback: 0x00000001
+pulse notify other bit: E's pattern in the callback: 0x00000004
+pulse notify other bit: T waits again: 0x00000001
+pulse notify other bit: T's call: 0x00000001
+pulse notify other bit: T's entry 0 is for the event: 0x00000001
+pulse notify other bit: T's entry 0 bits: 0x01000000
+pulse notify other bit: T's entry 0 user data: 0x00000000
+notify mask: the set with bit 0x1: 0x8002000D
+notify mask: the set with bit 0x800000: 0x8002000D
+notify mask: the pulse with bit 0x10000: 0x8002000D
+notify mask: the set with an unknown UID: 0x80028201
+notify mask: the pulse with an unknown UID: 0x80028201
+notify mask: the callback's notifications: 0x00000000
+notify mask: T still waits: 0x00000001
+notify mask: E's pattern: 0x00000004
+notify mask: T's call: 0x00000001
+notify mask: T's entry 0 is for the event: 0x00000001
+notify mask: T's entry 0 bits: 0x01000000
+notify mask: T's entry 0 user data: 0x00000077
+notify mask: runs of the callback: 0x00000000
+DONE

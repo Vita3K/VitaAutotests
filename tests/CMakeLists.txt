@@ -757,6 +757,15 @@ vita_test(multi_events_cancel_after_end kernel/multi_events_cancel_after_end.c)
 vita_test(multi_events_two_handles kernel/multi_events_two_handles.c)
 vita_test(multi_events_plain_mix kernel/multi_events_plain_mix.c)
 vita_test(multi_events_and_pulse kernel/multi_events_and_pulse.c)
+vita_test(multi_events_null_pointers kernel/multi_events_null_pointers.c)
+vita_test(multi_events_prio_insert kernel/multi_events_prio_insert.c)
+vita_test(multi_events_set_walk kernel/multi_events_set_walk.c)
+vita_test(multi_events_cb_passes kernel/multi_events_cb_passes.c)
+vita_test(multi_events_suspend kernel/multi_events_suspend.c)
+vita_test(multi_events_uid_map kernel/multi_events_uid_map.c)
+vita_test(multi_events_cancel_kinds kernel/multi_events_cancel_kinds.c)
+vita_test(multi_events_delete_bit kernel/multi_events_delete_bit.c)
+vita_test(multi_events_pulse_notify kernel/multi_events_pulse_notify.c)
 
 # The module module_start_thread and module_start_vfp load. vita_create_self runs in a function, since it adds its flags
 # to the scope it runs in, where they would also apply to the test vpk's self.

@@ -1,0 +1,24 @@
+unknown, semaphore, A: the call: 0x00000003
+unknown, semaphore, A: entry 0 is the list's item: 0x00000001
+unknown, semaphore, A: entry 0 result: 0x80028201
+unknown, semaphore, A: entry 1 is the list's item: 0x00000002
+unknown, semaphore, A: entry 1 result: 0x80028201
+unknown, semaphore, A: entry 2 is the list's item: 0x00000003
+unknown, semaphore, A: entry 2 result: 0x00000000
+unknown, deleted, A: the call: 0x00000003
+unknown, deleted, A: entry 0 is the list's item: 0x00000001
+unknown, deleted, A: entry 0 result: 0x80028201
+unknown, deleted, A: entry 1 is the list's item: 0x00000001
+unknown, deleted, A: entry 1 result: 0x80028201
+unknown, deleted, A: entry 2 is the list's item: 0x00000003
+unknown, deleted, A: entry 2 result: 0x00000000
+semaphore twice, unknown first: the call: 0x00000004
+semaphore twice, unknown first: entry 0 is the list's item: 0x00000001
+semaphore twice, unknown first: entry 0 result: 0x80028201
+semaphore twice, unknown first: entry 1 is the list's item: 0x00000002
+semaphore twice, unknown first: entry 1 result: 0x80028201
+semaphore twice, unknown first: entry 2 is the list's item: 0x00000002
+semaphore twice, unknown first: entry 2 result: 0x80028201
+semaphore twice, unknown first: entry 3 is the list's item: 0x00000004
+semaphore twice, unknown first: entry 3 result: 0x00000000
+DONE

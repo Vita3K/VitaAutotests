@@ -1,0 +1,18 @@
+no timeout: W waits: 0x00000001
+no timeout: the call: 0x00000001
+no timeout: entry 0 is for E: 0x00000001
+no timeout: entry 0 result: 0x00000000
+no timeout: entry 0 bits: 0x01000000
+no timeout: entry 0 user data: 0x00000011
+no timeout with callbacks: W waits: 0x00000001
+no timeout with callbacks: the call: 0x00000001
+no timeout with callbacks: entry 0 is for E: 0x00000001
+no timeout with callbacks: entry 0 result: 0x00000000
+no timeout with callbacks: entry 0 bits: 0x01000000
+no timeout with callbacks: entry 0 user data: 0x00000011
+OR, an unknown UID and unset B, no results: the call: 0x00000000
+OR, an unknown UID and unset B, no results: the timeout after it is the one passed: 0x00000001
+AND, an unknown UID and unset B, no results: the call: 0x80028005
+AND, an unknown UID and unset B, no results: the timeout after it: 0x00000000
+AND, an unknown UID and unset B, no results: B's waiters after the call: 0x00000000
+DONE
