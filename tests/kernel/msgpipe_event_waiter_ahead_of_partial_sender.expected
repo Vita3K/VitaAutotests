@@ -1,0 +1,90 @@
+the fill send's result: 0x00000000
+the fill send's size: 0x00001000
+S1 waits on the full pipe: S1 is done: 0x00000000
+S1 waits on the full pipe: S1 waits: 0x00000001
+S1 waits on the full pipe: S1's size: 0x00000000
+S1 waits on the full pipe: S2 is done: 0x00000000
+S1 waits on the full pipe: S2 waits: 0x00000000
+S1 waits on the full pipe: S2's size: 0x0000DEAD
+S1 waits on the full pipe: E waits: 0x00000000
+S1 waits on the full pipe: the attr: 0x00002001
+S1 waits on the full pipe: the free size: 0x00000000
+S1 waits on the full pipe: the waiting senders: 0x00000001
+S1 waits on the full pipe: the waiting receivers: 0x00000000
+the first receive of 2: the result: 0x00000000
+the first receive of 2: the size: 0x00000002
+after the first receive: S1 is done: 0x00000000
+after the first receive: S1 waits: 0x00000001
+after the first receive: S1's size: 0x00000000
+after the first receive: S2 is done: 0x00000000
+after the first receive: S2 waits: 0x00000000
+after the first receive: S2's size: 0x0000DEAD
+after the first receive: E waits: 0x00000000
+after the first receive: the attr: 0x00002001
+after the first receive: the free size: 0x00000002
+after the first receive: the waiting senders: 0x00000001
+after the first receive: the waiting receivers: 0x00000000
+E and S2 wait: S1 is done: 0x00000000
+E and S2 wait: S1 waits: 0x00000001
+E and S2 wait: S1's size: 0x00000000
+E and S2 wait: S2 is done: 0x00000000
+E and S2 wait: S2 waits: 0x00000001
+E and S2 wait: S2's size: 0x00000000
+E and S2 wait: E waits: 0x00000001
+E and S2 wait: the attr: 0x00002001
+E and S2 wait: the free size: 0x00000002
+E and S2 wait: the waiting senders: 0x00000003
+E and S2 wait: the waiting receivers: 0x00000000
+the second receive of 2: the result: 0x00000000
+the second receive of 2: the size: 0x00000002
+after the second receive: S1 is done: 0x00000000
+after the second receive: S1 waits: 0x00000001
+after the second receive: S1's size: 0x00000000
+after the second receive: S2 is done: 0x00000001
+after the second receive: S2 waits: 0x00000000
+after the second receive: S2's size: 0x00000004
+after the second receive: E waits: 0x00000001
+after the second receive: the attr: 0x00002001
+after the second receive: the free size: 0x00000000
+after the second receive: the waiting senders: 0x00000002
+after the second receive: the waiting receivers: 0x00000000
+the third receive of 4: the result: 0x00000000
+the third receive of 4: the size: 0x00000004
+after the third receive: S1 is done: 0x00000001
+after the third receive: S1 waits: 0x00000000
+after the third receive: S1's size: 0x00000004
+after the third receive: S2 is done: 0x00000001
+after the third receive: S2 waits: 0x00000000
+after the third receive: S2's size: 0x00000004
+after the third receive: E waits: 0x00000001
+after the third receive: the attr: 0x00002001
+after the third receive: the free size: 0x00000000
+after the third receive: the waiting senders: 0x00000000
+after the third receive: the waiting receivers: 0x00000000
+the receive of the '.' bytes: the result: 0x00000000
+the receive of the '.' bytes: the size: 0x00000FF8
+bytes other than '.' in them: 0x00000000
+the receive of the letters: the result: 0x00000000
+the receive of the letters: the size: 0x00000008
+the letters, in the order received: wxyzabcd: 0x00000000
+after all receives: S1 is done: 0x00000001
+after all receives: S1 waits: 0x00000000
+after all receives: S1's size: 0x00000004
+after all receives: S2 is done: 0x00000001
+after all receives: S2 waits: 0x00000000
+after all receives: S2's size: 0x00000004
+after all receives: E waits: 0x00000001
+after all receives: the attr: 0x00002001
+after all receives: the free size: 0x00001000
+after all receives: the waiting senders: 0x00000000
+after all receives: the waiting receivers: 0x00000000
+S1's result: 0x00000000
+S1's size: 0x00000004
+S2's result: 0x00000000
+S2's size: 0x00000004
+the failed try receive: 0x80028223
+E's result: 0x00000000
+E's bits: 0x00000010
+E's user data, low half: 0x80028223
+E's user data, high half: 0xFFFFFFFF
+DONE

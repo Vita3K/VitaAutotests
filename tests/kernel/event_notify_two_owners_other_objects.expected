@@ -1,0 +1,88 @@
+one notify: T1's registration of its callback to the event: 0x00000000
+one notify: T2's registration of its callback to the event: 0x00000000
+one notify: T3's registration of its callback to the event: 0x00000000
+one notify: the first notify: 0x00000000
+one notify: T1's callback's notifications after the notifies: 0x00000001
+one notify: T2's callback's notifications after the notifies: 0x00000001
+one notify: T3's callback's notifications after the notifies: 0x00000001
+one notify: T1's status after the notifies: 0x00000002
+one notify: T2's status after the notifies: 0x00000002
+one notify: T3's status after the notifies: 0x00000008
+one notify: T1's wait type after the notifies: 0x00000000
+one notify: T2's wait type after the notifies: 0x00000000
+one notify: T3's wait type after the notifies: 0x00000020
+one notify: the waiting threads of the first semaphore after the notifies: 0x00000000
+one notify: the waiting threads of the event flag after the notifies: 0x00000000
+one notify: the waiting threads of the second semaphore after the notifies: 0x00000001
+one notify: runs of T1's callback: 0x00000001
+one notify: T1's notify ID is the event: 0x00000001
+one notify: T1's count: 0x00000001
+one notify: T1's argument: 0x00000055
+one notify: runs of T2's callback: 0x00000001
+one notify: T2's notify ID is the event: 0x00000001
+one notify: T2's count: 0x00000001
+one notify: T2's argument: 0x00000055
+one notify: runs of T3's callback: 0x00000000
+one notify: T3's notify ID is the event: 0x00000000
+one notify: T3's count: 0x00000001
+one notify: T3's argument: 0x00000055
+one notify: the info of T3's callback: 0x00000000
+one notify: T1 waits again: 0x00000001
+one notify: T2 waits again: 0x00000001
+one notify: T3 still waits: 0x00000001
+one notify: the waiting threads of the first semaphore after the runs: 0x00000001
+one notify: the waiting threads of the event flag after the runs: 0x00000001
+one notify: the waiting threads of the second semaphore after the runs: 0x00000001
+one notify: T3's callback's notifications after the runs: 0x00000001
+one notify: the release of T1: 0x00000000
+one notify: the release of T2: 0x00000000
+one notify: the release of T3: 0x00000000
+one notify: T1's wait result: 0x00000000
+one notify: T2's wait result: 0x00000000
+one notify: T3's wait result: 0x00000000
+one notify: runs of T3's callback at the end: 0x00000000
+two notifies: T1's registration of its callback to the event: 0x00000000
+two notifies: T2's registration of its callback to the event: 0x00000000
+two notifies: T3's registration of its callback to the event: 0x00000000
+two notifies: the first notify: 0x00000000
+two notifies: the second notify: 0x00000000
+two notifies: T1's callback's notifications after the notifies: 0x00000002
+two notifies: T2's callback's notifications after the notifies: 0x00000002
+two notifies: T3's callback's notifications after the notifies: 0x00000002
+two notifies: T1's status after the notifies: 0x00000002
+two notifies: T2's status after the notifies: 0x00000002
+two notifies: T3's status after the notifies: 0x00000008
+two notifies: T1's wait type after the notifies: 0x00000000
+two notifies: T2's wait type after the notifies: 0x00000000
+two notifies: T3's wait type after the notifies: 0x00000020
+two notifies: the waiting threads of the first semaphore after the notifies: 0x00000000
+two notifies: the waiting threads of the event flag after the notifies: 0x00000000
+two notifies: the waiting threads of the second semaphore after the notifies: 0x00000001
+two notifies: runs of T1's callback: 0x00000001
+two notifies: T1's notify ID is the event: 0x00000001
+two notifies: T1's count: 0x00000002
+two notifies: T1's argument: 0x00000066
+two notifies: runs of T2's callback: 0x00000001
+two notifies: T2's notify ID is the event: 0x00000001
+two notifies: T2's count: 0x00000002
+two notifies: T2's argument: 0x00000066
+two notifies: runs of T3's callback: 0x00000000
+two notifies: T3's notify ID is the event: 0x00000000
+two notifies: T3's count: 0x00000002
+two notifies: T3's argument: 0x00000066
+two notifies: the info of T3's callback: 0x00000000
+two notifies: T1 waits again: 0x00000001
+two notifies: T2 waits again: 0x00000001
+two notifies: T3 still waits: 0x00000001
+two notifies: the waiting threads of the first semaphore after the runs: 0x00000001
+two notifies: the waiting threads of the event flag after the runs: 0x00000001
+two notifies: the waiting threads of the second semaphore after the runs: 0x00000001
+two notifies: T3's callback's notifications after the runs: 0x00000002
+two notifies: the release of T1: 0x00000000
+two notifies: the release of T2: 0x00000000
+two notifies: the release of T3: 0x00000000
+two notifies: T1's wait result: 0x00000000
+two notifies: T2's wait result: 0x00000000
+two notifies: T3's wait result: 0x00000000
+two notifies: runs of T3's callback at the end: 0x00000000
+DONE

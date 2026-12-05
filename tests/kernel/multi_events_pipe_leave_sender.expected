@@ -1,0 +1,105 @@
+senders first: the fill: 0x00000000
+senders first: sender 0 waits before M: 0x00000001
+senders first: sender 1 waits before M: 0x00000001
+senders first: sender 0 moved before M: 0x00000000
+senders first: sender 1 moved before M: 0x00000000
+senders first: free size before M: 0x00000400
+senders first: send waiters before M: 0x00000002
+senders first: M waits: 0x00000001
+senders first: send waiters with M: 0x00000003
+senders first: the set of F: 0x00000000
+senders first: M's call: 0x00000001
+senders first: M entry 0 is for: 0x00000002
+senders first: M entry 0 bits: 0x01000000
+senders first: sender 0 waits after M left: 0x00000001
+senders first: sender 1 waits after M left: 0x00000001
+senders first: sender 0 moved after M left: 0x00000000
+senders first: sender 1 moved after M left: 0x00000000
+senders first: free size after M left: 0x00000400
+senders first: send waiters after M left: 0x00000002
+senders first: the try receive: 0x00000000
+senders first: the received size: 0x00000C00
+senders first: the received bytes are the fill: 0x00000001
+senders first: sender 0 waits after the receive: 0x00000000
+senders first: sender 1 waits after the receive: 0x00000000
+senders first: sender 0 moved after the receive: 0x00000800
+senders first: sender 1 moved after the receive: 0x00000100
+senders first: free size after the receive: 0x00000700
+senders first: send waiters after the receive: 0x00000000
+senders first: sender 0 result: 0x00000000
+senders first: sender 1 result: 0x00000000
+senders first: the second try receive: 0x00000000
+senders first: the second received size: 0x00000900
+senders first: the second receive starts with sender 0's bytes: 0x00000001
+senders first: the second receive ends with sender 1's bytes: 0x00000001
+head times out: the fill: 0x00000000
+head times out: sender 0 waits: 0x00000001
+head times out: sender 1 waits: 0x00000001
+head times out: M waits: 0x00000001
+head times out: sender 0 result: 0x80028005
+head times out: sender 1 result: 0x00000000
+head times out: sender 0 waits after the timeout: 0x00000000
+head times out: sender 1 waits after the timeout: 0x00000000
+head times out: sender 0 moved after the timeout: 0x00000000
+head times out: sender 1 moved after the timeout: 0x00000100
+head times out: free size after the timeout: 0x00000300
+head times out: send waiters after the timeout: 0x00000000
+head times out: M still waits after the timeout: 0x00000001
+head times out: the set of F: 0x00000000
+head times out: M's call: 0x00000001
+head times out: M entry 0 is for: 0x00000002
+head times out: M entry 0 bits: 0x01000000
+head times out: the try receive: 0x00000000
+head times out: the received size: 0x00000D00
+head times out: the received bytes start with the fill: 0x00000001
+head times out: the received bytes end with sender 1's bytes: 0x00000001
+receiver: the receiver waits: 0x00000001
+receiver: M waits: 0x00000001
+receiver: receive waiters with M: 0x00000002
+receiver: the set of F: 0x00000000
+receiver: M's call: 0x00000001
+receiver: M entry 0 is for: 0x00000002
+receiver: M entry 0 bits: 0x01000000
+receiver: the receiver still waits after M left: 0x00000001
+receiver: the receiver's size after M left: 0x00000000
+receiver: receive waiters after M left: 0x00000001
+receiver: the try send: 0x00000000
+receiver: the sent size: 0x00000008
+receiver: the receiver's size after the send: 0x00000008
+receiver: the receiver's result: 0x00000000
+receiver: the receiver got the bytes: 0x00000001
+M first: M waits: 0x00000001
+M first: the fill: 0x00000000
+M first: M still waits after the fill: 0x00000001
+M first: sender 0 waits before M left: 0x00000001
+M first: sender 1 waits before M left: 0x00000001
+M first: sender 0 moved before M left: 0x00000000
+M first: sender 1 moved before M left: 0x00000000
+M first: free size before M left: 0x00000400
+M first: send waiters before M left: 0x00000003
+M first: the set of F: 0x00000000
+M first: M's call: 0x00000001
+M first: M entry 0 is for: 0x00000002
+M first: M entry 0 bits: 0x01000000
+M first: sender 0 waits after M left: 0x00000001
+M first: sender 1 waits after M left: 0x00000001
+M first: sender 0 moved after M left: 0x00000000
+M first: sender 1 moved after M left: 0x00000000
+M first: free size after M left: 0x00000400
+M first: send waiters after M left: 0x00000002
+M first: the try receive: 0x00000000
+M first: the received size: 0x00000C00
+M first: the received bytes are the fill: 0x00000001
+M first: sender 0 waits after the receive: 0x00000000
+M first: sender 1 waits after the receive: 0x00000000
+M first: sender 0 moved after the receive: 0x00000800
+M first: sender 1 moved after the receive: 0x00000100
+M first: free size after the receive: 0x00000700
+M first: send waiters after the receive: 0x00000000
+M first: sender 0 result: 0x00000000
+M first: sender 1 result: 0x00000000
+M first: the second try receive: 0x00000000
+M first: the second received size: 0x00000900
+M first: the second receive starts with sender 0's bytes: 0x00000001
+M first: the second receive ends with sender 1's bytes: 0x00000001
+DONE

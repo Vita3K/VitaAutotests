@@ -1,0 +1,47 @@
+plain waiter: the cancel: 0x00000000
+plain waiter: the count: 0x00000001
+plain waiter: the first waiter's result: 0x80028007
+plain waiter: the first waiter's bits: 0x00000010
+plain waiter: the first waiter's user data: 0x00000000
+plain waiter: the timer bit after the cancel: 0x00000000
+plain waiter: the timer is active after the cancel: 0x00000001
+plain waiter: the second waiter's result: 0x00000000
+plain waiter: the second waiter's bits: 0x00008000
+plain waiter: the second waiter's user data: 0x00000000
+plain waiter: the timer bit after the second waiter: 0x00000000
+multiple wait: the cancel: 0x00000000
+multiple wait: the count: 0x00000001
+multiple wait: the first call: 0x00000001
+multiple wait: the first entry 0 is the timer: 0x00000001
+multiple wait: the first entry 0 result: 0x80028007
+multiple wait: the first entry 0 bits: 0x00000010
+multiple wait: the first entry 0 user data: 0x00000000
+multiple wait: the timer bit after the cancel: 0x00000000
+multiple wait: the timer is active after the cancel: 0x00000001
+multiple wait: the second call: 0x00000001
+multiple wait: the second entry 0 is the timer: 0x00000001
+multiple wait: the second entry 0 result: 0x00000000
+multiple wait: the second entry 0 bits: 0x00008000
+multiple wait: the second entry 0 user data: 0x00000000
+set pattern: the cancel: 0x00000000
+set pattern: the count: 0x00000001
+set pattern: the waiter's result: 0x80028007
+set pattern: the waiter's bits: 0x00000010
+set pattern: the timer bit after the cancel: 0x00000000
+set pattern: bit A after the cancel: 0x01000000
+set pattern: the user data after the cancel: 0x00000055
+set pattern: the timer is active after the cancel: 0x00000001
+set pattern: the poll after the fire: 0x00000000
+set pattern: the poll's bits: 0x01008000
+set pattern: the poll's user data: 0x00000000
+set pattern: the user data after the fire: 0x00000000
+timer cancel: the cancel: 0x00000000
+timer cancel: the count: 0x00000001
+timer cancel: the first waiter's result: 0x80028007
+timer cancel: the first waiter's bits: 0x00000010
+timer cancel: the timer is active after the cancel: 0x00000001
+timer cancel: the second waiter's result: 0x80028005
+timer cancel: the timer bit after the second waiter: 0x00000000
+timer cancel: the poll fails: 0x00000001
+timer cancel: the start of a running timer: 0x00000001
+DONE
