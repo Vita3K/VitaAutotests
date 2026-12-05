@@ -1,0 +1,18 @@
+fill: the allocation that ends it: 0x80024309
+fill: more than 6 blocks: 0x00000001
+fill: every base is read: 0x00000001
+fragmented: every hole is freed: 0x00000001
+fragmented: more than one hole: 0x00000001
+fragmented: allocate 512 KiB: 0x80024309
+fragmented: then as many 256 KiB blocks fit as there are holes: 0x00000001
+fragmented: allocate 256 KiB: 0x00000000
+fragmented: allocate 512 KiB of main memory: 0x00000000
+fragmented: every block of these cases is freed again: 0x00000001
+joined: a hole has two adjacent blocks right after it: 0x00000001
+joined: free the block after the hole: 0x00000001
+joined: allocate 512 KiB: 0x00000000
+joined: it takes the hole's place: 0x00000001
+joined: it maps 512 KiB: 0x00000001
+joined: free it: 0x00000001
+cleanup: every fill block is freed: 0x00000001
+DONE
