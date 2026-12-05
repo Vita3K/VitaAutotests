@@ -1,0 +1,35 @@
+control: allocate 4 KiB: 0x00000000
+control: the measure drops by 4 KiB: 0x00000001
+control: free it: 0x00000000
+control: then the measure is as before: 0x00000001
+SceSysDefaultLtnFont: the free main memory is measured: 0x00000001
+SceSysDefaultLtnFont: open: 0x00000000
+SceSysDefaultLtnFont: the open leaves the free main memory: 0x00000001
+SceSysDefaultLtnFont: the open takes free main memory: 0x00000000
+SceSysDefaultLtnFont: free the opened UID: 0x00000000
+SceSysDefaultLtnFont: after the free the free main memory is as before the open: 0x00000001
+SceSysDefaultLtnFont: after the free there is more free main memory than before the open: 0x00000000
+SceSysDefaultLtnFont: free the same UID again: 0x80024501
+SceSysDefaultLtnFont: open again: 0x00000000
+SceSysDefaultLtnFont: the second open leaves what the first one left: 0x00000001
+SceSysDefaultLtnFont: free the second UID: 0x00000000
+SceSysDefaultLtnFont: then the free main memory is as before the first open: 0x00000001
+SceSysDefaultJpnFont: the free main memory is measured: 0x00000001
+SceSysDefaultJpnFont: open: 0x00000000
+SceSysDefaultJpnFont: the open leaves the free main memory: 0x00000001
+SceSysDefaultJpnFont: the open takes free main memory: 0x00000000
+SceSysDefaultJpnFont: free the opened UID: 0x00000000
+SceSysDefaultJpnFont: after the free the free main memory is as before the open: 0x00000001
+SceSysDefaultJpnFont: after the free there is more free main memory than before the open: 0x00000000
+SceSysDefaultJpnFont: free the same UID again: 0x80024501
+SceSysDefaultJpnFont: open again: 0x00000000
+SceSysDefaultJpnFont: the second open leaves what the first one left: 0x00000001
+SceSysDefaultJpnFont: free the second UID: 0x00000000
+SceSysDefaultJpnFont: then the free main memory is as before the first open: 0x00000001
+both: open SceSysDefaultLtnFont: 0x00000000
+both: open SceSysDefaultJpnFont: 0x00000000
+both: the two opens leave the free main memory: 0x00000001
+both: free SceSysDefaultJpnFont: 0x00000000
+both: free SceSysDefaultLtnFont: 0x00000000
+both: after the frees the free main memory is as before the opens: 0x00000001
+DONE
