@@ -1,0 +1,140 @@
+two callbacks: the registration of C1: 0x00000000
+two callbacks: the registration of C2: 0x00000000
+two callbacks: the notify: 0x00000000
+two callbacks: E's pattern after the notify: 0x01000004
+two callbacks: F's pattern after the notify: 0x00000004
+two callbacks: T's status after the notify: 0x00000002
+two callbacks: C1's notifications after the notify: 0x00000001
+two callbacks: C2's notifications after the notify: 0x00000001
+two callbacks: T's call: 0x00000001
+two callbacks: entry 0 is for: 0x00000001
+two callbacks: entry 0 result: 0x00000000
+two callbacks: entry 0 bits: 0x01000000
+two callbacks: entry 0 user data: 0x00000033
+two callbacks: runs of C1 and C2 when the call returned: 0x00000002
+two callbacks: runs of C1: 0x00000001
+two callbacks: C1's notify ID is for: 0x00000001
+two callbacks: C1's count: 0x00000001
+two callbacks: C1's argument: 0x00000055
+two callbacks: runs of C2: 0x00000001
+two callbacks: C2's notify ID is for: 0x00000001
+two callbacks: C2's count: 0x00000001
+two callbacks: C2's argument: 0x00000055
+two callbacks: the callback that ran first: 0x00000001
+two callbacks: the callback that ran second: 0x00000002
+two callbacks: the callback that ran third: 0x00000000
+a third callback: the registration of C1: 0x00000000
+a third callback: the registration of C3: 0x00000000
+a third callback: the registration of C2: 0x00000000
+a third callback: the notify: 0x00000000
+a third callback: E's pattern after the notify: 0x01000004
+a third callback: F's pattern after the notify: 0x00000004
+a third callback: T's status after the notify: 0x00000002
+a third callback: C1's notifications after the notify: 0x00000001
+a third callback: C2's notifications after the notify: 0x00000001
+a third callback: C3's notifications after the notify: 0x00000001
+a third callback: T's call: 0x00000001
+a third callback: entry 0 is for: 0x00000001
+a third callback: entry 0 result: 0x00000000
+a third callback: entry 0 bits: 0x01000000
+a third callback: entry 0 user data: 0x00000033
+a third callback: runs of C1 and C2 when the call returned: 0x00000002
+a third callback: the first check callback: 0x00000001
+a third callback: the second check callback: 0x00000000
+a third callback: runs of C1: 0x00000001
+a third callback: C1's notify ID is for: 0x00000001
+a third callback: C1's count: 0x00000001
+a third callback: C1's argument: 0x00000055
+a third callback: runs of C2: 0x00000001
+a third callback: C2's notify ID is for: 0x00000001
+a third callback: C2's count: 0x00000001
+a third callback: C2's argument: 0x00000055
+a third callback: runs of C3: 0x00000001
+a third callback: C3's notify ID is for: 0x00000001
+a third callback: C3's count: 0x00000001
+a third callback: C3's argument: 0x00000055
+a third callback: the callback that ran first: 0x00000001
+a third callback: the callback that ran second: 0x00000002
+a third callback: the callback that ran third: 0x00000003
+the set matches F: the registration of C1: 0x00000000
+the set matches F: the registration of C2: 0x00000000
+the set matches F: the notify: 0x00000000
+the set matches F: E's pattern after the notify: 0x00000004
+the set matches F: F's pattern after the notify: 0x01000004
+the set matches F: T's status after the notify: 0x00000002
+the set matches F: C1's notifications after the notify: 0x00000000
+the set matches F: C2's notifications after the notify: 0x00000000
+the set matches F: T's call: 0x00000001
+the set matches F: entry 0 is for: 0x00000002
+the set matches F: entry 0 result: 0x00000000
+the set matches F: entry 0 bits: 0x01000000
+the set matches F: entry 0 user data: 0x00000033
+the set matches F: runs of C1 and C2 when the call returned: 0x00000000
+the set matches F: runs of C1: 0x00000000
+the set matches F: C1's notify ID is for: 0x00000000
+the set matches F: C1's count: 0x0000DEAD
+the set matches F: C1's argument: 0x0000DEAD
+the set matches F: runs of C2: 0x00000000
+the set matches F: C2's notify ID is for: 0x00000000
+the set matches F: C2's count: 0x0000DEAD
+the set matches F: C2's argument: 0x0000DEAD
+the set matches F: the callback that ran first: 0x00000000
+the set matches F: the callback that ran second: 0x00000000
+the set matches F: the callback that ran third: 0x00000000
+callbacks on both events: the registration of C1: 0x00000000
+callbacks on both events: the registration of C2: 0x00000000
+callbacks on both events: the notify: 0x00000000
+callbacks on both events: E's pattern after the notify: 0x00000004
+callbacks on both events: F's pattern after the notify: 0x01000004
+callbacks on both events: T's status after the notify: 0x00000002
+callbacks on both events: C1's notifications after the notify: 0x00000000
+callbacks on both events: C2's notifications after the notify: 0x00000001
+callbacks on both events: T's call: 0x00000001
+callbacks on both events: entry 0 is for: 0x00000002
+callbacks on both events: entry 0 result: 0x00000000
+callbacks on both events: entry 0 bits: 0x01000000
+callbacks on both events: entry 0 user data: 0x00000033
+callbacks on both events: runs of C1 and C2 when the call returned: 0x00000001
+callbacks on both events: runs of C1: 0x00000000
+callbacks on both events: C1's notify ID is for: 0x00000000
+callbacks on both events: C1's count: 0x0000DEAD
+callbacks on both events: C1's argument: 0x0000DEAD
+callbacks on both events: runs of C2: 0x00000001
+callbacks on both events: C2's notify ID is for: 0x00000002
+callbacks on both events: C2's count: 0x00000001
+callbacks on both events: C2's argument: 0x00000055
+callbacks on both events: the callback that ran first: 0x00000002
+callbacks on both events: the callback that ran second: 0x00000000
+callbacks on both events: the callback that ran third: 0x00000000
+AND wait, last entry: the registration of C1: 0x00000000
+AND wait, last entry: the registration of C2: 0x00000000
+AND wait, last entry: the plain set of F: 0x00000000
+AND wait, last entry: T still waits after the plain set: 0x00000001
+AND wait, last entry: the notify: 0x00000000
+AND wait, last entry: E's pattern after the notify: 0x01000004
+AND wait, last entry: F's pattern after the notify: 0x01000004
+AND wait, last entry: T's status after the notify: 0x00000002
+AND wait, last entry: C1's notifications after the notify: 0x00000001
+AND wait, last entry: C2's notifications after the notify: 0x00000001
+AND wait, last entry: T's call: 0x00000002
+AND wait, last entry: entry 0 is for: 0x00000002
+AND wait, last entry: entry 0 result: 0x00000000
+AND wait, last entry: entry 0 bits: 0x01000000
+AND wait, last entry: entry 0 user data: 0x00000022
+AND wait, last entry: entry 1 is for: 0x00000001
+AND wait, last entry: entry 1 result: 0x00000000
+AND wait, last entry: entry 1 bits: 0x01000000
+AND wait, last entry: entry 1 user data: 0x00000033
+AND wait, last entry: runs of C1 and C2 when the call returned: 0x00000002
+AND wait, last entry: runs of C1: 0x00000001
+AND wait, last entry: C1's notify ID is for: 0x00000001
+AND wait, last entry: C1's count: 0x00000001
+AND wait, last entry: C1's argument: 0x00000055
+AND wait, last entry: runs of C2: 0x00000001
+AND wait, last entry: C2's notify ID is for: 0x00000001
+AND wait, last entry: C2's count: 0x00000001
+AND wait, last entry: C2's argument: 0x00000055
+AND wait, last entry: the callback that ran first: 0x00000001
+AND wait, last entry: the callback that ran second: 0x00000002
+AND wait, last entry: the callback that ran third: 0x00000000
+DONE

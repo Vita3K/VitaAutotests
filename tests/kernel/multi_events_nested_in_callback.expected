@@ -1,0 +1,95 @@
+set ends the inner wait, before the notify: T's status: 0x00000008
+set ends the inner wait, before the notify: T's wait type: 0x80000020
+set ends the inner wait, before the notify: T's wait UID is 0x80000000: 0x00000000
+set ends the inner wait, before the notify: T's wait UID is the semaphore: 0x00000001
+set ends the inner wait, before the notify: the semaphore's waiting threads: 0x00000001
+set ends the inner wait, before the notify: E1's waiting threads: 0x00000000
+set ends the inner wait, before the notify: E2's waiting threads: 0x00000000
+set ends the inner wait, before the notify: C's notify count: 0x00000000
+set ends the inner wait: the notify: 0x00000000
+set ends the inner wait, in the inner wait: T's status: 0x00000008
+set ends the inner wait, in the inner wait: T's wait type: 0x00020000
+set ends the inner wait, in the inner wait: T's wait UID is 0x80000000: 0x00000001
+set ends the inner wait, in the inner wait: T's wait UID is the semaphore: 0x00000000
+set ends the inner wait, in the inner wait: the semaphore's waiting threads: 0x00000000
+set ends the inner wait, in the inner wait: E1's waiting threads: 0x00000001
+set ends the inner wait, in the inner wait: E2's waiting threads: 0x00000001
+set ends the inner wait, in the inner wait: C's notify count: 0x00000000
+set ends the inner wait: the set: 0x00000000
+set ends the inner wait, back in the outer wait: T's status: 0x00000008
+set ends the inner wait, back in the outer wait: T's wait type: 0x80000020
+set ends the inner wait, back in the outer wait: T's wait UID is 0x80000000: 0x00000000
+set ends the inner wait, back in the outer wait: T's wait UID is the semaphore: 0x00000001
+set ends the inner wait, back in the outer wait: the semaphore's waiting threads: 0x00000001
+set ends the inner wait, back in the outer wait: E1's waiting threads: 0x00000000
+set ends the inner wait, back in the outer wait: E2's waiting threads: 0x00000000
+set ends the inner wait, back in the outer wait: C's notify count: 0x00000000
+set ends the inner wait: C ran once: 0x00000001
+set ends the inner wait: C's notify count argument: 0x00000001
+set ends the inner wait: C's argument: 0x00000077
+set ends the inner wait: the inner call: 0x00000001
+set ends the inner wait: the time left is over 1 s: 0x00000001
+set ends the inner wait: the time left is 0: 0x00000000
+set ends the inner wait: entry 0 is for: 0x00000002
+set ends the inner wait: entry 0 result: 0x00000000
+set ends the inner wait: entry 0 bits: 0x02000000
+set ends the inner wait: entry 0 user data: 0x00000022
+set ends the inner wait: E2 keeps bit B: 0x00000001
+set ends the inner wait: the signal: 0x00000000
+set ends the inner wait: the outer wait: 0x00000000
+set ends the inner wait: the semaphore count at the end: 0x00000000
+timeout ends the inner wait: the notify: 0x00000000
+timeout ends the inner wait, in the inner wait: T's status: 0x00000008
+timeout ends the inner wait, in the inner wait: T's wait type: 0x00020000
+timeout ends the inner wait, in the inner wait: T's wait UID is 0x80000000: 0x00000001
+timeout ends the inner wait, in the inner wait: T's wait UID is the semaphore: 0x00000000
+timeout ends the inner wait, in the inner wait: the semaphore's waiting threads: 0x00000000
+timeout ends the inner wait, in the inner wait: E1's waiting threads: 0x00000001
+timeout ends the inner wait, in the inner wait: E2's waiting threads: 0x00000001
+timeout ends the inner wait, in the inner wait: C's notify count: 0x00000000
+timeout ends the inner wait, back in the outer wait: T's status: 0x00000008
+timeout ends the inner wait, back in the outer wait: T's wait type: 0x80000020
+timeout ends the inner wait, back in the outer wait: T's wait UID is 0x80000000: 0x00000000
+timeout ends the inner wait, back in the outer wait: T's wait UID is the semaphore: 0x00000001
+timeout ends the inner wait, back in the outer wait: the semaphore's waiting threads: 0x00000001
+timeout ends the inner wait, back in the outer wait: E1's waiting threads: 0x00000000
+timeout ends the inner wait, back in the outer wait: E2's waiting threads: 0x00000000
+timeout ends the inner wait, back in the outer wait: C's notify count: 0x00000000
+timeout ends the inner wait: C ran once: 0x00000001
+timeout ends the inner wait: C's notify count argument: 0x00000001
+timeout ends the inner wait: C's argument: 0x00000077
+timeout ends the inner wait: the inner call: 0x80028005
+timeout ends the inner wait: the time left is over 1 s: 0x00000000
+timeout ends the inner wait: the time left is 0: 0x00000001
+timeout ends the inner wait: the signal: 0x00000000
+timeout ends the inner wait: the outer wait: 0x00000000
+timeout ends the inner wait: the semaphore count at the end: 0x00000000
+second run: the first inner call: 0x00000001
+second run: the set of E1: 0x00000000
+second run: the second notify: 0x00000000
+second run: C ran twice: 0x00000002
+second run: C's notify count argument: 0x00000001
+second run: C's argument: 0x00000077
+second run: the inner call: 0x00000002
+second run: the time left is over 1 s: 0x00000001
+second run: the time left is 0: 0x00000000
+second run: entry 0 is for: 0x00000001
+second run: entry 0 result: 0x00000000
+second run: entry 0 bits: 0x01000000
+second run: entry 0 user data: 0x00000033
+second run: entry 1 is for: 0x00000002
+second run: entry 1 result: 0x00000000
+second run: entry 1 bits: 0x02000000
+second run: entry 1 user data: 0x00000022
+second run, back in the outer wait: T's status: 0x00000008
+second run, back in the outer wait: T's wait type: 0x80000020
+second run, back in the outer wait: T's wait UID is 0x80000000: 0x00000000
+second run, back in the outer wait: T's wait UID is the semaphore: 0x00000001
+second run, back in the outer wait: the semaphore's waiting threads: 0x00000001
+second run, back in the outer wait: E1's waiting threads: 0x00000000
+second run, back in the outer wait: E2's waiting threads: 0x00000000
+second run, back in the outer wait: C's notify count: 0x00000000
+second run: the signal: 0x00000000
+second run: the outer wait: 0x00000000
+second run: the semaphore count at the end: 0x00000000
+DONE
