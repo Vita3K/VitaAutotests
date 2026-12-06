@@ -1,0 +1,10 @@
+64 MiB USER_RW_UNCACHE: allocate: 0x00000000
+64 MiB USER_RW_UNCACHE: it is in the uncached range: 0x00000001
+128 MiB USER_RW_UNCACHE: allocate: 0x00000000
+128 MiB USER_RW_UNCACHE: it is in the uncached range: 0x00000001
+7 MiB USER_MAIN_PHYCONT_NC_RW: allocate: 0x00000000
+7 MiB USER_MAIN_PHYCONT_NC_RW: it is in the uncached range: 0x00000001
+the 128 MiB block starts where the 64 MiB block ended: 0x00000001
+the 7 MiB block starts where the 128 MiB block ended: 0x00000001
+the 128 MiB block is aligned to 128 MiB: 0x00000000
+DONE
