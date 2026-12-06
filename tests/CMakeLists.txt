@@ -1206,6 +1206,7 @@ vita_test(motion_sampling_state input/motion_sampling_state.c)
 vita_test(system_font_free_budget memory/system_font_free_budget.c)
 vita_test(memblock_cdram_fragmented memory/memblock_cdram_fragmented.c)
 vita_test(memblock_free_size_exhausted memory/memblock_free_size_exhausted.c)
+vita_test(memblock_cdram_big_alignment memory/memblock_cdram_big_alignment.c)
 
 vita_tests_vpk(VTST00000)
 add_dependencies(vita-autotests probe_lib_stubs probe_lib_a_stubs probe_lib_importer_stubs)

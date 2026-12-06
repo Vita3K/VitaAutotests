@@ -1,0 +1,33 @@
+USER_CDRAM_RW, 1 MiB: make it: 0x00000000
+USER_CDRAM_RW, 1 MiB: get its base: 0x00000001
+USER_CDRAM_RW, 1 MiB: the base is a multiple of it: 0x00000001
+USER_CDRAM_RW, 1 MiB: free it: 0x00000000
+USER_CDRAM_RW, 16 MiB: make it: 0x00000000
+USER_CDRAM_RW, 16 MiB: get its base: 0x00000001
+USER_CDRAM_RW, 16 MiB: the base is a multiple of it: 0x00000001
+USER_CDRAM_RW, 16 MiB: free it: 0x00000000
+USER_RW, 1 MiB: make it: 0x00000000
+USER_RW, 1 MiB: get its base: 0x00000001
+USER_RW, 1 MiB: the base is a multiple of it: 0x00000001
+USER_RW, 1 MiB: free it: 0x00000000
+USER_RW, 16 MiB: make it: 0x00000000
+USER_RW, 16 MiB: get its base: 0x00000001
+USER_RW, 16 MiB: the base is a multiple of it: 0x00000001
+USER_RW, 16 MiB: free it: 0x00000000
+two USER_CDRAM_RW, 32 MiB: make the first: 0x00000000
+two USER_CDRAM_RW, 32 MiB: make the second: 0x00000000
+two USER_CDRAM_RW, 32 MiB: get both bases: 0x00000001
+two USER_CDRAM_RW, 32 MiB: the first base is a multiple of 16 MiB: 0x00000001
+two USER_CDRAM_RW, 32 MiB: KiB from the first base to the second: 0x00008000
+two USER_CDRAM_RW, 32 MiB: the first base is a multiple of it: 0x00000000
+two USER_CDRAM_RW, 32 MiB: free the first: 0x00000000
+two USER_CDRAM_RW, 32 MiB: free the second: 0x00000000
+two USER_CDRAM_RW, 64 MiB: make the first: 0x00000000
+two USER_CDRAM_RW, 64 MiB: make the second: 0x00000000
+two USER_CDRAM_RW, 64 MiB: get both bases: 0x00000001
+two USER_CDRAM_RW, 64 MiB: the first base is a multiple of 16 MiB: 0x00000001
+two USER_CDRAM_RW, 64 MiB: KiB from the first base to the second: 0x00010000
+two USER_CDRAM_RW, 64 MiB: the first base is a multiple of it: 0x00000000
+two USER_CDRAM_RW, 64 MiB: free the first: 0x00000000
+two USER_CDRAM_RW, 64 MiB: free the second: 0x00000000
+DONE
