@@ -1,0 +1,6 @@
+the 4 KiB block that doesn't fit: 0x80024302
+the main free size then: 0xFFE00000
+the CDRAM free size doesn't change: 0x00000001
+every block is freed: 0x00000001
+every free size is back to the start: 0x00000001
+DONE
