@@ -889,6 +889,7 @@ probe_lib_importer(probe_lib_importer importer.yml libprobe_lib_stub_weak.a)
 probe_lib_importer(probe_liba_strong strong_importer.yml libprobe_lib_a_stub.a PROBE_IMPORT_A)
 vita_create_stubs(probe_lib_importer_stubs probe_lib_importer ${CMAKE_CURRENT_SOURCE_DIR}/kernel/probe_lib/importer.yml)
 
+vita_test(memblock_uncache_big memory/memblock_uncache_big.c)
 vita_test(memblock memory/memblock.c)
 vita_test(memblock_native_layout memory/memblock_native_layout.c)
 vita_test(memblock_kernel_half memory/memblock_kernel_half.c)
