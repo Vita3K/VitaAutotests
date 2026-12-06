@@ -1,0 +1,34 @@
+sizes: 4 KiB: make it: 0x00000000
+sizes: 4 KiB: its offset: 0x00000000
+sizes: 64 KiB: make it: 0x00000000
+sizes: 64 KiB: its offset: 0x00010000
+sizes: 4 KiB after the 64 KiB one: make it: 0x00000000
+sizes: 4 KiB after the 64 KiB one: its offset: 0x00001000
+sizes: 12 KiB: make it: 0x00000000
+sizes: 12 KiB: its offset: 0x00002000
+sizes: 3 MiB: make it: 0x00000000
+sizes: 3 MiB: its offset: 0x00100000
+sizes: 4 KiB asking for 16 MiB: make it: 0x00000000
+sizes: 4 KiB asking for 16 MiB: its offset: 0x01000000
+reuse: 64 KiB after freeing the 64 KiB one: make it: 0x00000000
+reuse: 64 KiB after freeing the 64 KiB one: its offset: 0x00010000
+big: 32 MiB: make it: 0x00000000
+big: 32 MiB: its offset: 0x00000000
+big: 48 MiB: make it: 0x00000000
+big: 48 MiB: its offset: 0x02000000
+merge: first 1 MiB: make it: 0x00000000
+merge: first 1 MiB: its offset: 0x00000000
+merge: second 1 MiB: make it: 0x00000000
+merge: second 1 MiB: its offset: 0x00100000
+merge: third 1 MiB: make it: 0x00000000
+merge: third 1 MiB: its offset: 0x00200000
+merge: 2 MiB after freeing the first two: make it: 0x00000000
+merge: 2 MiB after freeing the first two: its offset: 0x00000000
+types: 4 KiB: make it: 0x00000000
+types: 4 KiB: its offset: 0x00000000
+types: 1 MiB USER_MAIN_PHYCONT_NC_RW: make it: 0x00000000
+types: 1 MiB USER_MAIN_PHYCONT_NC_RW: its offset: 0x00100000
+types: 4 KiB USER_MAIN_CDIALOG_NC_RW: make it: 0x00000000
+types: 4 KiB USER_MAIN_CDIALOG_NC_RW: its offset: 0x00001000
+every block is freed: 0x00000001
+DONE

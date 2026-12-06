@@ -1,0 +1,21 @@
+sizes: 256 KiB: make it: 0x00000000
+sizes: 256 KiB: its offset: 0x01000000
+sizes: 1 MiB: make it: 0x00000000
+sizes: 1 MiB: its offset: 0x01040000
+sizes: 256 KiB asking for 1 MiB: make it: 0x00000000
+sizes: 256 KiB asking for 1 MiB: its offset: 0x01200000
+sizes: 256 KiB more: make it: 0x00000000
+sizes: 256 KiB more: its offset: 0x01140000
+reuse: 512 KiB after freeing the 1 MiB block: make it: 0x00000000
+reuse: 512 KiB after freeing the 1 MiB block: its offset: 0x01040000
+types: 256 KiB USER_CDRAM_RW: make it: 0x00000000
+types: 256 KiB USER_CDRAM_RW: its offset: 0x01000000
+types: 256 KiB USER_CDRAM_R: make it: 0x00000000
+types: 256 KiB USER_CDRAM_R: its offset: 0x01040000
+types: 256 KiB USER_CDRAM_L1WBWA_RW: make it: 0x00000000
+types: 256 KiB USER_CDRAM_L1WBWA_RW: its offset: 0x01080000
+limits: 256 KiB asking for 128 MiB: make it: 0x00000000
+limits: 256 KiB asking for 128 MiB: its offset: 0x01000000
+limits: 4 KiB USER_RW asking for 32 MiB: make it: 0x80020005
+every block is freed: 0x00000001
+DONE
