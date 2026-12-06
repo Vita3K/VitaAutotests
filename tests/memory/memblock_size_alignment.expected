@@ -1,0 +1,30 @@
+the 4 KiB block before it: make it: 0x00000000
+the 4 KiB block before it: its offset: 0x00000000
+12 KiB: make it: 0x00000000
+12 KiB: its offset: 0x00002000
+the 4 KiB block before it: make it: 0x00000000
+the 4 KiB block before it: its offset: 0x00000000
+20 KiB: make it: 0x00000000
+20 KiB: its offset: 0x00004000
+the 4 KiB block before it: make it: 0x00000000
+the 4 KiB block before it: its offset: 0x00000000
+96 KiB: make it: 0x00000000
+96 KiB: its offset: 0x00010000
+the 4 KiB block before it: make it: 0x00000000
+the 4 KiB block before it: its offset: 0x00000000
+3 MiB: make it: 0x00000000
+3 MiB: its offset: 0x00100000
+the 4 KiB block before it: make it: 0x00000000
+the 4 KiB block before it: its offset: 0x00000000
+32 MiB: make it: 0x00000000
+32 MiB: its offset: 0x00100000
+the 4 KiB block before it: make it: 0x00000000
+the 4 KiB block before it: its offset: 0x00000000
+20 KiB asking for 4 KiB: make it: 0x00000000
+20 KiB asking for 4 KiB: its offset: 0x00004000
+the 4 KiB block before it: make it: 0x00000000
+the 4 KiB block before it: its offset: 0x00000000
+4 KiB asking for 32 KiB: make it: 0x00000000
+4 KiB asking for 32 KiB: its offset: 0x00008000
+every block is freed: 0x00000001
+DONE
