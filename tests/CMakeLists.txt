@@ -1213,6 +1213,7 @@ vita_test(memblock_uncache_first_fit memory/memblock_uncache_first_fit.c)
 vita_test(memblock_cdram_first_fit memory/memblock_cdram_first_fit.c)
 vita_test(memblock_thread_stack memory/memblock_thread_stack.c)
 vita_test(memblock_device_partition memory/memblock_device_partition.c)
+vita_test(memblock_size_alignment memory/memblock_size_alignment.c)
 
 vita_tests_vpk(VTST00000)
 add_dependencies(vita-autotests probe_lib_stubs probe_lib_a_stubs probe_lib_importer_stubs)
