@@ -3,8 +3,8 @@
 // as comparisons: whether a block is inside the uncached range 0x70000000-0x7FFFFFFF, whether it
 // starts where the one before ended, and whether the 128 MiB block is aligned to its size.
 //
-// A Vita doesn't promise that blocks go one after another, so when all three are made and they
-// don't, the test frees them and ends with test_skip(), before printing anything.
+// A Vita doesn't promise that blocks go one after another, so when all three are made inside the
+// uncached range and they don't, the test frees them and ends with test_skip(), before printing anything.
 //
 // On a PS Vita TV on firmware 3.65 all three are inside the uncached range and each starts where the
 // one before ended, so the 128 MiB block is not aligned to 128 MiB. The game reads the address of a
@@ -26,6 +26,10 @@ typedef struct Block {
     SceUIntPtr base;
 } Block;
 
+static int in_uncached_range(const Block *block) {
+    return block->base >= UNCACHED_START && block->base < UNCACHED_END && block->size <= UNCACHED_END - block->base;
+}
+
 static void alloc(Block *block) {
     block->uid = sceKernelAllocMemBlock(block->name, block->type, block->size, NULL);
     void *base = NULL;
@@ -40,15 +44,16 @@ int main(void) {
         { .name = "7 MiB USER_MAIN_PHYCONT_NC_RW", .type = SCE_KERNEL_MEMBLOCK_TYPE_USER_MAIN_PHYCONT_NC_RW, .size = 7 * MIB },
     };
     const int count = sizeof(blocks) / sizeof(blocks[0]);
-    int made = 0;
+    // Whether every block was made, has a base and is where it should be, so a skip hides none of that
+    int placed = 1;
     for (int i = 0; i < count; i++) {
         alloc(&blocks[i]);
-        made += blocks[i].uid >= 0;
+        placed &= blocks[i].uid >= 0 && in_uncached_range(&blocks[i]);
     }
 
     const int adjacent = blocks[1].base == blocks[0].base + blocks[0].size
         && blocks[2].base == blocks[1].base + blocks[1].size;
-    if (made == count && !adjacent) {
+    if (placed && !adjacent) {
         for (int i = 0; i < count; i++)
             sceKernelFreeMemBlock(blocks[i].uid);
         test_skip("the blocks are not one after another");
@@ -57,8 +62,7 @@ int main(void) {
     for (int i = 0; i < count; i++) {
         const Block *block = &blocks[i];
         PRINTF(test_created(block->uid), "%s: allocate", block->name);
-        PRINTF(block->base >= UNCACHED_START && block->base < UNCACHED_END && block->size <= UNCACHED_END - block->base,
-            "%s: it is in the uncached range", block->name);
+        PRINTF(in_uncached_range(block), "%s: it is in the uncached range", block->name);
     }
     PRINTF(adjacent, "the blocks go one after another");
     PRINTF(blocks[1].base % (128 * MIB) == 0, "the 128 MiB block is aligned to 128 MiB");
