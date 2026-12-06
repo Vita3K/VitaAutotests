@@ -1,0 +1,23 @@
+USER_RW, 16 MiB: make it: 0x00000000
+USER_RW, 16 MiB: MiB it takes from main: 0x00000010
+USER_RW, 16 MiB: MiB it takes from CDRAM: 0x00000000
+USER_RW, 16 MiB: MiB it takes from physically contiguous: 0x00000000
+USER_RW_UNCACHE, 16 MiB: make it: 0x00000000
+USER_RW_UNCACHE, 16 MiB: MiB it takes from main: 0x00000010
+USER_RW_UNCACHE, 16 MiB: MiB it takes from CDRAM: 0x00000000
+USER_RW_UNCACHE, 16 MiB: MiB it takes from physically contiguous: 0x00000000
+USER_MAIN_PHYCONT_NC_RW, 16 MiB: make it: 0x00000000
+USER_MAIN_PHYCONT_NC_RW, 16 MiB: MiB it takes from main: 0x00000000
+USER_MAIN_PHYCONT_NC_RW, 16 MiB: MiB it takes from CDRAM: 0x00000000
+USER_MAIN_PHYCONT_NC_RW, 16 MiB: MiB it takes from physically contiguous: 0x00000010
+USER_MAIN_PHYCONT_RW, 1 MiB: make it: 0x00000000
+USER_MAIN_PHYCONT_RW, 1 MiB: MiB it takes from main: 0x00000000
+USER_MAIN_PHYCONT_RW, 1 MiB: MiB it takes from CDRAM: 0x00000000
+USER_MAIN_PHYCONT_RW, 1 MiB: MiB it takes from physically contiguous: 0x00000001
+16 MiB uncached blocks until one fails: the error: 0x80024302
+16 MiB uncached blocks until one fails: the cap of blocks is not reached: 0x00000001
+16 MiB uncached blocks until one fails: they hold within 16 MiB below the free main memory at the start: 0x00000001
+with them held: the main free size is under 16 MiB: 0x00000001
+with them held: a 16 MiB USER_RW block: 0x80024302
+every free size is back to the start: 0x00000001
+DONE
