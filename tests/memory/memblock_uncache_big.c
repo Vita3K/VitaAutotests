@@ -6,6 +6,7 @@
 //
 // On a PS Vita TV on firmware 3.65 all three are made in the uncached range. They went one after
 // another, at 0x70000000, 0x74000000 and 0x7C000000, so the 128 MiB block isn't aligned to its size.
+// memblock_native_layout has how far a block is aligned by its size.
 #include <psp2/kernel/sysmem.h>
 
 #include "test.h"
