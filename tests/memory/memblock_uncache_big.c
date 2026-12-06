@@ -27,7 +27,7 @@ static Block alloc(const char *name, SceKernelMemBlockType type, SceSize size) {
     void *base = NULL;
     if (uid >= 0 && sceKernelGetMemBlockBase(uid, &base) == 0)
         block.base = (SceUIntPtr)base;
-    PRINTF(block.base >= UNCACHED_START && block.base + size <= UNCACHED_END, "%s: it is in the uncached range", name);
+    PRINTF(block.base >= UNCACHED_START && block.base < UNCACHED_END && size <= UNCACHED_END - block.base, "%s: it is in the uncached range", name);
     return block;
 }
 
