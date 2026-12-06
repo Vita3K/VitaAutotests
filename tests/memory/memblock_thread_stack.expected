@@ -1,0 +1,17 @@
+line up the main free size: 0x00000000
+create the thread: 0x00000000
+start it: 0x00000000
+wait for its end: 0x00000000
+get its info: 0x00000000
+its stack size: 0x00004000
+dormant: the info at the stack base: 0x00000000
+dormant: the block starts at the stack base: 0x00000001
+dormant: the block maps exactly the stack size: 0x00000001
+dormant: the block's type: 0x0C20D060
+dormant: the info at the stack's last byte: 0x00000000
+dormant: the info 4 bytes below the stack base: 0x80022007
+delete it: 0x00000000
+deleted: the info at the stack base: 0x80022007
+KiB the main free size drops by when the thread is made: 0x00000400
+the delete gives them back: 0x00000001
+DONE

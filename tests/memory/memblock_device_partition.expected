@@ -1,0 +1,11 @@
+the first block: its offset: 0x00100000
+each block starts where the one before ended: 0x00000001
+the block that fails: the error: 0x80024804
+the blocks made: 0x0000000F
+with them held: the main free size is above 16 MiB: 0x00000001
+with them held: a 4 KiB block: 0x00000000
+with them held: a 1 MiB USER_RW block: 0x00000000
+every block is freed: 0x00000001
+after the frees: a block: 0x00000000
+after the frees: its offset: 0x00100000
+DONE
