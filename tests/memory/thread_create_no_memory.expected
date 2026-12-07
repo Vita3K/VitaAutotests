@@ -1,0 +1,14 @@
+make the 1 MiB block kept aside: 0x00000000
+the fill got some blocks: 0x00000001
+the fill stayed under its block limit: 0x00000001
+the last 4 KiB block of the fill: 0x80024302
+main memory used up: create a thread with a 4 KiB stack: 0x80024302
+free the 1 MiB block: 0x00000000
+1 MiB free: the warm up create: 0x00000000
+the biggest block that fits is over 960 KiB: 0x00000001
+1 MiB free: create a thread with a 2 MiB stack: 0x80024302
+after it, the free memory is the same: 0x00000001
+1 MiB free: create a thread with a 4 KiB stack: 0x00000000
+delete it: 0x00000000
+after the delete, the free memory is the same: 0x00000001
+DONE
