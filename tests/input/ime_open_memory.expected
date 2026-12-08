@@ -1,0 +1,30 @@
+load the IME module: 0x00000000
+make the 1 MiB block kept aside: 0x00000000
+the fill got some blocks: 0x00000001
+the fill stayed under its block limit: 0x00000001
+free the 1 MiB block: 0x00000000
+the warm up open: 0x00000000
+the warm up close: 0x00000000
+the biggest block that fits is over 960 KiB: 0x00000001
+open: 0x00000000
+KiB of main memory the open takes: 0x00000010
+the walks fit their block limit: 0x00000001
+blocks of the main partition the open adds: 0x00000000
+pages of the hole with a block the app has no UID for: 0x00000000
+an event reaches the handler: 0x00000001
+the first event's ID: 0x00000000
+the open event's rect x: 0x00000000
+the open event's rect y: 0x000000ED
+the open event's rect width: 0x000003C0
+the open event's rect height: 0x00000133
+the event is in the work buffer: 0x00000000
+the event is in the text buffer: 0x00000000
+the event is on the calling thread's stack: 0x00000001
+open while it is open: 0x80100700
+close: 0x00000000
+after the close, the free memory is the same: 0x00000001
+open a second time: 0x00000000
+close a second time: 0x00000000
+close while it is closed: 0x80100701
+after them, the free memory is the same: 0x00000001
+DONE
