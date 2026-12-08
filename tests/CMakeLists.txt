@@ -1218,6 +1218,8 @@ vita_test(thread_create_no_memory memory/thread_create_no_memory.c)
 vita_test(thread_stack_alignment memory/thread_stack_alignment.c)
 
 vita_test(ime_open_memory input/ime_open_memory.c)
+vita_test(gxm_initialize_blocks gxm/gxm_initialize_blocks.c)
+vita_test(gxm_initialize_main_memory gxm/gxm_initialize_main_memory.c)
 
 vita_tests_vpk(VTST00000)
 add_dependencies(vita-autotests probe_lib_stubs probe_lib_a_stubs probe_lib_importer_stubs)
