@@ -1,0 +1,15 @@
+initialize libgxm: 0x00000000
+the size call: 0x00000000
+allocate the block: 0x00000000
+create a render target in it: 0x00000000
+while it lives: the info call at its base: 0x80022007
+while it lives: the find at its base: 0x80022007
+while it lives: the find gives its UID: 0x00000000
+while it lives: map it: 0x805B0017
+destroy it: 0x00000000
+after the destroy: the info call at its base: 0x00000000
+after the destroy: the find at its base: 0x00000000
+after the destroy: the find gives its UID: 0x00000001
+after the destroy: map it: 0x00000000
+create a second one in it: 0x00000000
+while it lives: free the block: 0x80024703
