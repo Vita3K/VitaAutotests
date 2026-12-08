@@ -1,0 +1,24 @@
+blocks of 0x7000: made: 0x00000004
+blocks of 0x7000: bases that are multiples of 0x4000: 0x00000004
+a stack of 0x2000: threads made: 0x00000004
+a stack of 0x2000: bases a page above a multiple of 0x2000: 0x00000004
+a stack of 0x2000: bases that are multiples of 0x2000: 0x00000000
+a stack of 0x3000: threads made: 0x00000004
+a stack of 0x3000: bases a page above a multiple of 0x4000: 0x00000004
+a stack of 0x3000: bases that are multiples of 0x2000: 0x00000000
+a stack of 0x7000: threads made: 0x00000004
+a stack of 0x7000: bases a page above a multiple of 0x8000: 0x00000004
+a stack of 0x7000: bases that are multiples of 0x4000: 0x00000000
+a stack of 0xF000: threads made: 0x00000004
+a stack of 0xF000: bases a page above a multiple of 0x10000: 0x00000004
+a stack of 0xF000: bases that are multiples of 0x8000: 0x00000000
+a stack of 0x1F000: threads made: 0x00000004
+a stack of 0x1F000: bases a page above a multiple of 0x20000: 0x00000004
+a stack of 0x1F000: bases that are multiples of 0x10000: 0x00000000
+a stack of 0xFF000: threads made: 0x00000004
+a stack of 0xFF000: bases a page above a multiple of 0x100000: 0x00000004
+a stack of 0xFF000: bases that are multiples of 0x80000: 0x00000000
+a stack of 0x200000: threads made: 0x00000004
+a stack of 0x200000: bases a page above a multiple of 0x100000: 0x00000004
+a stack of 0x200000: bases that are multiples of 0x100000: 0x00000000
+DONE
