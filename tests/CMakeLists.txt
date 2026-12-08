@@ -1221,6 +1221,8 @@ vita_test(ime_open_memory input/ime_open_memory.c)
 vita_test(gxm_initialize_blocks gxm/gxm_initialize_blocks.c)
 vita_test(gxm_initialize_main_memory gxm/gxm_initialize_main_memory.c)
 
+vita_test(gxm_render_target_block_access gxm/gxm_render_target_block_access.c)
+
 vita_tests_vpk(VTST00000)
 add_dependencies(vita-autotests probe_lib_stubs probe_lib_a_stubs probe_lib_importer_stubs)
 target_link_libraries(vita-autotests ${CMAKE_CURRENT_BINARY_DIR}/libprobe_lib_stub_weak.a ${CMAKE_CURRENT_BINARY_DIR}/libprobe_lib_a_stub_weak.a ${CMAKE_CURRENT_BINARY_DIR}/libprobe_lib_importer_stub_weak.a)
