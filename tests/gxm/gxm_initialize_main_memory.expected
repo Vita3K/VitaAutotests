@@ -1,0 +1,16 @@
+make the 4 MiB block kept aside: 0x00000000
+the fill got some blocks: 0x00000001
+the fill stayed under its block limit: 0x00000001
+free the 4 MiB block: 0x00000000
+the warm up initialize: 0x00000000
+the warm up terminate: 0x00000000
+the biggest block that fits is over 3 MiB: 0x00000001
+initialize: 0x00000000
+KiB of main memory it takes: 0x00000800
+terminate: 0x00000000
+after it, the free memory is the same: 0x00000001
+initialize again: 0x00000000
+KiB of main memory it takes again: 0x00000800
+terminate again: 0x00000000
+after it, the free memory is the same: 0x00000001
+DONE
