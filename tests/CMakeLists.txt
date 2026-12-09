@@ -1218,6 +1218,7 @@ vita_test(thread_create_no_memory memory/thread_create_no_memory.c)
 vita_test(thread_stack_alignment memory/thread_stack_alignment.c)
 
 vita_test(ime_open_memory input/ime_open_memory.c)
+vita_test(ime_open_no_memory input/ime_open_no_memory.c)
 vita_test(gxm_initialize_blocks gxm/gxm_initialize_blocks.c)
 vita_test(gxm_initialize_main_memory gxm/gxm_initialize_main_memory.c)
 
