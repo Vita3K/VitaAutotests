@@ -1,0 +1,15 @@
+load the IME module: 0x00000000
+the warm up open: 0x00000000
+the warm up close: 0x00000000
+the fill stayed under its block limit: 0x00000001
+free a 64 KiB block: 0x00000000
+at least 16 4 KiB blocks: 0x00000001
+open with main memory full: 0x80100705
+close after it: 0x80100701
+free 3 of the 4 KiB blocks: 0x00000000
+open after 3 are freed: 0x80100705
+close after it: 0x80100701
+free a 4th one: 0x00000000
+open after a 4th is freed: 0x00000000
+close after it: 0x00000000
+DONE
