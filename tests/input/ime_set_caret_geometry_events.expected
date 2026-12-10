@@ -1,0 +1,14 @@
+load the IME module: 0x00000000
+open: 0x00000000
+the open event: 0x00000001
+set the caret to index 0: 0x00000000
+events during the call: 0x00000000
+an event after it: 0x00000000
+set the caret to index 5: 0x80100703
+events during the call: 0x00000000
+an event after it: 0x00000000
+set the preedit geometry: 0x00000000
+events during the call: 0x00000000
+an event after it: 0x00000000
+close: 0x00000000
+DONE
