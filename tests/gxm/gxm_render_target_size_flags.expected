@@ -1,0 +1,56 @@
+initialize with a queue 2 deep: 0x00000000
+flags 0x0001, 960 by 544, 1 scenes, multisample 0: the size: 0x0002D000
+flags 0x0002, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x0004, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x0008, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x0010, 960 by 544, 1 scenes, multisample 0: the size: 0x0002D000
+flags 0x0020, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x0040, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x0080, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x000C, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x1102, 1024 by 1024, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x1202, 1024 by 1024, 1 scenes, multisample 0: the size: 0x0005D000
+flags 0x2102, 1024 by 1024, 1 scenes, multisample 0: the size: 0x0005D000
+flags 0x2202, 1024 by 1024, 1 scenes, multisample 0: the size: 0x00033000
+flags 0x4402, 1024 by 1024, 1 scenes, multisample 0: the size: 0x00033000
+flags 0x1502, 1024 by 1024, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x5102, 1024 by 1024, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x2002, 1024 by 1024, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x2202, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x4402, 4096 by 4096, 1 scenes, multisample 0: the size: 0x00213000
+flags 0x1202, 4096 by 1024, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x2202, 2048 by 2048, 2 scenes, multisample 0: the size: 0x000FB000
+flags 0x2202, 2048 by 2048, 1 scenes, multisample 2: the error: 0x805B0003
+flags 0x2200, 1024 by 1024, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x0001, 1024 by 1024, 1 scenes, multisample 2: the size: 0x00093000
+flags 0x2203, 1024 by 1024, 1 scenes, multisample 0: the size: 0x00033000
+flags 0x0000, 33 by 33, 1 scenes, multisample 0: the size: 0x00015000
+flags 0x0000, 1024 by 1024, 1 scenes, multisample 0: the size: 0x00033000
+flags 0x0000, 1280 by 720, 1 scenes, multisample 0: the size: 0x00053000
+flags 0x0000, 4096 by 32, 1 scenes, multisample 0: the size: 0x000BD000
+flags 0x0000, 32 by 4096, 1 scenes, multisample 0: the size: 0x000BD000
+flags 0x0000, 1280 by 720, 8 scenes, multisample 2: the size: 0x00524000
+flags 0x0010, 960 by 544, 1 scenes, multisample 0: the size: 0x0002D000
+flags 0x0010, 960 by 544, 2 scenes, multisample 0: the size: 0x00047000
+flags 0x0010, 960 by 544, 1 scenes, multisample 2: the size: 0x0008D000
+flags 0x2212, 1024 by 1024, 1 scenes, multisample 0: the size: 0x00033000
+terminate: 0x00000000
+initialize with a queue 1 deep: 0x00000000
+flags 0x0010, 960 by 544, 1 scenes, multisample 0: the size: 0x0002D000
+flags 0x0010, 960 by 544, 2 scenes, multisample 0: the size: 0x00047000
+flags 0x0010, 960 by 544, 1 scenes, multisample 2: the size: 0x0008D000
+flags 0x2212, 1024 by 1024, 1 scenes, multisample 0: the size: 0x00033000
+terminate: 0x00000000
+initialize with a queue 4 deep: 0x00000000
+flags 0x0010, 960 by 544, 1 scenes, multisample 0: the size: 0x0002D000
+flags 0x0010, 960 by 544, 2 scenes, multisample 0: the size: 0x00049000
+flags 0x0010, 960 by 544, 1 scenes, multisample 2: the size: 0x0008D000
+flags 0x2212, 1024 by 1024, 1 scenes, multisample 0: the size: 0x00033000
+terminate: 0x00000000
+initialize with no queue: 0x00000000
+flags 0x0010, 960 by 544, 1 scenes, multisample 0: the error: 0x805B0003
+flags 0x0010, 960 by 544, 2 scenes, multisample 0: the error: 0x805B0003
+flags 0x0010, 960 by 544, 1 scenes, multisample 2: the error: 0x805B0003
+flags 0x2212, 1024 by 1024, 1 scenes, multisample 0: the error: 0x805B0003
+terminate: 0x00000000
+DONE
