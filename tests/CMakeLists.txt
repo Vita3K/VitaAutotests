@@ -1222,6 +1222,7 @@ vita_test(ime_open_no_memory input/ime_open_no_memory.c)
 vita_test(ime_set_caret_geometry_events input/ime_set_caret_geometry_events.c)
 vita_test(gxm_initialize_blocks gxm/gxm_initialize_blocks.c)
 vita_test(gxm_initialize_main_memory gxm/gxm_initialize_main_memory.c)
+vita_test(gxm_driver_block_free gxm/gxm_driver_block_free.c)
 
 vita_test(gxm_render_target_block_access gxm/gxm_render_target_block_access.c)
 
