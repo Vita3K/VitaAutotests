@@ -108,7 +108,7 @@ Each run puts the captures in `build/captures/`, or the folder given with `--cap
 
 Two options help to work on an emulator's rendering:
 
-- `--golden <folder>` also compares the output and captures with an earlier run of the same emulator, saved there with `--update-golden`. A test that changed since fails, so a change that breaks something shows even in a test that didn't match the Vita before.
+- `--golden <folder>` also compares the output and captures with an earlier run of the same emulator, saved there with `--update-golden`. The images are compared exactly, without the tolerances, and the folder can't be the one of `--captures`. A test that changed since fails, so a change that breaks something shows even in a test that didn't match the Vita before.
 - `--known-failures <file>` takes a file of the tests known not to match the Vita, one per line. They show as `KNOWN` and don't fail the run, unless they also changed from `--golden`. One that matches the Vita now shows as `FIXED`.
 
 The tests draw with the shaders of [vita2d](https://github.com/xerpi/libvita2d), in `common/shaders/`: a clear to a uniform color, vertex colors, and a texture. The rest is fixed function state, which is what the tests cover: coverage of primitives, blending, the depth and stencil tests, culling, texture formats and sampling.

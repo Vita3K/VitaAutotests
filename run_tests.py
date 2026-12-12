@@ -554,6 +554,8 @@ def main():
         parser.error("-g saves what a Vita gives, use --golden and --update-golden for an emulator")
     if args.update_golden and not args.golden:
         parser.error("--update-golden needs --golden")
+    if args.golden and args.golden.resolve() == args.captures.resolve():
+        parser.error("--golden and --captures are the same folder, the captures would overwrite the golden images")
 
     tests = load_tests()
     names = select_tests(tests, args.tests)
@@ -617,14 +619,16 @@ def main():
         reasons = compare(name, output, status, files, expected, vita_image, tolerances, args.captures, "the Vita")
         changes = []
         if args.update_golden:
-            if status == "exited" and output:
+            # A timeout compare() accepted is a test that ends with a fault, which is saved as it is
+            if output and (status == "exited" or (status == "timeout" and not reasons)):
                 missing = save_run(name, output, files, args.golden / f"{name}.txt", golden_image)
                 if missing:
                     changes = ["not saved to --golden, missing capture " + ", ".join(missing)]
         elif args.golden:
             golden_path = args.golden / f"{name}.txt"
             golden = normalize(golden_path.read_text()) if golden_path.exists() else None
-            changes = compare(name, output, status, files, golden, golden_image, tolerances, args.captures, "golden")
+            # Exactly, the tolerances are for the differences between an emulator and a Vita
+            changes = compare(name, output, status, files, golden, golden_image, {}, args.captures, "golden")
 
         if name in known_failures:
             label = "FIXED" if not reasons else "KNOWN"
