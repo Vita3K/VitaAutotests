@@ -1,0 +1,105 @@
+# Runs the render tests on the latest Linux build of Vita3K once a month, with Vulkan and with OpenGL,
+# and publishes what they drew next to the images a Vita gives, like FifoCI does for Dolphin. The
+# results go to a release of this repository for each run, which the render tests page of
+# https://vita3k.org reads.
+
+name: Render tests
+
+on:
+  # 04:00 UTC on the first day of every month.
+  schedule:
+    - cron: "0 4 1 * *"
+
+  workflow_dispatch:
+    inputs:
+      vita3k_release:
+        description: "The release of Vita3K/Vita3K to test, the latest build by default"
+        required: false
+        default: "continuous"
+
+permissions:
+  contents: write
+
+# One run at a time: two would fight over the release of the same build.
+concurrency:
+  group: rendertest
+  cancel-in-progress: false
+
+env:
+  QT_VERSION: "6.11.0"
+
+jobs:
+  rendertest:
+    runs-on: ubuntu-26.04
+    steps:
+      - uses: actions/checkout@v7
+
+      # lavapipe and llvmpipe, Mesa's CPU drivers for Vulkan and OpenGL
+      - name: Install the dependencies
+        run: |
+          sudo apt-get update
+          sudo apt-get -y install mesa-vulkan-drivers libgl1-mesa-dri libegl1 python3 unzip
+
+      - name: Install Qt ${{ env.QT_VERSION }}
+        uses: jurplel/install-qt-action@v4
+        with:
+          version: ${{ env.QT_VERSION }}
+          modules: qtmultimedia
+          cache: true
+          install-deps: "true"
+
+      - name: Download the Vita3K build
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RELEASE: ${{ inputs.vita3k_release || 'continuous' }}
+        run: |
+          body="$(gh release view "$RELEASE" --repo Vita3K/Vita3K --json body --jq .body)"
+          echo "$body"
+          echo "VITA3K_COMMIT=$(echo "$body" | sed -n 's/^Corresponding commit: //p')" >> "$GITHUB_ENV"
+          echo "VITA3K_BUILD=$(echo "$body" | sed -n 's/^Vita3K Build: //p')" >> "$GITHUB_ENV"
+
+          gh release download "$RELEASE" --repo Vita3K/Vita3K --pattern ubuntu-latest.zip
+          mkdir -p vita3k
+          unzip -q ubuntu-latest.zip -d vita3k
+          chmod +x vita3k/Vita3K
+
+      # Only the vpk, the USB plugins of a full build need taiHEN, which the image may not have
+      - name: Build the tests
+        run: |
+          docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/src" -w /src vitasdk/vitasdk:latest \
+            sh -c 'cmake -B build && cmake --build build --target vita-autotests.vpk -j"$(nproc)"'
+
+      # They don't match the Vita's images yet, so a failing run is expected and goes on to publish
+      - name: Run the render tests (Vulkan)
+        continue-on-error: true
+        run: bash tools/rendertest/run.sh Vulkan vita3k/Vita3K . raw/vulkan
+
+      - name: Run the render tests (OpenGL)
+        continue-on-error: true
+        run: bash tools/rendertest/run.sh OpenGL vita3k/Vita3K . raw/opengl
+
+      - name: Upload the raw results
+        uses: actions/upload-artifact@v7
+        with:
+          name: rendertest-raw
+          path: raw
+          if-no-files-found: error
+
+      # A release of its own for each run, where the results page reads it from. Not the latest release,
+      # which is for the tests themselves.
+      - name: Publish the results
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          date="$(date -u +%F)"
+          tag="rendertest-${date%-*}-b${VITA3K_BUILD}"
+          python3 tools/rendertest/collect.py \
+            --out release --autotests . --date "$date" \
+            --build "$VITA3K_BUILD" --commit "$VITA3K_COMMIT" \
+            --autotests-ref "$(git rev-parse HEAD)" \
+            vulkan=raw/vulkan opengl=raw/opengl
+          # A rerun for the same build replaces the release
+          gh release delete "$tag" --cleanup-tag --yes || true
+          gh release create "$tag" release/*.png \
+            --title "Render tests of Vita3K build ${VITA3K_BUILD} (${date})" \
+            --notes-file release/notes.md --latest=false
