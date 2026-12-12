@@ -63,10 +63,11 @@ jobs:
           unzip -q ubuntu-latest.zip -d vita3k
           chmod +x vita3k/Vita3K
 
+      # Only the vpk, the USB plugins of a full build need taiHEN, which the image may not have
       - name: Build the tests
         run: |
           docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/src" -w /src vitasdk/vitasdk:latest \
-            sh -c 'cmake -B build && cmake --build build -j"$(nproc)"'
+            sh -c 'cmake -B build && cmake --build build --target vita-autotests.vpk -j"$(nproc)"'
 
       # They don't match the Vita's images yet, so a failing run is expected and goes on to publish
       - name: Run the render tests (Vulkan)

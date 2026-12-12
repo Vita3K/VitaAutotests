@@ -44,6 +44,6 @@ printf 'disable-surface-sync: false\nasync-pipeline-compilation: false\n' > "$XD
 # run_tests.py puts the captures in the output folder, and the tests write them to ux0 of the emulated Vita
 status=0
 (cd "$AUTOTESTS_DIR" && /usr/bin/python3 run_tests.py -v --timeout 120 --captures "$OUT_DIR" \
-    -E "$VITA3K -B $BACKEND --frontend sdl -r $TITLE_ID -Z {test}" --ux0 "$ux0" tests/render) \
+    -E "$(printf '%q' "$VITA3K") -B $BACKEND --frontend sdl -r $TITLE_ID -Z {test}" --ux0 "$ux0" tests/render) \
     2>&1 | tee "$OUT_DIR/results.txt" || status=$?
 exit "${status}"
