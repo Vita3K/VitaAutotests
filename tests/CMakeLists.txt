@@ -1235,6 +1235,7 @@ vita_test(gxm_initialize_blocks gxm/gxm_initialize_blocks.c)
 vita_test(gxm_initialize_main_memory gxm/gxm_initialize_main_memory.c)
 vita_test(gxm_driver_block_free gxm/gxm_driver_block_free.c)
 vita_test(gxm_render_target_size_flags gxm/gxm_render_target_size_flags.c)
+vita_test(gxm_render_target_block_free gxm/gxm_render_target_block_free.c)
 
 vita_test(gxm_render_target_block_access gxm/gxm_render_target_block_access.c)
 
