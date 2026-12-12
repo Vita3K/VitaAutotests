@@ -64,6 +64,10 @@ function(vita_tests_vpk title_id)
 	# Save data calls need a quota, without one every slot ID fails the same way
 	set(VITA_MKSFOEX_FLAGS "${VITA_MKSFOEX_FLAGS} -d SAVEDATA_MAX_SIZE=1024")
 	vita_create_vpk(vita-autotests.vpk ${title_id} vita-autotests.self NAME vita-autotests FILE ${files})
+	# The vpk alone, like "cmake --build build --target vpk", without the USB plugins, which need taiHEN.
+	# vita_create_vpk names its target <name>-vpk.
+	add_custom_target(vpk)
+	add_dependencies(vpk vita-autotests.vpk-vpk)
 endfunction()
 
 add_subdirectory(tests)
