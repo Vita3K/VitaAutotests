@@ -67,7 +67,7 @@ jobs:
       - name: Build the tests
         run: |
           docker run --rm --user "$(id -u):$(id -g)" -v "$PWD:/src" -w /src vitasdk/vitasdk:latest \
-            sh -c 'cmake -B build && cmake --build build --target vita-autotests.vpk -j"$(nproc)"'
+            sh -c 'cmake -B build && cmake --build build --target vita-autotests.vpk-vpk -j"$(nproc)"'
 
       # They don't match the Vita's images yet, so a failing run is expected and goes on to publish
       - name: Run the render tests (Vulkan)
