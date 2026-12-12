@@ -1,0 +1,16 @@
+initialize: 0x00000000
+make the block: 0x00000000
+main memory taken with the block made: 0x00400000
+create the render target: 0x00000000
+free the block: 0x80024703
+find after the free, or whether it gives the same UID: 0x80022007
+the block's info by address after the free: 0x80022007
+the block's base by its UID after the free: 0x80024501
+main memory taken after the free: 0x00400000
+destroy the render target: 0x00000000
+find after the destroy: 0x80022007
+the block's info by address after the destroy: 0x80022007
+free the block again: 0x80024501
+main memory taken after the destroy: 0x00400000
+terminate: 0x00000000
+DONE
