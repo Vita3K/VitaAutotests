@@ -1,0 +1,21 @@
+allocate the block: 0x00000000
+the block's base into it: 0x80022005
+the block's base into it: the words changed: 0x00000000
+poll a flag with clear, the bits into it: 0x80022005
+poll a flag with clear, the bits into it: the words changed: 0x00000000
+poll a flag with clear, the bits into it: the pattern after: 0x00000000
+cancel a semaphore, the waiters into it: 0x80022005
+cancel a semaphore, the waiters into it: the words changed: 0x00000000
+cancel a semaphore, the waiters into it: the count after: 0x00000005
+timer time into it: 0x80022005
+timer time into it: the words changed: 0x00000000
+timer base into it: 0x80022005
+timer base into it: the words changed: 0x00000000
+system time into it: 0x80022005
+system time into it: the words changed: 0x00000000
+exit status into it: 0x80022005
+exit status into it: the words changed: 0x00000000
+exit status into writable memory after: 0x00000000
+exit status into writable memory after: the status: 0x00001234
+free the block: 0x00000000
+DONE
