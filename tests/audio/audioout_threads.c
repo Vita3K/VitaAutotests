@@ -41,11 +41,13 @@ static void print_config(const char *who) {
 static void output(const char *who, int len, int freq) {
     PRINTF(drain(), "%s: the port drained before the output", who);
     const SceInt64 start = sceKernelGetProcessTimeWide();
-    PRINTF(sceAudioOutOutput(port, silence), "%s: output", who);
-    PRINTF(sceAudioOutGetRestSample(port), "%s: samples left to play after it", who);
+    const int first_output = sceAudioOutOutput(port, silence);
+    const int samples_left = sceAudioOutGetRestSample(port);
     sceAudioOutOutput(port, silence);
     sceAudioOutOutput(port, silence);
     const SceInt64 took = sceKernelGetProcessTimeWide() - start;
+    PRINTF(first_output, "%s: output", who);
+    PRINTF(samples_left, "%s: samples left to play after it", who);
     PRINTF(took >= (SceInt64)len * 1500000 / freq, "%s: three outputs took the time of one and a half buffers", who);
     PRINTF(sceAudioOutOutput(port, NULL), "%s: output of NULL to wait for them", who);
 }
