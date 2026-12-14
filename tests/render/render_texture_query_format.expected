@@ -1,0 +1,200 @@
+set up rendering: 0x00000000
+set up an F16F16F16F16 color surface: 0x00000000
+make the clear program: 0x00000001
+float query, U8U8U8U8_ABGR texel 0: register 0: 0x00000000
+float query, U8U8U8U8_ABGR texel 0: register 1: 0x3F800000
+float query, U8U8U8U8_ABGR texel 1: register 0: 0x3B808081
+float query, U8U8U8U8_ABGR texel 1: register 1: 0x3EFEFEFF
+float query, U8U8U8U8_ABGR texel 2: register 0: 0x3D909091
+float query, U8U8U8U8_ABGR texel 2: register 1: 0x3E50D0D1
+float query, U8U8U8U8_ABGR texel 3: register 0: 0x3F7EFEFF
+float query, U8U8U8U8_ABGR texel 3: register 1: 0x3F5CDCDD
+float query, U16U16_00GR texel 0: register 0: 0x00000000
+float query, U16U16_00GR texel 0: register 1: 0x3F800000
+float query, U16U16_00GR texel 1: register 0: 0x3F000080
+float query, U16U16_00GR texel 1: register 1: 0x3E800080
+float query, U16U16_00GR texel 2: register 0: 0x3D91A092
+float query, U16U16_00GR texel 2: register 1: 0x3F7EDCFF
+float query, U16U16_00GR texel 3: register 0: 0x37800080
+float query, U16U16_00GR texel 3: register 1: 0x3EFFFF00
+float query, S16S16_00GR texel 0: register 0: 0x00000000
+float query, S16S16_00GR texel 0: register 1: 0xB8000100
+float query, S16S16_00GR texel 1: register 0: 0xBF800000
+float query, S16S16_00GR texel 1: register 1: 0x3F000100
+float query, S16S16_00GR texel 2: register 0: 0x3E11A123
+float query, S16S16_00GR texel 2: register 1: 0xBC120124
+float query, S16S16_00GR texel 3: register 0: 0x38000100
+float query, S16S16_00GR texel 3: register 1: 0x3F800000
+float query, U16U16U16U16_ABGR texel 0: register 0: 0x00000000
+float query, U16U16U16U16_ABGR texel 0: register 1: 0x3F800000
+float query, U16U16U16U16_ABGR texel 1: register 0: 0x3D91A092
+float query, U16U16U16U16_ABGR texel 1: register 1: 0x3F7EDCFF
+float query, U16U16U16U16_ABGR texel 2: register 0: 0x3F800000
+float query, U16U16U16U16_ABGR texel 2: register 1: 0x00000000
+float query, U16U16U16U16_ABGR texel 3: register 0: 0x37800080
+float query, U16U16U16U16_ABGR texel 3: register 1: 0x3EFFFF00
+float query, S16S16S16S16_ABGR texel 0: register 0: 0x00000000
+float query, S16S16S16S16_ABGR texel 0: register 1: 0xB8000100
+float query, S16S16S16S16_ABGR texel 1: register 0: 0x3E11A123
+float query, S16S16S16S16_ABGR texel 1: register 1: 0xBC120124
+float query, S16S16S16S16_ABGR texel 2: register 0: 0xB8000100
+float query, S16S16S16S16_ABGR texel 2: register 1: 0x00000000
+float query, S16S16S16S16_ABGR texel 3: register 0: 0x38000100
+float query, S16S16S16S16_ABGR texel 3: register 1: 0x3F800000
+float query, F16F16F16F16_ABGR texel 0: register 0: 0x3F800000
+float query, F16F16F16F16_ABGR texel 0: register 1: 0xBF800000
+float query, F16F16F16F16_ABGR texel 1: register 0: 0x3E800000
+float query, F16F16F16F16_ABGR texel 1: register 1: 0x40000000
+float query, F16F16F16F16_ABGR texel 2: register 0: 0x3F800000
+float query, F16F16F16F16_ABGR texel 2: register 1: 0xBF800000
+float query, F16F16F16F16_ABGR texel 3: register 0: 0x3E800000
+float query, F16F16F16F16_ABGR texel 3: register 1: 0x40000000
+float query, F32_000R texel 0: register 0: 0x3FC00000
+float query, F32_000R texel 1: register 0: 0x4788B800
+float query, F32_000R texel 2: register 0: 0xC0000000
+float query, F32_000R texel 3: register 0: 0x322BCC77
+float query, F32F32_00GR texel 0: register 0: 0x3FC00000
+float query, F32F32_00GR texel 0: register 1: 0x4788B800
+float query, F32F32_00GR texel 1: register 0: 0xC0000000
+float query, F32F32_00GR texel 1: register 1: 0x322BCC77
+float query, F32F32_00GR texel 2: register 0: 0x3FC00000
+float query, F32F32_00GR texel 2: register 1: 0x4788B800
+float query, F32F32_00GR texel 3: register 0: 0xC0000000
+float query, F32F32_00GR texel 3: register 1: 0x322BCC77
+half query, U8U8U8U8_ABGR texel 0: register 0: 0x3C000000
+half query, U8U8U8U8_ABGR texel 0: register 1: 0x34043804
+half query, U8U8U8U8_ABGR texel 1: register 0: 0x37F81C04
+half query, U8U8U8U8_ABGR texel 1: register 1: 0x30043A06
+half query, U8U8U8U8_ABGR texel 2: register 0: 0x32872C85
+half query, U8U8U8U8_ABGR texel 2: register 1: 0x37883565
+half query, U8U8U8U8_ABGR texel 3: register 0: 0x3AE73BF8
+half query, U8U8U8U8_ABGR texel 3: register 1: 0x38C539D6
+half query, U16U16_00GR texel 0: register 0: 0x00000000
+half query, U16U16_00GR texel 1: register 0: 0x00000000
+half query, U16U16_00GR texel 2: register 0: 0x00003287
+half query, U16U16_00GR texel 3: register 0: 0x00001C04
+half query, S16S16_00GR texel 0: register 0: 0x00000000
+half query, S16S16_00GR texel 1: register 0: 0x00002008
+half query, S16S16_00GR texel 2: register 0: 0x0000368D
+half query, S16S16_00GR texel 3: register 0: 0x00002008
+half query, U16U16U16U16_ABGR texel 0: register 0: 0x00000000
+half query, U16U16U16U16_ABGR texel 1: register 0: 0x00001C04
+half query, U16U16U16U16_ABGR texel 2: register 0: 0x00000000
+half query, U16U16U16U16_ABGR texel 3: register 0: 0x00003287
+half query, S16S16S16S16_ABGR texel 0: register 0: 0x00002008
+half query, S16S16S16S16_ABGR texel 1: register 0: 0x00002008
+half query, S16S16S16S16_ABGR texel 2: register 0: 0x00000000
+half query, S16S16S16S16_ABGR texel 3: register 0: 0x0000368D
+half query, F16F16F16F16_ABGR texel 0: register 0: 0xBC003C00
+half query, F16F16F16F16_ABGR texel 0: register 1: 0x7BFF3800
+half query, F16F16F16F16_ABGR texel 1: register 0: 0x40003400
+half query, F16F16F16F16_ABGR texel 1: register 1: 0x0001B800
+half query, F16F16F16F16_ABGR texel 2: register 0: 0xBC003C00
+half query, F16F16F16F16_ABGR texel 2: register 1: 0x7BFF3800
+half query, F16F16F16F16_ABGR texel 3: register 0: 0x40003400
+half query, F16F16F16F16_ABGR texel 3: register 1: 0x0001B800
+half query, F32_000R texel 0: register 0: 0x00000000
+half query, F32_000R texel 1: register 0: 0x00000000
+half query, F32_000R texel 2: register 0: 0x00000000
+half query, F32_000R texel 3: register 0: 0x00003777
+half query, F32F32_00GR texel 0: register 0: 0x00000000
+half query, F32F32_00GR texel 1: register 0: 0x00003777
+half query, F32F32_00GR texel 2: register 0: 0x00000000
+half query, F32F32_00GR texel 3: register 0: 0x00003777
+type 1 query, U8U8U8U8_ABGR texel 0: register 0: 0x4080FF00
+type 1 query, U8U8U8U8_ABGR texel 0: register 1: 0x00000000
+type 1 query, U8U8U8U8_ABGR texel 1: register 0: 0x20C07F01
+type 1 query, U8U8U8U8_ABGR texel 1: register 1: 0x00000000
+type 1 query, U8U8U8U8_ABGR texel 2: register 0: 0x78563412
+type 1 query, U8U8U8U8_ABGR texel 2: register 1: 0x00000000
+type 1 query, U8U8U8U8_ABGR texel 3: register 0: 0x98BADCFE
+type 1 query, U8U8U8U8_ABGR texel 3: register 1: 0x00000000
+type 1 query, U16U16_00GR texel 0: register 0: 0xFFFF0000
+type 1 query, U16U16_00GR texel 1: register 0: 0x40008000
+type 1 query, U16U16_00GR texel 2: register 0: 0xFEDC1234
+type 1 query, U16U16_00GR texel 3: register 0: 0x7FFF0001
+type 1 query, S16S16_00GR texel 0: register 0: 0xFFFF0000
+type 1 query, S16S16_00GR texel 1: register 0: 0x40008001
+type 1 query, S16S16_00GR texel 2: register 0: 0xFEDC1234
+type 1 query, S16S16_00GR texel 3: register 0: 0x7FFF0001
+type 1 query, U16U16U16U16_ABGR texel 0: register 0: 0x00000000
+type 1 query, U16U16U16U16_ABGR texel 0: register 1: 0x00000000
+type 1 query, U16U16U16U16_ABGR texel 1: register 0: 0x00000000
+type 1 query, U16U16U16U16_ABGR texel 1: register 1: 0x00000000
+type 1 query, U16U16U16U16_ABGR texel 2: register 0: 0x00000000
+type 1 query, U16U16U16U16_ABGR texel 2: register 1: 0x00000000
+type 1 query, U16U16U16U16_ABGR texel 3: register 0: 0x00000000
+type 1 query, U16U16U16U16_ABGR texel 3: register 1: 0x00000000
+type 1 query, S16S16S16S16_ABGR texel 0: register 0: 0x00000000
+type 1 query, S16S16S16S16_ABGR texel 0: register 1: 0x00000000
+type 1 query, S16S16S16S16_ABGR texel 1: register 0: 0x00000000
+type 1 query, S16S16S16S16_ABGR texel 1: register 1: 0x00000000
+type 1 query, S16S16S16S16_ABGR texel 2: register 0: 0x00000000
+type 1 query, S16S16S16S16_ABGR texel 2: register 1: 0x00000000
+type 1 query, S16S16S16S16_ABGR texel 3: register 0: 0x00000000
+type 1 query, S16S16S16S16_ABGR texel 3: register 1: 0x00000000
+type 1 query, F16F16F16F16_ABGR texel 0: register 0: 0x00000000
+type 1 query, F16F16F16F16_ABGR texel 0: register 1: 0x00000000
+type 1 query, F16F16F16F16_ABGR texel 1: register 0: 0x00000000
+type 1 query, F16F16F16F16_ABGR texel 1: register 1: 0x00000000
+type 1 query, F16F16F16F16_ABGR texel 2: register 0: 0x00000000
+type 1 query, F16F16F16F16_ABGR texel 2: register 1: 0x00000000
+type 1 query, F16F16F16F16_ABGR texel 3: register 0: 0x00000000
+type 1 query, F16F16F16F16_ABGR texel 3: register 1: 0x00000000
+type 1 query, F32_000R texel 0: register 0: 0x3FC00000
+type 1 query, F32_000R texel 1: register 0: 0x4788B800
+type 1 query, F32_000R texel 2: register 0: 0xC0000000
+type 1 query, F32_000R texel 3: register 0: 0x322BCC77
+type 1 query, F32F32_00GR texel 0: register 0: 0x00000000
+type 1 query, F32F32_00GR texel 1: register 0: 0x00000000
+type 1 query, F32F32_00GR texel 2: register 0: 0x00000000
+type 1 query, F32F32_00GR texel 3: register 0: 0x00000000
+type 0 query, U8U8U8U8_ABGR texel 0: register 0: 0x4080FF00
+type 0 query, U8U8U8U8_ABGR texel 0: register 1: 0x00000000
+type 0 query, U8U8U8U8_ABGR texel 1: register 0: 0x20C07F01
+type 0 query, U8U8U8U8_ABGR texel 1: register 1: 0x00000000
+type 0 query, U8U8U8U8_ABGR texel 2: register 0: 0x78563412
+type 0 query, U8U8U8U8_ABGR texel 2: register 1: 0x00000000
+type 0 query, U8U8U8U8_ABGR texel 3: register 0: 0x98BADCFE
+type 0 query, U8U8U8U8_ABGR texel 3: register 1: 0x00000000
+type 0 query, U16U16_00GR texel 0: register 0: 0xFFFF0000
+type 0 query, U16U16_00GR texel 1: register 0: 0x40008000
+type 0 query, U16U16_00GR texel 2: register 0: 0xFEDC1234
+type 0 query, U16U16_00GR texel 3: register 0: 0x7FFF0001
+type 0 query, S16S16_00GR texel 0: register 0: 0xFFFF0000
+type 0 query, S16S16_00GR texel 1: register 0: 0x40008001
+type 0 query, S16S16_00GR texel 2: register 0: 0xFEDC1234
+type 0 query, S16S16_00GR texel 3: register 0: 0x7FFF0001
+type 0 query, U16U16U16U16_ABGR texel 0: register 0: 0xFFFF0000
+type 0 query, U16U16U16U16_ABGR texel 0: register 1: 0x40008000
+type 0 query, U16U16U16U16_ABGR texel 1: register 0: 0xFEDC1234
+type 0 query, U16U16U16U16_ABGR texel 1: register 1: 0x7FFF0001
+type 0 query, U16U16U16U16_ABGR texel 2: register 0: 0x0000FFFF
+type 0 query, U16U16U16U16_ABGR texel 2: register 1: 0x80004000
+type 0 query, U16U16U16U16_ABGR texel 3: register 0: 0x7FFF0001
+type 0 query, U16U16U16U16_ABGR texel 3: register 1: 0xFEDC1234
+type 0 query, S16S16S16S16_ABGR texel 0: register 0: 0xFFFF0000
+type 0 query, S16S16S16S16_ABGR texel 0: register 1: 0x40008001
+type 0 query, S16S16S16S16_ABGR texel 1: register 0: 0xFEDC1234
+type 0 query, S16S16S16S16_ABGR texel 1: register 1: 0x7FFF0001
+type 0 query, S16S16S16S16_ABGR texel 2: register 0: 0x0000FFFF
+type 0 query, S16S16S16S16_ABGR texel 2: register 1: 0x80014000
+type 0 query, S16S16S16S16_ABGR texel 3: register 0: 0x7FFF0001
+type 0 query, S16S16S16S16_ABGR texel 3: register 1: 0xFEDC1234
+type 0 query, F16F16F16F16_ABGR texel 0: register 0: 0xBC003C00
+type 0 query, F16F16F16F16_ABGR texel 0: register 1: 0x7BFF3800
+type 0 query, F16F16F16F16_ABGR texel 1: register 0: 0x40003400
+type 0 query, F16F16F16F16_ABGR texel 1: register 1: 0x0001B800
+type 0 query, F16F16F16F16_ABGR texel 2: register 0: 0xBC003C00
+type 0 query, F16F16F16F16_ABGR texel 2: register 1: 0x7BFF3800
+type 0 query, F16F16F16F16_ABGR texel 3: register 0: 0x40003400
+type 0 query, F16F16F16F16_ABGR texel 3: register 1: 0x0001B800
+type 0 query, F32_000R texel 0: register 0: 0x3FC00000
+type 0 query, F32_000R texel 1: register 0: 0x4788B800
+type 0 query, F32_000R texel 2: register 0: 0xC0000000
+type 0 query, F32_000R texel 3: register 0: 0x322BCC77
+type 0 query, F32F32_00GR texel 0: register 0: 0x3FC00000
+type 0 query, F32F32_00GR texel 1: register 0: 0xC0000000
+type 0 query, F32F32_00GR texel 2: register 0: 0x3FC00000
+type 0 query, F32F32_00GR texel 3: register 0: 0xC0000000
+DONE

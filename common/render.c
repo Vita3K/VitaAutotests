@@ -291,6 +291,18 @@ SceGxmFragmentProgram *render_color_program_from(const SceGxmProgram *fragment, 
     return program;
 }
 
+SceGxmFragmentProgram *render_texture_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat format) {
+    SceGxmShaderPatcherId id;
+    SceGxmFragmentProgram *program = NULL;
+    const int registered = register_program(fragment, &id);
+    check(registered);
+    if (registered < 0)
+        return NULL;
+    check(sceGxmShaderPatcherCreateFragmentProgram(patcher, id, format, SCE_GXM_MULTISAMPLE_NONE, NULL, texture_v_gxp,
+                                                   &program));
+    return program;
+}
+
 SceGxmFragmentProgram *render_texture_program_format(SceGxmOutputRegisterFormat format) {
     SceGxmFragmentProgram *program = NULL;
     check(sceGxmShaderPatcherCreateFragmentProgram(patcher, texture_f_id, format, SCE_GXM_MULTISAMPLE_NONE, NULL,
