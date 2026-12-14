@@ -1046,6 +1046,20 @@ add_custom_command(OUTPUT ${CMAKE_CURRENT_BINARY_DIR}/gxm_old_app.bin
 	VERBATIM)
 add_custom_target(gxm_old_app-bin ALL DEPENDS ${CMAKE_CURRENT_BINARY_DIR}/gxm_old_app.bin)
 vita_test_file(${CMAKE_CURRENT_BINARY_DIR}/gxm_old_app.bin gxm_old_app.bin)
+vita_test(gxm_usse_old_app_size gxm/gxm_usse_old_app_size.c)
+
+# The program gxm_usse_old_app_size runs, made for system software 2.00 in the same way
+add_executable(gxm_usse_old_app gxm/gxm_usse_old_app/main.c)
+target_include_directories(gxm_usse_old_app PRIVATE ${PROJECT_SOURCE_DIR}/common)
+target_link_libraries(gxm_usse_old_app SceLibKernel_stub SceKernelThreadMgr_stub SceIofilemgr_stub SceSysmem_stub SceGxm_stub)
+add_custom_command(OUTPUT ${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.bin
+	COMMAND ${VITA_ELF_CREATE} $<TARGET_FILE:gxm_usse_old_app> ${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.velf
+	COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/gxm/gxm_old_app/set_app_version.py ${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.velf 02000081
+	COMMAND ${VITA_MAKE_FSELF} -c -s ${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.velf ${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.bin
+	DEPENDS gxm_usse_old_app ${CMAKE_CURRENT_SOURCE_DIR}/gxm/gxm_old_app/set_app_version.py
+	VERBATIM)
+add_custom_target(gxm_usse_old_app-bin ALL DEPENDS ${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.bin)
+vita_test_file(${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.bin gxm_usse_old_app.bin)
 vita_test(gxm_map_no_block gxm/gxm_map_no_block.c)
 vita_test(gxm_map_opened gxm/gxm_map_opened.c)
 vita_test(gxm_map_block_types gxm/gxm_map_block_types.c)
