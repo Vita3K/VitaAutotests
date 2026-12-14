@@ -22,6 +22,12 @@ extern const SceGxmProgram *const color_v_gxp;
 extern const SceGxmProgram *const color_f_gxp;
 extern const SceGxmProgram *const texture_v_gxp;
 extern const SceGxmProgram *const texture_f_gxp;
+// color_f with its COLOR0 input declared in another format, writing nothing to its output register,
+// so that the output is the input as iterated; made by tools/color_input_shaders.py
+extern const SceGxmProgram *const color_float_raw_f_gxp;
+extern const SceGxmProgram *const color_half_raw_f_gxp;
+extern const SceGxmProgram *const color_fixed_raw_f_gxp;
+extern const SceGxmProgram *const color_uchar_raw_f_gxp;
 
 // A color is 0xAABBGGRR, as A8B8G8R8 holds it
 typedef struct render_color_vertex {
@@ -55,6 +61,8 @@ SceGxmFragmentProgram *render_texture_program(const SceGxmBlendInfo *blend);
 // of another format than the frame's
 SceGxmFragmentProgram *render_clear_program_format(SceGxmOutputRegisterFormat format);
 SceGxmFragmentProgram *render_color_program_format(SceGxmOutputRegisterFormat format);
+// A fragment program from another fragment shader that takes the color of color_v, or NULL
+SceGxmFragmentProgram *render_color_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat format);
 SceGxmFragmentProgram *render_texture_program_format(SceGxmOutputRegisterFormat format);
 
 // Memory the GPU writes and the CPU reads, uncached, for color surfaces of the full frame size.

@@ -1120,6 +1120,7 @@ vita_test(render_texture_sampling render/render_texture_sampling.c)
 vita_test(render_cull render/render_cull.c)
 vita_test(render_half_pack render/render_half_pack.c)
 vita_test(render_half_surface_as_texture render/render_half_surface_as_texture.c)
+vita_test(render_color_precision render/render_color_precision.c)
 
 vita_test(rtc rtc/rtc.c)
 vita_test(rtc_local_time rtc/rtc_local_time.c)
