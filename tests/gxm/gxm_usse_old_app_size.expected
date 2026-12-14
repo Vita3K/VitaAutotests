@@ -1,0 +1,24 @@
+the test app starts: 0x00000000
+initialize libgxm: 0x00000000
+allocate a 16 MiB block: 0x00000000
+vertex USSE: 8 MiB: 0x00000000
+vertex USSE: 8 MiB: unmap it: 0x00000000
+vertex USSE: 8 MiB and 4 KiB: 0x805B0017
+vertex USSE: 9 MiB: 0x805B0017
+vertex USSE: the whole 16 MiB: 0x805B0017
+vertex USSE: 9 MiB from an unaligned base: 0x805B0017
+vertex USSE: 9 MiB with a NULL offset: 0x805B0004
+vertex USSE: 4 KiB: 0x00000000
+vertex USSE: 4 KiB: unmap it: 0x00000000
+fragment USSE: 8 MiB: 0x00000000
+fragment USSE: 8 MiB: unmap it: 0x00000000
+fragment USSE: 8 MiB and 4 KiB: 0x805B0017
+fragment USSE: 9 MiB: 0x805B0017
+fragment USSE: the whole 16 MiB: 0x805B0017
+fragment USSE: 9 MiB from an unaligned base: 0x805B0017
+fragment USSE: 9 MiB with a NULL offset: 0x805B0004
+fragment USSE: 4 KiB: 0x00000000
+fragment USSE: 4 KiB: unmap it: 0x00000000
+free the block: 0x00000000
+terminate libgxm: 0x00000000
+DONE
