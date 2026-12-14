@@ -26,7 +26,7 @@ static int back;
 static SceGxmDepthStencilSurface depth_surface;
 static SceGxmShaderPatcher *patcher;
 static SceGxmShaderPatcherId clear_v_id, clear_f_id, color_v_id, color_f_id, texture_v_id, texture_f_id;
-static SceGxmVertexProgram *clear_vertex, *color_vertex, *texture_vertex;
+static SceGxmVertexProgram *clear_vertex, *color_vertex, *float_color_vertex, *texture_vertex;
 static SceGxmFragmentProgram *clear_fragment;
 static const SceGxmProgramParameter *clear_color_param, *color_wvp_param, *texture_wvp_param;
 static unsigned short *indices;
@@ -221,6 +221,10 @@ int render_init(void) {
     stream.stride = sizeof(render_color_vertex);
     STEP("create the color vertex program",
          sceGxmShaderPatcherCreateVertexProgram(patcher, color_v_id, attrs, 2, &stream, 1, &color_vertex));
+    STEP("find aColor of color_v", attribute(color_v_gxp, "aColor", 12, SCE_GXM_ATTRIBUTE_FORMAT_F32, 4, &attrs[1]));
+    stream.stride = sizeof(render_float_color_vertex);
+    STEP("create the float color vertex program",
+         sceGxmShaderPatcherCreateVertexProgram(patcher, color_v_id, attrs, 2, &stream, 1, &float_color_vertex));
     STEP("find aPosition of texture_v",
          attribute(texture_v_gxp, "aPosition", 0, SCE_GXM_ATTRIBUTE_FORMAT_F32, 3, &attrs[0]));
     STEP("find aTexcoord of texture_v",
@@ -261,6 +265,35 @@ static SceGxmFragmentProgram *fragment_program(SceGxmShaderPatcherId id, const S
     return program;
 }
 
+SceGxmFragmentProgram *render_clear_program_format(SceGxmOutputRegisterFormat format) {
+    SceGxmFragmentProgram *program = NULL;
+    check(sceGxmShaderPatcherCreateFragmentProgram(patcher, clear_f_id, format, SCE_GXM_MULTISAMPLE_NONE, NULL,
+                                                   clear_v_gxp, &program));
+    return program;
+}
+
+SceGxmFragmentProgram *render_color_program_format(SceGxmOutputRegisterFormat format) {
+    SceGxmFragmentProgram *program = NULL;
+    check(sceGxmShaderPatcherCreateFragmentProgram(patcher, color_f_id, format, SCE_GXM_MULTISAMPLE_NONE, NULL,
+                                                   color_v_gxp, &program));
+    return program;
+}
+
+SceGxmFragmentProgram *render_texture_program_format(SceGxmOutputRegisterFormat format) {
+    SceGxmFragmentProgram *program = NULL;
+    check(sceGxmShaderPatcherCreateFragmentProgram(patcher, texture_f_id, format, SCE_GXM_MULTISAMPLE_NONE, NULL,
+                                                   texture_v_gxp, &program));
+    return program;
+}
+
+void *render_surface_memory(unsigned int size) {
+    int error;
+    void *mem = alloc_gpu(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, size, SCE_GXM_MEMORY_ATTRIB_RW, &error);
+    if (mem == NULL)
+        PRINT("allocate surface memory", error);
+    return mem;
+}
+
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend) {
     return fragment_program(color_f_id, color_v_gxp, blend);
 }
@@ -292,11 +325,35 @@ static void *vertex_memory(unsigned int size) {
     return mem;
 }
 
+static void set_state(void);
+
 int render_begin(void) {
     vertex_used = 0;
     const int result = sceGxmBeginScene(render_context, 0, target, NULL, NULL, syncs[back], &color_surfaces[back],
                                         &depth_surface);
     check(result);
+    set_state();
+    return result;
+}
+
+int render_begin_surface(SceGxmColorSurface *surface) {
+    vertex_used = 0;
+    const int result = sceGxmBeginScene(render_context, 0, target, NULL, NULL, NULL, surface, &depth_surface);
+    check(result);
+    set_state();
+    return result;
+}
+
+int render_end_surface(void) {
+    check(sceGxmEndScene(render_context, NULL, NULL));
+    sceGxmFinish(render_context);
+    const int result = render_error;
+    render_error = 0;
+    return result;
+}
+
+// The state each scene starts with
+static void set_state(void) {
     sceGxmSetViewport(render_context, RENDER_WIDTH / 2.0f, RENDER_WIDTH / 2.0f, RENDER_HEIGHT / 2.0f,
                       -RENDER_HEIGHT / 2.0f, 0.0f, 1.0f);
     sceGxmSetCullMode(render_context, SCE_GXM_CULL_NONE);
@@ -311,20 +368,33 @@ int render_begin(void) {
                              SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
     sceGxmSetFrontStencilRef(render_context, 0);
     sceGxmSetBackStencilRef(render_context, 0);
-    return result;
 }
 
+static void clear(SceGxmFragmentProgram *program, const float rgba[4]);
+
 void render_clear(unsigned int color) {
+    const float rgba[4] = { (color & 0xFF) / 255.0f, ((color >> 8) & 0xFF) / 255.0f, ((color >> 16) & 0xFF) / 255.0f,
+                            (color >> 24) / 255.0f };
+    clear(clear_fragment, rgba);
+}
+
+void render_clear_float(SceGxmFragmentProgram *program, const float rgba[4]) {
+    if (program == NULL) {
+        check(-1);
+        return;
+    }
+    clear(program, rgba);
+}
+
+static void clear(SceGxmFragmentProgram *program, const float rgba[4]) {
     sceGxmSetVertexProgram(render_context, clear_vertex);
-    sceGxmSetFragmentProgram(render_context, clear_fragment);
+    sceGxmSetFragmentProgram(render_context, program);
     void *uniforms;
     const int reserved = sceGxmReserveFragmentDefaultUniformBuffer(render_context, &uniforms);
     check(reserved);
     // Without a buffer there is nowhere to put the uniforms, and render_end() reports the error
     if (reserved < 0)
         return;
-    const float rgba[4] = { (color & 0xFF) / 255.0f, ((color >> 8) & 0xFF) / 255.0f, ((color >> 16) & 0xFF) / 255.0f,
-                            (color >> 24) / 255.0f };
     check(sceGxmSetUniformDataF(uniforms, clear_color_param, 0, 4, rgba));
     check(sceGxmSetVertexStream(render_context, 0, clear_vertices));
     check(sceGxmDraw(render_context, SCE_GXM_PRIMITIVE_TRIANGLE_STRIP, SCE_GXM_INDEX_FORMAT_U16, indices, 4));
@@ -357,6 +427,11 @@ static void draw(SceGxmVertexProgram *vertex, const SceGxmProgramParameter *wvp_
 void render_colored(SceGxmFragmentProgram *program, SceGxmPrimitiveType type, const render_color_vertex *vertices,
                     int count) {
     draw(color_vertex, color_wvp_param, program, type, vertices, count, sizeof(*vertices));
+}
+
+void render_float_colored(SceGxmFragmentProgram *program, SceGxmPrimitiveType type,
+                          const render_float_color_vertex *vertices, int count) {
+    draw(float_color_vertex, color_wvp_param, program, type, vertices, count, sizeof(*vertices));
 }
 
 void render_rect(SceGxmFragmentProgram *program, float x0, float y0, float x1, float y1, float z, unsigned int color) {
