@@ -1,0 +1,32 @@
+the test app starts: 0x00000000
+initialize libgxm: 0x00000000
+map the 64 KiB at 256 KiB: 0x00000000
+the same 64 KiB: 0x805B0017
+32 KiB inside it: 0x805B0017
+size 0 at its base: 0x805B0017
+size 0 inside it: 0x805B0017
+size 0 at its end: 0x00000000
+size 0 at its end: unmap it: 0x00000000
+96 KiB that start inside it: 0x805B0017
+96 KiB that end inside it: 0x805B0017
+128 KiB that end at its end: 0x805B0017
+192 KiB that start before it and end after it: 0x805B0017
+the whole block over it: 0x805B0017
+the 64 KiB right before it: 0x00000000
+the 64 KiB right before it: unmap it: 0x00000000
+the 64 KiB right after it: 0x00000000
+the 64 KiB right after it: unmap it: 0x00000000
+unmap the 64 KiB at 256 KiB: 0x00000000
+the whole block after the unmap: 0x00000000
+the whole block after the unmap: unmap it: 0x00000000
+size 0 at 512 KiB: 0x00000000
+size 0 at 512 KiB again: 0x00000000
+64 KiB at 512 KiB over them: 0x00000000
+size 0 at 512 KiB once more: 0x00000000
+unmap at 512 KiB, time 1: 0x00000000
+unmap at 512 KiB, time 2: 0x00000000
+unmap at 512 KiB, time 3: 0x00000000
+unmap at 512 KiB, time 4: 0x00000000
+free the block: 0x00000000
+terminate libgxm: 0x00000000
+DONE
