@@ -1,0 +1,22 @@
+initialize libgxm: 0x00000000
+one block: allocate it: 0x00000000
+one block: 64 KiB at the base: 0x00000000
+one block: at least 16384 of size 0 work: 0x00000001
+one block: all 65535 of size 0 work: 0x00000000
+one block: the error of the map that fails: 0x805B0017
+one block: free it: 0x80024703
+one block: the base by its UID: 0x80024501
+one block: one unmap for each map works: 0x00000001
+one block: the error of the unmap after them: 0x805B0017
+one block: free it after the unmaps: 0x80024501
+two blocks: allocate the first: 0x00000000
+two blocks: allocate the other: 0x00000000
+two blocks: the first alone, the error of the map that fails: 0x805B0017
+two blocks: 8192 in the other work: 0x00000001
+two blocks: then the first, the error of the map that fails: 0x805B0017
+two blocks: together as many as the first alone: 0x00000001
+two blocks: every unmap works: 0x00000001
+two blocks: free the first: 0x00000000
+two blocks: free the other: 0x00000000
+terminate libgxm: 0x00000000
+DONE
