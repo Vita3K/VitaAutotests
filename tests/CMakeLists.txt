@@ -1269,6 +1269,7 @@ vita_test(gxm_render_target_block_free gxm/gxm_render_target_block_free.c)
 vita_test(gxm_parameter_buffer_block gxm/gxm_parameter_buffer_block.c)
 
 vita_test(gxm_render_target_block_access gxm/gxm_render_target_block_access.c)
+vita_test(gxm_map_lock_count gxm/gxm_map_lock_count.c)
 
 vita_tests_vpk(VTST00000)
 add_dependencies(vita-autotests probe_lib_stubs probe_lib_a_stubs probe_lib_importer_stubs)
