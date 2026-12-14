@@ -1132,6 +1132,7 @@ vita_test(sysmodule sysmodule/sysmodule.c)
 
 vita_test(audioout audio/audioout.c)
 vita_test(audioout_release_ids audio/audioout_release_ids.c)
+vita_test(audioout_threads audio/audioout_threads.c)
 vita_test(audioin_open audio/audioin_open.c)
 vita_test(audioin_state audio/audioin_state.c)
 
