@@ -1,0 +1,11 @@
+with arg load invalid id flags 1: 0x805A10FE
+with arg load invalid id flags 0: 0x805A1000
+with arg unload invalid id flags 0x10: 0x805A10FE
+with arg unload invalid id flags 0: 0x805A1000
+with arg load net flags 0x10: 0x00000000
+is loaded net after the load with flags 0x10: 0x00000000
+with arg load net flags 0x11: 0x805A10FE
+is loaded net after the refused load: 0x00000000
+with arg unload net flags 0: 0x00000000
+is loaded net after the unload: 0x805A1001
+DONE
