@@ -1,0 +1,9 @@
+open tty0:: 0x00000000
+close tty0:: 0x00000000
+open tty7:: 0x00000000
+close tty7:: 0x00000000
+open tty:: 0x00000000
+close tty:: 0x00000000
+open tty10:: 0x80010013
+open ttyA:: 0x80010013
+DONE
