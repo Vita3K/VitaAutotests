@@ -42,7 +42,7 @@ static unsigned short *surface_data;
 static void print_registers(const char *input, const char *what, int registers, int x, int y) {
     const unsigned short *pixel = surface_data + (y * RENDER_WIDTH + x) * 4;
     for (int r = 0; r < registers; r++)
-        PRINTF((pixel[r * 2 + 1] << 16) | pixel[r * 2], "%s %s: register %d", input, what, r);
+        PRINTF(((unsigned int)pixel[r * 2 + 1] << 16) | pixel[r * 2], "%s %s: register %d", input, what, r);
 }
 
 int main(void) {
