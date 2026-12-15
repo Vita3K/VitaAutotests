@@ -146,8 +146,12 @@ int main(void) {
                                                 BLOCK_SIZE, NULL);
     PRINT("allocate the surface", test_created(block));
     void *mem = NULL;
-    sceKernelGetMemBlockBase(block, &mem);
-    PRINT("map the surface", sceGxmMapMemory(mem, BLOCK_SIZE, SCE_GXM_MEMORY_ATTRIB_READ | SCE_GXM_MEMORY_ATTRIB_WRITE));
+    if (block < 0 || sceKernelGetMemBlockBase(block, &mem) < 0)
+        test_exit();
+    const int mapped = sceGxmMapMemory(mem, BLOCK_SIZE, SCE_GXM_MEMORY_ATTRIB_READ | SCE_GXM_MEMORY_ATTRIB_WRITE);
+    PRINT("map the surface", mapped);
+    if (mapped < 0)
+        test_exit();
 
     SceGxmFragmentProgram *opaque = render_color_program(NULL);
     const SceGxmBlendInfo alpha_blend = {
