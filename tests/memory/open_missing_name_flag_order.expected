@@ -1,0 +1,7 @@
+open a missing name with flags 0x10: 0x8002450A
+open a missing name with flags 0x30: 0x8002450A
+open a missing name with flags 0x0: 0x80020005
+open a missing name with flags 0x20: 0x80020005
+open a missing name with flags 0xFFFF: 0x80020005
+open a missing name with flags 0x40: 0x80020005
+DONE
