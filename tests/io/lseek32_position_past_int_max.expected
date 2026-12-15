@@ -1,0 +1,11 @@
+make the directory: 0x00000000
+open a file: 0x00000000
+write 4 bytes: 0x00000004
+seek to 0x7FFFFFFF from the start: 0x7FFFFFFF
+seek 1 more from there: 0x80000000
+the position in the high word: 0x00000000
+the position in the low word: 0x80000000
+seek 0x7FFFFFFF from the end: 0x80000003
+remove the file: 0x00000000
+remove the directory: 0x00000000
+DONE

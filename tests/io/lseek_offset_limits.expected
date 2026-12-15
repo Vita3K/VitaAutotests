@@ -1,0 +1,18 @@
+create the file: 0x00000000
+write 16 bytes: 0x00000010
+close it: 0x00000000
+reopen it for reading and writing: 0x00000000
+seek from the start to the maximum: 0x80010016
+high word of seek from the start to the maximum minus one: 0x7FFFFFFF
+low word of seek from the start to the maximum minus one: 0xFFFFFFFE
+high word of seek by 0 from there: 0x7FFFFFFF
+low word of seek by 0 from there: 0xFFFFFFFE
+seek by the maximum from 5: 0x80010016
+position after the refused seek: 0x00000005
+seek from the end by the minimum: 0x80010016
+seek from the end by the maximum: 0x80010016
+high word of seek from the start to 4 GiB: 0x00000001
+low word of seek from the start to 4 GiB: 0x00000000
+reset to the start: 0x00000000
+close it: 0x00000000
+DONE
