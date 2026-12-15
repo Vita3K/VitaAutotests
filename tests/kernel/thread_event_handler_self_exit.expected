@@ -1,0 +1,5 @@
+target 0 with START and EXIT: 0x80020005
+own UID with START and EXIT: 0x80020005
+the wait for the worker's end: 0x00000000
+runs of the EXIT handler on the worker: 0x00000001
+DONE

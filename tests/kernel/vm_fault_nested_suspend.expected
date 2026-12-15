@@ -1,0 +1,15 @@
+create the worker: 0x00000000
+start the worker: 0x00000000
+wait for the worker's end: 0x80028005
+the worker's status: 0x00000100
+suspend the worker for vm: 0x00000002
+resume the worker for vm: 0x00000001
+the worker's status after one resume: 0x00000100
+wait for the first exception: 0x00000000
+the first record is of the worker: 0x00000001
+the first record type: 0x00000001
+resume the worker for vm again: 0x00000000
+wait for the second exception: 0x00000000
+the second record is of the worker: 0x00000001
+the second record type: 0x00000001
+DONE
