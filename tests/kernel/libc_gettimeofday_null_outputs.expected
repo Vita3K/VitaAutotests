@@ -1,0 +1,9 @@
+both outputs: 0x00000000
+tv written: 0x00000001
+tz written: 0x00000001
+tz NULL: 0x00000000
+tv written with tz NULL: 0x00000001
+tv NULL: 0x00000000
+tz written with tv NULL: 0x00000001
+both NULL: 0x00000000
+DONE

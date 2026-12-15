@@ -1,0 +1,7 @@
+remote time of pid 0 returns 0: 0x00000000
+own pid returns 0: 0x00000000
+own pid agrees with pid 0 within 10 ms: 0x00000001
+own pid returns 0 after a delay: 0x00000000
+advances by at least a 20 ms delay: 0x00000001
+and by less than a second: 0x00000001
+DONE
