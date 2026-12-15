@@ -1,0 +1,11 @@
+case a: register the callback: 0x00000000
+case a: delete the callback: 0x00000000
+case a: unregister the deleted callback: 0x800280A1
+case a: unregister the deleted callback again: 0x800280A1
+case b: register the callback: 0x00000000
+case b: delete the callback: 0x00000000
+case b: set with notification: 0x00000000
+case b: unregister the deleted callback: 0x800280A1
+case c: delete the callback first: 0x00000000
+case c: register the deleted callback: 0x800280A1
+DONE

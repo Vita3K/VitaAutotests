@@ -1,0 +1,12 @@
+create the event: 0x00000000
+create the semaphore: 0x00000000
+create the callback: 0x00000000
+a: unknown event and unknown callback: 0x80028201
+create the event to delete: 0x00000000
+register the callback to the event to delete: 0x00000000
+delete the event: 0x00000000
+b: deleted event and registered callback: 0x80028201
+c: valid event and unknown callback: 0x800280A1
+d: valid event and a semaphore as the callback: 0x800280A3
+e: valid event and a callback never registered: 0x800280A3
+DONE
