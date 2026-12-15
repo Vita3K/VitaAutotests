@@ -1,0 +1,18 @@
+alloc: a bad type: 0x80024702
+alloc: a bad size: 0x80024B05
+alloc: a bad option size: 0x80022005
+open block: bad flags: 0x80020005
+thread: a bad option size: 0x80022005
+thread: a bad priority: 0x80022005
+thread: a stack size of 0: 0x80022005
+semaphore: a bad attribute: 0x80022005
+semaphore: a count above the maximum: 0x80022005
+mutex: a bad attribute: 0x80022005
+event flag: a bad attribute: 0x80022005
+condition variable: the mutex UID 0: 0x80022005
+lightweight mutex: a work area off its alignment: 0x80020007
+lightweight mutex: a bad attribute: 0x8002000E
+lightweight condition variable: no lightweight mutex: 0x80022005
+every name address was a freed block's base in no block: 0x00000001
+thread: a NULL name and a bad option size: 0x80022005
+DONE

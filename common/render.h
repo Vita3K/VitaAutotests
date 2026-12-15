@@ -75,6 +75,11 @@ void *render_texture_memory(unsigned int size);
 // Starts a frame, and sets the state above
 int render_begin(void);
 
+// Sends the draws that follow to context, a deferred context between sceGxmBeginCommandList() and
+// sceGxmEndCommandList(), and sets the state render_begin() sets on it. NULL sends them back to the
+// frame's context. render_begin() sends them back too.
+void render_draw_into(SceGxmContext *context);
+
 // Starts a scene that draws into surface, a color surface of the frame's size, with the state of
 // render_begin(). render_end_surface() ends it and waits for the GPU, without showing anything.
 int render_begin_surface(SceGxmColorSurface *surface);

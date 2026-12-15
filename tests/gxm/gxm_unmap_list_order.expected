@@ -1,0 +1,33 @@
+initialize libgxm: 0x00000000
+vertex: map USSE 32 KiB in: 0x00000000
+vertex: map memory: 0x00000000
+vertex: map USSE at the base: 0x00000000
+vertex: unmap USSE at the base: 0x00000000
+vertex: probe map: 0x805B0017
+vertex: unmap memory: 0x00000000
+vertex: probe map: 0x00000000
+vertex: probe unmap: 0x00000000
+vertex: unmap USSE at the base again: 0x805B0017
+vertex: unmap USSE 32 KiB in: 0x00000000
+vertex: unmap memory, leftover check: 0x805B0017
+vertex: unmap USSE at the base, leftover check: 0x805B0017
+vertex: probe map: 0x00000000
+vertex: probe unmap: 0x00000000
+vertex: done: 0x00000000
+fragment: map USSE 32 KiB in: 0x00000000
+fragment: map memory: 0x00000000
+fragment: map USSE at the base: 0x00000000
+fragment: unmap USSE at the base: 0x00000000
+fragment: probe map: 0x805B0017
+fragment: unmap memory: 0x00000000
+fragment: probe map: 0x00000000
+fragment: probe unmap: 0x00000000
+fragment: unmap USSE at the base again: 0x805B0017
+fragment: unmap USSE 32 KiB in: 0x00000000
+fragment: unmap memory, leftover check: 0x805B0017
+fragment: unmap USSE at the base, leftover check: 0x805B0017
+fragment: probe map: 0x00000000
+fragment: probe unmap: 0x00000000
+fragment: done: 0x00000000
+terminate libgxm: 0x00000000
+DONE

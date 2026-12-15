@@ -17,6 +17,8 @@
 #define TEXTURE_MEM_SIZE (2 * 1024 * 1024)
 
 SceGxmContext *render_context;
+// Where the draws go, render_context unless render_draw_into() says otherwise
+static SceGxmContext *draw_context;
 
 static SceGxmRenderTarget *target;
 static void *color_data[BUFFER_COUNT];
@@ -337,22 +339,40 @@ static void *vertex_memory(unsigned int size) {
     return mem;
 }
 
-static void set_state(void);
+// Sets the state the header describes on context
+static void set_state(SceGxmContext *context) {
+    sceGxmSetViewport(context, RENDER_WIDTH / 2.0f, RENDER_WIDTH / 2.0f, RENDER_HEIGHT / 2.0f,
+                      -RENDER_HEIGHT / 2.0f, 0.0f, 1.0f);
+    sceGxmSetCullMode(context, SCE_GXM_CULL_NONE);
+    sceGxmSetTwoSidedEnable(context, SCE_GXM_TWO_SIDED_DISABLED);
+    sceGxmSetFrontDepthFunc(context, SCE_GXM_DEPTH_FUNC_ALWAYS);
+    sceGxmSetBackDepthFunc(context, SCE_GXM_DEPTH_FUNC_ALWAYS);
+    sceGxmSetFrontDepthWriteEnable(context, SCE_GXM_DEPTH_WRITE_DISABLED);
+    sceGxmSetBackDepthWriteEnable(context, SCE_GXM_DEPTH_WRITE_DISABLED);
+    sceGxmSetFrontStencilFunc(context, SCE_GXM_STENCIL_FUNC_ALWAYS, SCE_GXM_STENCIL_OP_KEEP,
+                              SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
+    sceGxmSetBackStencilFunc(context, SCE_GXM_STENCIL_FUNC_ALWAYS, SCE_GXM_STENCIL_OP_KEEP,
+                             SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
+    sceGxmSetFrontStencilRef(context, 0);
+    sceGxmSetBackStencilRef(context, 0);
+}
 
 int render_begin(void) {
     vertex_used = 0;
+    draw_context = render_context;
     const int result = sceGxmBeginScene(render_context, 0, target, NULL, NULL, syncs[back], &color_surfaces[back],
                                         &depth_surface);
     check(result);
-    set_state();
+    set_state(render_context);
     return result;
 }
 
 int render_begin_surface(SceGxmColorSurface *surface) {
     vertex_used = 0;
+    draw_context = render_context;
     const int result = sceGxmBeginScene(render_context, 0, target, NULL, NULL, NULL, surface, &depth_surface);
     check(result);
-    set_state();
+    set_state(render_context);
     return result;
 }
 
@@ -364,22 +384,9 @@ int render_end_surface(void) {
     return result;
 }
 
-// The state each scene starts with
-static void set_state(void) {
-    sceGxmSetViewport(render_context, RENDER_WIDTH / 2.0f, RENDER_WIDTH / 2.0f, RENDER_HEIGHT / 2.0f,
-                      -RENDER_HEIGHT / 2.0f, 0.0f, 1.0f);
-    sceGxmSetCullMode(render_context, SCE_GXM_CULL_NONE);
-    sceGxmSetTwoSidedEnable(render_context, SCE_GXM_TWO_SIDED_DISABLED);
-    sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
-    sceGxmSetBackDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
-    sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_DISABLED);
-    sceGxmSetBackDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_DISABLED);
-    sceGxmSetFrontStencilFunc(render_context, SCE_GXM_STENCIL_FUNC_ALWAYS, SCE_GXM_STENCIL_OP_KEEP,
-                              SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
-    sceGxmSetBackStencilFunc(render_context, SCE_GXM_STENCIL_FUNC_ALWAYS, SCE_GXM_STENCIL_OP_KEEP,
-                             SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
-    sceGxmSetFrontStencilRef(render_context, 0);
-    sceGxmSetBackStencilRef(render_context, 0);
+void render_draw_into(SceGxmContext *context) {
+    draw_context = context != NULL ? context : render_context;
+    set_state(draw_context);
 }
 
 static void clear(SceGxmFragmentProgram *program, const float rgba[4]);
@@ -399,17 +406,17 @@ void render_clear_float(SceGxmFragmentProgram *program, const float rgba[4]) {
 }
 
 static void clear(SceGxmFragmentProgram *program, const float rgba[4]) {
-    sceGxmSetVertexProgram(render_context, clear_vertex);
-    sceGxmSetFragmentProgram(render_context, program);
+    sceGxmSetVertexProgram(draw_context, clear_vertex);
+    sceGxmSetFragmentProgram(draw_context, program);
     void *uniforms;
-    const int reserved = sceGxmReserveFragmentDefaultUniformBuffer(render_context, &uniforms);
+    const int reserved = sceGxmReserveFragmentDefaultUniformBuffer(draw_context, &uniforms);
     check(reserved);
     // Without a buffer there is nowhere to put the uniforms, and render_end() reports the error
     if (reserved < 0)
         return;
     check(sceGxmSetUniformDataF(uniforms, clear_color_param, 0, 4, rgba));
-    check(sceGxmSetVertexStream(render_context, 0, clear_vertices));
-    check(sceGxmDraw(render_context, SCE_GXM_PRIMITIVE_TRIANGLE_STRIP, SCE_GXM_INDEX_FORMAT_U16, indices, 4));
+    check(sceGxmSetVertexStream(draw_context, 0, clear_vertices));
+    check(sceGxmDraw(draw_context, SCE_GXM_PRIMITIVE_TRIANGLE_STRIP, SCE_GXM_INDEX_FORMAT_U16, indices, 4));
 }
 
 // Draws count vertices of size bytes each, copied to vertex memory, with the vertex program and wvp
@@ -423,17 +430,17 @@ static void draw(SceGxmVertexProgram *vertex, const SceGxmProgramParameter *wvp_
     if (data == NULL)
         return;
     sceClibMemcpy(data, vertices, count * size);
-    sceGxmSetVertexProgram(render_context, vertex);
-    sceGxmSetFragmentProgram(render_context, fragment);
+    sceGxmSetVertexProgram(draw_context, vertex);
+    sceGxmSetFragmentProgram(draw_context, fragment);
     void *uniforms;
-    const int reserved = sceGxmReserveVertexDefaultUniformBuffer(render_context, &uniforms);
+    const int reserved = sceGxmReserveVertexDefaultUniformBuffer(draw_context, &uniforms);
     check(reserved);
     // Without a buffer there is nowhere to put the uniforms, and render_end() reports the error
     if (reserved < 0)
         return;
     check(sceGxmSetUniformDataF(uniforms, wvp_param, 0, 16, wvp));
-    check(sceGxmSetVertexStream(render_context, 0, data));
-    check(sceGxmDraw(render_context, type, SCE_GXM_INDEX_FORMAT_U16, indices, count));
+    check(sceGxmSetVertexStream(draw_context, 0, data));
+    check(sceGxmDraw(draw_context, type, SCE_GXM_INDEX_FORMAT_U16, indices, count));
 }
 
 void render_colored(SceGxmFragmentProgram *program, SceGxmPrimitiveType type, const render_color_vertex *vertices,
@@ -458,7 +465,7 @@ void render_rect(SceGxmFragmentProgram *program, float x0, float y0, float x1, f
 
 void render_textured(SceGxmFragmentProgram *program, const SceGxmTexture *texture, SceGxmPrimitiveType type,
                      const render_texture_vertex *vertices, int count) {
-    check(sceGxmSetFragmentTexture(render_context, 0, texture));
+    check(sceGxmSetFragmentTexture(draw_context, 0, texture));
     draw(texture_vertex, texture_wvp_param, program, type, vertices, count, sizeof(*vertices));
 }
 
