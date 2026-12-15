@@ -1,0 +1,10 @@
+create the openable timer and open it: 0x00000000
+delete the creating UID: 0x00000000
+the wait for the delete bit: its result: 0x00000000
+the wait for the delete bit: the bits it got: 0x00000008
+the wait for the delete bit: the high word of its user data is the deleting thread's UID: 0x00000001
+the wait for the delete bit: the low word of its user data is the process ID: 0x00000001
+the wait for the timer bit: its result: 0x80028005
+the info call through the opened UID after the delete: 0x80028241
+close the opened UID after the delete: 0x80028241
+DONE

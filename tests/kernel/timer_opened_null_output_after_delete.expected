@@ -1,0 +1,16 @@
+create the openable timer: 0x00000000
+open the timer by its name: 0x00000000
+delete the creating UID: 0x00000000
+create the live openable timer: 0x00000000
+info through the opened UID with a size of 0x60: 0x80028241
+get the time through the opened UID with a NULL output: 0x80020006
+get the base through the opened UID with a NULL output: 0x80020006
+get the remaining time through the opened UID with a NULL output: 0x80020006
+cancel through the opened UID with a NULL count: 0x80028241
+info through the opened UID with a NULL struct: 0x80020006
+get the time of the live timer with a NULL output: 0x80020006
+get the remaining time of the live timer with a NULL output: 0x80020006
+info of the live timer with a NULL struct: 0x80020006
+close the opened UID: 0x80028241
+delete the live timer: 0x00000000
+DONE

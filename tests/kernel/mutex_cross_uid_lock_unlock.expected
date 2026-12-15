@@ -1,0 +1,35 @@
+create the mutex: 0x00000000
+open the mutex by its name: 0x00000000
+lock: through the opened UID: 0x00000000
+lock: through the creating UID: 0x00000000
+after two locks: info through the creating UID: 0x00000000
+after two locks: the UID the info through the creating UID reports: 0x00000000
+after two locks: the count through the creating UID: 0x00000002
+after two locks: the owner through the creating UID: 0x00000000
+after two locks: info through the opened UID: 0x00000000
+after two locks: the UID the info through the opened UID reports: 0x00000000
+after two locks: the count through the opened UID: 0x00000002
+after two locks: the owner through the opened UID: 0x00000000
+unlock: through the creating UID: 0x00000000
+after the creating UID unlock: info through the creating UID: 0x00000000
+after the creating UID unlock: the UID the info through the creating UID reports: 0x00000000
+after the creating UID unlock: the count through the creating UID: 0x00000001
+after the creating UID unlock: the owner through the creating UID: 0x00000000
+after the creating UID unlock: info through the opened UID: 0x00000000
+after the creating UID unlock: the UID the info through the opened UID reports: 0x00000000
+after the creating UID unlock: the count through the opened UID: 0x00000001
+after the creating UID unlock: the owner through the opened UID: 0x00000000
+unlock: through the opened UID: 0x00000000
+after the opened UID unlock: info through the creating UID: 0x00000000
+after the opened UID unlock: the UID the info through the creating UID reports: 0x00000000
+after the opened UID unlock: the count through the creating UID: 0x00000000
+after the opened UID unlock: the owner through the creating UID: 0x00000001
+after the opened UID unlock: info through the opened UID: 0x00000000
+after the opened UID unlock: the UID the info through the opened UID reports: 0x00000000
+after the opened UID unlock: the count through the opened UID: 0x00000000
+after the opened UID unlock: the owner through the opened UID: 0x00000001
+unlock with no lock held: through the creating UID: 0x80028146
+unlock with no lock held: through the opened UID: 0x80028146
+close the opened UID: 0x00000000
+delete the creating UID: 0x00000000
+DONE

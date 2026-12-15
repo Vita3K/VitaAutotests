@@ -1,0 +1,25 @@
+set up rendering: 0x00000000
+begin a frame: 0x00000000
+draw each filter: 0x00000000
+capture filters: 0x00000000
+begin a frame: 0x00000000
+draw anisotropic texels: 0x00000000
+capture anisotropic: 0x00000000
+set a LOD bias of 0: 0x00000000
+set a LOD bias of 9: 0x00000000
+set a LOD bias of 18: 0x00000000
+set a LOD bias of 27: 0x00000000
+set a LOD bias of 36: 0x00000000
+set a LOD bias of 45: 0x00000000
+set a LOD bias of 54: 0x00000000
+set a LOD bias of 63: 0x00000000
+begin a frame: 0x00000000
+draw with each bias: 0x00000000
+capture bias: 0x00000000
+begin a frame: 0x00000000
+draw a floor: 0x00000000
+capture perspective: 0x00000000
+begin a frame: 0x00000000
+draw the content: 0x00000000
+capture content: 0x00000000
+DONE

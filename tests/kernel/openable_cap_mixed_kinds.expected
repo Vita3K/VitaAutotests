@@ -1,0 +1,13 @@
+openable semaphores: the error that stopped the fill: 0x8002450D
+openable semaphores: the fill made at most 256: 0x00000001
+mutex: create it openable while the slots are full: 0x8002450D
+event flag: create it openable while the slots are full: 0x8002450D
+reader/writer lock: create it openable while the slots are full: 0x8002450D
+message pipe: create it openable while the slots are full: 0x8002450D
+timer: create it openable while the slots are full: 0x8002450D
+simple event: create it openable while the slots are full: 0x8002450D
+plain mutex for the condition variable: 0x00000000
+condition variable: create it openable while the slots are full: 0x8002000E
+plain mutex while the slots are full: 0x00000000
+every openable semaphore deletes: 0x00000001
+DONE
