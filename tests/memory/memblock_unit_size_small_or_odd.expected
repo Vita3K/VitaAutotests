@@ -1,0 +1,13 @@
+unit 0x800 block 0x1000: allocate: 0x80020005
+unit 0x800 block 0x1000: the mapped size: 0x00000000
+unit 0x800 block 0x1000: the base is a multiple of the unit: 0x00000000
+unit 0x1800 block 0x3000: allocate: 0x80020005
+unit 0x1800 block 0x3000: the mapped size: 0x00000000
+unit 0x1800 block 0x3000: the base is a multiple of the unit: 0x00000000
+unit 0x3000 block 0x6000: allocate: 0x80020005
+unit 0x3000 block 0x6000: the mapped size: 0x00000000
+unit 0x3000 block 0x6000: the base is a multiple of the unit: 0x00000000
+unit 0x2000 block 0x4000: allocate: 0x80020005
+unit 0x2000 block 0x4000: the mapped size: 0x00000000
+unit 0x2000 block 0x4000: the base is a multiple of the unit: 0x00000000
+DONE

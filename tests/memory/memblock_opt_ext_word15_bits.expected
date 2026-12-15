@@ -1,0 +1,10 @@
+size 0x40, last word 1: 0x00000000
+size 0x40, last word 1: a plain block: 0x00000001
+size 0x40, last word 2: 0x00000000
+size 0x40, last word 2: a plain block: 0x00000001
+size 0x40, last word 3: 0x00000000
+size 0x40, last word 3: a plain block: 0x00000001
+size 0x40, last word 4: 0x80020005
+size 0x3C, last word 4: 0x00000000
+size 0x3C, last word 4: a plain block: 0x00000001
+DONE

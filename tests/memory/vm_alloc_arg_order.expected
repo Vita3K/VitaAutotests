@@ -1,0 +1,7 @@
+allocate 17 MiB + 4 KiB with a valid name: 0x80024B05
+allocate with a NULL name and 4 KiB: 0x80020006
+allocate with a NULL name and 17 MiB: 0x80020006
+allocate with a NULL name and 17 MiB + 4 KiB: 0x80020006
+allocate 16 MiB after the refused calls: 0x00000000
+free it at once: 0x00000000
+DONE
