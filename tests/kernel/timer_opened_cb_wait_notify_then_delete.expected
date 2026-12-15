@@ -1,0 +1,14 @@
+notify first: create the timer and open it: 0x00000000
+notify first: the waiter is in its wait: 0x00000001
+notify first: the notify: 0x00000000
+notify first: the waiter waits again: 0x00000001
+notify first: the delete of the creating UID: 0x00000000
+notify first: the callback runs: 0x00000001
+notify first: the wait result: 0x80028005
+notify first: the bits it got: 0x00000000
+notify first: the close of the opened UID: 0x80028241
+notify only: create the timer and open it: 0x00000000
+notify only: the waiter is in its wait: 0x00000001
+notify only: the callback runs: 0x00000001
+notify only: the wait result: 0x80028005
+DONE

@@ -1,0 +1,11 @@
+create the timer: 0x00000000
+set the one shot event: 0x00000001
+set the count to -1 while stopped: 0x00000001
+the count reads back as -1: 0x00000001
+the remaining time call: 0x00000001
+the remaining time is the interval plus one microsecond: 0x00000001
+start the timer: 0x00000001
+the wait for the event returns 0: 0x00000001
+the wait ended over 750 ms after the start: 0x00000001
+the wait ended under 1.5 s after the start: 0x00000001
+DONE
