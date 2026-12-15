@@ -1122,6 +1122,7 @@ vita_test(render_stencil render/render_stencil.c)
 vita_test(render_texture_formats render/render_texture_formats.c)
 vita_test(render_texture_sampling render/render_texture_sampling.c)
 vita_test(render_cull render/render_cull.c)
+vita_test(render_u1u5u5u5_surface render/render_u1u5u5u5_surface.c)
 
 vita_test(rtc rtc/rtc.c)
 vita_test(rtc_local_time rtc/rtc_local_time.c)
