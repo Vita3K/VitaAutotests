@@ -1,0 +1,11 @@
+create the openable mutex: 0x00000000
+open the mutex by its name: 0x00000000
+delete the creating UID: 0x00000000
+the owner's lock through the opened UID: 0x00000000
+the main thread's lock through the opened UID: 0x00000000
+the info through the opened UID: 0x00000000
+the count of the mutex after the lock: 0x00000001
+the main thread is the owner after the lock: 0x00000001
+unlock the mutex through the opened UID: 0x00000000
+close the opened UID: 0x00000000
+DONE
