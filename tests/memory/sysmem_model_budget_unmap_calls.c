@@ -20,10 +20,12 @@
 
 #define MARKER 0xA5A5A5A5
 
-// vitasdk has stubs for these but no prototypes
+// vitasdk has stubs for these, and only newer headers have prototypes
 int sceKernelCheckModelCapability(int bit);
-int sceKernelGetSubbudgetInfo(int id, void *info);
 SceUID sceKernelAllocUnmapMemBlock(const char *name, SceSize size);
+// The test passes ids and struct sizes that the newer prototype's types don't allow, so it calls the
+// import by a name of its own
+int get_subbudget_info(int id, void *info) __asm__("sceKernelGetSubbudgetInfo");
 
 // What sceKernelGetSubbudgetInfo takes, with words after it to show a write past the struct
 typedef struct Subbudget {
@@ -56,7 +58,7 @@ static void model_bit(int bit) {
 static void subbudget(const char *label, int id, SceSize size) {
     Subbudget info;
     fill(&info, size);
-    const int result = sceKernelGetSubbudgetInfo(id, &info);
+    const int result = get_subbudget_info(id, &info);
     PRINTF(result, "%s", label);
     if (result == 0) {
         PRINTF(info.free <= info.total, "%s: the free size is not above the total", label);
@@ -80,7 +82,7 @@ int main(void) {
     subbudget("subbudget, id 0, size 0", 0, 0);
     subbudget("subbudget, id 0, size 8", 0, 8);
     subbudget("subbudget, id 0, size 0x10", 0, 0x10);
-    PRINT("subbudget, id 0, a NULL pointer", sceKernelGetSubbudgetInfo(0, NULL));
+    PRINT("subbudget, id 0, a NULL pointer", get_subbudget_info(0, NULL));
 
     SceUID block = sceKernelAllocUnmapMemBlock(NULL, 0x100000);
     PRINT("unmap block, a NULL name", test_created(block));
