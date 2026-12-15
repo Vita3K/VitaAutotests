@@ -1,0 +1,15 @@
+line up the main free size: 0x00000000
+the opens that fail: 0x00000000
+after 1 opens: KiB taken from main: 0x00000000
+after 64 opens: KiB taken from main: 0x00000400
+after 127 opens: KiB taken from main: 0x00000400
+after 128 opens: KiB taken from main: 0x00000400
+after 129 opens: KiB taken from main: 0x00000400
+after 192 opens: KiB taken from main: 0x00000400
+after 256 opens: KiB taken from main: 0x00000400
+the closes that fail: 0x00000000
+KiB that came back after closing them all: 0x00000000
+the opens that fail the second time: 0x00000000
+KiB taken by 256 opens made again: 0x00000000
+every free works: 0x00000001
+DONE

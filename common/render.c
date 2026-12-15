@@ -43,6 +43,17 @@ static const float wvp[16] = {
     2.0f / RENDER_WIDTH, 0, 0, 0, 0, -2.0f / RENDER_HEIGHT, 0, 0, 0, 0, 1, 0, -1, 1, 0, 1,
 };
 
+const float render_perspective[16] = {
+    2.0f / RENDER_WIDTH, 0, 0, 0, 0, -2.0f / RENDER_HEIGHT, 0, 0, -1, 1, 0.5f, 1, 0, 0, 0, 0,
+};
+
+// The matrix the draws take, until render_set_transform() or the next frame
+static const float *transform = wvp;
+
+void render_set_transform(const float *matrix) {
+    transform = matrix ? matrix : wvp;
+}
+
 // What the display queue passes its callback
 typedef struct display_data {
     void *address;
@@ -348,6 +359,7 @@ static void set_state(SceGxmContext *context) {
 int render_begin(void) {
     vertex_used = 0;
     draw_context = render_context;
+    transform = wvp;
     const int result = sceGxmBeginScene(render_context, 0, target, NULL, NULL, syncs[back], &color_surfaces[back],
                                         &depth_surface);
     check(result);
@@ -358,6 +370,7 @@ int render_begin(void) {
 int render_begin_surface(SceGxmColorSurface *surface) {
     vertex_used = 0;
     draw_context = render_context;
+    transform = wvp;
     const int result = sceGxmBeginScene(render_context, 0, target, NULL, NULL, NULL, surface, &depth_surface);
     check(result);
     set_state(render_context);
@@ -426,7 +439,7 @@ static void draw(SceGxmVertexProgram *vertex, const SceGxmProgramParameter *wvp_
     // Without a buffer there is nowhere to put the uniforms, and render_end() reports the error
     if (reserved < 0)
         return;
-    check(sceGxmSetUniformDataF(uniforms, wvp_param, 0, 16, wvp));
+    check(sceGxmSetUniformDataF(uniforms, wvp_param, 0, 16, transform));
     check(sceGxmSetVertexStream(draw_context, 0, data));
     check(sceGxmDraw(draw_context, type, SCE_GXM_INDEX_FORMAT_U16, indices, count));
 }

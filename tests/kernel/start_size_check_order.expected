@@ -1,0 +1,27 @@
+create the dormant thread: 0x00000000
+the stack size is 0x4000: 0x00000001
+create the gate: 0x00000000
+the waiter is waiting on the gate: 0x00000001
+start the dormant thread with size 0x80000000: 0x80020005
+start the dormant thread with size 0xFFFFFFFF: 0x80020005
+start the dormant thread with size 0x4001: 0x80020005
+the dormant thread is still dormant: 0x00000001
+start the waiter with size 0x4001: 0x80028028
+start the waiter with size 0x80000000: 0x80028028
+start the waiter with size 0xFFFFFFFF: 0x80028028
+the waiter is still waiting on the gate: 0x00000001
+start the dormant thread with size 0x4001 and a NULL pointer: 0x80020005
+the dormant thread is still dormant after that start: 0x00000001
+start the waiter with size 0x4001 and a NULL pointer: 0x80028028
+the waiter is still waiting on the gate after that start: 0x00000001
+start the dormant thread with size 0x4000 and a NULL pointer: 0x00000000
+wait for the end of the dormant thread: 0x00000000
+the dormant thread ran: 0x00000001
+the size the dormant thread was given: 0x00000000
+the argument pointer the dormant thread was given is NULL: 0x00000001
+start the dormant thread with size 0x4001 and an unmapped pointer: 0x80020005
+the dormant thread is still dormant after the unmapped start: 0x00000001
+start the waiter with size 0x4001 and an unmapped pointer: 0x80028028
+the waiter is still waiting on the gate after the unmapped start: 0x00000001
+wait for the end of the waiter: 0x00000000
+DONE

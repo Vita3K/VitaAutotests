@@ -1,0 +1,20 @@
+set up rendering: 0x00000000
+begin a frame: 0x00000000
+draw the gradients: 0x00000000
+capture gradients: 0x00000000
+begin a frame: 0x00000000
+draw in each order: 0x00000000
+capture orders: 0x00000000
+begin a frame: 0x00000000
+draw from 1000 pixels off the frame: 0x00000000
+capture offscreen: 0x00000000
+begin a frame: 0x00000000
+draw from 100000 pixels off the frame: 0x00000000
+capture far: 0x00000000
+begin a frame: 0x00000000
+draw in perspective: 0x00000000
+capture perspective: 0x00000000
+begin a frame: 0x00000000
+draw across the near plane: 0x00000000
+capture nearclip: 0x00000000
+DONE
