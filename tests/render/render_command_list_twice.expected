@@ -1,0 +1,21 @@
+set up rendering: 0x00000000
+create the deferred context: 0x00000000
+get memory for the deferred buffers: 0x00000001
+make the additive fragment program: 0x00000001
+L: result: 0x00000000
+L: middle of the rectangle: 0xFF404040
+L: outside the rectangle: 0xFF000000
+LL: result: 0x00000000
+LL: middle of the rectangle: 0xFF404040
+LL: outside the rectangle: 0xFF000000
+LDL: result: 0x00000000
+LDL: middle of the rectangle: 0xFF404040
+LDL: outside the rectangle: 0xFF000000
+DLD: result: 0x00000000
+DLD: middle of the rectangle: 0xFF606060
+DLD: outside the rectangle: 0xFF000000
+LLL: result: 0x00000000
+LLL: middle of the rectangle: 0xFF404040
+LLL: outside the rectangle: 0xFF000000
+destroy the deferred context: 0x00000000
+DONE

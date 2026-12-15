@@ -57,6 +57,11 @@ void *render_texture_memory(unsigned int size);
 // Starts a frame, and sets the state above
 int render_begin(void);
 
+// Sends the draws that follow to context, a deferred context between sceGxmBeginCommandList() and
+// sceGxmEndCommandList(), and sets the state render_begin() sets on it. NULL sends them back to the
+// frame's context. render_begin() sends them back too.
+void render_draw_into(SceGxmContext *context);
+
 // Fills the frame with color, drawn with the state as it is
 void render_clear(unsigned int color);
 

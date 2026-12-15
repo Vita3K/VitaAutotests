@@ -1,0 +1,61 @@
+open a bgm port with 256 samples, 48 kHz, stereo: 0x00000001
+main, before the change: length: 0x00000100
+main, before the change: frequency: 0x0000BB80
+main, before the change: mode: 0x00000001
+main, before the change: the port drained before the output: 0x00000001
+main, before the change: output: 0x00000100
+main, before the change: samples left to play after it: 0x00000000
+main, before the change: three outputs took the time of one and a half buffers: 0x00000001
+main, before the change: output of NULL to wait for them: 0x00000000
+second thread, before the change: length: 0x00000100
+second thread, before the change: frequency: 0x0000BB80
+second thread, before the change: mode: 0x00000001
+second thread, before the change: the port drained before the output: 0x00000001
+second thread, before the change: output: 0x00000100
+second thread, before the change: samples left to play after it: 0x00000000
+second thread, before the change: three outputs took the time of one and a half buffers: 0x00000001
+second thread, before the change: output of NULL to wait for them: 0x00000000
+main: set the config to 512 samples, 44.1 kHz, mono: 0x00000000
+main, after it changed it: length: 0x00000200
+main, after it changed it: frequency: 0x0000AC44
+main, after it changed it: mode: 0x00000000
+main, after it changed it: the port drained before the output: 0x00000001
+main, after it changed it: output: 0x00000200
+main, after it changed it: samples left to play after it: 0x00000000
+main, after it changed it: three outputs took the time of one and a half buffers: 0x00000001
+main, after it changed it: output of NULL to wait for them: 0x00000000
+second thread, after main changed it: length: 0x00000200
+second thread, after main changed it: frequency: 0x0000AC44
+second thread, after main changed it: mode: 0x00000000
+second thread, after main changed it: the port drained before the output: 0x00000001
+second thread, after main changed it: output: 0x00000200
+second thread, after main changed it: samples left to play after it: 0x00000000
+second thread, after main changed it: three outputs took the time of one and a half buffers: 0x00000001
+second thread, after main changed it: output of NULL to wait for them: 0x00000000
+a new thread, after main changed it: length: 0x00000200
+a new thread, after main changed it: frequency: 0x0000AC44
+a new thread, after main changed it: mode: 0x00000000
+a new thread, after main changed it: the port drained before the output: 0x00000001
+a new thread, after main changed it: output: 0x00000200
+a new thread, after main changed it: samples left to play after it: 0x00000000
+a new thread, after main changed it: three outputs took the time of one and a half buffers: 0x00000001
+a new thread, after main changed it: output of NULL to wait for them: 0x00000000
+second thread: set the config back to 256 samples, 48 kHz, stereo: 0x00000000
+second thread, after it changed it back: length: 0x00000100
+second thread, after it changed it back: frequency: 0x0000BB80
+second thread, after it changed it back: mode: 0x00000001
+second thread, after it changed it back: the port drained before the output: 0x00000001
+second thread, after it changed it back: output: 0x00000100
+second thread, after it changed it back: samples left to play after it: 0x00000000
+second thread, after it changed it back: three outputs took the time of one and a half buffers: 0x00000001
+second thread, after it changed it back: output of NULL to wait for them: 0x00000000
+main, after the second thread changed it back: length: 0x00000100
+main, after the second thread changed it back: frequency: 0x0000BB80
+main, after the second thread changed it back: mode: 0x00000001
+main, after the second thread changed it back: the port drained before the output: 0x00000001
+main, after the second thread changed it back: output: 0x00000100
+main, after the second thread changed it back: samples left to play after it: 0x00000000
+main, after the second thread changed it back: three outputs took the time of one and a half buffers: 0x00000001
+main, after the second thread changed it back: output of NULL to wait for them: 0x00000000
+release the port: 0x00000000
+DONE

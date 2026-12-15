@@ -7,15 +7,17 @@
 // again. A read of a closed descriptor gives 0x80010009 and still changes the buffer. A close of a
 // closed descriptor gives 0x80010009 with the result's high word 0xFFFFFFFF. The close of the open
 // descriptor gives 0, and a second close gives 0x80010009 again.
+#include <psp2/io/dirent.h>
+
 #include "async_io.h"
 
 #define DIR_PATH "ux0:data/vat_async_dir_calls"
 
 SceUID sceIoDopenAsync(const char *dir, void *param);
-SceUID sceIoDreadAsync(SceUID fd, void *dirent, void *param);
+SceUID sceIoDreadAsync(SceUID fd, SceIoDirent *dir, void *param);
 SceUID sceIoDcloseAsync(SceUID fd, void *param);
 
-static unsigned char entry[0x160];
+static unsigned char entry[sizeof(SceIoDirent)] __attribute__((aligned(8)));
 
 static void clean(void) {
     sceIoRemove(DIR_PATH "/a");
@@ -34,7 +36,7 @@ static int changed(void) {
 // Reads one entry and prints the result and whether the buffer changed. Returns the result.
 static int read_entry(const char *label, SceUID fd) {
     sceClibMemset(entry, 0x5A, sizeof(entry));
-    const SceUID uid = sceIoDreadAsync(fd, entry, NULL);
+    const SceUID uid = sceIoDreadAsync(fd, (SceIoDirent *)entry, NULL);
     PRINTF(uid > 0, "%s: submit", label);
     const AsyncResult result = async_wait(uid);
     sceIoComplete(uid);
