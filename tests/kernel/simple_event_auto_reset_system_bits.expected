@@ -1,0 +1,42 @@
+create bit: create: 0x00000000
+create bit: the pattern before the poll: 0x00000004
+create bit: first poll for 0x4: result: 0x00000000
+create bit: first poll for 0x4: the bits it got: 0x00000004
+create bit: first poll for 0x4: the pattern after: 0x00000000
+create bit: second poll for 0x4: result: 0x80028202
+create bit: second poll for 0x4: the pattern after: 0x00000000
+create bit: delete: 0x00000000
+open with a waiter: create: 0x00000000
+open with a waiter: open it by its name: 0x00000000
+open with a waiter: the waiter's result: 0x00000000
+open with a waiter: the bits the waiter got: 0x00000100
+open with a waiter: the high word of the waiter's user data is the main thread: 0x00000001
+open with a waiter: the low word of the waiter's user data is the process: 0x00000001
+open with a waiter: the pattern after the open: 0x00000004
+open with a waiter: poll for 0x100 after the waiter: result: 0x80028202
+open with a waiter: poll for 0x100 after the waiter: the pattern after: 0x00000004
+open with a waiter: close the opened UID: 0x00000000
+open with a waiter: the pattern after the close: 0x00000204
+open with a waiter: first poll for 0x200: result: 0x00000000
+open with a waiter: first poll for 0x200: the bits it got: 0x00000200
+open with a waiter: first poll for 0x200: the pattern after: 0x00000004
+open with a waiter: second poll for 0x200: result: 0x80028202
+open with a waiter: second poll for 0x200: the pattern after: 0x00000004
+open with a waiter: delete: 0x00000000
+open without a waiter: create: 0x00000000
+open without a waiter: open it by its name: 0x00000000
+open without a waiter: the pattern after the open: 0x00000104
+open without a waiter: first poll for 0x100: result: 0x00000000
+open without a waiter: first poll for 0x100: the bits it got: 0x00000100
+open without a waiter: first poll for 0x100: the pattern after: 0x00000004
+open without a waiter: second poll for 0x100: result: 0x80028202
+open without a waiter: second poll for 0x100: the pattern after: 0x00000004
+open without a waiter: close the opened UID: 0x00000000
+open without a waiter: the pattern after the close: 0x00000204
+open without a waiter: first poll for 0x200: result: 0x00000000
+open without a waiter: first poll for 0x200: the bits it got: 0x00000200
+open without a waiter: first poll for 0x200: the pattern after: 0x00000004
+open without a waiter: second poll for 0x200: result: 0x80028202
+open without a waiter: second poll for 0x200: the pattern after: 0x00000004
+open without a waiter: delete: 0x00000000
+DONE
