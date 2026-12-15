@@ -1,0 +1,75 @@
+create a file rdwr with mode 07: 0x80010016
+its mode: 0x80010002
+create a file rdwr with mode 05: 0x80010016
+its mode: 0x80010002
+create a file rdwr with mode 03: 0x80010016
+its mode: 0x80010002
+create a file rdwr with mode 01: 0x80010016
+its mode: 0x80010002
+create a file rdwr with mode 02: 0x80010016
+its mode: 0x80010002
+create a file rdwr with mode 04: 0x80010016
+its mode: 0x80010002
+create a file rdwr with mode 06: 0x80010016
+its mode: 0x80010002
+create a file rdwr with mode 0607: 0x00000000
+its mode: 0x00002186
+create a file rdwr with mode 0407: 0x8001000D
+its mode: 0x00002106
+create a file rdwr with mode 0707: 0x00000000
+its mode: 0x00002186
+create a file rdwr with mode 0777: 0x00000000
+its mode: 0x00002186
+create a file rdwr with mode 00: 0x80010016
+its mode: 0x80010002
+create a file wronly with mode 07: 0x80010016
+its mode: 0x80010002
+create a file wronly with mode 05: 0x80010016
+its mode: 0x80010002
+create a file wronly with mode 03: 0x80010016
+its mode: 0x80010002
+create a file wronly with mode 01: 0x80010016
+its mode: 0x80010002
+create a file wronly with mode 02: 0x80010016
+its mode: 0x80010002
+create a file wronly with mode 04: 0x80010016
+its mode: 0x80010002
+create a file wronly with mode 06: 0x80010016
+its mode: 0x80010002
+create a file wronly with mode 0607: 0x00000000
+its mode: 0x00002186
+create a file wronly with mode 0407: 0x8001000D
+its mode: 0x00002106
+create a file wronly with mode 0707: 0x00000000
+its mode: 0x00002186
+create a file wronly with mode 0777: 0x00000000
+its mode: 0x00002186
+create a file wronly with mode 00: 0x80010016
+its mode: 0x80010002
+create a file rdonly with mode 07: 0x80010016
+its mode: 0x80010002
+create a file rdonly with mode 05: 0x80010016
+its mode: 0x80010002
+create a file rdonly with mode 03: 0x80010016
+its mode: 0x80010002
+create a file rdonly with mode 01: 0x80010016
+its mode: 0x80010002
+create a file rdonly with mode 02: 0x80010016
+its mode: 0x80010002
+create a file rdonly with mode 04: 0x80010016
+its mode: 0x80010002
+create a file rdonly with mode 06: 0x80010016
+its mode: 0x80010002
+create a file rdonly with mode 0607: 0x00000000
+its mode: 0x00002186
+create a file rdonly with mode 0407: 0x00000000
+its mode: 0x00002106
+create a file rdonly with mode 0707: 0x00000000
+its mode: 0x00002186
+create a file rdonly with mode 0777: 0x00000000
+its mode: 0x00002186
+create a file rdonly with mode 00: 0x80010016
+its mode: 0x80010002
+open the existing file rdwr with mode 07: 0x00000000
+remove the test directory: 0x00000000
+DONE
