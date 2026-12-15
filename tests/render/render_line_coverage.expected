@@ -1,0 +1,17 @@
+set up rendering: 0x00000000
+begin a frame: 0x00000000
+draw the lines 1 pixels wide: 0x00000000
+capture width1: 0x00000000
+begin a frame: 0x00000000
+draw the lines 2 pixels wide: 0x00000000
+capture width2: 0x00000000
+begin a frame: 0x00000000
+draw the lines 3 pixels wide: 0x00000000
+capture width3: 0x00000000
+begin a frame: 0x00000000
+draw the lines 8 pixels wide: 0x00000000
+capture width8: 0x00000000
+begin a frame: 0x00000000
+draw the shapes: 0x00000000
+capture shapes: 0x00000000
+DONE

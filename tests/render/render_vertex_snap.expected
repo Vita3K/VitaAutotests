@@ -1,0 +1,14 @@
+set up rendering: 0x00000000
+begin a frame: 0x00000000
+draw the edges: 0x00000000
+capture edges: 0x00000000
+begin a frame: 0x00000000
+draw the edges with the viewport moved: 0x00000000
+capture offset: 0x00000000
+begin a frame: 0x00000000
+draw the edges with the viewport scaled: 0x00000000
+capture scaled: 0x00000000
+begin a frame: 0x00000000
+draw with region clips: 0x00000000
+capture clip: 0x00000000
+DONE

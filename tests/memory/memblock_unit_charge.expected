@@ -1,0 +1,26 @@
+unit 0x100000 option size 0x40: allocate: 0x00000000
+unit 0x100000 option size 0x40: the KiB it takes: 0x00000400
+unit 0x100000 option size 0x40: the base is a multiple of the unit: 0x00000001
+unit 0x100000 option size 0x40: the mapped size: 0x00100000
+unit 0x100000 option size 0x40: the free size is back after the free: 0x00000001
+unit 0x10000 option size 0x40: allocate: 0x00000000
+unit 0x10000 option size 0x40: the KiB it takes: 0x00000040
+unit 0x10000 option size 0x40: the base is a multiple of the unit: 0x00000001
+unit 0x10000 option size 0x40: the mapped size: 0x00010000
+unit 0x10000 option size 0x40: the free size is back after the free: 0x00000001
+unit 0x1000 option size 0x40: allocate: 0x00000000
+unit 0x1000 option size 0x40: the KiB it takes: 0x00000004
+unit 0x1000 option size 0x40: the base is a multiple of the unit: 0x00000001
+unit 0x1000 option size 0x40: the mapped size: 0x00001000
+unit 0x1000 option size 0x40: the free size is back after the free: 0x00000001
+unit 0x1000000 option size 0x40: allocate: 0x00000000
+unit 0x1000000 option size 0x40: the KiB it takes: 0x00004000
+unit 0x1000000 option size 0x40: the base is a multiple of the unit: 0x00000001
+unit 0x1000000 option size 0x40: the mapped size: 0x01000000
+unit 0x1000000 option size 0x40: the free size is back after the free: 0x00000001
+unit 0x10000 option size 0x3C: allocate: 0x80020005
+unit 0x10000 option size 0x3C: the KiB it takes: 0x00000000
+unit 0x10000 option size 0x3C: the base is a multiple of the unit: 0x00000000
+unit 0x10000 option size 0x3C: the mapped size: 0x00000000
+unit 0x10000 option size 0x3C: the free size is back after the free: 0x00000001
+DONE

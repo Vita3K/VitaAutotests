@@ -1,0 +1,18 @@
+set the main thread priority: 0x00000000
+the main thread priority: 0x000000A0
+offset 0: the create: 0x00000000
+offset 0: the ceiling in its info: 0x000000A0
+offset -0x20: the create: 0x00000000
+offset -0x20: the ceiling in its info: 0x00000080
+offset +0x1F: the create: 0x00000000
+offset +0x1F: the ceiling in its info: 0x000000BF
+offset +0x20: the create: 0x80028023
+offset -0x21: the create: 0x80028023
+offset -0x40: the create: 0x80028023
+no offset flag, 0x100: the create: 0x80028023
+offset 0 with init count 1: the create: 0x00000000
+offset 0 with init count 1: the ceiling in its info: 0x000000A0
+offset 0 with init count 1: the count after the create: 0x00000001
+offset 0 with init count 1: the caller owns it: 0x00000001
+offset +1 with init count 1: the create: 0x80028023
+DONE
