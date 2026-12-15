@@ -5,7 +5,7 @@
 // Positions are in pixels from the top left of the 960x544 frame, with a depth from 0 to 1. A frame
 // starts with depth 1 and stencil 0 everywhere, and render_begin() sets the same state each time: no
 // culling, no two sided mode, the depth test always passes and doesn't write, the stencil test always
-// passes and keeps the stencil.
+// passes and keeps the stencil, the viewport covers the frame, and positions are in pixels.
 #pragma once
 
 #include <psp2/gxm.h>
@@ -79,6 +79,13 @@ int render_begin(void);
 // sceGxmEndCommandList(), and sets the state render_begin() sets on it. NULL sends them back to the
 // frame's context. render_begin() sends them back too.
 void render_draw_into(SceGxmContext *context);
+
+// The draws after it map positions with matrix, 16 floats a row vector times it, until the next frame
+// or a call with NULL, which goes back to pixels. render_perspective takes a vertex (x * w, y * w, w),
+// where w is the clip space w, to the pixel (x, y) at a depth of 0.5, so a draw can give each vertex
+// its own w and have attributes interpolated in perspective.
+void render_set_transform(const float *matrix);
+extern const float render_perspective[16];
 
 // Starts a scene that draws into surface, a color surface of the frame's size, with the state of
 // render_begin(). render_end_surface() ends it and waits for the GPU, without showing anything.

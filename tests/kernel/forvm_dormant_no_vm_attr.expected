@@ -1,0 +1,21 @@
+never started without vm attribute: its status before the suspend: 0x00000010
+never started without vm attribute: the suspend: 0x80020008
+never started without vm attribute: its status after the suspend: 0x00000010
+never started without vm attribute: the resume: 0x80020008
+never started without vm attribute: its status after the resume: 0x00000010
+ended without vm attribute: the wait for its end: 0x00000000
+ended without vm attribute: it ran: 0x00000001
+ended without vm attribute: its status before the suspend: 0x00000010
+ended without vm attribute: the suspend: 0x80020008
+ended without vm attribute: its status after the suspend: 0x00000010
+ended without vm attribute: the resume: 0x80020008
+ended without vm attribute: its status after the resume: 0x00000010
+never started with vm attribute, control: its status before the suspend: 0x00000010
+never started with vm attribute, control: the suspend: 0x80028027
+never started with vm attribute, control: its status after the suspend: 0x00000010
+never started with vm attribute, control: the resume: 0x80028027
+never started with vm attribute, control: its status after the resume: 0x00000010
+started after the refused calls: the start: 0x00000000
+started after the refused calls: the wait for its end: 0x00000000
+started after the refused calls: it ran: 0x00000001
+DONE

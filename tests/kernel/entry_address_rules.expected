@@ -1,0 +1,62 @@
+app code: a thread with it as its entry: 0x00000000
+app code: a callback with it as its function: 0x00000000
+app code: a thread event handler with it as its function: 0x00000000
+app code with the Thumb bit: a thread with it as its entry: 0x00000000
+app code with the Thumb bit: a callback with it as its function: 0x00000000
+app code with the Thumb bit: a thread event handler with it as its function: 0x00000000
+app code 2 bytes in: a thread with it as its entry: 0x00000000
+app code 2 bytes in: a callback with it as its function: 0x00000000
+app code 2 bytes in: a thread event handler with it as its function: 0x00000000
+app data: a thread with it as its entry: 0x80020006
+app data: a callback with it as its function: 0x80020006
+app data: a thread event handler with it as its function: 0x80020006
+app data with the Thumb bit: a thread with it as its entry: 0x80020006
+app data with the Thumb bit: a callback with it as its function: 0x80020006
+app data with the Thumb bit: a thread event handler with it as its function: 0x80020006
+own module: 0x00000000
+own module info: 0x00000000
+last word of the code's last page: a thread with it as its entry: 0x00000000
+last word of the code's last page: a callback with it as its function: 0x00000000
+last word of the code's last page: a thread event handler with it as its function: 0x00000000
+last word of the code's last page with the Thumb bit: a thread with it as its entry: 0x80020006
+last word of the code's last page with the Thumb bit: a callback with it as its function: 0x80020006
+last word of the code's last page with the Thumb bit: a thread event handler with it as its function: 0x80020006
+2 bytes before the end of the code's last page: a thread with it as its entry: 0x80020006
+2 bytes before the end of the code's last page: a callback with it as its function: 0x80020006
+2 bytes before the end of the code's last page: a thread event handler with it as its function: 0x80020006
+first word after the code's last page: a thread with it as its entry: 0x80020006
+first word after the code's last page: a callback with it as its function: 0x80020006
+first word after the code's last page: a thread event handler with it as its function: 0x80020006
+address 0: a thread with it as its entry: 0x80020006
+address 0: a callback with it as its function: 0x80020006
+address 0: a thread event handler with it as its function: 0x80020006
+address 1: a thread with it as its entry: 0x80020006
+address 1: a callback with it as its function: 0x80020006
+address 1: a thread event handler with it as its function: 0x80020006
+USER_RW: allocate: 0x00000000
+USER_RW: a thread with it as its entry: 0x80020006
+USER_RW: a callback with it as its function: 0x80020006
+USER_RW: a thread event handler with it as its function: 0x80020006
+USER_MAIN_R: allocate: 0x00000000
+USER_MAIN_R: a thread with it as its entry: 0x80020006
+USER_MAIN_R: a callback with it as its function: 0x80020006
+USER_MAIN_R: a thread event handler with it as its function: 0x80020006
+code block: allocate: 0x00000000
+code block, domain closed: a thread with it as its entry: 0x00000000
+code block, domain closed: a callback with it as its function: 0x00000000
+code block, domain closed: a thread event handler with it as its function: 0x00000000
+code block: open the domain: 0x00000000
+code block, domain open: a thread with it as its entry: 0x00000000
+code block, domain open: a callback with it as its function: 0x00000000
+code block, domain open: a thread event handler with it as its function: 0x00000000
+code block: close the domain: 0x00000000
+code block: free: 0x00000000
+freed code block: a thread with it as its entry: 0x80020006
+freed code block: a callback with it as its function: 0x80020006
+freed code block: a thread event handler with it as its function: 0x80020006
+freed USER_RW block: allocate: 0x00000000
+freed USER_RW block: free: 0x00000000
+freed USER_RW block: a thread with it as its entry: 0x80020006
+freed USER_RW block: a callback with it as its function: 0x80020006
+freed USER_RW block: a thread event handler with it as its function: 0x80020006
+DONE
