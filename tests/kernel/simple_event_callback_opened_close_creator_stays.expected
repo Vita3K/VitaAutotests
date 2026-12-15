@@ -1,0 +1,17 @@
+create the event: 0x00000000
+open the event: 0x00000000
+register through the opened UID: 0x00000000
+set with notification through the creating UID: 0x00000000
+before the close: the callback's notifications: 0x00000001
+before the close: runs of the callback: 0x00000001
+before the close: the notify ID it got: 0x00000000
+close the opened UID: 0x00000000
+set with notification through the creating UID after the close: 0x00000000
+after the close: the callback's notifications: 0x00000002
+after the close: runs of the callback: 0x00000001
+after the close: the notify ID it got: 0x00000000
+unregister through the creating UID: 0x00000000
+unregister through the creating UID again: 0x800280A3
+delete the event: 0x00000000
+delete the callback: 0x00000000
+DONE

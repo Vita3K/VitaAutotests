@@ -1,0 +1,15 @@
+create the openable mutex: 0x00000000
+open the mutex: 0x00000000
+create the condition variable with the opened UID: 0x00000000
+info before the delete: the result: 0x00000000
+info before the delete: the mutex UID it reports: 0x00000001
+delete the creating UID while the opened UID stays open: 0x00000000
+info after the delete: the result: 0x00000000
+info after the delete: the mutex UID it reports: 0x00000001
+lock the mutex through the opened UID: 0x00000000
+timed wait with the mutex locked through the opened UID: 0x80028005
+unlock the mutex through the opened UID: 0x00000000
+signal the condition after the delete: 0x00000000
+delete the condition: 0x00000000
+close the opened UID: 0x00000000
+DONE

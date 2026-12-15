@@ -1,0 +1,23 @@
+create the callback: 0x00000000
+create the timer: 0x00000000
+register the callback through the creating UID: 0x00000000
+open the timer by name as the first opened UID: 0x00000000
+delete the creating UID: 0x00000000
+after the delete: the callback's notifications: 0x00000002
+open the name again as the second opened UID: 0x00000000
+after the open of the name again: the callback's notifications: 0x00000002
+after the open of the name again: runs of the callback: 0x00000001
+after the open of the name again: the argument it got: 0x00000008
+through the second opened UID: the info call: 0x80028241
+through the second opened UID: the info has the openable bit: 0x00000000
+the time through the second opened UID: 0x80028241
+start through the second opened UID: 0x80028241
+close the second opened UID: 0x80028241
+after the close of the second opened UID: the callback's notifications: 0x00000000
+after the close of the second opened UID: runs of the callback: 0x00000000
+after the close of the second opened UID: the argument it got: 0x0000DEAD
+close the first opened UID: 0x80028241
+open the name once more: 0x00000000
+close the UID of that open: 0x80028241
+delete the callback: 0x00000000
+DONE

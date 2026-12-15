@@ -1,0 +1,8 @@
+create the mutex: 0x00000000
+an openable condition variable with a free name: 0x8002000E
+create an openable semaphore: 0x00000000
+an openable condition variable with the semaphore's name: 0x8002000E
+a plain condition variable with the semaphore's name: 0x00000000
+delete the semaphore: 0x00000000
+an openable condition variable with the name after the delete: 0x8002000E
+DONE

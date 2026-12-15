@@ -1,0 +1,90 @@
+the test app starts: 0x00000000
+semaphore: create an openable object: 0x00000000
+semaphore: open it: 0x00000000
+semaphore: close the creating UID: 0x00000000
+semaphore: info through the opened UID after the close: 0x00000000
+semaphore: delete the opened UID: 0x00000000
+semaphore: open the name again: 0x8002450A
+semaphore: create an openable object: 0x00000000
+semaphore: open it: 0x00000000
+semaphore: delete the opened UID: 0x00000000
+semaphore: info through the creating UID after the delete: 0x00000000
+semaphore: close the creating UID: 0x00000000
+event flag: create an openable object: 0x00000000
+event flag: open it: 0x00000000
+event flag: close the creating UID: 0x00000000
+event flag: info through the opened UID after the close: 0x00000000
+event flag: delete the opened UID: 0x00000000
+event flag: open the name again: 0x8002450A
+event flag: create an openable object: 0x00000000
+event flag: open it: 0x00000000
+event flag: delete the opened UID: 0x00000000
+event flag: info through the creating UID after the delete: 0x00000000
+event flag: close the creating UID: 0x00000000
+mutex: create an openable object: 0x00000000
+mutex: open it: 0x00000000
+mutex: close the creating UID: 0x00000000
+mutex: info through the opened UID after the close: 0x00000000
+mutex: delete the opened UID: 0x00000000
+mutex: open the name again: 0x8002450A
+mutex: create an openable object: 0x00000000
+mutex: open it: 0x00000000
+mutex: delete the opened UID: 0x00000000
+mutex: info through the creating UID after the delete: 0x00000000
+mutex: close the creating UID: 0x00000000
+reader/writer lock: create an openable object: 0x00000000
+reader/writer lock: open it: 0x00000000
+reader/writer lock: close the creating UID: 0x00000000
+reader/writer lock: info through the opened UID after the close: 0x00000000
+reader/writer lock: delete the opened UID: 0x00000000
+reader/writer lock: open the name again: 0x8002450A
+reader/writer lock: create an openable object: 0x00000000
+reader/writer lock: open it: 0x00000000
+reader/writer lock: delete the opened UID: 0x00000000
+reader/writer lock: info through the creating UID after the delete: 0x00000000
+reader/writer lock: close the creating UID: 0x00000000
+message pipe: create an openable object: 0x00000000
+message pipe: open it: 0x00000000
+message pipe: close the creating UID: 0x00000000
+message pipe: info through the opened UID after the close: 0x00000000
+message pipe: delete the opened UID: 0x00000000
+message pipe: open the name again: 0x8002450A
+message pipe: create an openable object: 0x00000000
+message pipe: open it: 0x00000000
+message pipe: delete the opened UID: 0x00000000
+message pipe: info through the creating UID after the delete: 0x00000000
+message pipe: close the creating UID: 0x00000000
+simple event: create an openable object: 0x00000000
+simple event: open it: 0x00000000
+simple event: close the creating UID: 0x00000000
+simple event: info through the opened UID after the close: 0x00000000
+simple event: delete the opened UID: 0x00000000
+simple event: open the name again: 0x8002450A
+simple event: create an openable object: 0x00000000
+simple event: open it: 0x00000000
+simple event: delete the opened UID: 0x00000000
+simple event: info through the creating UID after the delete: 0x00000000
+simple event: close the creating UID: 0x00000000
+timer: create an openable object: 0x00000000
+timer: open it: 0x00000000
+timer: close the creating UID: 0x00000000
+timer: info through the opened UID after the close: 0x00000000
+timer: delete the opened UID: 0x00000000
+timer: open the name again: 0x8002450A
+timer: create an openable object: 0x00000000
+timer: open it: 0x00000000
+timer: delete the opened UID: 0x00000000
+timer: info through the creating UID after the delete: 0x80028241
+timer: close the creating UID: 0x80028241
+timer with both UIDs deleted: create an openable object: 0x00000000
+timer with both UIDs deleted: open it: 0x00000000
+timer with both UIDs deleted: delete the opened UID: 0x00000000
+timer with both UIDs deleted: delete the creating UID: 0x80028241
+timer with both UIDs deleted: close the creating UID: 0x80028241
+timer with both UIDs deleted: info through the creating UID after the close: 0x80028241
+condition variable: create its mutex: 0x00000000
+condition variable: create an openable condition variable: 0x00000000
+condition variable: open it: 0x00000000
+condition variable: close the creating UID: 0x00000000
+condition variable: delete the opened UID: 0x00000000
+DONE
