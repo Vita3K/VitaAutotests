@@ -1,0 +1,11 @@
+set up rendering: 0x00000000
+begin a frame: 0x00000000
+draw the slopes: 0x00000000
+capture slopes: 0x00000000
+begin a frame: 0x00000000
+draw planes again: 0x00000000
+capture equal: 0x00000000
+begin a frame: 0x00000000
+draw with depth biases: 0x00000000
+capture bias: 0x00000000
+DONE
