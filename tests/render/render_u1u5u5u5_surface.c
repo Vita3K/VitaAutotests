@@ -2,13 +2,16 @@
 // texture with alpha blending, as a game does with its UI text.
 //
 // Each case uses a linear A1R5G5B5 surface: one of 960x544, and one of 32x32 that starts 0x400 bytes
-// into a page, so that it doesn't cover any page by itself. Each case goes through four steps, and
+// into a page, so that it doesn't cover any page by itself. A third case is the 32x32 one again, where
+// the CPU first writes a word just below the surface, on its page, before it writes the surface, as
+// when a game writes other data next to it. Each case goes through four steps, and
 // after each one a frame clears the display to blue and draws the surface over all of it as an
 // A1R5G5B5 texture, blended by its alpha:
 //   0. a scene clears the surface to transparent yellow (alpha 0), then draws an opaque white
 //      rectangle over its left third;
 //   1. the same with the rectangle over the right third;
-//   2. the CPU writes the surface: transparent yellow, with opaque white over the middle third;
+//   2. the CPU writes the surface: transparent yellow, with opaque white over the middle third (in the
+//      third case, after the word below it);
 //   3. a scene clears the surface again and draws the rectangle over the left third.
 // After each step the test prints the surface's 16 bit pixel and the display's pixel in the middle of
 // each third. The display should show white where the surface has the rectangle, and blue elsewhere.
@@ -29,11 +32,14 @@
 typedef struct surface_case {
     const char *name;
     unsigned int width, height, offset;
+    // The CPU writes the word below the surface before it writes the surface
+    int write_below;
 } surface_case;
 
 static const surface_case cases[] = {
-    { "960x544", RENDER_WIDTH, RENDER_HEIGHT, 0 },
-    { "32x32 in a page", 32, 32, 0x400 },
+    { "960x544", RENDER_WIDTH, RENDER_HEIGHT, 0, 0 },
+    { "32x32 in a page", 32, 32, 0x400, 0 },
+    { "32x32 after a write below it", 32, 32, 0x400, 1 },
 };
 
 static const char *const third_names[THIRDS] = { "left", "middle", "right" };
@@ -117,8 +123,11 @@ static void run_case(const surface_case *c, void *block_base, SceGxmFragmentProg
     static const char *const steps[STEPS] = { "step 0, scene", "step 1, scene", "step 2, CPU", "step 3, scene" };
     static const int thirds[STEPS] = { 0, THIRDS - 1, 1, 0 };
     for (int step = 0; step < STEPS; step++) {
-        if (step == 2)
+        if (step == 2) {
+            if (c->write_below)
+                ((volatile unsigned int *)pixels)[-1] = 0x12345678;
             write_surface(pixels, c);
+        }
         else
             draw_scene(target, &surface, c, opaque, thirds[step], steps[step]);
         show(&texture, blended, pixels, c, steps[step]);
