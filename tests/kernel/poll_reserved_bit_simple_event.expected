@@ -1,0 +1,12 @@
+create the event: 0x00000000
+the pattern before any poll: 0x00000004
+poll 0x10000 on a fresh simple event: 0x80028202
+out after poll 0x10000: 0x00000000
+poll an unset bit on the same event: 0x80028202
+out after poll of the unset bit: 0x00000000
+set a game bit: 0x00000000
+poll 0x10000 with the set game bit: 0x00000000
+out after poll 0x10000 with the set game bit: 0x01000000
+the pattern after that poll: 0x01000004
+delete the event: 0x00000000
+DONE

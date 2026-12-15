@@ -1,0 +1,5 @@
+wait for the end of the thread: 0x00000000
+signal the ended thread: 0x80028022
+delete the ended thread: 0x00000000
+signal the deleted thread: 0x80028021
+DONE

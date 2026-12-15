@@ -1,0 +1,11 @@
+openable first: create the openable semaphore: 0x00000000
+openable first: create the plain semaphore with the 32 character name: 0x00000000
+openable first: the semaphore an open of the 31 character name gives: 0x00000001
+openable first: an open of the 32 character name: 0x80024002
+openable first: an open of the 31 character name once the openable one is deleted: 0x8002450A
+plain first: create the plain semaphore with the 32 character name: 0x00000000
+plain first: create the openable semaphore: 0x00000000
+plain first: the semaphore an open of the 31 character name gives: 0x00000001
+plain first: an open of the 32 character name: 0x80024002
+plain first: an open of the 31 character name once the openable one is deleted: 0x8002450A
+DONE

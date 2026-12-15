@@ -1,0 +1,19 @@
+create the pipe: 0x00000000
+full send with dont wait and a count of 0: 0x8002000F
+full send with mode 0x110 and dont wait: 0x80020010
+full receive with dont wait and a count of 0: 0x8002000F
+receive with mode 0x210 and dont wait: 0x80020010
+the full send with a count of 0 wrote its size: 0x00000000
+the send with mode 0x110 wrote its size: 0x00000000
+the full receive with a count of 0 wrote its size: 0x00000000
+the receive with mode 0x210 wrote its size: 0x00000000
+try send of 4 bytes after the bad calls: 0x00000000
+try receive of 4 bytes after the bad calls: 0x00000000
+the bytes received are the bytes sent: 0x00000001
+the size received: 0x00000004
+full send with dont wait and a NULL list and a count of 1: 0x80020006
+full send with dont wait and a NULL list and a count of 0: 0x80020006
+the send with a NULL list and a count of 1 wrote its size: 0x00000000
+the send with a NULL list and a count of 0 wrote its size: 0x00000000
+delete the pipe: 0x00000000
+DONE

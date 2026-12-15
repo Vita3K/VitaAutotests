@@ -1,0 +1,13 @@
+create the lock for second count: 0x00000000
+cancel with an unwritable second count: 0x80022005
+the read count after an unwritable second count: 0x00000002
+write unlock after an unwritable second count: 0x800281E4
+delete the lock after an unwritable second count: 0x00000000
+create the lock for first count: 0x00000000
+cancel with an unwritable first count: 0x80022005
+the write count after an unwritable first count: 0x0000DEAD
+reader 1 after an unwritable first count: 0x80028007
+reader 2 after an unwritable first count: 0x80028007
+write unlock after an unwritable first count: 0x800281E4
+delete the lock after an unwritable first count: 0x00000000
+DONE
