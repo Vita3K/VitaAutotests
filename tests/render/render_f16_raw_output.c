@@ -72,9 +72,13 @@ int main(void) {
                                                 (SURFACE_SIZE + 0x3FFFF) & ~0x3FFFF, NULL);
     PRINT("allocate the surface", test_created(block));
     void *mem = NULL;
-    sceKernelGetMemBlockBase(block, &mem);
-    PRINT("map the surface", sceGxmMapMemory(mem, (SURFACE_SIZE + 0x3FFFF) & ~0x3FFFF,
-                                             SCE_GXM_MEMORY_ATTRIB_READ | SCE_GXM_MEMORY_ATTRIB_WRITE));
+    if (block < 0 || sceKernelGetMemBlockBase(block, &mem) < 0)
+        test_exit();
+    const int mapped = sceGxmMapMemory(mem, (SURFACE_SIZE + 0x3FFFF) & ~0x3FFFF,
+                                       SCE_GXM_MEMORY_ATTRIB_READ | SCE_GXM_MEMORY_ATTRIB_WRITE);
+    PRINT("map the surface", mapped);
+    if (mapped < 0)
+        test_exit();
     sceClibMemset(mem, 0, SURFACE_SIZE);
 
     SceGxmColorSurface surface;
