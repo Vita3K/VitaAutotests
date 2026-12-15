@@ -1,0 +1,9 @@
+the error that stopped the fill: 0x8002450D
+the fill made at most 256: 0x00000001
+open the first semaphore by its name: 0x00000000
+delete its creating UID while the opened UID is open: 0x00000000
+create one more openable semaphore with the slot held: 0x8002450D
+close the opened UID: 0x00000000
+create one more openable semaphore after the close: 0x00000000
+delete the semaphores of the fill that are left: 0x00000001
+DONE
