@@ -1,7 +1,8 @@
 // How a color becomes a half on its way to an F16F16F16F16 color surface: rounding, values past the
-// largest half (65504), infinities, NaN and values below the smallest half. Each value goes two ways:
-//  - as the uniform of the clear shader, which sceGxmSetUniformDataF converts to a half on the CPU,
-//  - as a float vertex color, which the color shader packs to a half on the GPU.
+// largest half (65504), infinities, NaN and values below the smallest half. Each value goes two ways,
+// and both become halves on the GPU, where the fragment shader's half output packs them:
+//  - as the clear shader's float4 uniform, which sceGxmSetUniformDataF stores as it is,
+//  - as a float vertex color, which the color shader passes on.
 // A Vita passes the vertex color to the fragment shader as 8 bit fractions, clamped to 0..1 with NaN
 // as 1, so that way shows the precision of the color and not how the GPU packs large values.
 // Each line holds the four halves of one pixel in memory order: red, green, blue, alpha.
