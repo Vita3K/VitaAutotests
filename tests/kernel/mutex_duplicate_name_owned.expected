@@ -1,0 +1,10 @@
+create the first mutex: 0x00000000
+create a locked mutex with a ceiling and the same name: 0x80024E02
+T's priority after it: 0x000000B0
+create a locked mutex with no ceiling and the same name: 0x80024E02
+lock the first mutex: 0x00000000
+unlock it: 0x00000000
+wait for T to end: 0x00000000
+T's exit status is a mutex: 0x00000001
+delete the first mutex: 0x00000000
+DONE
