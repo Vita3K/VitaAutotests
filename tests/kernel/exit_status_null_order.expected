@@ -1,0 +1,13 @@
+wait for the end of the deleted thread: 0x00000000
+delete the deleted thread: 0x00000000
+wait for the end of the ended thread: 0x00000000
+the exit status of a semaphore with a valid pointer: 0x80028021
+the exit status of a deleted thread with a valid pointer: 0x80028021
+the exit status of an ended thread with a valid pointer: 0x00000000
+the status an ended thread gave: 0x00000001
+the exit status of a semaphore with a null pointer: 0x80020006
+the exit status of a deleted thread with a null pointer: 0x80028021
+the exit status of an ended thread with a null pointer: 0x80020006
+delete the semaphore: 0x00000000
+delete the ended thread: 0x00000000
+DONE
