@@ -549,6 +549,7 @@ vita_test(openable_cap_held_by_opened_uid kernel/openable_cap_held_by_opened_uid
 vita_test(openable_cap_mixed_kinds kernel/openable_cap_mixed_kinds.c)
 vita_test(simple_event_auto_reset_system_bits kernel/simple_event_auto_reset_system_bits.c)
 vita_test(opened_simple_event_delete_bit_waiter kernel/opened_simple_event_delete_bit_waiter.c)
+vita_test(uid_kinds_old_app kernel/uid_kinds_old_app.c)
 vita_test(opened_last_close_waiter kernel/opened_last_close_waiter.c)
 vita_test(opened_uid_reports kernel/opened_uid_reports.c)
 vita_test(simple_event_open_close_notify_arg kernel/simple_event_open_close_notify_arg.c)
@@ -1082,6 +1083,19 @@ add_custom_command(OUTPUT ${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.bin
 	VERBATIM)
 add_custom_target(gxm_usse_old_app-bin ALL DEPENDS ${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.bin)
 vita_test_file(${CMAKE_CURRENT_BINARY_DIR}/gxm_usse_old_app.bin gxm_usse_old_app.bin)
+
+# The program uid_kinds_old_app runs, made for system software 2.00 in the same way
+add_executable(uid_kinds_old_app_program kernel/uid_kinds_old_app/main.c)
+target_include_directories(uid_kinds_old_app_program PRIVATE ${PROJECT_SOURCE_DIR}/common)
+target_link_libraries(uid_kinds_old_app_program SceLibKernel_stub SceKernelThreadMgr_stub SceIofilemgr_stub SceSysmem_stub)
+add_custom_command(OUTPUT ${CMAKE_CURRENT_BINARY_DIR}/uid_kinds_old_app.bin
+	COMMAND ${VITA_ELF_CREATE} $<TARGET_FILE:uid_kinds_old_app_program> ${CMAKE_CURRENT_BINARY_DIR}/uid_kinds_old_app.velf
+	COMMAND ${Python3_EXECUTABLE} ${CMAKE_CURRENT_SOURCE_DIR}/gxm/gxm_old_app/set_app_version.py ${CMAKE_CURRENT_BINARY_DIR}/uid_kinds_old_app.velf 02000081
+	COMMAND ${VITA_MAKE_FSELF} -c -s ${CMAKE_CURRENT_BINARY_DIR}/uid_kinds_old_app.velf ${CMAKE_CURRENT_BINARY_DIR}/uid_kinds_old_app.bin
+	DEPENDS uid_kinds_old_app_program ${CMAKE_CURRENT_SOURCE_DIR}/gxm/gxm_old_app/set_app_version.py
+	VERBATIM)
+add_custom_target(uid_kinds_old_app-bin ALL DEPENDS ${CMAKE_CURRENT_BINARY_DIR}/uid_kinds_old_app.bin)
+vita_test_file(${CMAKE_CURRENT_BINARY_DIR}/uid_kinds_old_app.bin uid_kinds_old_app.bin)
 vita_test(gxm_map_no_block gxm/gxm_map_no_block.c)
 vita_test(gxm_map_opened gxm/gxm_map_opened.c)
 vita_test(gxm_map_block_types gxm/gxm_map_block_types.c)
