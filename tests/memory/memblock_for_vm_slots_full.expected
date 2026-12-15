@@ -1,0 +1,11 @@
+make A: 0x00000000
+the first round: make T: 0x00000000
+the first round: free T: 0x00000000
+the first round: free the UID -1: 0x80020005
+the first round: make the kept block: 0x00000000
+rounds like the first: 0x0000001F
+with 32 live: make X: 0x00000000
+free X with the call for code: 0x80020005
+free the UID -1: 0x80020005
+free X with the usual call: 0x00000000
+DONE
