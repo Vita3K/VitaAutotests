@@ -1043,6 +1043,7 @@ vita_test(path_utf8_forms io/path_utf8_forms.c)
 vita_test(error_order_more io/error_order_more.c)
 vita_test(path_second_device io/path_second_device.c)
 vita_test(path_device_prefix io/path_device_prefix.c)
+vita_test(path_device_prefix_calls io/path_device_prefix_calls.c)
 vita_test(async_cancel_queued io/async_cancel_queued.c)
 
 vita_test(fios_overlay_table fios/overlay_table.c)

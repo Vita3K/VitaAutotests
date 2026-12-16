@@ -1,0 +1,55 @@
+getstat of ux0:: 0x00000000
+open of ux0:: 0x80010013
+dopen of ux0:: 0x00000000
+getstat of ux0:/: 0x00000000
+open of ux0:/: 0x80010013
+dopen of ux0:/: 0x00000000
+getstat of ./ux0:: 0x00000000
+open of ./ux0:: 0x80010013
+dopen of ./ux0:: 0x00000000
+getstat of ./ux0:/: 0x00000000
+open of ./ux0:/: 0x80010013
+dopen of ./ux0:/: 0x00000000
+getstat of app0:: 0x00000000
+open of app0:: 0x80010002
+dopen of app0:: 0x00000000
+getstat of app0:/: 0x00000000
+open of app0:/: 0x80010002
+dopen of app0:/: 0x00000000
+getstat of ./app0:: 0x80010013
+open of ./app0:: 0x80010013
+dopen of ./app0:: 0x00000000
+getstat of ./app0:/: 0x80010013
+open of ./app0:/: 0x80010013
+dopen of ./app0:/: 0x00000000
+getstat of ux0:data: 0x00000000
+open of ux0:data: 0x80010015
+dopen of ux0:data: 0x00000000
+getstat of ./ux0:/data: 0x00000000
+open of ./ux0:/data: 0x80010015
+dopen of ./ux0:/data: 0x00000000
+getstat of ./ux0:data: 0x00000000
+open of ./ux0:data: 0x80010015
+dopen of ./ux0:data: 0x00000000
+getstat of ./app0:sce_sys: 0x80010013
+open of ./app0:sce_sys: 0x80010013
+dopen of ./app0:sce_sys: 0x80010013
+getstat of ./app0:/sce_sys: 0x00000000
+open of ./app0:/sce_sys: 0x80010015
+dopen of ./app0:/sce_sys: 0x00000000
+make the base directory: 0x00000000
+mkdir ./ux0:/.../d: 0x00000000
+d exists: 0x00000001
+mkdir ./ux0:... with no separator after the device: 0x00000000
+e exists: 0x00000001
+dopen ./ux0:/...: 0x00000000
+rmdir ./ux0:/.../d: 0x00000000
+d is gone: 0x00000001
+chstat ./ux0:/.../f: 0x00000000
+rename from ./ux0:/.../f: 0x00000000
+g exists: 0x00000001
+rename to ./ux0:/.../h: 0x00000000
+h exists: 0x00000001
+remove ./ux0:/.../h: 0x00000000
+h is gone: 0x00000001
+DONE
