@@ -645,6 +645,7 @@ vita_test(callback_cancel_sets_waited_bits kernel/callback_cancel_sets_waited_bi
 vita_test(msgpipe_wake_state kernel/msgpipe_wake_state.c)
 vita_test(msgpipe_wake_time_left kernel/msgpipe_wake_time_left.c)
 vita_test(msgpipe_zero_bytes kernel/msgpipe_zero_bytes.c)
+vita_test(msgpipe_zero_bytes_callbacks kernel/msgpipe_zero_bytes_callbacks.c)
 vita_test(msgpipe_try_receive_senders kernel/msgpipe_try_receive_senders.c)
 vita_test(msgpipe_partial_head_order kernel/msgpipe_partial_head_order.c)
 vita_test(msgpipe_callback_rejoin_order kernel/msgpipe_callback_rejoin_order.c)

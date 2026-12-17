@@ -1,0 +1,32 @@
+send CB of 0 bytes ASAP on an empty pipe: the call: 0x00000000
+send CB of 0 bytes ASAP on an empty pipe: its size: 0x00000000
+send CB of 0 bytes ASAP on an empty pipe: runs of the callback when the call returned: 0x00000001
+send CB of 0 bytes ASAP on an empty pipe: the check's result: 0x00000000
+send CB of 0 bytes ASAP on an empty pipe: runs of the callback after the check: 0x00000001
+receive CB of 0 bytes ASAP on an empty pipe: the call: 0x00000000
+receive CB of 0 bytes ASAP on an empty pipe: its size: 0x00000000
+receive CB of 0 bytes ASAP on an empty pipe: runs of the callback when the call returned: 0x00000001
+receive CB of 0 bytes ASAP on an empty pipe: the check's result: 0x00000000
+receive CB of 0 bytes ASAP on an empty pipe: runs of the callback after the check: 0x00000001
+receive CB of 0 bytes ASAP, pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+receive CB of 0 bytes ASAP, pipe with 4 bytes: the call: 0x00000000
+receive CB of 0 bytes ASAP, pipe with 4 bytes: its size: 0x00000000
+receive CB of 0 bytes ASAP, pipe with 4 bytes: runs of the callback when the call returned: 0x00000001
+receive CB of 0 bytes ASAP, pipe with 4 bytes: the check's result: 0x00000000
+receive CB of 0 bytes ASAP, pipe with 4 bytes: runs of the callback after the check: 0x00000001
+vector send CB of one 0 byte piece ASAP on an empty pipe: the call: 0x00000000
+vector send CB of one 0 byte piece ASAP on an empty pipe: its size: 0x00000000
+vector send CB of one 0 byte piece ASAP on an empty pipe: runs of the callback when the call returned: 0x00000001
+vector send CB of one 0 byte piece ASAP on an empty pipe: the check's result: 0x00000000
+vector send CB of one 0 byte piece ASAP on an empty pipe: runs of the callback after the check: 0x00000001
+vector receive CB of one 0 byte piece ASAP, pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+vector receive CB of one 0 byte piece ASAP, pipe with 4 bytes: the call: 0x00000000
+vector receive CB of one 0 byte piece ASAP, pipe with 4 bytes: its size: 0x00000000
+vector receive CB of one 0 byte piece ASAP, pipe with 4 bytes: runs of the callback when the call returned: 0x00000001
+vector receive CB of one 0 byte piece ASAP, pipe with 4 bytes: the check's result: 0x00000000
+vector receive CB of one 0 byte piece ASAP, pipe with 4 bytes: runs of the callback after the check: 0x00000001
+send of 8 KiB into a 4 KiB pipe: the call: 0x8002000B
+send of 8 KiB into a 4 KiB pipe: its size: 0x0000DEAD
+send of 8 KiB into a 4 KiB pipe: the event pattern call: 0x00000000
+send of 8 KiB into a 4 KiB pipe: the event pattern after it: 0x00000014
+DONE
