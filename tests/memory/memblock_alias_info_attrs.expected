@@ -1,0 +1,97 @@
+rw: allocate the original: 0x00000000
+rw original: the info by address result: 0x00000000
+rw original: the struct size: 0x00000018
+rw original: the type: 0x0C20D060
+rw original: the memory type: 0x000000D0
+rw original: the access: 0x00000006
+rw original: the mapped size in KiB: 0x00000400
+rw, open with 0x30: the result: 0x00000000
+rw, open with 0x30: the info by address result: 0x00000000
+rw, open with 0x30, by address: the struct size: 0x00000018
+rw, open with 0x30, by address: the type: 0x0C20D060
+rw, open with 0x30, by address: the memory type: 0x000000D0
+rw, open with 0x30, by address: the access: 0x00000006
+rw, open with 0x30, by address: the mapped size in KiB: 0x00000400
+rw, open with 0x30, by address: the base is the original's: 0x00000000
+rw, open with 0x30: the info by range result: 0x00000000
+rw, open with 0x30, by range: the struct size: 0x00000018
+rw, open with 0x30, by range: the type: 0x0C20D060
+rw, open with 0x30, by range: the memory type: 0x000000D0
+rw, open with 0x30, by range: the access: 0x00000006
+rw, open with 0x30, by range: the mapped size in KiB: 0x00000400
+rw, open with 0x30, by range: the base is the original's: 0x00000000
+rw, open with 0x10: the result: 0x00000000
+rw, open with 0x10: the info by address result: 0x00000000
+rw, open with 0x10, by address: the struct size: 0x00000018
+rw, open with 0x10, by address: the type: 0x0C20D040
+rw, open with 0x10, by address: the memory type: 0x000000D0
+rw, open with 0x10, by address: the access: 0x00000004
+rw, open with 0x10, by address: the mapped size in KiB: 0x00000400
+rw, open with 0x10, by address: the base is the original's: 0x00000000
+rw, open with 0x10: the info by range result: 0x00000000
+rw, open with 0x10, by range: the struct size: 0x00000018
+rw, open with 0x10, by range: the type: 0x0C20D040
+rw, open with 0x10, by range: the memory type: 0x000000D0
+rw, open with 0x10, by range: the access: 0x00000004
+rw, open with 0x10, by range: the mapped size in KiB: 0x00000400
+rw, open with 0x10, by range: the base is the original's: 0x00000000
+phycont: allocate the original: 0x00000000
+phycont original: the info by address result: 0x00000000
+phycont original: the struct size: 0x00000018
+phycont original: the type: 0x0C20D060
+phycont original: the memory type: 0x000000D0
+phycont original: the access: 0x00000006
+phycont original: the mapped size in KiB: 0x00000400
+phycont, open with 0x30: the result: 0x00000000
+phycont, open with 0x30: the info by address result: 0x00000000
+phycont, open with 0x30, by address: the struct size: 0x00000018
+phycont, open with 0x30, by address: the type: 0x0C20D060
+phycont, open with 0x30, by address: the memory type: 0x000000D0
+phycont, open with 0x30, by address: the access: 0x00000006
+phycont, open with 0x30, by address: the mapped size in KiB: 0x00000400
+phycont, open with 0x30, by address: the base is the original's: 0x00000000
+phycont, open with 0x30: the info by range result: 0x00000000
+phycont, open with 0x30, by range: the struct size: 0x00000018
+phycont, open with 0x30, by range: the type: 0x0C20D060
+phycont, open with 0x30, by range: the memory type: 0x000000D0
+phycont, open with 0x30, by range: the access: 0x00000006
+phycont, open with 0x30, by range: the mapped size in KiB: 0x00000400
+phycont, open with 0x30, by range: the base is the original's: 0x00000000
+phycont, open with 0x10: the result: 0x00000000
+phycont, open with 0x10: the info by address result: 0x00000000
+phycont, open with 0x10, by address: the struct size: 0x00000018
+phycont, open with 0x10, by address: the type: 0x0C20D040
+phycont, open with 0x10, by address: the memory type: 0x000000D0
+phycont, open with 0x10, by address: the access: 0x00000004
+phycont, open with 0x10, by address: the mapped size in KiB: 0x00000400
+phycont, open with 0x10, by address: the base is the original's: 0x00000000
+phycont, open with 0x10: the info by range result: 0x00000000
+phycont, open with 0x10, by range: the struct size: 0x00000018
+phycont, open with 0x10, by range: the type: 0x0C20D040
+phycont, open with 0x10, by range: the memory type: 0x000000D0
+phycont, open with 0x10, by range: the access: 0x00000004
+phycont, open with 0x10, by range: the mapped size in KiB: 0x00000400
+phycont, open with 0x10, by range: the base is the original's: 0x00000000
+uncache: allocate the original: 0x00000000
+uncache original: the info by address result: 0x00000000
+uncache original: the struct size: 0x00000018
+uncache original: the type: 0x0C208060
+uncache original: the memory type: 0x00000080
+uncache original: the access: 0x00000006
+uncache original: the mapped size in KiB: 0x00000400
+uncache, open with 0x30: the result: 0x00000000
+uncache, open with 0x30: the info by address result: 0x00000000
+uncache, open with 0x30, by address: the struct size: 0x00000018
+uncache, open with 0x30, by address: the type: 0x0C208060
+uncache, open with 0x30, by address: the memory type: 0x00000080
+uncache, open with 0x30, by address: the access: 0x00000006
+uncache, open with 0x30, by address: the mapped size in KiB: 0x00000400
+uncache, open with 0x30, by address: the base is the original's: 0x00000000
+uncache, open with 0x30: the info by range result: 0x00000000
+uncache, open with 0x30, by range: the struct size: 0x00000018
+uncache, open with 0x30, by range: the type: 0x0C208060
+uncache, open with 0x30, by range: the memory type: 0x00000080
+uncache, open with 0x30, by range: the access: 0x00000006
+uncache, open with 0x30, by range: the mapped size in KiB: 0x00000400
+uncache, open with 0x30, by range: the base is the original's: 0x00000000
+DONE
