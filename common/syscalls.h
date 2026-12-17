@@ -151,6 +151,15 @@ typedef struct InfoSizeBlock {
 
 SceInt32 syscall_get_thread_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetThreadInfo");
 SceInt32 syscall_get_timer_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetTimerInfo");
+// The other thread manager info calls, each with its own size block
+SceInt32 syscall_get_sema_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetSemaInfo");
+SceInt32 syscall_get_mutex_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetMutexInfo");
+SceInt32 syscall_get_cond_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetCondInfo");
+SceInt32 syscall_get_event_flag_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetEventFlagInfo");
+SceInt32 syscall_get_event_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetEventInfo");
+SceInt32 syscall_get_callback_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetCallbackInfo");
+SceInt32 syscall_get_rwlock_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetRWLockInfo");
+SceInt32 syscall_get_msgpipe_info(SceUID id, void *info, const InfoSizeBlock *block) __asm__("_sceKernelGetMsgPipeInfo");
 // Takes the lightweight condition work area and no size block
 SceInt32 syscall_get_lw_cond_info(SceKernelLwCondWork *work, void *info) __asm__("_sceKernelGetLwCondInfo");
 // Creates a lightweight condition: {the lightweight mutex work area pointer, the option pointer}
