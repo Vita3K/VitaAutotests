@@ -12,6 +12,32 @@ __attribute__((unused)) static void data_abort_store(void) {
     *data_abort_address = 0x5555;
 }
 
+// Does an LDREX and then a STREX of 0x5555 at data_abort_address
+__attribute__((unused)) static void data_abort_exclusive(void) {
+    SceUInt32 value, failed;
+    __asm__ volatile("ldrex %0, [%2]\n\tstrex %1, %3, [%2]"
+                     : "=&r"(value), "=&r"(failed)
+                     : "r"(data_abort_address), "r"(0x5555)
+                     : "memory");
+}
+
+// Does an LDREX at data_abort_address
+__attribute__((unused)) static void data_abort_exclusive_load(void) {
+    SceUInt32 value;
+    __asm__ volatile("ldrex %0, [%1]" : "=r"(value) : "r"(data_abort_address) : "memory");
+}
+
+// Does an LDREX at the word that holds data_abort_address, which takes the reservation, and then a
+// STREX of 0x5555 at data_abort_address
+__attribute__((unused)) static void data_abort_exclusive_store(void) {
+    volatile SceUInt32 *const word = (volatile SceUInt32 *)((SceUInt32)data_abort_address & ~3u);
+    SceUInt32 value, failed;
+    __asm__ volatile("ldrex %0, [%2]\n\tstrex %1, %4, [%3]"
+                     : "=&r"(value), "=&r"(failed)
+                     : "r"(word), "r"(data_abort_address), "r"(0x5555)
+                     : "memory");
+}
+
 // Returns the base of a block that was allocated and freed
 __attribute__((unused)) static void *data_abort_freed_base(void) {
     const SceUID block = sceKernelAllocMemBlock("freed", SCE_KERNEL_MEMBLOCK_TYPE_USER_RW, 0x1000, NULL);
