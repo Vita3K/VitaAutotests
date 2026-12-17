@@ -1,0 +1,13 @@
+allocate the original: 0x00000000
+open the alias: 0x00000000
+free the original: 0x00000000
+the alias's base by its UID: 0x00000000
+find the alias by its base: 0x80022007
+before the close: blocks made: 0x00000010
+before the close: a new block has the alias's base: 0x00000000
+before the close: a new block overlaps the alias's range: 0x00000000
+close the alias: 0x00000000
+after the close: blocks made: 0x00000010
+after the close: a new block has the alias's base: 0x00000001
+after the close: a new block overlaps the alias's range: 0x00000001
+DONE
