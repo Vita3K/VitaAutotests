@@ -1,0 +1,26 @@
+running: the receive's call: 0x00000000
+running: the receivers waiting before the delete: 0x00000001
+running: the waiter waits before the delete: 0x00000001
+running: the delete: 0x00000000
+running: the waiter's wait: 0x80028006
+running: its output bits: 0x00000010
+running: its user data low half: 0x00000000
+running: its user data high half: 0x00000000
+running: the receives on a fresh pipe that returned 0: 0x00000008
+running: the receivers waiting on the fresh pipe: 0x00000008
+queued: the blocker receives that returned 0: 0x00000008
+queued: the receivers waiting on the blocker pipe: 0x00000008
+queued: the receive's call: 0x00000000
+queued: the receivers waiting on the pipe before the delete: 0x00000000
+queued: the waiter waits before the delete: 0x00000001
+queued: the delete: 0x00000000
+queued: the waiter's wait: 0x80028006
+queued: its output bits: 0x00000010
+queued: its user data low half: 0x00000000
+queued: its user data high half: 0x00000000
+queued: the cancel of the blocker pipe: 0x00000000
+queued: the senders it ended: 0x00000000
+queued: the receivers it ended: 0x00000008
+queued: the receives on a fresh pipe that returned 0: 0x00000008
+queued: the receivers waiting on the fresh pipe: 0x00000008
+DONE

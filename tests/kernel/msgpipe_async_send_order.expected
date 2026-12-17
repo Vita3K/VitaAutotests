@@ -1,0 +1,10 @@
+sends queued first, a big pipe: runs where every send was accepted: 0x00000005
+sends queued first, a big pipe: runs where every message arrived: 0x00000005
+sends that wait in a full pipe: runs where every send was accepted: 0x00000005
+sends that wait in a full pipe: runs where every message arrived: 0x00000005
+sends that wait in a full pipe: some message came out of order: 0x00000001
+runs where 8 senders waited before the first receive: 0x00000005
+sends to a waiting receiver: runs where every send was accepted: 0x00000005
+sends to a waiting receiver: runs where every message arrived: 0x00000005
+runs where the receiver waited before the first send: 0x00000005
+DONE
