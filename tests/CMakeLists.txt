@@ -1102,6 +1102,7 @@ add_custom_target(uid_kinds_old_app-bin ALL DEPENDS ${CMAKE_CURRENT_BINARY_DIR}/
 vita_test_file(${CMAKE_CURRENT_BINARY_DIR}/uid_kinds_old_app.bin uid_kinds_old_app.bin)
 vita_test(gxm_map_no_block gxm/gxm_map_no_block.c)
 vita_test(gxm_map_opened gxm/gxm_map_opened.c)
+vita_test(memblock_open_after_gxm_map gxm/memblock_open_after_gxm_map.c)
 vita_test(gxm_map_block_types gxm/gxm_map_block_types.c)
 vita_test(gxm_map_alias_close gxm/gxm_map_alias_close.c)
 vita_test(gxm_map_original_free gxm/gxm_map_original_free.c)
