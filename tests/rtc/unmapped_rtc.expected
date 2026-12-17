@@ -1,0 +1,12 @@
+find the base of a freed block: 0x80022007
+current tick there: 0x80022005
+current network tick there: 0x80022005
+current clock there: 0x80022005
+current clock in local time there: 0x80022005
+convert to local time, the output there: 0x80022005
+convert to utc, the output there: 0x80022005
+convert to local time, the input there: 0x80022005
+convert to local time, the input there: the output kept: 0x00000001
+convert to utc, the input there: 0x80022005
+convert to utc, the input there: the output kept: 0x00000001
+DONE
