@@ -1,0 +1,89 @@
+waiting send on an empty pipe: the event pattern before: 0x00000004
+waiting send on an empty pipe: the call: 0x8002000B
+waiting send on an empty pipe: its size: 0x0000DEAD
+waiting send on an empty pipe: the event pattern after it: 0x00000015
+waiting send on an empty pipe: the bytes the pipe holds after it: 0x00000000
+waiting with callbacks send on an empty pipe: the event pattern before: 0x00000004
+waiting with callbacks send on an empty pipe: the call: 0x8002000B
+waiting with callbacks send on an empty pipe: its size: 0x0000DEAD
+waiting with callbacks send on an empty pipe: the event pattern after it: 0x00000015
+waiting with callbacks send on an empty pipe: the bytes the pipe holds after it: 0x00000000
+DONT_WAIT send on an empty pipe: the event pattern before: 0x00000004
+DONT_WAIT send on an empty pipe: the call: 0x00000000
+DONT_WAIT send on an empty pipe: its size: 0x0000DEAD
+DONT_WAIT send on an empty pipe: the event pattern after it: 0x00000015
+DONT_WAIT send on an empty pipe: the bytes the pipe holds after it: 0x00000000
+try send on an empty pipe: the event pattern before: 0x00000004
+try send on an empty pipe: the call: 0x8002000B
+try send on an empty pipe: its size: 0x0000DEAD
+try send on an empty pipe: the event pattern after it: 0x00000015
+try send on an empty pipe: the bytes the pipe holds after it: 0x00000000
+waiting send on a pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+waiting send on a pipe with 4 bytes: the event pattern before: 0x00000000
+waiting send on a pipe with 4 bytes: the call: 0x8002000B
+waiting send on a pipe with 4 bytes: its size: 0x0000DEAD
+waiting send on a pipe with 4 bytes: the event pattern after it: 0x00010011
+waiting send on a pipe with 4 bytes: the bytes the pipe holds after it: 0x00000004
+waiting with callbacks send on a pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+waiting with callbacks send on a pipe with 4 bytes: the event pattern before: 0x00000000
+waiting with callbacks send on a pipe with 4 bytes: the call: 0x8002000B
+waiting with callbacks send on a pipe with 4 bytes: its size: 0x0000DEAD
+waiting with callbacks send on a pipe with 4 bytes: the event pattern after it: 0x00010011
+waiting with callbacks send on a pipe with 4 bytes: the bytes the pipe holds after it: 0x00000004
+DONT_WAIT send on a pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+DONT_WAIT send on a pipe with 4 bytes: the event pattern before: 0x00000000
+DONT_WAIT send on a pipe with 4 bytes: the call: 0x00000000
+DONT_WAIT send on a pipe with 4 bytes: its size: 0x0000DEAD
+DONT_WAIT send on a pipe with 4 bytes: the event pattern after it: 0x00010011
+DONT_WAIT send on a pipe with 4 bytes: the bytes the pipe holds after it: 0x00000004
+try send on a pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+try send on a pipe with 4 bytes: the event pattern before: 0x00000000
+try send on a pipe with 4 bytes: the call: 0x8002000B
+try send on a pipe with 4 bytes: its size: 0x0000DEAD
+try send on a pipe with 4 bytes: the event pattern after it: 0x00010011
+try send on a pipe with 4 bytes: the bytes the pipe holds after it: 0x00000004
+waiting receive on an empty pipe: the event pattern before: 0x00000004
+waiting receive on an empty pipe: the call: 0x8002000B
+waiting receive on an empty pipe: its size: 0x0000DEAD
+waiting receive on an empty pipe: the event pattern after it: 0x00000016
+waiting receive on an empty pipe: the bytes the pipe holds after it: 0x00000000
+waiting with callbacks receive on an empty pipe: the event pattern before: 0x00000004
+waiting with callbacks receive on an empty pipe: the call: 0x8002000B
+waiting with callbacks receive on an empty pipe: its size: 0x0000DEAD
+waiting with callbacks receive on an empty pipe: the event pattern after it: 0x00000016
+waiting with callbacks receive on an empty pipe: the bytes the pipe holds after it: 0x00000000
+DONT_WAIT receive on an empty pipe: the event pattern before: 0x00000004
+DONT_WAIT receive on an empty pipe: the call: 0x00000000
+DONT_WAIT receive on an empty pipe: its size: 0x0000DEAD
+DONT_WAIT receive on an empty pipe: the event pattern after it: 0x00000016
+DONT_WAIT receive on an empty pipe: the bytes the pipe holds after it: 0x00000000
+try receive on an empty pipe: the event pattern before: 0x00000004
+try receive on an empty pipe: the call: 0x8002000B
+try receive on an empty pipe: its size: 0x0000DEAD
+try receive on an empty pipe: the event pattern after it: 0x00000016
+try receive on an empty pipe: the bytes the pipe holds after it: 0x00000000
+waiting receive on a pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+waiting receive on a pipe with 4 bytes: the event pattern before: 0x00000000
+waiting receive on a pipe with 4 bytes: the call: 0x8002000B
+waiting receive on a pipe with 4 bytes: its size: 0x0000DEAD
+waiting receive on a pipe with 4 bytes: the event pattern after it: 0x00000012
+waiting receive on a pipe with 4 bytes: the bytes the pipe holds after it: 0x00000004
+waiting with callbacks receive on a pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+waiting with callbacks receive on a pipe with 4 bytes: the event pattern before: 0x00000000
+waiting with callbacks receive on a pipe with 4 bytes: the call: 0x8002000B
+waiting with callbacks receive on a pipe with 4 bytes: its size: 0x0000DEAD
+waiting with callbacks receive on a pipe with 4 bytes: the event pattern after it: 0x00000012
+waiting with callbacks receive on a pipe with 4 bytes: the bytes the pipe holds after it: 0x00000004
+DONT_WAIT receive on a pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+DONT_WAIT receive on a pipe with 4 bytes: the event pattern before: 0x00000000
+DONT_WAIT receive on a pipe with 4 bytes: the call: 0x00000000
+DONT_WAIT receive on a pipe with 4 bytes: its size: 0x0000DEAD
+DONT_WAIT receive on a pipe with 4 bytes: the event pattern after it: 0x00000012
+DONT_WAIT receive on a pipe with 4 bytes: the bytes the pipe holds after it: 0x00000004
+try receive on a pipe with 4 bytes: the 4 bytes went in first: 0x00000001
+try receive on a pipe with 4 bytes: the event pattern before: 0x00000000
+try receive on a pipe with 4 bytes: the call: 0x8002000B
+try receive on a pipe with 4 bytes: its size: 0x0000DEAD
+try receive on a pipe with 4 bytes: the event pattern after it: 0x00000012
+try receive on a pipe with 4 bytes: the bytes the pipe holds after it: 0x00000004
+DONE
