@@ -1,0 +1,54 @@
+semaphore info, a valid info, an id of another class: 0x80028101
+semaphore info, a valid info, an id of another class, bytes written: 0x00000000
+semaphore info, a valid info, an id of another class, size left: 0x0000003C
+semaphore info, create the other object: 0x00000000
+mutex info, a valid info, an id of another class: 0x80028141
+mutex info, a valid info, an id of another class, bytes written: 0x00000000
+mutex info, a valid info, an id of another class, size left: 0x00000040
+mutex info, create the other object: 0x00000000
+condition info, a valid info, an id of another class: 0x800281A1
+condition info, a valid info, an id of another class, bytes written: 0x00000000
+condition info, a valid info, an id of another class, size left: 0x00000034
+condition info, create the other object: 0x00000000
+event flag info, a valid info, an id of another class: 0x800280E1
+event flag info, a valid info, an id of another class, bytes written: 0x00000000
+event flag info, a valid info, an id of another class, size left: 0x00000038
+event flag info, create the other object: 0x00000000
+rwlock info, a valid info, an id of another class: 0x800281E1
+rwlock info, a valid info, an id of another class, bytes written: 0x00000000
+rwlock info, a valid info, an id of another class, size left: 0x0000003C
+rwlock info, create the other object: 0x00000000
+message pipe info, a valid info, an id of another class: 0x80028221
+message pipe info, a valid info, an id of another class, bytes written: 0x00000000
+message pipe info, a valid info, an id of another class, size left: 0x0000003C
+message pipe info, create the other object: 0x00000000
+callback info, a valid info, an id of another class: 0x800280A1
+callback info, a valid info, an id of another class, bytes written: 0x00000000
+callback info, a valid info, an id of another class, size left: 0x00000044
+callback info, create the other object: 0x00000000
+thread info, a valid info, an id of another class: 0x80028021
+thread info, a valid info, an id of another class, bytes written: 0x00000000
+thread info, a valid info, an id of another class, size left: 0x00000080
+thread info, create the other object: 0x00000000
+simple event info, a valid info, an id of another class: 0x80028201
+simple event info, a valid info, an id of another class, bytes written: 0x00000000
+simple event info, a valid info, an id of another class, size left: 0x00000040
+simple event info, create the other object: 0x00000000
+semaphore info, a NULL info, an id of no object: 0x80028101
+mutex info, a NULL info, an id of no object: 0x80028141
+condition info, a NULL info, an id of no object: 0x800281A1
+event flag info, a NULL info, an id of no object: 0x800280E1
+rwlock info, a NULL info, an id of no object: 0x800281E1
+message pipe info, a NULL info, an id of no object: 0x80028221
+callback info, a NULL info, an id of no object: 0x800280A1
+thread info, a NULL info, an id of no object: 0x80028021
+simple event info, a NULL info, an id of no object: 0x80028201
+semaphore info, a NULL info, an id of another class: 0x80020006
+mutex info, a NULL info, an id of another class: 0x80020006
+condition info, a NULL info, an id of another class: 0x80020006
+event flag info, a NULL info, an id of another class: 0x80020006
+rwlock info, a NULL info, an id of another class: 0x80020006
+message pipe info, a NULL info, an id of another class: 0x80020006
+callback info, a NULL info, an id of another class: 0x80020006
+thread info, a NULL info, an id of another class: 0x80020006
+DONE
