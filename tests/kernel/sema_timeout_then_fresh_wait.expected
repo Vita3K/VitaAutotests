@@ -1,0 +1,5 @@
+first waits that ended with neither 0 nor WAIT_TIMEOUT: 0x00000000
+second waits that ended with 0: 0x00000190
+second waits that ended with WAIT_TIMEOUT: 0x00000000
+second waits that ended with something else: 0x00000000
+DONE
