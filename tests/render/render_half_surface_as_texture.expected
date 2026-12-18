@@ -1,0 +1,44 @@
+set up rendering: 0x00000000
+set up the source surface: 0x00000000
+set up the destination surface: 0x00000000
+make the half fragment programs: 0x00000001
+draw the source: 0x00000000
+source halves 0, 1: 0x3800B400
+source halves 2, 3: 0x3C00C000
+U8U8U8U8_ABGR texel 0: red, green: 0x00003307
+U8U8U8U8_ABGR texel 0: blue, alpha: 0x000039A6
+U8U8U8U8_ABGR texel 1: red, green: 0x00003388
+U8U8U8U8_ABGR texel 1: blue, alpha: 0x00003A06
+U8U8U8U8_ABGR texel 2: red, green: 0x00003307
+U8U8U8U8_ABGR texel 2: blue, alpha: 0x000039A6
+U8U8U8U8_ABGR texel 3: red, green: 0x00003388
+U8U8U8U8_ABGR texel 3: blue, alpha: 0x00003A06
+S8S8S8S8_ABGR texel 0: red, green: 0x0000370E
+S8S8S8S8_ABGR texel 0: blue, alpha: 0x0000B8CA
+S8S8S8S8_ABGR texel 1: red, green: 0x0000378F
+S8S8S8S8_ABGR texel 1: blue, alpha: 0x0000B808
+S8S8S8S8_ABGR texel 2: red, green: 0x0000370E
+S8S8S8S8_ABGR texel 2: blue, alpha: 0x0000B8CA
+S8S8S8S8_ABGR texel 3: red, green: 0x0000378F
+S8S8S8S8_ABGR texel 3: blue, alpha: 0x0000B808
+U16U16_00GR texel 0: red, green: 0x00000000
+U16U16_00GR texel 1: red, green: 0x00000000
+U16U16_00GR texel 2: red, green: 0x00000000
+U16U16_00GR texel 3: red, green: 0x00000000
+S16S16_00GR texel 0: red, green: 0x00000000
+S16S16_00GR texel 1: red, green: 0x00000000
+S16S16_00GR texel 2: red, green: 0x00000000
+S16S16_00GR texel 3: red, green: 0x00000000
+F16F16_00GR texel 0: red, green: 0x3800B400
+F16F16_00GR texel 1: red, green: 0x3C00C000
+F16F16_00GR texel 2: red, green: 0x3800B400
+F16F16_00GR texel 3: red, green: 0x3C00C000
+U8U8_00GR texel 0: red, green: 0x00003307
+U8U8_00GR texel 1: red, green: 0x000039A6
+U8U8_00GR texel 2: red, green: 0x00003388
+U8U8_00GR texel 3: red, green: 0x00003A06
+S8S8_00GR texel 0: red, green: 0x0000370E
+S8S8_00GR texel 1: red, green: 0x0000B8CA
+S8S8_00GR texel 2: red, green: 0x0000378F
+S8S8_00GR texel 3: red, green: 0x0000B808
+DONE
