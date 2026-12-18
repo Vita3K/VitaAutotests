@@ -319,15 +319,28 @@ int module_start(SceSize args, void *argp) {
     sceIoRemove(LOG_PATH);
     log_line("loaded: %d\n", 1);
     const SceUID thread = sceKernelCreateThread("vita_autotests_usb", link_thread, 0x10000100, 0x4000, 0, 0, NULL);
-    const SceUID power = sceKernelCreateThread("vita_autotests_power", power_thread, 0x10000100, 0x1000, 0, 0, NULL);
-    if (thread < 0 || power < 0)
+    if (thread < 0)
         return SCE_KERNEL_START_FAILED;
-    sceKernelStartThread(thread, 0, NULL);
-    sceKernelStartThread(power, 0, NULL);
+    if (sceKernelStartThread(thread, 0, NULL) < 0) {
+        sceKernelDeleteThread(thread);
+        return SCE_KERNEL_START_FAILED;
+    }
+
+    // The link still ticks during tests if the optional between-run worker cannot start.
+    const SceUID power = sceKernelCreateThread("vita_autotests_power", power_thread, 0x10000100, 0x1000, 0, 0, NULL);
+    if (power < 0) {
+        log_line("power thread create: 0x%08X\n", power);
+    } else {
+        const int result = sceKernelStartThread(power, 0, NULL);
+        if (result < 0) {
+            sceKernelDeleteThread(power);
+            log_line("power thread start: 0x%08X\n", result);
+        }
+    }
     return SCE_KERNEL_START_SUCCESS;
 }
 
-// The thread waits on the host and can't be stopped, so the plugin stays loaded
+// The link thread waits on the host and can't be stopped, so the plugin stays loaded
 int module_stop(SceSize args, void *argp) {
     (void)args;
     (void)argp;
