@@ -1181,6 +1181,7 @@ vita_test(render_vertex_snap render/render_vertex_snap.c)
 vita_test(render_texture_lod render/render_texture_lod.c)
 vita_test(render_blend_precision render/render_blend_precision.c)
 vita_test(render_depth_precision render/render_depth_precision.c)
+vita_test(render_u1u5u5u5_surface render/render_u1u5u5u5_surface.c)
 
 vita_test(rtc rtc/rtc.c)
 vita_test(rtc_local_time rtc/rtc_local_time.c)
