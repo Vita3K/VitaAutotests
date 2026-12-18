@@ -1,0 +1,15 @@
+1 s past: create the timer: 0x00000000
+1 s past: set the one shot event: 0x00000001
+1 s past: set the count while stopped: 0x00000001
+1 s past: start the timer: 0x00000000
+1 s past: the wait for the event: 0x00000000
+1 s past: the wait ended under 500 ms after the start: 0x00000001
+1 s past: the wait ended over 2.5 s after the start: 0x00000000
+2^40 us past: create the timer: 0x00000000
+2^40 us past: set the one shot event: 0x00000001
+2^40 us past: set the count while stopped: 0x00000001
+2^40 us past: start the timer: 0x00000000
+2^40 us past: the wait for the event: 0x80028005
+2^40 us past: the wait ended under 500 ms after the start: 0x00000000
+2^40 us past: the wait ended over 2.5 s after the start: 0x00000001
+DONE
