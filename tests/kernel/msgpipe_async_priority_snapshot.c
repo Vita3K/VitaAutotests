@@ -39,6 +39,8 @@
 #define HIGH_PRIORITY 0x80
 #define ERROR_BIT 0x10
 #define WORKERS 8
+// What a step prints when the step before it failed, so it didn't run
+#define NOT_RUN 0xDEAD
 
 static SceUID pipe;
 static char buf_a[4], buf_b[4];
@@ -100,15 +102,16 @@ static void two_receives(const char *name, int attr, int first_priority, int sec
     pipe = sceKernelCreateMsgPipe("pipe", MSG_PIPE_TYPE_USER, attr, 0x1000, NULL);
     sceKernelChangeThreadPriority(0, first_priority);
     const int first = sceKernelReceiveMsgPipe(pipe, buf_a, 4, MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, &size_a, NULL);
-    const int first_waits = wait_for_receivers(1);
+    // Each wait and send only runs once the step before it worked, so a run where they fail ends soon
+    const int first_waits = first == 0 && wait_for_receivers(1);
     sceKernelChangeThreadPriority(0, second_priority);
     const int second = sceKernelReceiveMsgPipe(pipe, buf_b, 4, MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, &size_b, NULL);
-    const int both_wait = wait_for_receivers(2);
-    const int send = send_four("wxyz");
-    const int one_left = wait_for_receivers(1);
+    const int both_wait = first_waits && second == 0 && wait_for_receivers(2);
+    const int send = both_wait ? send_four("wxyz") : NOT_RUN;
+    const int one_left = send == 0 && wait_for_receivers(1);
     const int first_got = got(buf_a, "wxyz");
     const int second_got = got(buf_b, "wxyz");
-    const int cancel = cancel_and_wait();
+    const int cancel = one_left ? cancel_and_wait() : NOT_RUN;
     sceKernelDeleteMsgPipe(pipe);
 
     PRINTF(first, "%s: the first receive", name);
@@ -133,7 +136,8 @@ static void queued_while_busy(void) {
     int blockers = 0;
     for (int i = 0; i < WORKERS; i++)
         blockers += sceKernelReceiveMsgPipe(blocker, blocker_bufs[i], 4, MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, NULL, NULL) == 0;
-    TEST_WAIT_FOR(receivers_of(blocker) == WORKERS);
+    if (blockers == WORKERS)
+        TEST_WAIT_FOR(receivers_of(blocker) == WORKERS);
     const int busy = receivers_of(blocker) == WORKERS;
 
     pipe = sceKernelCreateMsgPipe("pipe", MSG_PIPE_TYPE_USER, MSG_PIPE_ATTR_RECEIVE_PRIO, 0x1000, NULL);
@@ -145,13 +149,16 @@ static void queued_while_busy(void) {
     sceKernelChangeThreadPriority(0, LOW_PRIORITY);
     SceSize size;
     SceUInt32 timeout = TEST_WAIT_US;
-    const int freed = sceKernelSendMsgPipe(blocker, (void *)"free", 4, MSG_PIPE_MODE_FULL, &size, &timeout);
-    const int both_wait = wait_for_receivers(2);
-    const int send = send_four("qrst");
-    const int one_left = wait_for_receivers(1);
+    const int freed = busy ? sceKernelSendMsgPipe(blocker, (void *)"free", 4, MSG_PIPE_MODE_FULL, &size, &timeout) : NOT_RUN;
+    const int both_wait = middle_waits && queued == 0 && freed == 0 && wait_for_receivers(2);
+    const int send = both_wait ? send_four("qrst") : NOT_RUN;
+    const int one_left = send == 0 && wait_for_receivers(1);
     const int queued_got = got(buf_a, "qrst");
     const int middle_got = got(n_buf, "qrst");
-    const int cancel = cancel_and_wait();
+    const int cancel = one_left ? cancel_and_wait() : NOT_RUN;
+    // The middle receive still waits when the steps before the cancel failed
+    if (!one_left)
+        sceKernelCancelMsgPipe(pipe, NULL, NULL);
     test_join_thread(n);
     sceKernelDeleteMsgPipe(pipe);
     sceKernelCancelMsgPipe(blocker, NULL, NULL);
@@ -184,27 +191,30 @@ int main(void) {
     sceClibMemset(n_buf, 0, sizeof(n_buf));
     pipe = sceKernelCreateMsgPipe("pipe", MSG_PIPE_TYPE_USER, MSG_PIPE_ATTR_RECEIVE_PRIO, 0x1000, NULL);
     sceKernelChangeThreadPriority(0, LOW_PRIORITY);
-    sceKernelReceiveMsgPipe(pipe, buf_a, 4, MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, &size_a, NULL);
-    const int low_waits = wait_for_receivers(1);
+    const int low = sceKernelReceiveMsgPipe(pipe, buf_a, 4, MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, &size_a, NULL);
+    const int low_waits = low == 0 && wait_for_receivers(1);
     const SceUID n = sceKernelCreateThread("n", n_entry, MIDDLE_PRIORITY, 0x4000, 0, 0, NULL);
     sceKernelStartThread(n, 0, NULL);
-    const int middle_waits = wait_for_receivers(2);
+    const int middle_waits = low_waits && wait_for_receivers(2);
     sceKernelChangeThreadPriority(0, HIGH_PRIORITY);
-    sceKernelReceiveMsgPipe(pipe, buf_b, 4, MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, &size_b, NULL);
-    const int high_waits = wait_for_receivers(3);
+    const int high = sceKernelReceiveMsgPipe(pipe, buf_b, 4, MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, &size_b, NULL);
+    const int high_waits = middle_waits && high == 0 && wait_for_receivers(3);
 
-    const int send1 = send_four("1111");
-    const int left1 = wait_for_receivers(2);
+    const int send1 = high_waits ? send_four("1111") : NOT_RUN;
+    const int left1 = send1 == 0 && wait_for_receivers(2);
     const int high_got1 = got(buf_b, "1111");
     const int middle_got1 = got(n_buf, "1111");
     const int low_got1 = got(buf_a, "1111");
-    const int send2 = send_four("2222");
-    const int left2 = wait_for_receivers(1);
+    const int send2 = left1 ? send_four("2222") : NOT_RUN;
+    const int left2 = send2 == 0 && wait_for_receivers(1);
     const int middle_got2 = got(n_buf, "2222");
     const int low_got2 = got(buf_a, "2222");
-    const int send3 = send_four("3333");
-    const int left3 = wait_for_receivers(0);
+    const int send3 = left2 ? send_four("3333") : NOT_RUN;
+    const int left3 = send3 == 0 && wait_for_receivers(0);
     const int low_got3 = got(buf_a, "3333");
+    // The middle receive may still wait when a step before the last one failed
+    if (!left3)
+        sceKernelCancelMsgPipe(pipe, NULL, NULL);
     test_join_thread(n);
     sceKernelDeleteMsgPipe(pipe);
 
