@@ -29,6 +29,12 @@ typedef struct render_color_vertex {
     unsigned int color;
 } render_color_vertex;
 
+// A vertex color with float channels, which can be outside 0 to 1
+typedef struct render_float_color_vertex {
+    float x, y, z;
+    float r, g, b, a;
+} render_float_color_vertex;
+
 typedef struct render_texture_vertex {
     float x, y, z;
     float u, v;
@@ -44,6 +50,16 @@ int render_init(void);
 // for NULL. A program that can't be made is NULL, and its error is what render_end() returns.
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend);
 SceGxmFragmentProgram *render_texture_program(const SceGxmBlendInfo *blend);
+
+// Fragment programs for the clear and color shaders, unblended, that write format, for a color surface
+// of another format than the frame's
+SceGxmFragmentProgram *render_clear_program_format(SceGxmOutputRegisterFormat format);
+SceGxmFragmentProgram *render_color_program_format(SceGxmOutputRegisterFormat format);
+SceGxmFragmentProgram *render_texture_program_format(SceGxmOutputRegisterFormat format);
+
+// Memory the GPU writes and the CPU reads, uncached, for color surfaces of the full frame size.
+// Returns NULL, after it printed the error, when it can't be had.
+void *render_surface_memory(unsigned int size);
 
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
@@ -63,12 +79,24 @@ void render_draw_into(SceGxmContext *context);
 void render_set_transform(const float *matrix);
 extern const float render_perspective[16];
 
+// Starts a scene that draws into surface, a color surface of the frame's size, with the state of
+// render_begin(). render_end_surface() ends it and waits for the GPU, without showing anything.
+int render_begin_surface(SceGxmColorSurface *surface);
+int render_end_surface(void);
+
 // Fills the frame with color, drawn with the state as it is
 void render_clear(unsigned int color);
+
+// Fills the frame with rgba, with a fragment program of render_clear_program_format()
+void render_clear_float(SceGxmFragmentProgram *program, const float rgba[4]);
 
 // Draws vertices with vertex colors
 void render_colored(SceGxmFragmentProgram *program, SceGxmPrimitiveType type, const render_color_vertex *vertices,
                     int count);
+
+// Draws vertices with float vertex colors
+void render_float_colored(SceGxmFragmentProgram *program, SceGxmPrimitiveType type,
+                          const render_float_color_vertex *vertices, int count);
 
 // Draws a rectangle from (x0, y0) to (x1, y1), in one color
 void render_rect(SceGxmFragmentProgram *program, float x0, float y0, float x1, float y1, float z, unsigned int color);
