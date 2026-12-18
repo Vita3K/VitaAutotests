@@ -1,0 +1,57 @@
+priority order, low then high: the first receive: 0x00000000
+priority order, low then high: one receive waits: 0x00000001
+priority order, low then high: the second receive: 0x00000000
+priority order, low then high: two receives wait: 0x00000001
+priority order, low then high: the send: 0x00000000
+priority order, low then high: one receive is left: 0x00000001
+priority order, low then high: the first receive's buffer got the bytes: 0x00000000
+priority order, low then high: the second receive's buffer got the bytes: 0x00000001
+priority order, low then high: the cancel's error event: 0x00000000
+priority order, high then low: the first receive: 0x00000000
+priority order, high then low: one receive waits: 0x00000001
+priority order, high then low: the second receive: 0x00000000
+priority order, high then low: two receives wait: 0x00000001
+priority order, high then low: the send: 0x00000000
+priority order, high then low: one receive is left: 0x00000001
+priority order, high then low: the first receive's buffer got the bytes: 0x00000001
+priority order, high then low: the second receive's buffer got the bytes: 0x00000000
+priority order, high then low: the cancel's error event: 0x00000000
+call order, low then high: the first receive: 0x00000000
+call order, low then high: one receive waits: 0x00000001
+call order, low then high: the second receive: 0x00000000
+call order, low then high: two receives wait: 0x00000001
+call order, low then high: the send: 0x00000000
+call order, low then high: one receive is left: 0x00000001
+call order, low then high: the first receive's buffer got the bytes: 0x00000001
+call order, low then high: the second receive's buffer got the bytes: 0x00000000
+call order, low then high: the cancel's error event: 0x00000000
+three receives, the low one waits: 0x00000001
+the middle one waits: 0x00000001
+the high one waits: 0x00000001
+first send: 0x00000000
+two receives are left: 0x00000001
+first send, the high receive's buffer got the bytes: 0x00000001
+first send, the middle receive got the bytes: 0x00000000
+first send, the low receive's buffer got the bytes: 0x00000000
+second send: 0x00000000
+one receive is left: 0x00000001
+second send, the middle receive got the bytes: 0x00000001
+second send, the low receive's buffer got the bytes: 0x00000000
+third send: 0x00000000
+no receive is left: 0x00000001
+third send, the low receive's buffer got the bytes: 0x00000001
+the middle receive's result: 0x00000000
+workers busy: the blocker receives that returned 0: 0x00000008
+workers busy: every blocker receive waits: 0x00000001
+workers busy: the middle receive waits: 0x00000001
+workers busy: the queued receive: 0x00000000
+workers busy: only the middle receive waits after it: 0x00000001
+workers busy: the send that frees a worker: 0x00000000
+workers busy: two receives wait: 0x00000001
+workers busy: the send: 0x00000000
+workers busy: one receive is left: 0x00000001
+workers busy: the queued receive's buffer got the bytes: 0x00000001
+workers busy: the middle receive got the bytes: 0x00000000
+workers busy: the cancel's error event: 0x00000000
+workers busy: the middle receive's result: 0x80028007
+DONE
