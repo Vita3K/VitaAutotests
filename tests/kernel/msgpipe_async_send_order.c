@@ -151,15 +151,19 @@ int main(void) {
         for (int i = 0; i < NARROW_COUNT; i++)
             order[i] = -1;
         sceKernelTrySendMsgPipe(pipe, fill, sizeof(fill), MSG_PIPE_MODE_FULL, NULL);
-        if (queue_sends(NARROW_COUNT) == 0)
+        // The waits and receives only run once every send was accepted, so a run without them ends soon
+        const int all_queued = queue_sends(NARROW_COUNT) == 0;
+        if (all_queued) {
             narrow.runs_all_queued++;
-        TEST_WAIT_FOR(waiting_senders() == 8);
+            TEST_WAIT_FOR(waiting_senders() == 8);
+        }
         if (waiting_senders() == 8)
             narrow_blocked_runs++;
         SceUInt32 fill_timeout = RECEIVE_TIMEOUT_US;
-        sceKernelReceiveMsgPipe(pipe, fill, sizeof(fill), MSG_PIPE_MODE_FULL, NULL, &fill_timeout);
+        if (all_queued)
+            sceKernelReceiveMsgPipe(pipe, fill, sizeof(fill), MSG_PIPE_MODE_FULL, NULL, &fill_timeout);
         int arrived = 0;
-        for (int i = 0; i < NARROW_COUNT; i++) {
+        for (int i = 0; all_queued && i < NARROW_COUNT; i++) {
             SceUInt32 timeout = RECEIVE_TIMEOUT_US;
             SceSize size = 0;
             if (sceKernelReceiveMsgPipe(pipe, &order[i], sizeof(int), MSG_PIPE_MODE_FULL, &size, &timeout) != 0 || size != sizeof(int))
