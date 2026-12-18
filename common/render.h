@@ -45,6 +45,12 @@ int render_init(void);
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend);
 SceGxmFragmentProgram *render_texture_program(const SceGxmBlendInfo *blend);
 
+// A fragment program made from fragment, which takes the color shader's vertex outputs, without
+// blending and with the output register format given. NULL with the error in *error when it can't be
+// made.
+SceGxmFragmentProgram *render_color_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat format,
+                                                 int *error);
+
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
 

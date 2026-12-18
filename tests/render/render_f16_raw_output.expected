@@ -1,0 +1,25 @@
+set up rendering: 0x00000000
+copy color_f with a U32 output: 0x00000000
+color_f, HALF4: make the fragment program: 0x00000000
+U32 copy, DECLARED: make the fragment program: 0x00000000
+U32 copy, HALF4: make the fragment program: 0x805B0003
+allocate the surface: 0x00000000
+map the surface: 0x00000000
+set up the surface: 0x00000000
+create the render target: 0x00000000
+begin the scene: 0x00000000
+end the scene: 0x00000000
+color_f, HALF4: surface word 0: 0x38043A06
+color_f, HALF4: surface word 1: 0x3C003004
+U32 copy, DECLARED: surface word 0: 0x38043A06
+U32 copy, DECLARED: surface word 1: 0x3C003004
+U32 copy, HALF4: surface word 0: 0x00000000
+U32 copy, HALF4: surface word 1: 0x00000000
+set up the texture: 0x00000000
+begin a frame: 0x00000000
+end the frame: 0x00000000
+color_f, HALF4: on the display: 0xFF2080C0
+U32 copy, DECLARED: on the display: 0xFF2080C0
+U32 copy, HALF4: on the display: 0x00000000
+destroy the render target: 0x00000000
+DONE
