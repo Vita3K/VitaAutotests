@@ -1,0 +1,458 @@
+SCE_GXM_COLOR_SURFACE_GAMMA_NONE: 0x00000000
+SCE_GXM_COLOR_SURFACE_GAMMA_R: 0x00001000
+SCE_GXM_COLOR_SURFACE_GAMMA_GR: 0x00003000
+SCE_GXM_COLOR_SURFACE_GAMMA_BGR: 0x00001000
+set up rendering: 0x00000000
+make the render target: 0x00000000
+make the surface memory: 0x00000000
+make the UCHAR4 color program: 0x00000000
+make the HALF2 color program: 0x00000000
+make the HALF4 color program: 0x00000000
+U8U8U8U8_ABGR 32 bit: init: 0x00000000
+U8U8U8U8_ABGR 32 bit: set gamma mode 1000: 0x805B0003
+U8U8U8U8_ABGR 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_ABGR 32 bit: set gamma mode 2000: 0x805B0003
+U8U8U8U8_ABGR 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_ABGR 32 bit: set gamma mode 3000: 0x805B0003
+U8U8U8U8_ABGR 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_ABGR 32 bit: set gamma mode 0000: 0x00000000
+U8U8U8U8_ABGR 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_ABGR 64 bit: init: 0x00000000
+U8U8U8U8_ABGR 64 bit: set gamma mode 1000: 0x00000000
+U8U8U8U8_ABGR 64 bit: gamma mode after it: 0x00001000
+U8U8U8U8_ABGR 64 bit: set gamma mode 2000: 0x805B0003
+U8U8U8U8_ABGR 64 bit: gamma mode after it: 0x00001000
+U8U8U8U8_ABGR 64 bit: set gamma mode 3000: 0x00000000
+U8U8U8U8_ABGR 64 bit: gamma mode after it: 0x00003000
+U8U8U8U8_ABGR 64 bit: set gamma mode 0000: 0x00000000
+U8U8U8U8_ABGR 64 bit: gamma mode after it: 0x00000000
+U8U8U8U8_ARGB 32 bit: init: 0x00000000
+U8U8U8U8_ARGB 32 bit: set gamma mode 1000: 0x805B0003
+U8U8U8U8_ARGB 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_ARGB 32 bit: set gamma mode 2000: 0x805B0003
+U8U8U8U8_ARGB 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_ARGB 32 bit: set gamma mode 3000: 0x805B0003
+U8U8U8U8_ARGB 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_ARGB 32 bit: set gamma mode 0000: 0x00000000
+U8U8U8U8_ARGB 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_RGBA 32 bit: init: 0x00000000
+U8U8U8U8_RGBA 32 bit: set gamma mode 1000: 0x805B0003
+U8U8U8U8_RGBA 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_RGBA 32 bit: set gamma mode 2000: 0x805B0003
+U8U8U8U8_RGBA 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_RGBA 32 bit: set gamma mode 3000: 0x805B0003
+U8U8U8U8_RGBA 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_RGBA 32 bit: set gamma mode 0000: 0x00000000
+U8U8U8U8_RGBA 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_BGRA 32 bit: init: 0x00000000
+U8U8U8U8_BGRA 32 bit: set gamma mode 1000: 0x805B0003
+U8U8U8U8_BGRA 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_BGRA 32 bit: set gamma mode 2000: 0x805B0003
+U8U8U8U8_BGRA 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_BGRA 32 bit: set gamma mode 3000: 0x805B0003
+U8U8U8U8_BGRA 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_BGRA 32 bit: set gamma mode 0000: 0x00000000
+U8U8U8U8_BGRA 32 bit: gamma mode after it: 0x00000000
+U8U8U8U8_BGRA 64 bit: init: 0x00000000
+U8U8U8U8_BGRA 64 bit: set gamma mode 1000: 0x00000000
+U8U8U8U8_BGRA 64 bit: gamma mode after it: 0x00001000
+U8U8U8U8_BGRA 64 bit: set gamma mode 2000: 0x805B0003
+U8U8U8U8_BGRA 64 bit: gamma mode after it: 0x00001000
+U8U8U8U8_BGRA 64 bit: set gamma mode 3000: 0x00000000
+U8U8U8U8_BGRA 64 bit: gamma mode after it: 0x00003000
+U8U8U8U8_BGRA 64 bit: set gamma mode 0000: 0x00000000
+U8U8U8U8_BGRA 64 bit: gamma mode after it: 0x00000000
+U8U8U8_BGR 32 bit: init: 0x00000000
+U8U8U8_BGR 32 bit: set gamma mode 1000: 0x805B0003
+U8U8U8_BGR 32 bit: gamma mode after it: 0x00000000
+U8U8U8_BGR 32 bit: set gamma mode 2000: 0x805B0003
+U8U8U8_BGR 32 bit: gamma mode after it: 0x00000000
+U8U8U8_BGR 32 bit: set gamma mode 3000: 0x805B0003
+U8U8U8_BGR 32 bit: gamma mode after it: 0x00000000
+U8U8U8_BGR 32 bit: set gamma mode 0000: 0x00000000
+U8U8U8_BGR 32 bit: gamma mode after it: 0x00000000
+U8U8U8_BGR 64 bit: init: 0x00000000
+U8U8U8_BGR 64 bit: set gamma mode 1000: 0x00000000
+U8U8U8_BGR 64 bit: gamma mode after it: 0x00001000
+U8U8U8_BGR 64 bit: set gamma mode 2000: 0x805B0003
+U8U8U8_BGR 64 bit: gamma mode after it: 0x00001000
+U8U8U8_BGR 64 bit: set gamma mode 3000: 0x00000000
+U8U8U8_BGR 64 bit: gamma mode after it: 0x00003000
+U8U8U8_BGR 64 bit: set gamma mode 0000: 0x00000000
+U8U8U8_BGR 64 bit: gamma mode after it: 0x00000000
+U8U8U8_RGB 32 bit: init: 0x00000000
+U8U8U8_RGB 32 bit: set gamma mode 1000: 0x805B0003
+U8U8U8_RGB 32 bit: gamma mode after it: 0x00000000
+U8U8U8_RGB 32 bit: set gamma mode 2000: 0x805B0003
+U8U8U8_RGB 32 bit: gamma mode after it: 0x00000000
+U8U8U8_RGB 32 bit: set gamma mode 3000: 0x805B0003
+U8U8U8_RGB 32 bit: gamma mode after it: 0x00000000
+U8U8U8_RGB 32 bit: set gamma mode 0000: 0x00000000
+U8U8U8_RGB 32 bit: gamma mode after it: 0x00000000
+U8U8_GR 32 bit: init: 0x00000000
+U8U8_GR 32 bit: set gamma mode 1000: 0x00000000
+U8U8_GR 32 bit: gamma mode after it: 0x00001000
+U8U8_GR 32 bit: set gamma mode 2000: 0x805B0003
+U8U8_GR 32 bit: gamma mode after it: 0x00001000
+U8U8_GR 32 bit: set gamma mode 3000: 0x00000000
+U8U8_GR 32 bit: gamma mode after it: 0x00003000
+U8U8_GR 32 bit: set gamma mode 0000: 0x00000000
+U8U8_GR 32 bit: gamma mode after it: 0x00000000
+U8U8_RG 32 bit: init: 0x00000000
+U8U8_RG 32 bit: set gamma mode 1000: 0x00000000
+U8U8_RG 32 bit: gamma mode after it: 0x00001000
+U8U8_RG 32 bit: set gamma mode 2000: 0x805B0003
+U8U8_RG 32 bit: gamma mode after it: 0x00001000
+U8U8_RG 32 bit: set gamma mode 3000: 0x00000000
+U8U8_RG 32 bit: gamma mode after it: 0x00003000
+U8U8_RG 32 bit: set gamma mode 0000: 0x00000000
+U8U8_RG 32 bit: gamma mode after it: 0x00000000
+U8U8_RA 32 bit: init: 0x00000000
+U8U8_RA 32 bit: set gamma mode 1000: 0x00000000
+U8U8_RA 32 bit: gamma mode after it: 0x00001000
+U8U8_RA 32 bit: set gamma mode 2000: 0x805B0003
+U8U8_RA 32 bit: gamma mode after it: 0x00001000
+U8U8_RA 32 bit: set gamma mode 3000: 0x00000000
+U8U8_RA 32 bit: gamma mode after it: 0x00003000
+U8U8_RA 32 bit: set gamma mode 0000: 0x00000000
+U8U8_RA 32 bit: gamma mode after it: 0x00000000
+U8U8_AR 32 bit: init: 0x00000000
+U8U8_AR 32 bit: set gamma mode 1000: 0x00000000
+U8U8_AR 32 bit: gamma mode after it: 0x00001000
+U8U8_AR 32 bit: set gamma mode 2000: 0x805B0003
+U8U8_AR 32 bit: gamma mode after it: 0x00001000
+U8U8_AR 32 bit: set gamma mode 3000: 0x00000000
+U8U8_AR 32 bit: gamma mode after it: 0x00003000
+U8U8_AR 32 bit: set gamma mode 0000: 0x00000000
+U8U8_AR 32 bit: gamma mode after it: 0x00000000
+U8_R 32 bit: init: 0x00000000
+U8_R 32 bit: set gamma mode 1000: 0x00000000
+U8_R 32 bit: gamma mode after it: 0x00001000
+U8_R 32 bit: set gamma mode 2000: 0x805B0003
+U8_R 32 bit: gamma mode after it: 0x00001000
+U8_R 32 bit: set gamma mode 3000: 0x00000000
+U8_R 32 bit: gamma mode after it: 0x00003000
+U8_R 32 bit: set gamma mode 0000: 0x00000000
+U8_R 32 bit: gamma mode after it: 0x00000000
+U8_A 32 bit: init: 0x00000000
+U8_A 32 bit: set gamma mode 1000: 0x00000000
+U8_A 32 bit: gamma mode after it: 0x00001000
+U8_A 32 bit: set gamma mode 2000: 0x805B0003
+U8_A 32 bit: gamma mode after it: 0x00001000
+U8_A 32 bit: set gamma mode 3000: 0x00000000
+U8_A 32 bit: gamma mode after it: 0x00003000
+U8_A 32 bit: set gamma mode 0000: 0x00000000
+U8_A 32 bit: gamma mode after it: 0x00000000
+U5U6U5_BGR 32 bit: init: 0x00000000
+U5U6U5_BGR 32 bit: set gamma mode 1000: 0x805B0003
+U5U6U5_BGR 32 bit: gamma mode after it: 0x00000000
+U5U6U5_BGR 32 bit: set gamma mode 2000: 0x805B0003
+U5U6U5_BGR 32 bit: gamma mode after it: 0x00000000
+U5U6U5_BGR 32 bit: set gamma mode 3000: 0x805B0003
+U5U6U5_BGR 32 bit: gamma mode after it: 0x00000000
+U5U6U5_BGR 32 bit: set gamma mode 0000: 0x00000000
+U5U6U5_BGR 32 bit: gamma mode after it: 0x00000000
+U5U6U5_BGR 64 bit: init: 0x00000000
+U5U6U5_BGR 64 bit: set gamma mode 1000: 0x00000000
+U5U6U5_BGR 64 bit: gamma mode after it: 0x00001000
+U5U6U5_BGR 64 bit: set gamma mode 2000: 0x805B0003
+U5U6U5_BGR 64 bit: gamma mode after it: 0x00001000
+U5U6U5_BGR 64 bit: set gamma mode 3000: 0x00000000
+U5U6U5_BGR 64 bit: gamma mode after it: 0x00003000
+U5U6U5_BGR 64 bit: set gamma mode 0000: 0x00000000
+U5U6U5_BGR 64 bit: gamma mode after it: 0x00000000
+U4U4U4U4_ABGR 32 bit: init: 0x00000000
+U4U4U4U4_ABGR 32 bit: set gamma mode 1000: 0x805B0003
+U4U4U4U4_ABGR 32 bit: gamma mode after it: 0x00000000
+U4U4U4U4_ABGR 32 bit: set gamma mode 2000: 0x805B0003
+U4U4U4U4_ABGR 32 bit: gamma mode after it: 0x00000000
+U4U4U4U4_ABGR 32 bit: set gamma mode 3000: 0x805B0003
+U4U4U4U4_ABGR 32 bit: gamma mode after it: 0x00000000
+U4U4U4U4_ABGR 32 bit: set gamma mode 0000: 0x00000000
+U4U4U4U4_ABGR 32 bit: gamma mode after it: 0x00000000
+U4U4U4U4_ABGR 64 bit: init: 0x00000000
+U4U4U4U4_ABGR 64 bit: set gamma mode 1000: 0x00000000
+U4U4U4U4_ABGR 64 bit: gamma mode after it: 0x00001000
+U4U4U4U4_ABGR 64 bit: set gamma mode 2000: 0x805B0003
+U4U4U4U4_ABGR 64 bit: gamma mode after it: 0x00001000
+U4U4U4U4_ABGR 64 bit: set gamma mode 3000: 0x00000000
+U4U4U4U4_ABGR 64 bit: gamma mode after it: 0x00003000
+U4U4U4U4_ABGR 64 bit: set gamma mode 0000: 0x00000000
+U4U4U4U4_ABGR 64 bit: gamma mode after it: 0x00000000
+U1U5U5U5_ABGR 32 bit: init: 0x00000000
+U1U5U5U5_ABGR 32 bit: set gamma mode 1000: 0x805B0003
+U1U5U5U5_ABGR 32 bit: gamma mode after it: 0x00000000
+U1U5U5U5_ABGR 32 bit: set gamma mode 2000: 0x805B0003
+U1U5U5U5_ABGR 32 bit: gamma mode after it: 0x00000000
+U1U5U5U5_ABGR 32 bit: set gamma mode 3000: 0x805B0003
+U1U5U5U5_ABGR 32 bit: gamma mode after it: 0x00000000
+U1U5U5U5_ABGR 32 bit: set gamma mode 0000: 0x00000000
+U1U5U5U5_ABGR 32 bit: gamma mode after it: 0x00000000
+U1U5U5U5_ABGR 64 bit: init: 0x00000000
+U1U5U5U5_ABGR 64 bit: set gamma mode 1000: 0x00000000
+U1U5U5U5_ABGR 64 bit: gamma mode after it: 0x00001000
+U1U5U5U5_ABGR 64 bit: set gamma mode 2000: 0x805B0003
+U1U5U5U5_ABGR 64 bit: gamma mode after it: 0x00001000
+U1U5U5U5_ABGR 64 bit: set gamma mode 3000: 0x00000000
+U1U5U5U5_ABGR 64 bit: gamma mode after it: 0x00003000
+U1U5U5U5_ABGR 64 bit: set gamma mode 0000: 0x00000000
+U1U5U5U5_ABGR 64 bit: gamma mode after it: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 0000: init: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 0000: set gamma mode: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 0000: render: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 0000: pixel (1, 4) of FF404040: 0x00004040
+U8U8_GR 32 bit UCHAR4 gamma 0000: pixel (5, 4) of FF808080: 0x00008080
+U8U8_GR 32 bit UCHAR4 gamma 0000: pixel (9, 4) of FFC0C0C0: 0x0000C0C0
+U8U8_GR 32 bit UCHAR4 gamma 0000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U8U8_GR 32 bit UCHAR4 gamma 0000: pixel (17, 4) of FF0080FF: 0x000080FF
+U8U8_GR 32 bit UCHAR4 gamma 0000: pixel (21, 4) of 80C08040: 0x00008040
+U8U8_GR 32 bit UCHAR4 gamma 0000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 0000: undrawn pixels changed, of 64: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: init: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: set gamma mode: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: render: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: pixel (1, 4) of FF404040: 0x000000FF
+U8U8_GR 32 bit UCHAR4 gamma 1000: pixel (5, 4) of FF808080: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: pixel (17, 4) of FF0080FF: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: pixel (21, 4) of 80C08040: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 1000: undrawn pixels changed, of 64: 0x00000004
+U8U8_GR 32 bit UCHAR4 gamma 1000: undrawn pixel was 0000F1F0: 0x0000F2F0
+U8U8_GR 32 bit UCHAR4 gamma 1000: undrawn pixel was 0000F5F4: 0x0000F6F4
+U8U8_GR 32 bit UCHAR4 gamma 1000: undrawn pixel was 0000F9F8: 0x0000FAF8
+U8U8_GR 32 bit UCHAR4 gamma 3000: init: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: set gamma mode: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: render: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: pixel (1, 4) of FF404040: 0x000000FF
+U8U8_GR 32 bit UCHAR4 gamma 3000: pixel (5, 4) of FF808080: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: pixel (9, 4) of FFC0C0C0: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: pixel (13, 4) of FFFFFFFF: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: pixel (17, 4) of FF0080FF: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: pixel (21, 4) of 80C08040: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_GR 32 bit UCHAR4 gamma 3000: undrawn pixels changed, of 64: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 0000: init: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 0000: set gamma mode: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 0000: render: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 0000: pixel (1, 4) of FF404040: 0x00003404
+U8U8_GR 32 bit HALF2 gamma 0000: pixel (5, 4) of FF808080: 0x00003804
+U8U8_GR 32 bit HALF2 gamma 0000: pixel (9, 4) of FFC0C0C0: 0x00003A06
+U8U8_GR 32 bit HALF2 gamma 0000: pixel (13, 4) of FFFFFFFF: 0x00003C00
+U8U8_GR 32 bit HALF2 gamma 0000: pixel (17, 4) of FF0080FF: 0x00003C00
+U8U8_GR 32 bit HALF2 gamma 0000: pixel (21, 4) of 80C08040: 0x00003404
+U8U8_GR 32 bit HALF2 gamma 0000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 0000: undrawn pixels changed, of 64: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 1000: init: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 1000: set gamma mode: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 1000: render: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 1000: pixel (1, 4) of FF404040: 0x00004089
+U8U8_GR 32 bit HALF2 gamma 1000: pixel (5, 4) of FF808080: 0x000080BC
+U8U8_GR 32 bit HALF2 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x0000C0E1
+U8U8_GR 32 bit HALF2 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U8U8_GR 32 bit HALF2 gamma 1000: pixel (17, 4) of FF0080FF: 0x000080FF
+U8U8_GR 32 bit HALF2 gamma 1000: pixel (21, 4) of 80C08040: 0x00008089
+U8U8_GR 32 bit HALF2 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 1000: undrawn pixels changed, of 64: 0x00000004
+U8U8_GR 32 bit HALF2 gamma 1000: undrawn pixel was 0000F1F0: 0x0000F2F0
+U8U8_GR 32 bit HALF2 gamma 1000: undrawn pixel was 0000F5F4: 0x0000F6F4
+U8U8_GR 32 bit HALF2 gamma 1000: undrawn pixel was 0000F9F8: 0x0000FAF8
+U8U8_GR 32 bit HALF2 gamma 3000: init: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 3000: set gamma mode: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 3000: render: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 3000: pixel (1, 4) of FF404040: 0x00008989
+U8U8_GR 32 bit HALF2 gamma 3000: pixel (5, 4) of FF808080: 0x0000BCBC
+U8U8_GR 32 bit HALF2 gamma 3000: pixel (9, 4) of FFC0C0C0: 0x0000E1E1
+U8U8_GR 32 bit HALF2 gamma 3000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U8U8_GR 32 bit HALF2 gamma 3000: pixel (17, 4) of FF0080FF: 0x0000BCFF
+U8U8_GR 32 bit HALF2 gamma 3000: pixel (21, 4) of 80C08040: 0x0000BC89
+U8U8_GR 32 bit HALF2 gamma 3000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_GR 32 bit HALF2 gamma 3000: undrawn pixels changed, of 64: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 1000: init: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 1000: set gamma mode: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 1000: render: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 1000: pixel (1, 4) of FF404040: 0x00008940
+U8U8_RG 32 bit HALF2 gamma 1000: pixel (5, 4) of FF808080: 0x0000BC80
+U8U8_RG 32 bit HALF2 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x0000E1C0
+U8U8_RG 32 bit HALF2 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U8U8_RG 32 bit HALF2 gamma 1000: pixel (17, 4) of FF0080FF: 0x0000FF80
+U8U8_RG 32 bit HALF2 gamma 1000: pixel (21, 4) of 80C08040: 0x00008980
+U8U8_RG 32 bit HALF2 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 1000: undrawn pixels changed, of 64: 0x00000040
+U8U8_RG 32 bit HALF2 gamma 1000: undrawn pixel was 00000100: 0x00000D00
+U8U8_RG 32 bit HALF2 gamma 1000: undrawn pixel was 00000504: 0x00002600
+U8U8_RG 32 bit HALF2 gamma 1000: undrawn pixel was 00000908: 0x00003500
+U8U8_RG 32 bit HALF2 gamma 3000: init: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 3000: set gamma mode: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 3000: render: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 3000: pixel (1, 4) of FF404040: 0x00008989
+U8U8_RG 32 bit HALF2 gamma 3000: pixel (5, 4) of FF808080: 0x0000BCBC
+U8U8_RG 32 bit HALF2 gamma 3000: pixel (9, 4) of FFC0C0C0: 0x0000E1E1
+U8U8_RG 32 bit HALF2 gamma 3000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U8U8_RG 32 bit HALF2 gamma 3000: pixel (17, 4) of FF0080FF: 0x0000FFBC
+U8U8_RG 32 bit HALF2 gamma 3000: pixel (21, 4) of 80C08040: 0x000089BC
+U8U8_RG 32 bit HALF2 gamma 3000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_RG 32 bit HALF2 gamma 3000: undrawn pixels changed, of 64: 0x00000000
+U8U8_RA 32 bit HALF2 gamma 1000: init: 0x00000000
+U8U8_RA 32 bit HALF2 gamma 1000: set gamma mode: 0x00000000
+U8U8_RA 32 bit HALF2 gamma 1000: render: 0x00000000
+U8U8_RA 32 bit HALF2 gamma 1000: pixel (1, 4) of FF404040: 0x00004089
+U8U8_RA 32 bit HALF2 gamma 1000: pixel (5, 4) of FF808080: 0x000080BC
+U8U8_RA 32 bit HALF2 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x0000C0E1
+U8U8_RA 32 bit HALF2 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U8U8_RA 32 bit HALF2 gamma 1000: pixel (17, 4) of FF0080FF: 0x000080FF
+U8U8_RA 32 bit HALF2 gamma 1000: pixel (21, 4) of 80C08040: 0x00008089
+U8U8_RA 32 bit HALF2 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_RA 32 bit HALF2 gamma 1000: undrawn pixels changed, of 64: 0x00000040
+U8U8_RA 32 bit HALF2 gamma 1000: undrawn pixel was 00000100: 0x0000010D
+U8U8_RA 32 bit HALF2 gamma 1000: undrawn pixel was 00000504: 0x00000526
+U8U8_RA 32 bit HALF2 gamma 1000: undrawn pixel was 00000908: 0x00000935
+U8U8_AR 32 bit HALF2 gamma 1000: init: 0x00000000
+U8U8_AR 32 bit HALF2 gamma 1000: set gamma mode: 0x00000000
+U8U8_AR 32 bit HALF2 gamma 1000: render: 0x00000000
+U8U8_AR 32 bit HALF2 gamma 1000: pixel (1, 4) of FF404040: 0x00008940
+U8U8_AR 32 bit HALF2 gamma 1000: pixel (5, 4) of FF808080: 0x0000BC80
+U8U8_AR 32 bit HALF2 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x0000E1C0
+U8U8_AR 32 bit HALF2 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U8U8_AR 32 bit HALF2 gamma 1000: pixel (17, 4) of FF0080FF: 0x0000FF80
+U8U8_AR 32 bit HALF2 gamma 1000: pixel (21, 4) of 80C08040: 0x00008980
+U8U8_AR 32 bit HALF2 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8_AR 32 bit HALF2 gamma 1000: undrawn pixels changed, of 64: 0x00000040
+U8U8_AR 32 bit HALF2 gamma 1000: undrawn pixel was 00000100: 0x00000001
+U8U8_AR 32 bit HALF2 gamma 1000: undrawn pixel was 00000504: 0x00000405
+U8U8_AR 32 bit HALF2 gamma 1000: undrawn pixel was 00000908: 0x00000809
+U8_R 32 bit UCHAR4 gamma 1000: init: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: set gamma mode: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: render: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: pixel (1, 4) of FF404040: 0x000000FF
+U8_R 32 bit UCHAR4 gamma 1000: pixel (5, 4) of FF808080: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: pixel (17, 4) of FF0080FF: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: pixel (21, 4) of 80C08040: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8_R 32 bit UCHAR4 gamma 1000: undrawn pixels changed, of 64: 0x00000000
+U8_R 32 bit HALF2 gamma 1000: init: 0x00000000
+U8_R 32 bit HALF2 gamma 1000: set gamma mode: 0x00000000
+U8_R 32 bit HALF2 gamma 1000: render: 0x00000000
+U8_R 32 bit HALF2 gamma 1000: pixel (1, 4) of FF404040: 0x00000089
+U8_R 32 bit HALF2 gamma 1000: pixel (5, 4) of FF808080: 0x000000BC
+U8_R 32 bit HALF2 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x000000E1
+U8_R 32 bit HALF2 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x000000FF
+U8_R 32 bit HALF2 gamma 1000: pixel (17, 4) of FF0080FF: 0x000000FF
+U8_R 32 bit HALF2 gamma 1000: pixel (21, 4) of 80C08040: 0x00000089
+U8_R 32 bit HALF2 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8_R 32 bit HALF2 gamma 1000: undrawn pixels changed, of 64: 0x00000000
+U8_A 32 bit HALF2 gamma 1000: init: 0x00000000
+U8_A 32 bit HALF2 gamma 1000: set gamma mode: 0x00000000
+U8_A 32 bit HALF2 gamma 1000: render: 0x00000000
+U8_A 32 bit HALF2 gamma 1000: pixel (1, 4) of FF404040: 0x00000089
+U8_A 32 bit HALF2 gamma 1000: pixel (5, 4) of FF808080: 0x000000BC
+U8_A 32 bit HALF2 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x000000E1
+U8_A 32 bit HALF2 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x000000FF
+U8_A 32 bit HALF2 gamma 1000: pixel (17, 4) of FF0080FF: 0x000000FF
+U8_A 32 bit HALF2 gamma 1000: pixel (21, 4) of 80C08040: 0x00000089
+U8_A 32 bit HALF2 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8_A 32 bit HALF2 gamma 1000: undrawn pixels changed, of 64: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: init: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: set gamma mode: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: render: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: pixel (1, 4) of FF404040: 0xFF404040
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: pixel (5, 4) of FF808080: 0xFF808080
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: pixel (9, 4) of FFC0C0C0: 0xFFC0C0C0
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: pixel (13, 4) of FFFFFFFF: 0xFFFFFFFF
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: pixel (17, 4) of FF0080FF: 0xFF0080FF
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: pixel (21, 4) of 80C08040: 0x80C08040
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: undrawn pixels changed, of 64: 0x00000004
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: undrawn pixel was F3F2F1F0: 0xF4F3F2F1
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: undrawn pixel was F7F6F5F4: 0xF8F7F6F5
+U8U8U8U8_ABGR 64 bit HALF4 gamma 0000: undrawn pixel was FBFAF9F8: 0xFCFBFAF9
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: init: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: set gamma mode: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: render: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: pixel (1, 4) of FF404040: 0xFF898989
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: pixel (5, 4) of FF808080: 0xFFBCBCBC
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: pixel (9, 4) of FFC0C0C0: 0xFFE1E1E1
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: pixel (13, 4) of FFFFFFFF: 0xFFFFFFFF
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: pixel (17, 4) of FF0080FF: 0xFF00BCFF
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: pixel (21, 4) of 80C08040: 0x80E1BC89
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: undrawn pixels changed, of 64: 0x00000003
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: undrawn pixel was F3F2F1F0: 0xF4F2F1F0
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: undrawn pixel was F7F6F5F4: 0xF8F6F5F4
+U8U8U8U8_ABGR 64 bit HALF4 gamma 1000: undrawn pixel was FBFAF9F8: 0xFCFAF9F8
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: init: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: set gamma mode: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: render: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: pixel (1, 4) of FF404040: 0xFF898989
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: pixel (5, 4) of FF808080: 0xFFBCBCBC
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: pixel (9, 4) of FFC0C0C0: 0xFFE1E1E1
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: pixel (13, 4) of FFFFFFFF: 0xFFFFFFFF
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: pixel (17, 4) of FF0080FF: 0xFF00BCFF
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: pixel (21, 4) of 80C08040: 0x80E1BC89
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: undrawn pixels changed, of 64: 0x00000003
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: undrawn pixel was F3F2F1F0: 0xF4F2F1F0
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: undrawn pixel was F7F6F5F4: 0xF8F6F5F4
+U8U8U8U8_ABGR 64 bit HALF4 gamma 3000: undrawn pixel was FBFAF9F8: 0xFCFAF9F8
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: init: 0x00000000
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: set gamma mode: 0x00000000
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: render: 0x00000000
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: pixel (1, 4) of FF404040: 0x898989FF
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: pixel (5, 4) of FF808080: 0xBCBCBCFF
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: pixel (9, 4) of FFC0C0C0: 0xE1E1E1FF
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: pixel (13, 4) of FFFFFFFF: 0xFFFFFFFF
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: pixel (17, 4) of FF0080FF: 0x00BCFFFF
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: pixel (21, 4) of 80C08040: 0xE1BC8980
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: undrawn pixels changed, of 64: 0x00000004
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: undrawn pixel was F3F2F1F0: 0xF3F2F1F1
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: undrawn pixel was F7F6F5F4: 0xF7F6F5F5
+U8U8U8U8_BGRA 64 bit HALF4 gamma 1000: undrawn pixel was FBFAF9F8: 0xFBFAF9F9
+U8U8U8_BGR 64 bit HALF4 gamma 1000: init: 0x00000000
+U8U8U8_BGR 64 bit HALF4 gamma 1000: set gamma mode: 0x00000000
+U8U8U8_BGR 64 bit HALF4 gamma 1000: render: 0x00000000
+U8U8U8_BGR 64 bit HALF4 gamma 1000: pixel (1, 4) of FF404040: 0x00898989
+U8U8U8_BGR 64 bit HALF4 gamma 1000: pixel (5, 4) of FF808080: 0x00BCBCBC
+U8U8U8_BGR 64 bit HALF4 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x00E1E1E1
+U8U8U8_BGR 64 bit HALF4 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x00FFFFFF
+U8U8U8_BGR 64 bit HALF4 gamma 1000: pixel (17, 4) of FF0080FF: 0x0000BCFF
+U8U8U8_BGR 64 bit HALF4 gamma 1000: pixel (21, 4) of 80C08040: 0x00E1BC89
+U8U8U8_BGR 64 bit HALF4 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U8U8U8_BGR 64 bit HALF4 gamma 1000: undrawn pixels changed, of 64: 0x00000000
+U5U6U5_BGR 64 bit HALF4 gamma 1000: init: 0x00000000
+U5U6U5_BGR 64 bit HALF4 gamma 1000: set gamma mode: 0x00000000
+U5U6U5_BGR 64 bit HALF4 gamma 1000: render: 0x00000000
+U5U6U5_BGR 64 bit HALF4 gamma 1000: pixel (1, 4) of FF404040: 0x00008C51
+U5U6U5_BGR 64 bit HALF4 gamma 1000: pixel (5, 4) of FF808080: 0x0000BDF7
+U5U6U5_BGR 64 bit HALF4 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x0000E71C
+U5U6U5_BGR 64 bit HALF4 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U5U6U5_BGR 64 bit HALF4 gamma 1000: pixel (17, 4) of FF0080FF: 0x000005FF
+U5U6U5_BGR 64 bit HALF4 gamma 1000: pixel (21, 4) of 80C08040: 0x0000E5F1
+U5U6U5_BGR 64 bit HALF4 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U5U6U5_BGR 64 bit HALF4 gamma 1000: undrawn pixels changed, of 64: 0x00000000
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: init: 0x00000000
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: set gamma mode: 0x00000000
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: render: 0x00000000
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: pixel (1, 4) of FF404040: 0x0000F888
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: pixel (5, 4) of FF808080: 0x0000FBBB
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x0000FEEE
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: pixel (17, 4) of FF0080FF: 0x0000F0BF
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: pixel (21, 4) of 80C08040: 0x00008EB8
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U4U4U4U4_ABGR 64 bit HALF4 gamma 1000: undrawn pixels changed, of 64: 0x00000000
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: init: 0x00000000
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: set gamma mode: 0x00000000
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: render: 0x00000000
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: pixel (1, 4) of FF404040: 0x0000C631
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: pixel (5, 4) of FF808080: 0x0000DEF7
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: pixel (9, 4) of FFC0C0C0: 0x0000F39C
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: pixel (13, 4) of FFFFFFFF: 0x0000FFFF
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: pixel (17, 4) of FF0080FF: 0x000082FF
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: pixel (21, 4) of 80C08040: 0x0000F2F1
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: drawn pixels unlike their rectangle's printed pixel: 0x00000000
+U1U5U5U5_ABGR 64 bit HALF4 gamma 1000: undrawn pixels changed, of 64: 0x00000000
+DONE

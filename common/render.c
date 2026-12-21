@@ -268,10 +268,10 @@ int render_init(void) {
 
 static SceGxmFragmentProgram *fragment_program(SceGxmShaderPatcherId id, const SceGxmProgram *vertex,
                                                const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
-                                               int *error) {
+                                               SceGxmMultisampleMode multisample, int *error) {
     SceGxmFragmentProgram *program = NULL;
-    const int result = sceGxmShaderPatcherCreateFragmentProgram(patcher, id, output, SCE_GXM_MULTISAMPLE_NONE, blend,
-                                                                vertex, &program);
+    const int result = sceGxmShaderPatcherCreateFragmentProgram(patcher, id, output, multisample, blend, vertex,
+                                                                &program);
     if (error != NULL)
         *error = result;
     else
@@ -280,21 +280,28 @@ static SceGxmFragmentProgram *fragment_program(SceGxmShaderPatcherId id, const S
 }
 
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend) {
-    return fragment_program(color_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, NULL);
+    return fragment_program(color_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4,
+                            SCE_GXM_MULTISAMPLE_NONE, NULL);
 }
 
 SceGxmFragmentProgram *render_texture_program(const SceGxmBlendInfo *blend) {
-    return fragment_program(texture_f_id, texture_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, NULL);
+    return fragment_program(texture_f_id, texture_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4,
+                            SCE_GXM_MULTISAMPLE_NONE, NULL);
 }
 
 SceGxmFragmentProgram *render_color_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
                                                    int *error) {
-    return fragment_program(color_f_id, color_v_gxp, blend, output, error);
+    return fragment_program(color_f_id, color_v_gxp, blend, output, SCE_GXM_MULTISAMPLE_NONE, error);
 }
 
 SceGxmFragmentProgram *render_texture_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
                                                      int *error) {
-    return fragment_program(texture_f_id, texture_v_gxp, blend, output, error);
+    return fragment_program(texture_f_id, texture_v_gxp, blend, output, SCE_GXM_MULTISAMPLE_NONE, error);
+}
+
+SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *blend, SceGxmMultisampleMode multisample,
+                                                        int *error) {
+    return fragment_program(color_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, multisample, error);
 }
 
 void *render_texture_memory(unsigned int size) {
@@ -442,14 +449,19 @@ void *render_surface_memory(unsigned int type, unsigned int size, int *error) {
     return alloc_gpu(type, size, SCE_GXM_MEMORY_ATTRIB_RW, error);
 }
 
-int render_create_target(unsigned int width, unsigned int height, SceGxmRenderTarget **surface_target) {
+int render_create_target_multisample(unsigned int width, unsigned int height, SceGxmMultisampleMode multisample,
+                                     SceGxmRenderTarget **surface_target) {
     SceGxmRenderTargetParams params = { 0 };
     params.width = width;
     params.height = height;
     params.scenesPerFrame = 1;
-    params.multisampleMode = SCE_GXM_MULTISAMPLE_NONE;
+    params.multisampleMode = multisample;
     params.driverMemBlock = -1;
     return sceGxmCreateRenderTarget(&params, surface_target);
+}
+
+int render_create_target(unsigned int width, unsigned int height, SceGxmRenderTarget **surface_target) {
+    return render_create_target_multisample(width, height, SCE_GXM_MULTISAMPLE_NONE, surface_target);
 }
 
 // The matrix of the draws into a surface of render_begin_surface(), pixels of the surface to clip space
