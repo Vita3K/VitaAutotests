@@ -1,0 +1,113 @@
+set up rendering: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+no clip: set up the surfaces: 0x00000000
+no clip: begin scene: 0x00000000
+no clip: render: 0x00000000
+no clip: color tile (0, 0) changed words: 0x00000310
+no clip: color tile (0, 0) changed from (4, 4) to (31, 31)
+no clip: color tile (1, 0) changed words: 0x00000310
+no clip: color tile (1, 0) changed from (32, 4) to (59, 31)
+no clip: color tile (0, 1) changed words: 0x00000310
+no clip: color tile (0, 1) changed from (4, 32) to (31, 59)
+no clip: color tile (1, 1) changed words: 0x00000310
+no clip: color tile (1, 1) changed from (32, 32) to (59, 59)
+no clip: depth tile (0, 0) changed words: 0x00000400
+no clip: depth tile (0, 0) changed from (0, 0) to (31, 31)
+no clip: depth tile (1, 0) changed words: 0x00000400
+no clip: depth tile (1, 0) changed from (32, 0) to (63, 31)
+no clip: depth tile (0, 1) changed words: 0x00000400
+no clip: depth tile (0, 1) changed from (0, 32) to (31, 63)
+no clip: depth tile (1, 1) changed words: 0x00000400
+no clip: depth tile (1, 1) changed from (32, 32) to (63, 63)
+no clip: depth value 1: 0x00FFFFFF
+no clip: words with depth value 1: 0x000003C0
+no clip: depth value 2: 0x42400000
+no clip: words with depth value 2: 0x00000C40
+no clip: changed depth words past the surface: 0x00000000
+clip (8, 8) to (39, 39): set up the surfaces: 0x00000000
+clip (8, 8) to (39, 39): begin scene: 0x00000000
+clip (8, 8) to (39, 39): render: 0x00000000
+clip (8, 8) to (39, 39): color tile (0, 0) changed words: 0x00000240
+clip (8, 8) to (39, 39): color tile (0, 0) changed from (8, 8) to (31, 31)
+clip (8, 8) to (39, 39): color tile (1, 0) changed words: 0x000000C0
+clip (8, 8) to (39, 39): color tile (1, 0) changed from (32, 8) to (39, 31)
+clip (8, 8) to (39, 39): color tile (0, 1) changed words: 0x000000C0
+clip (8, 8) to (39, 39): color tile (0, 1) changed from (8, 32) to (31, 39)
+clip (8, 8) to (39, 39): color tile (1, 1) changed words: 0x00000040
+clip (8, 8) to (39, 39): color tile (1, 1) changed from (32, 32) to (39, 39)
+clip (8, 8) to (39, 39): depth tile (0, 0) changed words: 0x00000400
+clip (8, 8) to (39, 39): depth tile (0, 0) changed from (0, 0) to (31, 31)
+clip (8, 8) to (39, 39): depth tile (1, 0) changed words: 0x00000400
+clip (8, 8) to (39, 39): depth tile (1, 0) changed from (32, 0) to (63, 31)
+clip (8, 8) to (39, 39): depth tile (0, 1) changed words: 0x00000400
+clip (8, 8) to (39, 39): depth tile (0, 1) changed from (0, 32) to (31, 63)
+clip (8, 8) to (39, 39): depth tile (1, 1) changed words: 0x00000400
+clip (8, 8) to (39, 39): depth tile (1, 1) changed from (32, 32) to (63, 63)
+clip (8, 8) to (39, 39): depth value 1: 0x00FFFFFF
+clip (8, 8) to (39, 39): words with depth value 1: 0x000003C0
+clip (8, 8) to (39, 39): depth value 2: 0x42400000
+clip (8, 8) to (39, 39): words with depth value 2: 0x00000C40
+clip (8, 8) to (39, 39): changed depth words past the surface: 0x00000000
+valid region to (39, 39): set up the surfaces: 0x00000000
+valid region to (39, 39): begin scene: 0x00000000
+valid region to (39, 39): render: 0x00000000
+valid region to (39, 39): color tile (0, 0) changed words: 0x00000310
+valid region to (39, 39): color tile (0, 0) changed from (4, 4) to (31, 31)
+valid region to (39, 39): color tile (1, 0) changed words: 0x00000310
+valid region to (39, 39): color tile (1, 0) changed from (32, 4) to (59, 31)
+valid region to (39, 39): color tile (0, 1) changed words: 0x00000310
+valid region to (39, 39): color tile (0, 1) changed from (4, 32) to (31, 59)
+valid region to (39, 39): color tile (1, 1) changed words: 0x00000310
+valid region to (39, 39): color tile (1, 1) changed from (32, 32) to (59, 59)
+valid region to (39, 39): depth tile (0, 0) changed words: 0x00000400
+valid region to (39, 39): depth tile (0, 0) changed from (0, 0) to (31, 31)
+valid region to (39, 39): depth tile (1, 0) changed words: 0x00000400
+valid region to (39, 39): depth tile (1, 0) changed from (32, 0) to (63, 31)
+valid region to (39, 39): depth tile (0, 1) changed words: 0x00000400
+valid region to (39, 39): depth tile (0, 1) changed from (0, 32) to (31, 63)
+valid region to (39, 39): depth tile (1, 1) changed words: 0x00000400
+valid region to (39, 39): depth tile (1, 1) changed from (32, 32) to (63, 63)
+valid region to (39, 39): depth value 1: 0x00FFFFFF
+valid region to (39, 39): words with depth value 1: 0x000003C0
+valid region to (39, 39): depth value 2: 0x42400000
+valid region to (39, 39): words with depth value 2: 0x00000C40
+valid region to (39, 39): changed depth words past the surface: 0x00000000
+valid region to (31, 31): set up the surfaces: 0x00000000
+valid region to (31, 31): begin scene: 0x00000000
+valid region to (31, 31): render: 0x00000000
+valid region to (31, 31): color tile (0, 0) changed words: 0x00000310
+valid region to (31, 31): color tile (0, 0) changed from (4, 4) to (31, 31)
+valid region to (31, 31): color tile (1, 0) changed words: 0x00000000
+valid region to (31, 31): color tile (0, 1) changed words: 0x00000000
+valid region to (31, 31): color tile (1, 1) changed words: 0x00000000
+valid region to (31, 31): depth tile (0, 0) changed words: 0x00000400
+valid region to (31, 31): depth tile (0, 0) changed from (0, 0) to (31, 31)
+valid region to (31, 31): depth tile (1, 0) changed words: 0x00000000
+valid region to (31, 31): depth tile (0, 1) changed words: 0x00000000
+valid region to (31, 31): depth tile (1, 1) changed words: 0x00000000
+valid region to (31, 31): depth value 1: 0x00FFFFFF
+valid region to (31, 31): words with depth value 1: 0x000000F0
+valid region to (31, 31): depth value 2: 0x42400000
+valid region to (31, 31): words with depth value 2: 0x00000310
+valid region to (31, 31): changed depth words past the surface: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): set up the surfaces: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): begin scene: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): render: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): color tile (0, 0) changed words: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): color tile (1, 0) changed words: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): color tile (0, 1) changed words: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): color tile (1, 1) changed words: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): depth tile (0, 0) changed words: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): depth tile (1, 0) changed words: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): depth tile (0, 1) changed words: 0x00000000
+clip (0, 0) to (15, 15), rect in tile (1, 1): depth tile (1, 1) changed words: 0x00000400
+clip (0, 0) to (15, 15), rect in tile (1, 1): depth tile (1, 1) changed from (32, 32) to (63, 63)
+clip (0, 0) to (15, 15), rect in tile (1, 1): depth value 1: 0x00FFFFFF
+clip (0, 0) to (15, 15), rect in tile (1, 1): words with depth value 1: 0x000003C0
+clip (0, 0) to (15, 15), rect in tile (1, 1): depth value 2: 0x42400000
+clip (0, 0) to (15, 15), rect in tile (1, 1): words with depth value 2: 0x00000040
+clip (0, 0) to (15, 15), rect in tile (1, 1): changed depth words past the surface: 0x00000000
+DONE
