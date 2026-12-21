@@ -1,0 +1,79 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the texture program: 0x00000000
+tiled 64x64: init: 0x00000000
+tiled 64x64: make the render target: 0x00000000
+tiled 64x64: render: 0x00000000
+tiled 64x64: texels where tiles in rows of the width rounded up to 32 put them: 0x00001000
+tiled 64x64: texels where tiles in rows of the width rounded down to 32 put them: 0x00001000
+tiled 64x64: texels where rows of the width put them: 0x00000080
+tiled 64x64: index read for (1, 0): 0x00000001
+tiled 64x64: index read for (0, 1): 0x00000020
+tiled 64x64: index read for (31, 0): 0x0000001F
+tiled 64x64: index read for (32, 0): 0x00000400
+tiled 64x64: index read for (0, 32): 0x00000800
+tiled 64x64: index read for (33, 1): 0x00000421
+tiled 64x64: index read for (39, 39): 0x00000CE7
+tiled 96x64: init: 0x00000000
+tiled 96x64: make the render target: 0x00000000
+tiled 96x64: render: 0x00000000
+tiled 96x64: texels where tiles in rows of the width rounded up to 32 put them: 0x00001800
+tiled 96x64: texels where tiles in rows of the width rounded down to 32 put them: 0x00001800
+tiled 96x64: texels where rows of the width put them: 0x00000080
+tiled 96x64: index read for (1, 0): 0x00000001
+tiled 96x64: index read for (0, 1): 0x00000020
+tiled 96x64: index read for (31, 0): 0x0000001F
+tiled 96x64: index read for (32, 0): 0x00000400
+tiled 96x64: index read for (0, 32): 0x00000C00
+tiled 96x64: index read for (33, 1): 0x00000421
+tiled 96x64: index read for (39, 39): 0x000010E7
+tiled 40x40: init: 0x00000000
+tiled 40x40: make the render target: 0x00000000
+tiled 40x40: render: 0x00000000
+tiled 40x40: texels where tiles in rows of the width rounded up to 32 put them: 0x00000640
+tiled 40x40: texels where tiles in rows of the width rounded down to 32 put them: 0x00000500
+tiled 40x40: texels where rows of the width put them: 0x00000020
+tiled 40x40: index read for (1, 0): 0x00000001
+tiled 40x40: index read for (0, 1): 0x00000020
+tiled 40x40: index read for (31, 0): 0x0000001F
+tiled 40x40: index read for (32, 0): 0x00000400
+tiled 40x40: index read for (0, 32): 0x00000800
+tiled 40x40: index read for (33, 1): 0x00000421
+tiled 40x40: index read for (39, 39): 0x00000CE7
+swizzled 16x16: init: 0x00000000
+swizzled 16x16: make the render target: 0x00000000
+swizzled 16x16: render: 0x00000000
+swizzled 16x16: texels where Morton order over the memory size put them: 0x00000100
+swizzled 16x16: texels where rows of the width put them: 0x00000004
+swizzled 16x16: index read for (1, 0): 0x00000002
+swizzled 16x16: index read for (0, 1): 0x00000001
+swizzled 64x32: init: 0x00000000
+swizzled 64x32: make the render target: 0x00000000
+swizzled 64x32: render: 0x00000000
+swizzled 64x32: texels where Morton order over the memory size put them: 0x00000800
+swizzled 64x32: texels where rows of the width put them: 0x00000002
+swizzled 64x32: index read for (1, 0): 0x00000002
+swizzled 64x32: index read for (0, 1): 0x00000001
+swizzled 64x32: index read for (31, 0): 0x000002AA
+swizzled 64x32: index read for (32, 0): 0x00000400
+swizzled 64x32: index read for (33, 1): 0x00000403
+swizzled 32x64: init: 0x00000000
+swizzled 32x64: make the render target: 0x00000000
+swizzled 32x64: render: 0x00000000
+swizzled 32x64: texels where Morton order over the memory size put them: 0x00000800
+swizzled 32x64: texels where rows of the width put them: 0x00000004
+swizzled 32x64: index read for (1, 0): 0x00000002
+swizzled 32x64: index read for (0, 1): 0x00000001
+swizzled 32x64: index read for (31, 0): 0x000002AA
+swizzled 32x64: index read for (0, 32): 0x00000400
+swizzled arbitrary 48x24: init: 0x00000000
+swizzled arbitrary 48x24: make the render target: 0x00000000
+swizzled arbitrary 48x24: render: 0x00000000
+swizzled arbitrary 48x24: texels where Morton order over the memory size put them: 0x00000480
+swizzled arbitrary 48x24: texels where rows of the width put them: 0x00000003
+swizzled arbitrary 48x24: index read for (1, 0): 0x00000002
+swizzled arbitrary 48x24: index read for (0, 1): 0x00000001
+swizzled arbitrary 48x24: index read for (31, 0): 0x000002AA
+swizzled arbitrary 48x24: index read for (32, 0): 0x00000400
+swizzled arbitrary 48x24: index read for (33, 1): 0x00000403
+DONE
