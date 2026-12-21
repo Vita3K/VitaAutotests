@@ -1,0 +1,80 @@
+set up rendering: 0x00000000
+color program: 0x00000000
+color surface init: 0x00000000
+render target: 0x00000000
+set up surface: 0x00000000
+cpu rows then rect: scene 1 result: 0x00000000
+cpu rows then rect: scene 2 result: 0x00000000
+cpu rows then rect: P pixels: 0x00000A20
+cpu rows then rect: R pixels: 0x000012E0
+cpu rows then rect: G pixels: 0x00000300
+cpu rows then rect: 0 pixels: 0x00000000
+cpu rows then rect: X pixels: 0x00000000
+cpu rows then rect map row 0: PPPPPPPPPPPPPPPP
+cpu rows then rect map row 1: RR+++++RRRRR+PPP
+cpu rows then rect map row 2: RR+GGG+RRRRR+PPP
+cpu rows then rect map row 3: RR+GGG+RRRRR+PPP
+cpu rows then rect map row 4: RR+++++RRRRR+PPP
+cpu rows then rect map row 5: RRRRRRRRRRRR+PPP
+cpu rows then rect map row 6: RRRRRRRRRRRR+PPP
+cpu rows then rect map row 7: RRRRRRRRRRRR+PPP
+cpu rows then no draws: scene 1 result: 0x00000000
+cpu rows then no draws: scene 2 result: 0x00000000
+cpu rows then no draws: P pixels: 0x00000A20
+cpu rows then no draws: R pixels: 0x000015E0
+cpu rows then no draws: G pixels: 0x00000000
+cpu rows then no draws: 0 pixels: 0x00000000
+cpu rows then no draws: X pixels: 0x00000000
+cpu rows then no draws map row 0: PPPPPPPPPPPPPPPP
+cpu rows then no draws map row 1: RRRRRRRRRRRR+PPP
+cpu rows then no draws map row 2: RRRRRRRRRRRR+PPP
+cpu rows then no draws map row 3: RRRRRRRRRRRR+PPP
+cpu rows then no draws map row 4: RRRRRRRRRRRR+PPP
+cpu rows then no draws map row 5: RRRRRRRRRRRR+PPP
+cpu rows then no draws map row 6: RRRRRRRRRRRR+PPP
+cpu rows then no draws map row 7: RRRRRRRRRRRR+PPP
+cpu write inside a scene: scene 1 result: 0x00000000
+cpu write inside a scene: scene 2 result: 0x00000000
+cpu write inside a scene: P pixels: 0x00000400
+cpu write inside a scene: R pixels: 0x00001900
+cpu write inside a scene: G pixels: 0x00000300
+cpu write inside a scene: 0 pixels: 0x00000000
+cpu write inside a scene: X pixels: 0x00000000
+cpu write inside a scene map row 0: RRRRRRRRRRRRRRRR
+cpu write inside a scene map row 1: RR+++++RRRRRRRRR
+cpu write inside a scene map row 2: RR+GGG+RRRRRRRRR
+cpu write inside a scene map row 3: RR+GGG+RRRRRRRRR
+cpu write inside a scene map row 4: RR+++++RRRRRRRRR
+cpu write inside a scene map row 5: RRRRRRRRRRRRRRRR
+cpu write inside a scene map row 6: RRRRRRRRRRRRRRRR
+cpu write inside a scene map row 7: PPPPPPPPPPPPPPPP
+two scenes then one finish: scene 1 result: 0x00000000
+two scenes then one finish: scene 2 result: 0x00000000
+two scenes then one finish: P pixels: 0x00000000
+two scenes then one finish: R pixels: 0x00001D00
+two scenes then one finish: G pixels: 0x00000300
+two scenes then one finish: 0 pixels: 0x00000000
+two scenes then one finish: X pixels: 0x00000000
+two scenes then one finish map row 0: RRRRRRRRRRRRRRRR
+two scenes then one finish map row 1: RR+++++RRRRRRRRR
+two scenes then one finish map row 2: RR+GGG+RRRRRRRRR
+two scenes then one finish map row 3: RR+GGG+RRRRRRRRR
+two scenes then one finish map row 4: RR+++++RRRRRRRRR
+two scenes then one finish map row 5: RRRRRRRRRRRRRRRR
+two scenes then one finish map row 6: RRRRRRRRRRRRRRRR
+two scenes then one finish map row 7: RRRRRRRRRRRRRRRR
+rect on zeroed memory: scene 1 result: 0x00000000
+rect on zeroed memory: P pixels: 0x00000000
+rect on zeroed memory: R pixels: 0x00000000
+rect on zeroed memory: G pixels: 0x00000300
+rect on zeroed memory: 0 pixels: 0x00001D00
+rect on zeroed memory: X pixels: 0x00000000
+rect on zeroed memory map row 0: 0000000000000000
+rect on zeroed memory map row 1: 00+++++000000000
+rect on zeroed memory map row 2: 00+GGG+000000000
+rect on zeroed memory map row 3: 00+GGG+000000000
+rect on zeroed memory map row 4: 00+++++000000000
+rect on zeroed memory map row 5: 0000000000000000
+rect on zeroed memory map row 6: 0000000000000000
+rect on zeroed memory map row 7: 0000000000000000
+DONE

@@ -1,0 +1,58 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+swizzled 64x64: color surface init: 0x00000000
+swizzled 64x64: render target create: 0x00000000
+swizzled 64x64: begin scene: 0x00000000
+swizzled 64x64: render: 0x00000000
+swizzled 64x64: words untouched: 0x00003000
+swizzled 64x64: words with a pixel color: 0x00001000
+swizzled 64x64: words not a pixel color or the marker: 0x00000000
+swizzled 64x64: pixels where the square y first model puts them: 0x00001000
+swizzled 64x64: pixels where the square x first model puts them: 0x00000040
+swizzled 64x64: pixels where the plain morton y first model puts them: 0x00001000
+swizzled 64x64: pixels missing: 0x00000000
+swizzled 64x32: color surface init: 0x00000000
+swizzled 64x32: render target create: 0x00000000
+swizzled 64x32: begin scene: 0x00000000
+swizzled 64x32: render: 0x00000000
+swizzled 64x32: words untouched: 0x00003800
+swizzled 64x32: words with a pixel color: 0x00000800
+swizzled 64x32: words not a pixel color or the marker: 0x00000000
+swizzled 64x32: pixels where the square y first model puts them: 0x00000800
+swizzled 64x32: pixels where the square x first model puts them: 0x00000040
+swizzled 64x32: pixels where the plain morton y first model puts them: 0x00000800
+swizzled 64x32: pixels missing: 0x00000000
+swizzled 32x64: color surface init: 0x00000000
+swizzled 32x64: render target create: 0x00000000
+swizzled 32x64: begin scene: 0x00000000
+swizzled 32x64: render: 0x00000000
+swizzled 32x64: words untouched: 0x00003800
+swizzled 32x64: words with a pixel color: 0x00000800
+swizzled 32x64: words not a pixel color or the marker: 0x00000000
+swizzled 32x64: pixels where the square y first model puts them: 0x00000800
+swizzled 32x64: pixels where the square x first model puts them: 0x00000040
+swizzled 32x64: pixels where the plain morton y first model puts them: 0x00000800
+swizzled 32x64: pixels missing: 0x00000000
+swizzled 16x16: color surface init: 0x00000000
+swizzled 16x16: render target create: 0x00000000
+swizzled 16x16: begin scene: 0x00000000
+swizzled 16x16: render: 0x00000000
+swizzled 16x16: words untouched: 0x00003F00
+swizzled 16x16: words with a pixel color: 0x00000100
+swizzled 16x16: words not a pixel color or the marker: 0x00000000
+swizzled 16x16: pixels where the square y first model puts them: 0x00000100
+swizzled 16x16: pixels where the square x first model puts them: 0x00000010
+swizzled 16x16: pixels where the plain morton y first model puts them: 0x00000100
+swizzled 16x16: pixels missing: 0x00000000
+swizzled 128x16: color surface init: 0x00000000
+swizzled 128x16: render target create: 0x00000000
+swizzled 128x16: begin scene: 0x00000000
+swizzled 128x16: render: 0x00000000
+swizzled 128x16: words untouched: 0x00003800
+swizzled 128x16: words with a pixel color: 0x00000800
+swizzled 128x16: words not a pixel color or the marker: 0x00000000
+swizzled 128x16: pixels where the square y first model puts them: 0x00000800
+swizzled 128x16: pixels where the square x first model puts them: 0x00000080
+swizzled 128x16: pixels where the plain morton y first model puts them: 0x00000800
+swizzled 128x16: pixels missing: 0x00000000
+DONE
