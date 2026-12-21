@@ -279,6 +279,17 @@ static SceGxmFragmentProgram *fragment_program(SceGxmShaderPatcherId id, const S
     return program;
 }
 
+SceGxmFragmentProgram *render_color_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat format,
+                                                 int *error) {
+    SceGxmShaderPatcherId id = NULL;
+    SceGxmFragmentProgram *program = NULL;
+    *error = register_program(fragment, &id);
+    if (*error >= 0)
+        *error = sceGxmShaderPatcherCreateFragmentProgram(patcher, id, format, SCE_GXM_MULTISAMPLE_NONE, NULL,
+                                                          color_v_gxp, &program);
+    return *error >= 0 ? program : NULL;
+}
+
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend) {
     return fragment_program(color_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4,
                             SCE_GXM_MULTISAMPLE_NONE, NULL);
