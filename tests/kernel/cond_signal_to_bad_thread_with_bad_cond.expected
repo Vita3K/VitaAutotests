@@ -1,0 +1,13 @@
+create the mutex: 0x00000000
+create the condition variable: 0x00000000
+create a condition variable to delete: 0x00000000
+create the semaphore: 0x00000000
+unknown condition variable and thread 0: 0x80028022
+deleted condition variable and thread 0: 0x80028022
+semaphore and thread 0: 0x80028022
+unknown condition variable and unknown thread: 0x800281A1
+semaphore and unknown thread: 0x80028021
+delete the condition variable failed: 0x00000000
+delete the semaphore failed: 0x00000000
+delete the mutex failed: 0x00000000
+DONE

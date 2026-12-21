@@ -1,0 +1,27 @@
+make the directory: 0x00000000
+create the file: 0x00000000
+write 8 bytes: 0x00000008
+close the file: 0x00000000
+open the file read write: 0x00000000
+pread of 0 bytes at a negative offset: 0x00000000
+pread of 4 bytes at a negative offset: 0x80010016
+pwrite of 0 bytes at a negative offset: 0x00000000
+pwrite of 2 bytes at a negative offset: 0x80010016
+the size after the writes: 0x00000008
+close the read write descriptor: 0x00000000
+open the file write only: 0x00000000
+pread of 0 bytes on a write only descriptor: 0x00000000
+pread of 4 bytes on a write only descriptor: 0x8001000D
+close the write only descriptor: 0x00000000
+open the file read only: 0x00000000
+pwrite of 0 bytes on a read only descriptor: 0x00000000
+pwrite of 2 bytes on a read only descriptor: 0x8001000D
+close the read only descriptor: 0x00000000
+open the directory: 0x00000000
+pread of 0 bytes from a directory: 0x00000000
+pread of 4 bytes from a directory: 0x80010015
+close the directory: 0x00000000
+open the file for the closed case: 0x00000000
+close it: 0x00000000
+pread of 0 bytes from a null buffer on a closed descriptor: 0x80010009
+DONE

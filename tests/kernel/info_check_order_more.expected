@@ -1,0 +1,28 @@
+create the callback: 0x00000000
+create the reader/writer lock: 0x00000000
+create the message pipe: 0x00000000
+create the callback to delete: 0x00000000
+delete that callback: 0x00000000
+create the reader/writer lock to delete: 0x00000000
+delete that reader/writer lock: 0x00000000
+create the message pipe to delete: 0x00000000
+delete that message pipe: 0x00000000
+callback, an id of no object, size word 0x100: 0x8002710B
+callback, an id of no object, size word 0x100, bytes written: 0x00000000
+callback, an id of no object, size word 0x100, size left: 0x00000100
+callback, a deleted id, size word 0x100: 0x8002710B
+callback, a deleted id, size word 0x100, bytes written: 0x00000000
+callback, a deleted id, size word 0x100, size left: 0x00000100
+reader/writer lock, an id of no object, size word 0x100: 0x8002710B
+reader/writer lock, an id of no object, size word 0x100, bytes written: 0x00000000
+reader/writer lock, an id of no object, size word 0x100, size left: 0x00000100
+reader/writer lock, a deleted id, size word 0x100: 0x8002710B
+reader/writer lock, a deleted id, size word 0x100, bytes written: 0x00000000
+reader/writer lock, a deleted id, size word 0x100, size left: 0x00000100
+message pipe, an id of no object, size word 0x100: 0x8002710B
+message pipe, an id of no object, size word 0x100, bytes written: 0x00000000
+message pipe, an id of no object, size word 0x100, size left: 0x00000100
+message pipe, a deleted id, size word 0x100: 0x8002710B
+message pipe, a deleted id, size word 0x100, bytes written: 0x00000000
+message pipe, a deleted id, size word 0x100, size left: 0x00000100
+DONE

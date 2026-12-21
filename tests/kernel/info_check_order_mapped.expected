@@ -1,0 +1,18 @@
+create the live lightweight mutex: 0x00000000
+the live lightweight mutex's info: 0x00000000
+create the lightweight mutex to delete: 0x00000000
+the info of the lightweight mutex to delete: 0x00000000
+delete it: 0x00000000
+create the callback: 0x00000000
+create the reader/writer lock: 0x00000000
+create the message pipe: 0x00000000
+callback, an id of no object, 0x10 bytes mapped: 0x80022005
+callback, a live callback, 0x10 bytes mapped: 0x80022005
+reader/writer lock, an id of no object, 0x10 bytes mapped: 0x80022005
+reader/writer lock, a live rwlock, 0x10 bytes mapped: 0x80022005
+message pipe, an id of no object, 0x10 bytes mapped: 0x80022005
+message pipe, a live message pipe, 0x10 bytes mapped: 0x80022005
+lightweight mutex by id, an id of no object, 0x10 bytes mapped: 0x80022005
+lightweight mutex by id, a deleted lightweight mutex, 0x10 bytes mapped: 0x80022005
+lightweight mutex by id, a live lightweight mutex, 0x10 bytes mapped: 0x80022005
+DONE

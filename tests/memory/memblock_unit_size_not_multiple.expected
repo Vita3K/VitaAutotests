@@ -1,0 +1,21 @@
+unit 0x10000, size 0x11000: allocate: 0x00000000
+unit 0x10000, size 0x11000: the KiB it takes: 0x00000080
+unit 0x10000, size 0x11000: the base is a multiple of the unit: 0x00000001
+unit 0x10000, size 0x11000: the mapped size: 0x00020000
+unit 0x10000, size 0x11000: the free size is back after the free: 0x00000001
+unit 0x10000, size 0x18000: allocate: 0x00000000
+unit 0x10000, size 0x18000: the KiB it takes: 0x00000080
+unit 0x10000, size 0x18000: the base is a multiple of the unit: 0x00000001
+unit 0x10000, size 0x18000: the mapped size: 0x00020000
+unit 0x10000, size 0x18000: the free size is back after the free: 0x00000001
+unit 0x10000, size 0x20000: allocate: 0x00000000
+unit 0x10000, size 0x20000: the KiB it takes: 0x00000080
+unit 0x10000, size 0x20000: the base is a multiple of the unit: 0x00000001
+unit 0x10000, size 0x20000: the mapped size: 0x00020000
+unit 0x10000, size 0x20000: the free size is back after the free: 0x00000001
+unit 0x10000, size 0x21000: allocate: 0x00000000
+unit 0x10000, size 0x21000: the KiB it takes: 0x000000C0
+unit 0x10000, size 0x21000: the base is a multiple of the unit: 0x00000001
+unit 0x10000, size 0x21000: the mapped size: 0x00030000
+unit 0x10000, size 0x21000: the free size is back after the free: 0x00000001
+DONE

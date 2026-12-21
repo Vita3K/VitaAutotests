@@ -41,8 +41,8 @@ int main(void) {
     if (setup < 0)
         test_exit();
 
-    unsigned short *source = render_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
-    unsigned short *dest = render_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
+    unsigned short *source = render_uncached_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
+    unsigned short *dest = render_uncached_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
     if (source == NULL || dest == NULL)
         test_exit();
     SceGxmColorSurface source_surface, dest_surface;
@@ -58,7 +58,7 @@ int main(void) {
     SceGxmFragmentProgram *texture_half = render_texture_program_format(SCE_GXM_OUTPUT_REGISTER_FORMAT_HALF4);
     PRINT("make the half fragment programs", clear_half != NULL && texture_half != NULL);
 
-    render_begin_surface(&source_surface);
+    render_begin_full_surface(&source_surface);
     render_clear_float(clear_half, source_color);
     PRINT("draw the source", render_end_surface());
     PRINT("source halves 0, 1", (source[0] << 16) | source[1]);
@@ -78,7 +78,7 @@ int main(void) {
         sceGxmTextureSetMinFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);
         sceGxmTextureSetMagFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);
 
-        render_begin_surface(&dest_surface);
+        render_begin_full_surface(&dest_surface);
         render_clear_float(clear_half, zero);
         // TEXELS texels of the first row onto TEXELS pixels, sampled at their centers
         render_textured_rect(texture_half, &texture, 0, 0, TEXELS, 1, 0, 0, (float)TEXELS / width,

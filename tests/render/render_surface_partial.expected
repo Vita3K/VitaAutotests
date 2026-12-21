@@ -1,0 +1,133 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+color surface init: 0x00000000
+narrow color surface init: 0x00000000
+render target create: 0x00000000
+narrow render target create: 0x00000000
+no draws: render: 0x00000000
+no draws: P pixels: 0x00002000
+no draws: D pixels: 0x00000000
+no draws: 0 pixels: 0x00000000
+no draws: X pixels: 0x00000000
+no draws map row 0: PPPPPPPPPPPPPPPP
+no draws map row 1: PPPPPPPPPPPPPPPP
+no draws map row 2: PPPPPPPPPPPPPPPP
+no draws map row 3: PPPPPPPPPPPPPPPP
+no draws map row 4: PPPPPPPPPPPPPPPP
+no draws map row 5: PPPPPPPPPPPPPPPP
+no draws map row 6: PPPPPPPPPPPPPPPP
+no draws map row 7: PPPPPPPPPPPPPPPP
+no draws: words past the surface changed: 0x00000000
+rect: render: 0x00000000
+rect: P pixels: 0x00001D00
+rect: D pixels: 0x00000300
+rect: 0 pixels: 0x00000000
+rect: X pixels: 0x00000000
+rect map row 0: PPPPPPPPPPPPPPPP
+rect map row 1: PP+++++PPPPPPPPP
+rect map row 2: PP+DDD+PPPPPPPPP
+rect map row 3: PP+DDD+PPPPPPPPP
+rect map row 4: PP+++++PPPPPPPPP
+rect map row 5: PPPPPPPPPPPPPPPP
+rect map row 6: PPPPPPPPPPPPPPPP
+rect map row 7: PPPPPPPPPPPPPPPP
+rect: words past the surface changed: 0x00000000
+rect over tiles: render: 0x00000000
+rect over tiles: P pixels: 0x00001FF0
+rect over tiles: D pixels: 0x00000010
+rect over tiles: 0 pixels: 0x00000000
+rect over tiles: X pixels: 0x00000000
+rect over tiles map row 0: PPPPPPPPPPPPPPPP
+rect over tiles map row 1: PPPPPPPPPPPPPPPP
+rect over tiles map row 2: PPPPPPPPPPPPPPPP
+rect over tiles map row 3: PPP++PPPPPPPPPPP
+rect over tiles map row 4: PPP++PPPPPPPPPPP
+rect over tiles map row 5: PPPPPPPPPPPPPPPP
+rect over tiles map row 6: PPPPPPPPPPPPPPPP
+rect over tiles map row 7: PPPPPPPPPPPPPPPP
+rect over tiles: words past the surface changed: 0x00000000
+valid region: render: 0x00000000
+valid region: P pixels: 0x00001800
+valid region: D pixels: 0x00000800
+valid region: 0 pixels: 0x00000000
+valid region: X pixels: 0x00000000
+valid region map row 0: DDDDDDDDPPPPPPPP
+valid region map row 1: DDDDDDDDPPPPPPPP
+valid region map row 2: DDDDDDDDPPPPPPPP
+valid region map row 3: DDDDDDDDPPPPPPPP
+valid region map row 4: PPPPPPPPPPPPPPPP
+valid region map row 5: PPPPPPPPPPPPPPPP
+valid region map row 6: PPPPPPPPPPPPPPPP
+valid region map row 7: PPPPPPPPPPPPPPPP
+valid region: words past the surface changed: 0x00000000
+region clip outside: render: 0x00000000
+region clip outside: P pixels: 0x00001000
+region clip outside: D pixels: 0x00001000
+region clip outside: 0 pixels: 0x00000000
+region clip outside: X pixels: 0x00000000
+region clip outside map row 0: PPPPDDDDDDDDPPPP
+region clip outside map row 1: PPPPDDDDDDDDPPPP
+region clip outside map row 2: PPPPDDDDDDDDPPPP
+region clip outside map row 3: PPPPDDDDDDDDPPPP
+region clip outside map row 4: PPPPDDDDDDDDPPPP
+region clip outside map row 5: PPPPDDDDDDDDPPPP
+region clip outside map row 6: PPPPDDDDDDDDPPPP
+region clip outside map row 7: PPPPDDDDDDDDPPPP
+region clip outside: words past the surface changed: 0x00000000
+region clip inside: render: 0x00000000
+region clip inside: P pixels: 0x00001000
+region clip inside: D pixels: 0x00001000
+region clip inside: 0 pixels: 0x00000000
+region clip inside: X pixels: 0x00000000
+region clip inside map row 0: PPPPDDDDDDDDPPPP
+region clip inside map row 1: PPPPDDDDDDDDPPPP
+region clip inside map row 2: PPPPDDDDDDDDPPPP
+region clip inside map row 3: PPPPDDDDDDDDPPPP
+region clip inside map row 4: PPPPDDDDDDDDPPPP
+region clip inside map row 5: PPPPDDDDDDDDPPPP
+region clip inside map row 6: PPPPDDDDDDDDPPPP
+region clip inside map row 7: PPPPDDDDDDDDPPPP
+region clip inside: words past the surface changed: 0x00000000
+surface clip: render: 0x00000000
+surface clip: P pixels: 0x00001800
+surface clip: D pixels: 0x00000800
+surface clip: 0 pixels: 0x00000000
+surface clip: X pixels: 0x00000000
+surface clip map row 0: PPPPPPPPPPPPPPPP
+surface clip map row 1: PPPPPPPPPPPPPPPP
+surface clip map row 2: PPPPDDDDDDDDPPPP
+surface clip map row 3: PPPPDDDDDDDDPPPP
+surface clip map row 4: PPPPDDDDDDDDPPPP
+surface clip map row 5: PPPPDDDDDDDDPPPP
+surface clip map row 6: PPPPPPPPPPPPPPPP
+surface clip map row 7: PPPPPPPPPPPPPPPP
+surface clip: words past the surface changed: 0x00000000
+clear: render: 0x00000000
+clear: P pixels: 0x00000000
+clear: D pixels: 0x00002000
+clear: 0 pixels: 0x00000000
+clear: X pixels: 0x00000000
+clear map row 0: DDDDDDDDDDDDDDDD
+clear map row 1: DDDDDDDDDDDDDDDD
+clear map row 2: DDDDDDDDDDDDDDDD
+clear map row 3: DDDDDDDDDDDDDDDD
+clear map row 4: DDDDDDDDDDDDDDDD
+clear map row 5: DDDDDDDDDDDDDDDD
+clear map row 6: DDDDDDDDDDDDDDDD
+clear map row 7: DDDDDDDDDDDDDDDD
+clear: words past the surface changed: 0x00000000
+narrow surface: render: 0x00000000
+narrow surface: P pixels: 0x00000C78
+narrow surface: D pixels: 0x00001388
+narrow surface: 0 pixels: 0x00000000
+narrow surface: X pixels: 0x00000000
+narrow surface map row 0: DDDDDDDDDDDD+PPP
+narrow surface map row 1: DDDDDDDDDDDD+PPP
+narrow surface map row 2: DDDDDDDDDDDD+PPP
+narrow surface map row 3: DDDDDDDDDDDD+PPP
+narrow surface map row 4: DDDDDDDDDDDD+PPP
+narrow surface map row 5: DDDDDDDDDDDD+PPP
+narrow surface map row 6: +++++++++++++PPP
+narrow surface map row 7: PPPPPPPPPPPPPPPP
+narrow surface: words past the surface changed: 0x00000000
+DONE

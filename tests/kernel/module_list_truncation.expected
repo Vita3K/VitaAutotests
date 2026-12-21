@@ -1,0 +1,8 @@
+the return for a list with room for 128: 0x00000000
+the return for a list with room for 1: 0x00000000
+num is 1 after a list with room for 1: 0x00000001
+the return for a list with room for 0: 0x00000000
+num after a list with room for 0: 0x00000000
+the module count is positive: 0x00000001
+num is the module count or 128: 0x00000001
+DONE

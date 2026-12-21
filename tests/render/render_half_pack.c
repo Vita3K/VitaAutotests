@@ -60,7 +60,7 @@ int main(void) {
     if (setup < 0)
         test_exit();
 
-    surface_data = render_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
+    surface_data = render_uncached_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
     if (surface_data == NULL)
         test_exit();
     SceGxmColorSurface surface;
@@ -77,7 +77,7 @@ int main(void) {
     for (int i = 0; i < VALUE_COUNT; i++) {
         const float v = values[i].value;
         const float rgba[4] = { v, -v, 0.25f, 1.0f };
-        render_begin_surface(&surface);
+        render_begin_full_surface(&surface);
         render_clear_float(clear_half, rgba);
         const int ended = render_end_surface();
         if (ended < 0)
@@ -87,7 +87,7 @@ int main(void) {
 
     // The vertex color way, a 16x16 square for each value on a surface cleared to zero
     static const float zero[4] = { 0, 0, 0, 0 };
-    render_begin_surface(&surface);
+    render_begin_full_surface(&surface);
     render_clear_float(clear_half, zero);
     for (int i = 0; i < VALUE_COUNT; i++) {
         const float v = values[i].value;

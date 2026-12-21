@@ -1,0 +1,10 @@
+create the openable semaphore: 0x00000000
+opens that worked: 0x000000EE
+the open that failed: 0x8002450C
+the loop reached its end of 250: 0x00000000
+close the first opened UID: 0x00000000
+open once more after the close: 0x00000000
+open again at the cap: 0x8002450C
+every remaining opened UID closes: 0x00000001
+delete the creating UID: 0x00000000
+DONE

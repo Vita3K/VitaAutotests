@@ -1,0 +1,21 @@
+started: the result: 0x00000000
+started: the info base time is the timer's base: 0x00000001
+started: the base lies between the process time reads around the start: 0x00000001
+started: the info base time plus current time lies between the process time reads: 0x00000001
+stopped after 300 ms: the result: 0x00000001
+stopped: the info base time is the count: 0x00000001
+stopped: the info current time is the count: 0x00000001
+stopped: the base reads 0: 0x00000001
+stopped: the count is at least 300 ms: 0x00000001
+stopped: the count is under 550 ms: 0x00000001
+set to 5 s while stopped: the call gives back the count: 0x00000001
+set: the info base time is 5 s: 0x00000001
+set: the info current time is 5 s: 0x00000001
+set: the base reads 0: 0x00000001
+started again: the result: 0x00000000
+started again: the info base time is the timer's base: 0x00000001
+started again: the base plus 5 s lies between the process time reads around the start: 0x00000001
+started again: the info base time plus current time lies between the process time reads: 0x00000001
+started again: the info current time is at least 5 s: 0x00000001
+started again: the info current time is under 5.25 s: 0x00000001
+DONE

@@ -1,0 +1,24 @@
+initialize libgxm: 0x00000000
+nothing mapped: allocate the original: 0x00000000
+nothing mapped: open it with 0x30: 0x00000000
+nothing mapped: free the original: 0x00000000
+nothing mapped: KiB of main memory the free gives back: 0x00000040
+nothing mapped: new blocks made: 0x00000008
+nothing mapped: a new block has the freed original's base: 0x00000001
+nothing mapped: a new block is in the opened block's range: 0x00000000
+nothing mapped: close the opened block: 0x00000000
+opened block mapped: allocate the original: 0x00000000
+opened block mapped: open it with 0x30: 0x00000000
+opened block mapped: map the opened block: 0x00000000
+opened block mapped: free the original: 0x00000000
+opened block mapped: KiB of main memory the free gives back: 0x00000040
+opened block mapped: new blocks made: 0x00000008
+opened block mapped: a new block has the freed original's base: 0x00000001
+opened block mapped: a new block is in the opened block's range: 0x00000000
+opened block mapped: unmap the opened block: 0x00000000
+after the unmap: new blocks made: 0x00000008
+after the unmap: a new block has the freed original's base: 0x00000001
+after the unmap: a new block is in the opened block's range: 0x00000000
+opened block mapped: close the opened block: 0x00000000
+terminate libgxm: 0x00000000
+DONE

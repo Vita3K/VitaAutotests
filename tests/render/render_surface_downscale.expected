@@ -1,0 +1,205 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+1x: create the render target: 0x00000000
+1x: make the color program: 0x00000000
+2x: create the render target: 0x00000000
+2x: make the color program: 0x00000000
+4x: create the render target: 0x00000000
+4x: make the color program: 0x00000000
+4x downscale 64x64: init: 0x00000000
+4x downscale 64x64 full: begin: 0x00000000
+4x downscale 64x64 full: end: 0x00000000
+4x downscale 64x64 full: black pixels: 0x00000E28
+4x downscale 64x64 full: red pixels: 0x000001A8
+4x downscale 64x64 full: pixels with the pattern: 0x00000000
+4x downscale 64x64 full: other pixels: 0x00000030
+4x downscale 64x64 full: changed words in the stride padding: 0x00000000
+4x downscale 64x64 full: changed words past the surface: 0x00000000
+4x downscale 64x64 full: index past the last changed word: 0x00001FC0
+4x downscale 64x64 full: pixel (20, 0), right edge at 0/8: 0xFF000000
+4x downscale 64x64 full: pixel (20, 2), right edge at 1/8: 0xFF000000
+4x downscale 64x64 full: pixel (20, 4), right edge at 2/8: 0xFF00003F
+4x downscale 64x64 full: pixel (20, 6), right edge at 3/8: 0xFF00003F
+4x downscale 64x64 full: pixel (20, 8), right edge at 4/8: 0xFF00007F
+4x downscale 64x64 full: pixel (20, 10), right edge at 5/8: 0xFF00007F
+4x downscale 64x64 full: pixel (20, 12), right edge at 6/8: 0xFF0000BF
+4x downscale 64x64 full: pixel (20, 14), right edge at 7/8: 0xFF0000BF
+4x downscale 64x64 full: pixel (20, 16), right edge at 8/8: 0xFF0000FF
+4x downscale 64x64 full: pixel (32, 20), bottom edge at 0/8: 0xFF000000
+4x downscale 64x64 full: pixel (34, 20), bottom edge at 1/8: 0xFF000000
+4x downscale 64x64 full: pixel (36, 20), bottom edge at 2/8: 0xFF00003F
+4x downscale 64x64 full: pixel (38, 20), bottom edge at 3/8: 0xFF00003F
+4x downscale 64x64 full: pixel (40, 20), bottom edge at 4/8: 0xFF00007F
+4x downscale 64x64 full: pixel (42, 20), bottom edge at 5/8: 0xFF00007F
+4x downscale 64x64 full: pixel (44, 20), bottom edge at 6/8: 0xFF0000BF
+4x downscale 64x64 full: pixel (46, 20), bottom edge at 7/8: 0xFF0000BF
+4x downscale 64x64 full: pixel (48, 20), bottom edge at 8/8: 0xFF0000FF
+4x downscale 64x64 full: pixel (43, 44), on the edge of the triangle: 0xFF00007F
+4x downscale 64x64 full: pixel (44, 43), on the edge of the triangle: 0xFF00007F
+4x downscale 64x64 full: pixel (43, 43), inside of the triangle: 0xFF0000FF
+4x downscale 64x64 full: pixel (44, 44), outside of the triangle: 0xFF000000
+4x downscale 64x64 partial: begin: 0x00000000
+4x downscale 64x64 partial: end: 0x00000000
+4x downscale 64x64 partial: red pixels under the rectangle, of 64: 0x00000040
+4x downscale 64x64 partial: changed pixels outside the rectangle, of 4032: 0x00000000
+4x downscale 64x64 partial: changed words in the stride padding: 0x00000000
+4x downscale 64x64 partial: changed words past the surface: 0x00000000
+4x downscale 64x64 partial map row 0: ++PPPPPP
+4x downscale 64x64 partial map row 1: ++PPPPPP
+4x downscale 64x64 partial map row 2: PPPPPPPP
+4x downscale 64x64 partial map row 3: PPPPPPPP
+4x downscale 64x64 partial map row 4: PPPPPPPP
+4x downscale 64x64 partial map row 5: PPPPPPPP
+4x downscale 64x64 partial map row 6: PPPPPPPP
+4x downscale 64x64 partial map row 7: PPPPPPPP
+4x downscale 32x32: init: 0x00000000
+4x downscale 32x32 full: begin: 0x805B0003
+4x none 64x64: init: 0x00000000
+4x none 64x64 full: begin: 0x805B0003
+4x none 128x128: init: 0x00000000
+4x none 128x128 full: begin: 0x00000000
+4x none 128x128 full: end: 0x00000000
+4x none 128x128 full: black pixels: 0x00003900
+4x none 128x128 full: red pixels: 0x00000700
+4x none 128x128 full: pixels with the pattern: 0x00000000
+4x none 128x128 full: other pixels: 0x00000000
+4x none 128x128 full: changed words in the stride padding: 0x00000000
+4x none 128x128 full: changed words past the surface: 0x00000000
+4x none 128x128 full: index past the last changed word: 0x00007F80
+4x none 128x128 full: pixel (20, 0), right edge at 0/8: 0x00000000
+4x none 128x128 full: pixel (20, 2), right edge at 1/8: 0x00000000
+4x none 128x128 full: pixel (20, 4), right edge at 2/8: 0x00FF0000
+4x none 128x128 full: pixel (20, 6), right edge at 3/8: 0x00FF0000
+4x none 128x128 full: pixel (20, 8), right edge at 4/8: 0x00FF00FF
+4x none 128x128 full: pixel (20, 10), right edge at 5/8: 0x00FF00FF
+4x none 128x128 full: pixel (20, 12), right edge at 6/8: 0xFFFF00FF
+4x none 128x128 full: pixel (20, 14), right edge at 7/8: 0xFFFF00FF
+4x none 128x128 full: pixel (20, 16), right edge at 8/8: 0xFFFFFFFF
+4x none 128x128 full: pixel (32, 20), bottom edge at 0/8: 0x00000000
+4x none 128x128 full: pixel (34, 20), bottom edge at 1/8: 0x00000000
+4x none 128x128 full: pixel (36, 20), bottom edge at 2/8: 0x000000FF
+4x none 128x128 full: pixel (38, 20), bottom edge at 3/8: 0x000000FF
+4x none 128x128 full: pixel (40, 20), bottom edge at 4/8: 0x0000FFFF
+4x none 128x128 full: pixel (42, 20), bottom edge at 5/8: 0x0000FFFF
+4x none 128x128 full: pixel (44, 20), bottom edge at 6/8: 0x00FFFFFF
+4x none 128x128 full: pixel (46, 20), bottom edge at 7/8: 0x00FFFFFF
+4x none 128x128 full: pixel (48, 20), bottom edge at 8/8: 0xFFFFFFFF
+4x none 128x128 full: pixel (43, 44), on the edge of the triangle: 0x00FF00FF
+4x none 128x128 full: pixel (44, 43), on the edge of the triangle: 0x00FF00FF
+4x none 128x128 full: pixel (43, 43), inside of the triangle: 0xFFFFFFFF
+4x none 128x128 full: pixel (44, 44), outside of the triangle: 0x00000000
+4x none 128x128 partial: begin: 0x00000000
+4x none 128x128 partial: end: 0x00000000
+4x none 128x128 partial: red pixels under the rectangle, of 256: 0x00000100
+4x none 128x128 partial: changed pixels outside the rectangle, of 16128: 0x00000000
+4x none 128x128 partial: changed words in the stride padding: 0x00000000
+4x none 128x128 partial: changed words past the surface: 0x00000000
+4x none 128x128 partial map row 0: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 1: PDDPPPPPPPPPPPPP
+4x none 128x128 partial map row 2: PDDPPPPPPPPPPPPP
+4x none 128x128 partial map row 3: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 4: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 5: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 6: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 7: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 8: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 9: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 10: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 11: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 12: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 13: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 14: PPPPPPPPPPPPPPPP
+4x none 128x128 partial map row 15: PPPPPPPPPPPPPPPP
+2x downscale 64x64: init: 0x00000000
+2x downscale 64x64 full: begin: 0x00000000
+2x downscale 64x64 full: end: 0x00000000
+2x downscale 64x64 full: black pixels: 0x00000E2C
+2x downscale 64x64 full: red pixels: 0x000001AC
+2x downscale 64x64 full: pixels with the pattern: 0x00000000
+2x downscale 64x64 full: other pixels: 0x00000028
+2x downscale 64x64 full: changed words in the stride padding: 0x00000000
+2x downscale 64x64 full: changed words past the surface: 0x00000000
+2x downscale 64x64 full: index past the last changed word: 0x00001FC0
+2x downscale 64x64 full: pixel (20, 0), right edge at 0/8: 0xFF000000
+2x downscale 64x64 full: pixel (20, 2), right edge at 1/8: 0xFF000000
+2x downscale 64x64 full: pixel (20, 4), right edge at 2/8: 0xFF000000
+2x downscale 64x64 full: pixel (20, 6), right edge at 3/8: 0xFF00007F
+2x downscale 64x64 full: pixel (20, 8), right edge at 4/8: 0xFF00007F
+2x downscale 64x64 full: pixel (20, 10), right edge at 5/8: 0xFF00007F
+2x downscale 64x64 full: pixel (20, 12), right edge at 6/8: 0xFF00007F
+2x downscale 64x64 full: pixel (20, 14), right edge at 7/8: 0xFF0000FF
+2x downscale 64x64 full: pixel (20, 16), right edge at 8/8: 0xFF0000FF
+2x downscale 64x64 full: pixel (32, 20), bottom edge at 0/8: 0xFF000000
+2x downscale 64x64 full: pixel (34, 20), bottom edge at 1/8: 0xFF000000
+2x downscale 64x64 full: pixel (36, 20), bottom edge at 2/8: 0xFF000000
+2x downscale 64x64 full: pixel (38, 20), bottom edge at 3/8: 0xFF00007F
+2x downscale 64x64 full: pixel (40, 20), bottom edge at 4/8: 0xFF00007F
+2x downscale 64x64 full: pixel (42, 20), bottom edge at 5/8: 0xFF00007F
+2x downscale 64x64 full: pixel (44, 20), bottom edge at 6/8: 0xFF00007F
+2x downscale 64x64 full: pixel (46, 20), bottom edge at 7/8: 0xFF0000FF
+2x downscale 64x64 full: pixel (48, 20), bottom edge at 8/8: 0xFF0000FF
+2x downscale 64x64 full: pixel (43, 44), on the edge of the triangle: 0xFF00007F
+2x downscale 64x64 full: pixel (44, 43), on the edge of the triangle: 0xFF00007F
+2x downscale 64x64 full: pixel (43, 43), inside of the triangle: 0xFF0000FF
+2x downscale 64x64 full: pixel (44, 44), outside of the triangle: 0xFF000000
+2x downscale 64x64 partial: begin: 0x00000000
+2x downscale 64x64 partial: end: 0x00000000
+2x downscale 64x64 partial: red pixels under the rectangle, of 64: 0x00000040
+2x downscale 64x64 partial: changed pixels outside the rectangle, of 4032: 0x00000000
+2x downscale 64x64 partial: changed words in the stride padding: 0x00000000
+2x downscale 64x64 partial: changed words past the surface: 0x00000000
+2x downscale 64x64 partial map row 0: ++PPPPPP
+2x downscale 64x64 partial map row 1: ++PPPPPP
+2x downscale 64x64 partial map row 2: PPPPPPPP
+2x downscale 64x64 partial map row 3: PPPPPPPP
+2x downscale 64x64 partial map row 4: PPPPPPPP
+2x downscale 64x64 partial map row 5: PPPPPPPP
+2x downscale 64x64 partial map row 6: PPPPPPPP
+2x downscale 64x64 partial map row 7: PPPPPPPP
+2x downscale 32x32: init: 0x00000000
+2x downscale 32x32 full: begin: 0x805B0003
+2x none 64x128: init: 0x00000000
+2x none 64x128 full: begin: 0x805B0009
+1x downscale 32x32: init: 0x00000000
+1x downscale 32x32 full: begin: 0x00000000
+1x downscale 32x32 full: end: 0x00000000
+1x downscale 32x32 full: black pixels: 0x00000386
+1x downscale 32x32 full: red pixels: 0x00000066
+1x downscale 32x32 full: pixels with the pattern: 0x00000000
+1x downscale 32x32 full: other pixels: 0x00000014
+1x downscale 32x32 full: changed words in the stride padding: 0x00000000
+1x downscale 32x32 full: changed words past the surface: 0x00000000
+1x downscale 32x32 full: index past the last changed word: 0x000007E0
+1x downscale 32x32 full: pixel (20, 0), right edge at 0/8: 0xFF000000
+1x downscale 32x32 full: pixel (20, 2), right edge at 1/8: 0xFF000000
+1x downscale 32x32 full: pixel (20, 4), right edge at 2/8: 0xFF000000
+1x downscale 32x32 full: pixel (20, 6), right edge at 3/8: 0xFF000000
+1x downscale 32x32 full: pixel (20, 8), right edge at 4/8: 0xFF000000
+1x downscale 32x32 full: pixel (20, 10), right edge at 5/8: 0xFF00007F
+1x downscale 32x32 full: pixel (20, 12), right edge at 6/8: 0xFF00007F
+1x downscale 32x32 full: pixel (20, 14), right edge at 7/8: 0xFF00007F
+1x downscale 32x32 full: pixel (20, 16), right edge at 8/8: 0xFF00007F
+1x downscale 32x32 full: pixel (32, 20), bottom edge at 0/8: 0xFF000000
+1x downscale 32x32 full: pixel (34, 20), bottom edge at 1/8: 0xFF000000
+1x downscale 32x32 full: pixel (36, 20), bottom edge at 2/8: 0xFF000000
+1x downscale 32x32 full: pixel (38, 20), bottom edge at 3/8: 0xFF000000
+1x downscale 32x32 full: pixel (40, 20), bottom edge at 4/8: 0xFF000000
+1x downscale 32x32 full: pixel (42, 20), bottom edge at 5/8: 0xFF00007F
+1x downscale 32x32 full: pixel (44, 20), bottom edge at 6/8: 0xFF00007F
+1x downscale 32x32 full: pixel (46, 20), bottom edge at 7/8: 0xFF00007F
+1x downscale 32x32 full: pixel (48, 20), bottom edge at 8/8: 0xFF00007F
+1x downscale 32x32 full: pixel (43, 44), on the edge of the triangle: 0xFF00003F
+1x downscale 32x32 full: pixel (44, 43), on the edge of the triangle: 0xFF00003F
+1x downscale 32x32 full: pixel (43, 43), inside of the triangle: 0xFF0000FF
+1x downscale 32x32 full: pixel (44, 44), outside of the triangle: 0xFF000000
+1x downscale 32x32 partial: begin: 0x00000000
+1x downscale 32x32 partial: end: 0x00000000
+1x downscale 32x32 partial: red pixels under the rectangle, of 16: 0x00000010
+1x downscale 32x32 partial: changed pixels outside the rectangle, of 1008: 0x00000000
+1x downscale 32x32 partial: changed words in the stride padding: 0x00000000
+1x downscale 32x32 partial: changed words past the surface: 0x00000000
+1x downscale 32x32 partial map row 0: +PPP
+1x downscale 32x32 partial map row 1: PPPP
+1x downscale 32x32 partial map row 2: PPPP
+1x downscale 32x32 partial map row 3: PPPP
+DONE
