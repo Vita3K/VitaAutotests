@@ -1,0 +1,89 @@
+before initialize: the valid parameters: 0x805B0000
+before initialize: flags 0x4: 0x805B0003
+before initialize: flags 0x10: 0x805B0000
+before initialize: a width of 0: 0x805B0000
+before initialize: driverMemBlock 0: 0x805B0000
+initialize libgxm: 0x00000000
+the size for the valid parameters: 0x00000000
+the valid parameters: 0x00000000
+the valid parameters: destroy it: 0x00000000
+a width of 0: 0x805B0003
+a height of 0: 0x805B0003
+1 by 1: 0x00000000
+1 by 1: destroy it: 0x00000000
+4096 by 4096: 0x00000000
+4096 by 4096: destroy it: 0x00000000
+4096 by 1: 0x00000000
+4096 by 1: destroy it: 0x00000000
+1 by 4096: 0x00000000
+1 by 4096: destroy it: 0x00000000
+a width of 4097: 0x805B0003
+a height of 4097: 0x805B0003
+a width of 65535: 0x805B0003
+multisample 2X: 0x00000000
+multisample 2X: destroy it: 0x00000000
+multisample 4X: 0x00000000
+multisample 4X: destroy it: 0x00000000
+multisample mode 3: 0x805B0003
+multisample mode 0xFFFF: 0x805B0003
+4096 by 4096 with 2X: 0x00000000
+4096 by 4096 with 2X: destroy it: 0x00000000
+4096 by 4096 with 4X: 0x00000000
+4096 by 4096 with 4X: destroy it: 0x00000000
+a width of 4097 with 4X: 0x805B0003
+flags 0x2202 at 1024 by 1024: 0x00000000
+flags 0x2202 at 1024 by 1024: destroy it: 0x00000000
+flags 0x2202 at 1024 by 1024 with 4X: 0x805B0003
+0 scenes per frame: 0x805B0003
+8 scenes per frame: 0x00000000
+8 scenes per frame: destroy it: 0x00000000
+9 scenes per frame: 0x805B0003
+0xFFFF scenes per frame: 0x805B0003
+flags 0x1: 0x00000000
+flags 0x1: destroy it: 0x00000000
+flags 0x10: 0x00000000
+flags 0x10: destroy it: 0x00000000
+flags 0x2: 0x805B0003
+flags 0x4: 0x805B0003
+flags 0x8: 0x805B0003
+flags 0x20: 0x805B0003
+flags 0x40: 0x805B0003
+flags 0x80: 0x805B0003
+flags 0x100: 0x805B0003
+flags 0x10000: 0x805B0003
+flags 0x80000000: 0x805B0003
+driverMemBlock 0: 0x805B0003
+driverMemBlock 1: 0x805B0003
+driverMemBlock 0x1234: 0x805B0003
+driverMemBlock -2: 0x805B0003
+an uncached block of the size: allocate it: 0x00000000
+an uncached block of the size: 0x00000000
+an uncached block of the size: destroy it: 0x00000000
+an uncached block of the size: free it: 0x00000000
+a cached block of the size: allocate it: 0x00000000
+a cached block of the size: 0x805B0017
+a cached block of the size: free it: 0x00000000
+an uncached block 4 KiB smaller: allocate it: 0x00000000
+an uncached block 4 KiB smaller: 0x805B0003
+an uncached block 4 KiB smaller: free it: 0x00000000
+a cached block 4 KiB smaller: allocate it: 0x00000000
+a cached block 4 KiB smaller: 0x805B0003
+a cached block 4 KiB smaller: free it: 0x00000000
+destroy twice: create: 0x00000000
+destroy twice: the first destroy: 0x00000000
+destroy twice: the second destroy: 0x805B0017
+destroy twice: get its block after the second destroy: 0x805B0017
+NULL parameters: 0x805B0004
+a NULL render target pointer: 0x805B0004
+a NULL render target pointer with a width of 0: 0x805B0003
+a NULL render target pointer with flags 0x4: 0x805B0003
+a NULL render target pointer with driverMemBlock 0: 0x805B0004
+a NULL render target pointer with an uncached block 4 KiB smaller: allocate it: 0x00000000
+a NULL render target pointer with an uncached block 4 KiB smaller: 0x805B0004
+a NULL render target pointer with an uncached block 4 KiB smaller: free it: 0x00000000
+destroy NULL: 0x805B0004
+terminate libgxm: 0x00000000
+after terminate: NULL parameters: 0x805B0004
+after terminate: a NULL render target pointer: 0x805B0000
+after terminate: destroy NULL: 0x805B0000
+DONE

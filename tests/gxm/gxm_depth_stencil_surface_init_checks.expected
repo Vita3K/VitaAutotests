@@ -1,0 +1,121 @@
+initialize libgxm: 0x00000000
+allocate the block: 0x00000000
+map the block: 0x00000000
+DF32 with depth and stencil data: 0x00000000
+  DF32 format read back: 0x00044000
+  DF32 enabled: 0x00000001
+DF32 with NULL depth data: 0x805B0003
+DF32 with NULL stencil data: 0x00000000
+DF32 with NULL depth and stencil data: 0x805B0003
+S8 with depth and stencil data: 0x00000000
+  S8 format read back: 0x00022000
+  S8 enabled: 0x00000001
+S8 with NULL depth data: 0x00000000
+S8 with NULL stencil data: 0x805B0003
+S8 with NULL depth and stencil data: 0x805B0003
+DF32_S8 with depth and stencil data: 0x00000000
+  DF32_S8 format read back: 0x00066000
+  DF32_S8 enabled: 0x00000001
+DF32_S8 with NULL depth data: 0x805B0003
+DF32_S8 with NULL stencil data: 0x805B0003
+DF32_S8 with NULL depth and stencil data: 0x805B0003
+DF32M with depth and stencil data: 0x00000000
+  DF32M format read back: 0x000CC000
+  DF32M enabled: 0x00000001
+DF32M with NULL depth data: 0x805B0003
+DF32M with NULL stencil data: 0x00000000
+DF32M with NULL depth and stencil data: 0x805B0003
+DF32M_S8 with depth and stencil data: 0x00000000
+  DF32M_S8 format read back: 0x000EE000
+  DF32M_S8 enabled: 0x00000001
+DF32M_S8 with NULL depth data: 0x805B0003
+DF32M_S8 with NULL stencil data: 0x805B0003
+DF32M_S8 with NULL depth and stencil data: 0x805B0003
+S8D24 with depth and stencil data: 0x00000000
+  S8D24 format read back: 0x01266000
+  S8D24 enabled: 0x00000001
+S8D24 with NULL depth data: 0x805B0003
+S8D24 with NULL stencil data: 0x00000000
+S8D24 with NULL depth and stencil data: 0x805B0003
+D16 with depth and stencil data: 0x00000000
+  D16 format read back: 0x02444000
+  D16 enabled: 0x00000001
+D16 with NULL depth data: 0x805B0003
+D16 with NULL stencil data: 0x00000000
+D16 with NULL depth and stencil data: 0x805B0003
+format 0x00000000: 0x805B0003
+format 0x00044001: 0x805B0003
+format 0x01244000: 0x805B0003
+format 0x00088000: 0x805B0003
+linear: 0x00000000
+tiled: 0x00000000
+  tiled first word: 0x00177008
+surface type 0x00001000: 0x805B0003
+surface type 0x00010000: 0x805B0003
+surface type 0x00100000: 0x805B0003
+surface type 0x00000002: 0x805B0003
+linear with a stride of 0: 0x805B0003
+tiled with a stride of 0: 0x805B0003
+linear with a stride of 16: 0x805B0003
+tiled with a stride of 16: 0x805B0003
+linear with a stride of 31: 0x805B0003
+tiled with a stride of 31: 0x805B0003
+linear with a stride of 32: 0x00000000
+tiled with a stride of 32: 0x00000000
+linear with a stride of 33: 0x805B0003
+tiled with a stride of 33: 0x805B0003
+linear with a stride of 48: 0x805B0003
+tiled with a stride of 48: 0x805B0003
+a stride of 64: 0x00000000
+  stride 64 read back: 0x00000040
+a stride of 8192: 0x00000000
+  stride 8192 read back: 0x00002000
+a stride of 8224: 0x00000000
+  stride 8224 read back: 0x00000020
+depth data 1 byte in: 0x805B0005
+depth data 4 bytes in: 0x805B0005
+depth data 8 bytes in: 0x805B0005
+depth data 16 bytes in: 0x00000000
+stencil data 8 bytes in: 0x805B0005
+stencil data 16 bytes in: 0x00000000
+format 0 with depth data 8 bytes in: 0x805B0003
+a stride of 0 with depth data 8 bytes in: 0x805B0003
+a stride of 48 with depth data 8 bytes in: 0x805B0003
+depth data 8 bytes in with surface type 0x00001000: 0x805B0005
+stencil data 8 bytes in with surface type 0x00001000: 0x805B0005
+DF32_S8 with depth data 8 bytes in and NULL stencil data: 0x805B0005
+DF32 with NULL depth data and stencil data 8 bytes in: 0x805B0005
+S8 with depth data 8 bytes in and NULL stencil data: 0x805B0005
+the valid surface: 0x00000000
+  first word: 0x00166008
+  format: 0x00066000
+  stride in samples: 0x00000040
+  enabled: 0x00000001
+  force load mode: 0x00000000
+  force store mode: 0x00000000
+  background depth bits: 0x3F800000
+  background stencil: 0x00000000
+  last word: 0x00000300
+  depth data is the one passed: 0x00000001
+  stencil data is the one passed: 0x00000001
+first word after format 0: 0xFFFFFFFF
+last word after format 0: 0xFFFFFFFF
+init disabled: 0x00000000
+  first word: 0x00000000
+  format: 0x00000000
+  stride in samples: 0x00000020
+  enabled: 0x00000000
+  force load mode: 0x00000000
+  force store mode: 0x00000000
+  background depth bits: 0x3F800000
+  background stencil: 0x00000000
+  last word: 0x00000300
+  depth data is NULL: 0x00000001
+  stencil data is NULL: 0x00000001
+a NULL surface: 0x805B0004
+a NULL surface with format 0: 0x805B0004
+a NULL surface with depth data 8 bytes in: 0x805B0004
+init disabled with a NULL surface: 0x805B0004
+unmap the block: 0x00000000
+terminate libgxm: 0x00000000
+DONE
