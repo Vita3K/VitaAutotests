@@ -1171,6 +1171,9 @@ vita_test(gxm_texture_strided gxm/gxm_texture_strided.c)
 vita_test(gxm_fragment_program_cache gxm/gxm_fragment_program_cache.c)
 vita_test(gxm_color_surface_init_checks gxm/gxm_color_surface_init_checks.c)
 vita_test(gxm_color_surface_wide_stride gxm/gxm_color_surface_wide_stride.c)
+vita_test(gxm_depth_stencil_surface_init_checks gxm/gxm_depth_stencil_surface_init_checks.c)
+vita_test(gxm_begin_scene_checks gxm/gxm_begin_scene_checks.c)
+vita_test(gxm_render_target_create_checks gxm/gxm_render_target_create_checks.c)
 
 # Render tests, which capture what they draw, see common/capture.h and common/render.h
 vita_test(render_clear render/render_clear.c)

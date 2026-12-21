@@ -1,0 +1,98 @@
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+create the render target: 0x00000000
+create the second render target: 0x00000000
+set up the 64 by 64 color surface: 0x00000000
+set up the 128 by 128 color surface: 0x00000000
+set up the 128 by 64 color surface: 0x00000000
+set up the 64 by 128 color surface: 0x00000000
+set up the 32 by 64 color surface: 0x00000000
+set up the 64 by 32 color surface: 0x00000000
+set up the 32 by 32 color surface: 0x00000000
+set up the second 64 by 64 color surface: 0x00000000
+set up the depth stencil surface with a stride of 64: 0x00000000
+set up the depth stencil surface with a stride of 32: 0x00000000
+set up the second depth stencil surface: 0x00000000
+create the sync object: 0x00000000
+the valid call: 0x00000000
+the valid call, end the scene: 0x00000000
+a NULL context: 0x805B0004
+a NULL render target: 0x805B0004
+no color surface: 0x00000000
+no color surface, end the scene: 0x00000000
+no color and no depth stencil surface: 0x805B0003
+no color surface and a depth stride of 32: 0x805B0003
+flags 0x10: 0x805B0003
+flags 0x80000000: 0x805B0003
+flags 0xFFFFFFF0: 0x805B0003
+flags 0x1: 0x00000000
+flags 0x1, end the scene: 0x00000000
+flags 0x2: 0x00000000
+flags 0x2, end the scene: 0x00000000
+flags 0x4: 0x00000000
+flags 0x4, end the scene: 0x00000000
+flags 0x8: 0x00000000
+flags 0x8, end the scene: 0x00000000
+flags 0xF: 0x00000000
+flags 0xF, end the scene: 0x00000000
+a color surface of 128 by 128: 0x00000000
+a color surface of 128 by 128, end the scene: 0x00000000
+a color surface of 128 by 64: 0x00000000
+a color surface of 128 by 64, end the scene: 0x00000000
+a color surface of 64 by 128: 0x00000000
+a color surface of 64 by 128, end the scene: 0x00000000
+a color surface of 32 by 64: 0x805B0003
+a color surface of 64 by 32: 0x805B0003
+a color surface of 32 by 32 with the region (31, 31): 0x00000000
+a color surface of 32 by 32 with the region (31, 31), end the scene: 0x00000000
+a depth stride of 32: 0x805B0003
+a depth stride of 32 with the region (31, 63): 0x00000000
+a depth stride of 32 with the region (31, 63), end the scene: 0x00000000
+a depth stride of 32 with the region (32, 63): 0x805B0003
+the region (63, 63): 0x00000000
+the region (63, 63), end the scene: 0x00000000
+the region (31, 31): 0x00000000
+the region (31, 31), end the scene: 0x00000000
+the region (0, 0): 0x00000000
+the region (0, 0), end the scene: 0x00000000
+the region (64, 63): 0x805B0003
+the region (63, 64): 0x805B0003
+the sync object as the vertex sync object: 0x805B0004
+the sync object as the fragment sync object: 0x00000000
+the sync object as the fragment sync object, end the scene: 0x00000000
+a NULL context with flags 0x10: 0x805B0004
+flags 0x10 with a NULL render target: 0x805B0003
+a NULL render target with no color and no depth stencil surface: 0x805B0004
+the sync object as the vertex sync object with the region (64, 63): 0x805B0004
+end with no scene open: 0x805B0006
+end with a NULL context: 0x805B0004
+allocate the ring buffers of the second context: 0x00000000
+map them: 0x00000000
+allocate the fragment USSE ring buffer of the second context: 0x00000000
+map it: 0x00000000
+create the second context: 0x00000000
+begin a scene that stays open: 0x00000000
+while open: the valid call: 0x805B0007
+while open: a NULL render target: 0x805B0004
+while open: flags 0x10: 0x805B0003
+while open: the sync object as the vertex sync object: 0x805B0004
+while open: no color and no depth stencil surface: 0x805B0007
+while open: the region (64, 63): 0x805B0007
+while open: the valid call on the second context: 0x805B0007
+while open: the second context with the region (64, 63): 0x805B0003
+while open: the second context with no color and no depth stencil surface: 0x805B0003
+while open: the second context with the second render target: 0x805B0007
+while open: the second context with the second render target and surfaces: 0x805B0007
+while open: end on the second context: 0x805B0006
+while open: end with a NULL context: 0x805B0004
+end the open scene: 0x00000000
+end it again: 0x805B0006
+the valid call on the second context after the end: 0x00000000
+the valid call on the second context after the end, end the scene: 0x00000000
+destroy the second context: 0x00000000
+unmap its fragment USSE ring buffer: 0x00000000
+unmap its ring buffers: 0x00000000
+destroy the sync object: 0x00000000
+destroy the render target: 0x00000000
+destroy the second render target: 0x00000000
+DONE
