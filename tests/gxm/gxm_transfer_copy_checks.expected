@@ -1,0 +1,179 @@
+initialize libgxm: 0x00000000
+allocate the block: 0x00000000
+map the block: 0x00000000
+the valid copy: 0x00000000
+the valid copy: finish: 0x00000000
+a width of 0: 0x805B0003
+a height of 0: 0x805B0003
+a width and height of 0: 0x805B0003
+1024x1: 0x00000000
+1024x1: finish: 0x00000000
+1025x1: 0x805B0003
+2048x1: 0x805B0003
+4096x1: 0x805B0003
+1x1024: 0x00000000
+1x1024: finish: 0x00000000
+1x1025: 0x805B0003
+1x2048: 0x805B0003
+1024x1024: 0x00000000
+1024x1024: finish: 0x00000000
+1024x1025: 0x805B0003
+RAW64 1024x512: 0x00000000
+RAW64 1024x512: finish: 0x00000000
+RAW64 1024x513: 0x805B0003
+RAW128 512x512: 0x00000000
+RAW128 512x512: finish: 0x00000000
+RAW128 512x513: 0x805B0003
+RAW64 512x1024: 0x00000000
+RAW64 512x1024: finish: 0x00000000
+RAW128 256x1024: 0x00000000
+RAW128 256x1024: finish: 0x00000000
+RAW128 1024x1: 0x00000000
+RAW128 1024x1: finish: 0x00000000
+srcX 8190: 0x00000000
+srcX 8190: finish: 0x00000000
+srcX 8191: 0x805B0003
+srcX 8192: 0x805B0003
+srcY 8190: 0x00000000
+srcY 8190: finish: 0x00000000
+srcY 8191: 0x805B0003
+srcY 8192: 0x805B0003
+dstX 8190: 0x00000000
+dstX 8190: finish: 0x00000000
+dstX 8191: 0x805B0003
+dstX 8192: 0x805B0003
+dstY 8190: 0x00000000
+dstY 8190: finish: 0x00000000
+dstY 8191: 0x805B0003
+dstY 8192: 0x805B0003
+1024 wide at srcX 7167: 0x00000000
+1024 wide at srcX 7167: finish: 0x00000000
+1024 wide at srcX 7168: 0x805B0003
+1024 wide at dstX 7167: 0x00000000
+1024 wide at dstX 7167: finish: 0x00000000
+1024 wide at dstX 7168: 0x805B0003
+1024 high at srcY 7167: 0x00000000
+1024 high at srcY 7167: finish: 0x00000000
+1024 high at srcY 7168: 0x805B0003
+a source stride of 258: 0x805B0003
+a source stride of 254: 0x805B0003
+a source stride of 2: 0x805B0003
+a source stride of 128: 0x00000000
+a source stride of 128: finish: 0x00000000
+a source stride of 0: 0x00000000
+a source stride of 0: finish: 0x00000000
+a source stride of -256: 0x00000000
+a source stride of -256: finish: 0x00000000
+a source stride of 32764: 0x00000000
+a source stride of 32764: finish: 0x00000000
+a source stride of 32768: 0x805B0003
+a source stride of -32768: 0x00000000
+a source stride of -32768: finish: 0x00000000
+a source stride of -32772: 0x805B0003
+a destination stride of 258: 0x805B0003
+a destination stride of 128: 0x00000000
+a destination stride of 128: finish: 0x00000000
+a destination stride of 0: 0x00000000
+a destination stride of 0: finish: 0x00000000
+RAW16 with a source stride of 128: 0x00000000
+RAW16 with a source stride of 128: finish: 0x00000000
+RAW16 with a source stride of 130: 0x00000000
+RAW16 with a source stride of 130: finish: 0x00000000
+U8_R with a source stride of 64: 0x00000000
+U8_R with a source stride of 64: finish: 0x00000000
+U8_R with a source stride of 65: 0x00000000
+U8_R with a source stride of 65: finish: 0x00000000
+swizzled to swizzled: 0x805B0009
+tiled to swizzled: 0x805B0009
+swizzled to tiled: 0x805B0009
+tiled to tiled: 0x00000000
+tiled to tiled: finish: 0x00000000
+linear to swizzled 48x64: 0x805B0005
+linear to swizzled 64x48: 0x805B0005
+linear to swizzled 96x64: 0x805B0005
+linear to swizzled 8x8: 0x00000000
+linear to swizzled 8x8: finish: 0x00000000
+linear to swizzled 1024x1: 0x00000000
+linear to swizzled 1024x1: finish: 0x00000000
+linear to tiled 48x64: 0x805B0005
+linear to tiled with dstX 32: 0x805B0003
+linear to swizzled with dstY 64: 0x805B0003
+tiled to linear with srcX 32: 0x805B0003
+RAW32 to RAW64: 0x805B0009
+RAW64 to RAW32: 0x805B0009
+RAW32 to RAW32: 0x00000000
+RAW32 to RAW32: finish: 0x00000000
+RAW16 to RAW16: 0x00000000
+RAW16 to RAW16: finish: 0x00000000
+RAW64 to RAW64: 0x00000000
+RAW64 to RAW64: finish: 0x00000000
+RAW128 to RAW128: 0x00000000
+RAW128 to RAW128: finish: 0x00000000
+RAW32 with a tiled destination: 0x805B0009
+RAW32 with a tiled source: 0x805B0009
+RAW32 with a swizzled destination: 0x00000000
+RAW32 with a swizzled destination: finish: 0x00000000
+RAW64 with a tiled destination: 0x805B0009
+RAW64 with a swizzled destination: 0x00000000
+RAW64 with a swizzled destination: finish: 0x00000000
+U8U8U8U8 to RAW32: 0x805B0009
+RAW32 to U8U8U8U8: 0x805B0009
+U8U8U8U8 to YUYV422: 0x805B0009
+YUYV422 to U8U8U8U8: 0x805B0009
+YUYV422 to UYVY422: 0x00000000
+YUYV422 to UYVY422: finish: 0x00000000
+YUYV422 to UYVY422 with a width of 63: 0x805B0003
+YUYV422 to UYVY422 with srcX 1: 0x805B0003
+YUYV422 to UYVY422 with srcX 1 and a width of 63: 0x805B0003
+YUYV422 to UYVY422 with srcX 2 and a width of 62: 0x00000000
+YUYV422 to UYVY422 with srcX 2 and a width of 62: finish: 0x00000000
+source format 0x000B0000: 0x805B0003
+source format 0x000C0000: 0x805B0003
+source format 0x000E0000: 0x805B0003
+source format 0x00100000: 0x805B0003
+source format 0x00140000: 0x805B0003
+source format 0x00060001: 0x00000000
+source format 0x00060001: finish: 0x00000000
+destination format 0x000B0000: 0x805B0003
+destination format 0x00140000: 0x805B0003
+source type 0x00C00000: 0x805B0003
+source type 0x01000000: 0x805B0003
+destination type 0x00C00000: 0x805B0003
+destination type 0x01000000: 0x805B0003
+color key pass: 0x00000000
+color key pass: finish: 0x00000000
+color key pass with a tiled destination: 0x805B0009
+color key pass with a swizzled source: 0x805B0009
+color key pass with RAW32: 0x805B0009
+a color key mode of 3: 0x805B0003
+a width of 0 and linear to swizzled with a height of 48: 0x805B0003
+a width of 1025 and RAW32 to RAW64: 0x805B0003
+a stride of 258 and swizzled to swizzled: 0x805B0003
+swizzled to swizzled 48x64: 0x805B0009
+a color key with a tiled destination of 48x64: 0x805B0005
+RAW32 to RAW64 and a stride of 258: 0x805B0003
+tiled to swizzled and source format 0x000B0000: 0x805B0003
+fragment sync with no sync object: 0x00000000
+fragment sync with no sync object: finish: 0x00000000
+vertex sync with no sync object: 0x00000000
+vertex sync with no sync object: finish: 0x00000000
+both syncs with no sync object: 0x00000000
+both syncs with no sync object: finish: 0x00000000
+a notification in the notification region: 0x00000000
+a notification in the notification region: finish: 0x00000000
+wait for the notification: 0x00000000
+the notification value after the wait: 0x00000007
+sync flags 0x4: 0x00000000
+sync flags 0x4: finish: 0x00000000
+sync flags 0xFFFFFFFF: 0x00000000
+sync flags 0xFFFFFFFF: finish: 0x00000000
+a NULL source and a width of 0: 0x805B0003
+a NULL source and RAW32 to RAW64: 0x805B0004
+a NULL source and source format 0x000B0000: 0x805B0003
+a NULL source and srcX 8191: 0x805B0004
+a NULL source and a tiled destination of 48x64: 0x805B0004
+a NULL source: 0x805B0004
+a NULL destination: 0x805B0004
+unmap the block: 0x00000000
+terminate libgxm: 0x00000000
+DONE
