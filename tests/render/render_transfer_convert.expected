@@ -1,0 +1,298 @@
+set up rendering: 0x00000000
+make the source memory: 0x00000000
+make the destination memory: 0x00000000
+U5U6U5 to U8U8U8U8: copy: 0x00000000
+U5U6U5 to U8U8U8U8: finish: 0x00000000
+U5U6U5 to U8U8U8U8: 0x00008410 becomes: 0xFF848284
+U5U6U5 to U8U8U8U8: 0x0000FFFF becomes: 0xFFFFFFFF
+U5U6U5 to U8U8U8U8: 0x00000001 becomes: 0xFF000008
+U5U6U5 to U8U8U8U8: 0x0000F800 becomes: 0xFFFF0000
+U5U6U5 to U8U8U8U8: 0x000007E0 becomes: 0xFF00FF00
+U5U6U5 to U8U8U8U8: 0x0000001F becomes: 0xFF0000FF
+U5U6U5 to U8U8U8U8: 0x00000821 becomes: 0xFF080408
+U5U6U5 to U8U8U8U8: 0x00000000 becomes: 0xFF000000
+U5U6U5 to U8U8U8U8: pixels equal to row 0 in their column: 0x00000020
+U5U6U5 to U8U8U8U8: bytes changed past the copy: 0x00000000
+U4U4U4U4 to U8U8U8U8: copy: 0x00000000
+U4U4U4U4 to U8U8U8U8: finish: 0x00000000
+U4U4U4U4 to U8U8U8U8: 0x00001234 becomes: 0x11223344
+U4U4U4U4 to U8U8U8U8: 0x0000FFFF becomes: 0xFFFFFFFF
+U4U4U4U4 to U8U8U8U8: 0x00000001 becomes: 0x00000011
+U4U4U4U4 to U8U8U8U8: 0x00000008 becomes: 0x00000088
+U4U4U4U4 to U8U8U8U8: 0x0000F000 becomes: 0xFF000000
+U4U4U4U4 to U8U8U8U8: 0x00008000 becomes: 0x88000000
+U4U4U4U4 to U8U8U8U8: 0x00007777 becomes: 0x77777777
+U4U4U4U4 to U8U8U8U8: 0x00000000 becomes: 0x00000000
+U4U4U4U4 to U8U8U8U8: pixels equal to row 0 in their column: 0x00000020
+U4U4U4U4 to U8U8U8U8: bytes changed past the copy: 0x00000000
+U1U5U5U5 to U8U8U8U8: copy: 0x00000000
+U1U5U5U5 to U8U8U8U8: finish: 0x00000000
+U1U5U5U5 to U8U8U8U8: 0x00008000 becomes: 0xFF000000
+U1U5U5U5 to U8U8U8U8: 0x00007FFF becomes: 0x00FFFFFF
+U1U5U5U5 to U8U8U8U8: 0x00000001 becomes: 0x00000008
+U1U5U5U5 to U8U8U8U8: 0x00000010 becomes: 0x00000084
+U1U5U5U5 to U8U8U8U8: 0x00007C00 becomes: 0x00FF0000
+U1U5U5U5 to U8U8U8U8: 0x000003E0 becomes: 0x0000FF00
+U1U5U5U5 to U8U8U8U8: 0x00000421 becomes: 0x00080808
+U1U5U5U5 to U8U8U8U8: 0x00000000 becomes: 0x00000000
+U1U5U5U5 to U8U8U8U8: pixels equal to row 0 in their column: 0x00000020
+U1U5U5U5 to U8U8U8U8: bytes changed past the copy: 0x00000000
+U8U8U8U8 to U5U6U5: copy: 0x00000000
+U8U8U8U8 to U5U6U5: finish: 0x00000000
+U8U8U8U8 to U5U6U5: 0x02020202 becomes: 0x00000000
+U8U8U8U8 to U5U6U5: 0x03030303 becomes: 0x00000000
+U8U8U8U8 to U5U6U5: 0x04040404 becomes: 0x00000020
+U8U8U8U8 to U5U6U5: 0x07070707 becomes: 0x00000020
+U8U8U8U8 to U5U6U5: 0x7F7F7F7F becomes: 0x00007BEF
+U8U8U8U8 to U5U6U5: 0xFCFCFCFC becomes: 0x0000FFFF
+U8U8U8U8 to U5U6U5: 0xFFFFFFFF becomes: 0x0000FFFF
+U8U8U8U8 to U5U6U5: 0x11223344 becomes: 0x00002188
+U8U8U8U8 to U5U6U5: pixels equal to row 0 in their column: 0x00000020
+U8U8U8U8 to U5U6U5: bytes changed past the copy: 0x00000000
+U8U8U8U8 to U4U4U4U4: copy: 0x00000000
+U8U8U8U8 to U4U4U4U4: finish: 0x00000000
+U8U8U8U8 to U4U4U4U4: 0x07070707 becomes: 0x00000000
+U8U8U8U8 to U4U4U4U4: 0x08080808 becomes: 0x00000000
+U8U8U8U8 to U4U4U4U4: 0x09090909 becomes: 0x00000000
+U8U8U8U8 to U4U4U4U4: 0x7F7F7F7F becomes: 0x00007777
+U8U8U8U8 to U4U4U4U4: 0x80808080 becomes: 0x00008888
+U8U8U8U8 to U4U4U4U4: 0xF8F8F8F8 becomes: 0x0000FFFF
+U8U8U8U8 to U4U4U4U4: 0xFFFFFFFF becomes: 0x0000FFFF
+U8U8U8U8 to U4U4U4U4: 0x11223344 becomes: 0x00001234
+U8U8U8U8 to U4U4U4U4: pixels equal to row 0 in their column: 0x00000020
+U8U8U8U8 to U4U4U4U4: bytes changed past the copy: 0x00000000
+U8U8U8U8 to U1U5U5U5: copy: 0x00000000
+U8U8U8U8 to U1U5U5U5: finish: 0x00000000
+U8U8U8U8 to U1U5U5U5: 0x00000000 becomes: 0x00000000
+U8U8U8U8 to U1U5U5U5: 0x04040404 becomes: 0x00000000
+U8U8U8U8 to U1U5U5U5: 0x07070707 becomes: 0x00000000
+U8U8U8U8 to U1U5U5U5: 0x7F7F7F7F becomes: 0x00003DEF
+U8U8U8U8 to U1U5U5U5: 0x80808080 becomes: 0x0000C210
+U8U8U8U8 to U1U5U5U5: 0xFFFFFFFF becomes: 0x0000FFFF
+U8U8U8U8 to U1U5U5U5: 0x00FFFFFF becomes: 0x00007FFF
+U8U8U8U8 to U1U5U5U5: 0x11223344 becomes: 0x000010C8
+U8U8U8U8 to U1U5U5U5: pixels equal to row 0 in their column: 0x00000020
+U8U8U8U8 to U1U5U5U5: bytes changed past the copy: 0x00000000
+U8U8U8U8 to U8U8U8: copy: 0x00000000
+U8U8U8U8 to U8U8U8: finish: 0x00000000
+U8U8U8U8 to U8U8U8: 0x11223344 becomes: 0x00223344
+U8U8U8U8 to U8U8U8: 0xFFEEDDCC becomes: 0x00EEDDCC
+U8U8U8U8 to U8U8U8: 0x00000000 becomes: 0x00000000
+U8U8U8U8 to U8U8U8: 0xFF000000 becomes: 0x00000000
+U8U8U8U8 to U8U8U8: 0x00FFFFFF becomes: 0x00FFFFFF
+U8U8U8U8 to U8U8U8: 0x80808080 becomes: 0x00808080
+U8U8U8U8 to U8U8U8: 0x01020304 becomes: 0x00020304
+U8U8U8U8 to U8U8U8: 0xFFFFFFFF becomes: 0x00FFFFFF
+U8U8U8U8 to U8U8U8: pixels equal to row 0 in their column: 0x00000020
+U8U8U8U8 to U8U8U8: bytes changed past the copy: 0x00000000
+U8U8U8U8 to U8U8: copy: 0x00000000
+U8U8U8U8 to U8U8: finish: 0x00000000
+U8U8U8U8 to U8U8: 0x11223344 becomes: 0x00003344
+U8U8U8U8 to U8U8: 0xFFEEDDCC becomes: 0x0000DDCC
+U8U8U8U8 to U8U8: 0x00000000 becomes: 0x00000000
+U8U8U8U8 to U8U8: 0xFF000000 becomes: 0x00000000
+U8U8U8U8 to U8U8: 0x00FFFFFF becomes: 0x0000FFFF
+U8U8U8U8 to U8U8: 0x80808080 becomes: 0x00008080
+U8U8U8U8 to U8U8: 0x01020304 becomes: 0x00000304
+U8U8U8U8 to U8U8: 0xFFFFFFFF becomes: 0x0000FFFF
+U8U8U8U8 to U8U8: pixels equal to row 0 in their column: 0x00000020
+U8U8U8U8 to U8U8: bytes changed past the copy: 0x00000000
+U8U8U8U8 to U8: copy: 0x00000000
+U8U8U8U8 to U8: finish: 0x00000000
+U8U8U8U8 to U8: 0x11223344 becomes: 0x00000044
+U8U8U8U8 to U8: 0xFFEEDDCC becomes: 0x000000CC
+U8U8U8U8 to U8: 0x00000000 becomes: 0x00000000
+U8U8U8U8 to U8: 0xFF000000 becomes: 0x00000000
+U8U8U8U8 to U8: 0x00FFFFFF becomes: 0x000000FF
+U8U8U8U8 to U8: 0x80808080 becomes: 0x00000080
+U8U8U8U8 to U8: 0x01020304 becomes: 0x00000004
+U8U8U8U8 to U8: 0xFFFFFFFF becomes: 0x000000FF
+U8U8U8U8 to U8: pixels equal to row 0 in their column: 0x00000020
+U8U8U8U8 to U8: bytes changed past the copy: 0x00000000
+U8U8U8 to U8U8U8U8: copy: 0x00000000
+U8U8U8 to U8U8U8U8: finish: 0x00000000
+U8U8U8 to U8U8U8U8: 0x00000000 becomes: 0xFF000000
+U8U8U8 to U8U8U8U8: 0x00223344 becomes: 0xFF223344
+U8U8U8 to U8U8U8U8: 0x00EEDDCC becomes: 0xFFEEDDCC
+U8U8U8 to U8U8U8U8: 0x00FF0000 becomes: 0xFFFF0000
+U8U8U8 to U8U8U8U8: 0x0000FF00 becomes: 0xFF00FF00
+U8U8U8 to U8U8U8U8: 0x000000FF becomes: 0xFF0000FF
+U8U8U8 to U8U8U8U8: 0x00808080 becomes: 0xFF808080
+U8U8U8 to U8U8U8U8: 0x00FFFFFF becomes: 0xFFFFFFFF
+U8U8U8 to U8U8U8U8: pixels equal to row 0 in their column: 0x00000020
+U8U8U8 to U8U8U8U8: bytes changed past the copy: 0x00000000
+U8U8 to U8U8U8U8: copy: 0x00000000
+U8U8 to U8U8U8U8: finish: 0x00000000
+U8U8 to U8U8U8U8: 0x00000000 becomes: 0x00000000
+U8U8 to U8U8U8U8: 0x00003344 becomes: 0x00003344
+U8U8 to U8U8U8U8: 0x0000DDCC becomes: 0x0000DDCC
+U8U8 to U8U8U8U8: 0x0000FF00 becomes: 0x0000FF00
+U8U8 to U8U8U8U8: 0x000000FF becomes: 0x000000FF
+U8U8 to U8U8U8U8: 0x00000102 becomes: 0x00000102
+U8U8 to U8U8U8U8: 0x00008080 becomes: 0x00008080
+U8U8 to U8U8U8U8: 0x0000FFFF becomes: 0x0000FFFF
+U8U8 to U8U8U8U8: pixels equal to row 0 in their column: 0x00000020
+U8U8 to U8U8U8U8: bytes changed past the copy: 0x00000000
+U8 to U8U8U8U8: copy: 0x00000000
+U8 to U8U8U8U8: finish: 0x00000000
+U8 to U8U8U8U8: 0x00000000 becomes: 0x00000000
+U8 to U8U8U8U8: 0x00000001 becomes: 0x00000001
+U8 to U8U8U8U8: 0x00000044 becomes: 0x00000044
+U8 to U8U8U8U8: 0x0000007F becomes: 0x0000007F
+U8 to U8U8U8U8: 0x00000080 becomes: 0x00000080
+U8 to U8U8U8U8: 0x000000CC becomes: 0x000000CC
+U8 to U8U8U8U8: 0x000000FE becomes: 0x000000FE
+U8 to U8U8U8U8: 0x000000FF becomes: 0x000000FF
+U8 to U8U8U8U8: pixels equal to row 0 in their column: 0x00000020
+U8 to U8U8U8U8: bytes changed past the copy: 0x00000000
+U2U10U10U10 to U8U8U8U8: copy: 0x00000000
+U2U10U10U10 to U8U8U8U8: finish: 0x00000000
+U2U10U10U10 to U8U8U8U8: 0x00000000 becomes: 0x00000000
+U2U10U10U10 to U8U8U8U8: 0xC0000000 becomes: 0x03000000
+U2U10U10U10 to U8U8U8U8: 0x40000000 becomes: 0x01000000
+U2U10U10U10 to U8U8U8U8: 0x3FF00000 becomes: 0x00FF0000
+U2U10U10U10 to U8U8U8U8: 0x000FFC00 becomes: 0x0000FF00
+U2U10U10U10 to U8U8U8U8: 0x000003FF becomes: 0x000000FF
+U2U10U10U10 to U8U8U8U8: 0x20080201 becomes: 0x00808080
+U2U10U10U10 to U8U8U8U8: 0xFFFFFFFF becomes: 0x03FFFFFF
+U2U10U10U10 to U8U8U8U8: pixels equal to row 0 in their column: 0x00000020
+U2U10U10U10 to U8U8U8U8: bytes changed past the copy: 0x00000000
+U8U8U8U8 to U2U10U10U10: copy: 0x00000000
+U8U8U8U8 to U2U10U10U10: finish: 0x00000000
+U8U8U8U8 to U2U10U10U10: 0x11223344 becomes: 0x08833111
+U8U8U8U8 to U2U10U10U10: 0xFF000000 becomes: 0xC0000000
+U8U8U8U8 to U2U10U10U10: 0x40000000 becomes: 0x40000000
+U8U8U8U8 to U2U10U10U10: 0x80000000 becomes: 0x80000000
+U8U8U8U8 to U2U10U10U10: 0x00FF0000 becomes: 0x3FF00000
+U8U8U8U8 to U2U10U10U10: 0x0000FF00 becomes: 0x000FFC00
+U8U8U8U8 to U2U10U10U10: 0x000000FF becomes: 0x000003FF
+U8U8U8U8 to U2U10U10U10: 0x01010101 becomes: 0x00401004
+U8U8U8U8 to U2U10U10U10: pixels equal to row 0 in their column: 0x00000020
+U8U8U8U8 to U2U10U10U10: bytes changed past the copy: 0x00000000
+U4U4U4U4 to U5U6U5: copy: 0x00000000
+U4U4U4U4 to U5U6U5: finish: 0x00000000
+U4U4U4U4 to U5U6U5: 0x0000000F becomes: 0x0000001F
+U4U4U4U4 to U5U6U5: 0x000000F0 becomes: 0x000007E0
+U4U4U4U4 to U5U6U5: 0x00000F00 becomes: 0x0000F800
+U4U4U4U4 to U5U6U5: 0x0000FFFF becomes: 0x0000FFFF
+U4U4U4U4 to U5U6U5: 0x00007777 becomes: 0x000073AE
+U4U4U4U4 to U5U6U5: 0x00000008 becomes: 0x00000011
+U4U4U4U4 to U5U6U5: 0x00000001 becomes: 0x00000002
+U4U4U4U4 to U5U6U5: 0x00001234 becomes: 0x00002188
+U4U4U4U4 to U5U6U5: pixels equal to row 0 in their column: 0x00000020
+U4U4U4U4 to U5U6U5: bytes changed past the copy: 0x00000000
+U1U5U5U5 to U5U6U5: copy: 0x00000000
+U1U5U5U5 to U5U6U5: finish: 0x00000000
+U1U5U5U5 to U5U6U5: 0x000003E0 becomes: 0x000007E0
+U1U5U5U5 to U5U6U5: 0x00000200 becomes: 0x00000420
+U1U5U5U5 to U5U6U5: 0x00000020 becomes: 0x00000040
+U1U5U5U5 to U5U6U5: 0x00007FFF becomes: 0x0000FFFF
+U1U5U5U5 to U5U6U5: 0x00008000 becomes: 0x00000000
+U1U5U5U5 to U5U6U5: 0x00007C00 becomes: 0x0000F800
+U1U5U5U5 to U5U6U5: 0x0000001F becomes: 0x0000001F
+U1U5U5U5 to U5U6U5: 0x00000000 becomes: 0x00000000
+U1U5U5U5 to U5U6U5: pixels equal to row 0 in their column: 0x00000020
+U1U5U5U5 to U5U6U5: bytes changed past the copy: 0x00000000
+U2U10U10U10 to U4U4U4U4: copy: 0x00000000
+U2U10U10U10 to U4U4U4U4: finish: 0x00000000
+U2U10U10U10 to U4U4U4U4: 0x00000000 becomes: 0x00000000
+U2U10U10U10 to U4U4U4U4: 0x40000000 becomes: 0x00000000
+U2U10U10U10 to U4U4U4U4: 0x80000000 becomes: 0x00000000
+U2U10U10U10 to U4U4U4U4: 0xC0000000 becomes: 0x00000000
+U2U10U10U10 to U4U4U4U4: 0x3FF00000 becomes: 0x00000F00
+U2U10U10U10 to U4U4U4U4: 0x000FFC00 becomes: 0x000000F0
+U2U10U10U10 to U4U4U4U4: 0x000003FF becomes: 0x0000000F
+U2U10U10U10 to U4U4U4U4: 0xFFFFFFFF becomes: 0x00000FFF
+U2U10U10U10 to U4U4U4U4: pixels equal to row 0 in their column: 0x00000020
+U2U10U10U10 to U4U4U4U4: bytes changed past the copy: 0x00000000
+8x4: copy: 0x00000000
+8x4: finish: 0x00000000
+8x4: destination words changed: 0x00000020
+8x4: pixels where the model puts them: 0x00000020
+8x4: image (0, 0) at the model place holds source offset: 0x00000000
+8x4: source pixel of image (0, 0) landed at destination offset: 0x00000000
+8x4: image (7, 0) at the model place holds source offset: 0x00000007
+8x4: source pixel of image (7, 0) landed at destination offset: 0x00000007
+8x4: image (0, 3) at the model place holds source offset: 0x00000030
+8x4: source pixel of image (0, 3) landed at destination offset: 0x00000030
+4x2 from source (3, 2): copy: 0x00000000
+4x2 from source (3, 2): finish: 0x00000000
+4x2 from source (3, 2): destination words changed: 0x00000008
+4x2 from source (3, 2): pixels where the model puts them: 0x00000008
+4x2 from source (3, 2): image (0, 0) at the model place holds source offset: 0x00000023
+4x2 from source (3, 2): source pixel of image (0, 0) landed at destination offset: 0x00000000
+4x2 from source (3, 2): image (3, 0) at the model place holds source offset: 0x00000026
+4x2 from source (3, 2): source pixel of image (3, 0) landed at destination offset: 0x00000003
+4x2 from source (3, 2): image (0, 1) at the model place holds source offset: 0x00000033
+4x2 from source (3, 2): source pixel of image (0, 1) landed at destination offset: 0x00000010
+4x2 to destination (5, 3): copy: 0x00000000
+4x2 to destination (5, 3): finish: 0x00000000
+4x2 to destination (5, 3): destination words changed: 0x00000008
+4x2 to destination (5, 3): pixels where the model puts them: 0x00000008
+4x2 to destination (5, 3): image (0, 0) at the model place holds source offset: 0x00000000
+4x2 to destination (5, 3): source pixel of image (0, 0) landed at destination offset: 0x00000035
+4x2 to destination (5, 3): image (3, 0) at the model place holds source offset: 0x00000003
+4x2 to destination (5, 3): source pixel of image (3, 0) landed at destination offset: 0x00000038
+4x2 to destination (5, 3): image (0, 1) at the model place holds source offset: 0x00000010
+4x2 to destination (5, 3): source pixel of image (0, 1) landed at destination offset: 0x00000045
+4x2 from source (3, 2) to destination (5, 3): copy: 0x00000000
+4x2 from source (3, 2) to destination (5, 3): finish: 0x00000000
+4x2 from source (3, 2) to destination (5, 3): destination words changed: 0x00000008
+4x2 from source (3, 2) to destination (5, 3): pixels where the model puts them: 0x00000008
+4x2 from source (3, 2) to destination (5, 3): image (0, 0) at the model place holds source offset: 0x00000023
+4x2 from source (3, 2) to destination (5, 3): source pixel of image (0, 0) landed at destination offset: 0x00000035
+4x2 from source (3, 2) to destination (5, 3): image (3, 0) at the model place holds source offset: 0x00000026
+4x2 from source (3, 2) to destination (5, 3): source pixel of image (3, 0) landed at destination offset: 0x00000038
+4x2 from source (3, 2) to destination (5, 3): image (0, 1) at the model place holds source offset: 0x00000033
+4x2 from source (3, 2) to destination (5, 3): source pixel of image (0, 1) landed at destination offset: 0x00000045
+8x4 with a negative source stride: copy: 0x00000000
+8x4 with a negative source stride: finish: 0x00000000
+8x4 with a negative source stride: destination words changed: 0x00000020
+8x4 with a negative source stride: pixels where the model puts them: 0x00000020
+8x4 with a negative source stride: image (0, 0) at the model place holds source offset: 0x00000000
+8x4 with a negative source stride: source pixel of image (0, 0) landed at destination offset: 0x00000000
+8x4 with a negative source stride: image (7, 0) at the model place holds source offset: 0x00000007
+8x4 with a negative source stride: source pixel of image (7, 0) landed at destination offset: 0x00000007
+8x4 with a negative source stride: image (0, 3) at the model place holds source offset: 0xFFFFFFD0
+8x4 with a negative source stride: source pixel of image (0, 3) landed at destination offset: 0x00000030
+8x4 with a negative destination stride: copy: 0x00000000
+8x4 with a negative destination stride: finish: 0x00000000
+8x4 with a negative destination stride: destination words changed: 0x00000020
+8x4 with a negative destination stride: pixels where the model puts them: 0x00000020
+8x4 with a negative destination stride: image (0, 0) at the model place holds source offset: 0x00000000
+8x4 with a negative destination stride: source pixel of image (0, 0) landed at destination offset: 0x00000000
+8x4 with a negative destination stride: image (7, 0) at the model place holds source offset: 0x00000007
+8x4 with a negative destination stride: source pixel of image (7, 0) landed at destination offset: 0x00000007
+8x4 with a negative destination stride: image (0, 3) at the model place holds source offset: 0x00000030
+8x4 with a negative destination stride: source pixel of image (0, 3) landed at destination offset: 0xFFFFFFD0
+8x4 with both strides negative: copy: 0x00000000
+8x4 with both strides negative: finish: 0x00000000
+8x4 with both strides negative: destination words changed: 0x00000020
+8x4 with both strides negative: pixels where the model puts them: 0x00000020
+8x4 with both strides negative: image (0, 0) at the model place holds source offset: 0x00000000
+8x4 with both strides negative: source pixel of image (0, 0) landed at destination offset: 0x00000000
+8x4 with both strides negative: image (7, 0) at the model place holds source offset: 0x00000007
+8x4 with both strides negative: source pixel of image (7, 0) landed at destination offset: 0x00000007
+8x4 with both strides negative: image (0, 3) at the model place holds source offset: 0xFFFFFFD0
+8x4 with both strides negative: source pixel of image (0, 3) landed at destination offset: 0xFFFFFFD0
+4x2 from source (2, 1) with a negative source stride: copy: 0x00000000
+4x2 from source (2, 1) with a negative source stride: finish: 0x00000000
+4x2 from source (2, 1) with a negative source stride: destination words changed: 0x00000008
+4x2 from source (2, 1) with a negative source stride: pixels where the model puts them: 0x00000008
+4x2 from source (2, 1) with a negative source stride: image (0, 0) at the model place holds source offset: 0xFFFFFFF2
+4x2 from source (2, 1) with a negative source stride: source pixel of image (0, 0) landed at destination offset: 0x00000000
+4x2 from source (2, 1) with a negative source stride: image (3, 0) at the model place holds source offset: 0xFFFFFFF5
+4x2 from source (2, 1) with a negative source stride: source pixel of image (3, 0) landed at destination offset: 0x00000003
+4x2 from source (2, 1) with a negative source stride: image (0, 1) at the model place holds source offset: 0xFFFFFFE2
+4x2 from source (2, 1) with a negative source stride: source pixel of image (0, 1) landed at destination offset: 0x00000010
+4x2 to destination (2, 1) with a negative destination stride: copy: 0x00000000
+4x2 to destination (2, 1) with a negative destination stride: finish: 0x00000000
+4x2 to destination (2, 1) with a negative destination stride: destination words changed: 0x00000008
+4x2 to destination (2, 1) with a negative destination stride: pixels where the model puts them: 0x00000008
+4x2 to destination (2, 1) with a negative destination stride: image (0, 0) at the model place holds source offset: 0x00000000
+4x2 to destination (2, 1) with a negative destination stride: source pixel of image (0, 0) landed at destination offset: 0xFFFFFFF2
+4x2 to destination (2, 1) with a negative destination stride: image (3, 0) at the model place holds source offset: 0x00000003
+4x2 to destination (2, 1) with a negative destination stride: source pixel of image (3, 0) landed at destination offset: 0xFFFFFFF5
+4x2 to destination (2, 1) with a negative destination stride: image (0, 1) at the model place holds source offset: 0x00000010
+4x2 to destination (2, 1) with a negative destination stride: source pixel of image (0, 1) landed at destination offset: 0xFFFFFFE2
+DONE
