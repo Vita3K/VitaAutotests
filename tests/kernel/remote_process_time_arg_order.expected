@@ -1,0 +1,11 @@
+own pid, valid out: 0x00000000
+remote time not before the first wide read: 0x00000001
+remote time not after the second wide read: 0x00000001
+create an event flag: 0x00000000
+delete the event flag: 0x00000000
+deleted event flag UID, valid out: 0x80029001
+current thread UID as pid, valid out: 0x80029001
+deleted event flag UID, NULL out: 0x80029001
+current thread UID as pid, NULL out: 0x80029001
+own pid, NULL out: 0x80022005
+DONE

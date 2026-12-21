@@ -1,0 +1,4 @@
+open tty0: with create and exclusive: 0x80010016
+open unknown tty10: with create and exclusive: 0x80010013
+open tty0: with exclusive only: 0x00000000
+DONE

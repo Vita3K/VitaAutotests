@@ -1,0 +1,5 @@
+create the simple event: 0x00000000
+delete the simple event: 0x00000000
+get the pattern of an unknown UID into a NULL pointer: 0x80028201
+get the pattern of a deleted simple event into a NULL pointer: 0x80028201
+DONE

@@ -1,0 +1,9 @@
+create the worker: 0x00000000
+wait for the end: 0x00000000
+the worker's exit status: 0x00000007
+register for the ended thread: 0x00000000
+runs before the delete: 0x00000000
+delete the ended thread: 0x00000000
+runs after the delete: 0x00000000
+register for the deleted thread: 0x80028021
+DONE

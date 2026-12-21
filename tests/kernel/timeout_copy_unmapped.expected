@@ -1,0 +1,125 @@
+event flag wait with an unknown id: 0x80022005
+event flag wait with an unknown id: the word it writes out: 0x0000DEAD
+event flag wait with a live object: 0x80022005
+event flag wait with a live object: the word it writes out: 0x0000DEAD
+event flag wait with a live object: the bits after: 0x00000001
+event flag wait with callbacks with an unknown id: 0x80022005
+event flag wait with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+event flag wait with callbacks with a live object: 0x80022005
+event flag wait with callbacks with a live object: the word it writes out: 0x0000DEAD
+event flag wait with callbacks with a live object: the bits after: 0x00000001
+lightweight mutex lock with an unknown id: 0x00000000
+lightweight mutex lock with a live object: 0x00000000
+lightweight mutex lock with a live object: the lock count after: 0x00000001
+lightweight mutex lock held by another thread: 0x80022005
+lightweight mutex lock held by another thread: the lock count after: 0x00000001
+lightweight mutex lock with callbacks with an unknown id: 0x00000000
+lightweight mutex lock with callbacks with a live object: 0x00000000
+lightweight mutex lock with callbacks with a live object: the lock count after: 0x00000001
+lightweight mutex lock with callbacks held by another thread: 0x80022005
+lightweight mutex lock with callbacks held by another thread: the lock count after: 0x00000001
+lightweight condition wait with an unknown id: 0x80022005
+lightweight condition wait with a live object: 0x80022005
+lightweight condition wait with a live object: the mutex's lock count after: 0x00000001
+lightweight condition wait with callbacks with an unknown id: 0x80022005
+lightweight condition wait with callbacks with a live object: 0x80022005
+lightweight condition wait with callbacks with a live object: the mutex's lock count after: 0x00000001
+message pipe send with an unknown id: 0x80028221
+message pipe send with an unknown id: the word it writes out: 0x0000DEAD
+message pipe send with a live object: 0x80022005
+message pipe send with a live object: the word it writes out: 0x0000DEAD
+message pipe send with a live object: the bytes in the pipe after: 0x00000000
+message pipe send with a live object: the event pattern after: 0x00000010
+message pipe send with callbacks with an unknown id: 0x80028221
+message pipe send with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+message pipe send with callbacks with a live object: 0x80022005
+message pipe send with callbacks with a live object: the word it writes out: 0x0000DEAD
+message pipe send with callbacks with a live object: the bytes in the pipe after: 0x00000000
+message pipe send with callbacks with a live object: the event pattern after: 0x00000010
+message pipe receive with an unknown id: 0x80028221
+message pipe receive with an unknown id: the word it writes out: 0x0000DEAD
+message pipe receive with a live object: 0x80022005
+message pipe receive with a live object: the word it writes out: 0x0000DEAD
+message pipe receive with a live object: the bytes in the pipe after: 0x00000004
+message pipe receive with a live object: the event pattern after: 0x00000010
+message pipe receive with callbacks with an unknown id: 0x80028221
+message pipe receive with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+message pipe receive with callbacks with a live object: 0x80022005
+message pipe receive with callbacks with a live object: the word it writes out: 0x0000DEAD
+message pipe receive with callbacks with a live object: the bytes in the pipe after: 0x00000004
+message pipe receive with callbacks with a live object: the event pattern after: 0x00000010
+message pipe vector send with an unknown id: 0x80028221
+message pipe vector send with an unknown id: the word it writes out: 0x0000DEAD
+message pipe vector send with a live object: 0x80022005
+message pipe vector send with a live object: the word it writes out: 0x0000DEAD
+message pipe vector send with a live object: the bytes in the pipe after: 0x00000000
+message pipe vector send with a live object: the event pattern after: 0x00000010
+message pipe vector send with callbacks with an unknown id: 0x80028221
+message pipe vector send with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+message pipe vector send with callbacks with a live object: 0x80022005
+message pipe vector send with callbacks with a live object: the word it writes out: 0x0000DEAD
+message pipe vector send with callbacks with a live object: the bytes in the pipe after: 0x00000000
+message pipe vector send with callbacks with a live object: the event pattern after: 0x00000010
+message pipe vector receive with an unknown id: 0x80028221
+message pipe vector receive with an unknown id: the word it writes out: 0x0000DEAD
+message pipe vector receive with a live object: 0x80022005
+message pipe vector receive with a live object: the word it writes out: 0x0000DEAD
+message pipe vector receive with a live object: the bytes in the pipe after: 0x00000004
+message pipe vector receive with a live object: the event pattern after: 0x00000010
+message pipe vector receive with callbacks with an unknown id: 0x80028221
+message pipe vector receive with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+message pipe vector receive with callbacks with a live object: 0x80022005
+message pipe vector receive with callbacks with a live object: the word it writes out: 0x0000DEAD
+message pipe vector receive with callbacks with a live object: the bytes in the pipe after: 0x00000004
+message pipe vector receive with callbacks with a live object: the event pattern after: 0x00000010
+simple event wait with an unknown id: 0x80022005
+simple event wait with an unknown id: the word it writes out: 0x0000DEAD
+simple event wait with a live object: 0x80022005
+simple event wait with a live object: the word it writes out: 0x0000DEAD
+simple event wait with a live object: the event pattern after: 0x01000004
+simple event wait with callbacks with an unknown id: 0x80022005
+simple event wait with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+simple event wait with callbacks with a live object: 0x80022005
+simple event wait with callbacks with a live object: the word it writes out: 0x0000DEAD
+simple event wait with callbacks with a live object: the event pattern after: 0x01000004
+message pipe event wait with an unknown id: 0x80022005
+message pipe event wait with an unknown id: the word it writes out: 0x0000DEAD
+message pipe event wait with a live object: 0x80022005
+message pipe event wait with a live object: the word it writes out: 0x0000DEAD
+message pipe event wait with a live object: the event pattern after: 0x00000004
+message pipe event wait with callbacks with an unknown id: 0x80022005
+message pipe event wait with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+message pipe event wait with callbacks with a live object: 0x80022005
+message pipe event wait with callbacks with a live object: the word it writes out: 0x0000DEAD
+message pipe event wait with callbacks with a live object: the event pattern after: 0x00000004
+multiple events wait with an unknown id: 0x80022005
+multiple events wait with an unknown id: the word it writes out: 0x0000DEAD
+multiple events wait with an unknown id: the working wait after it: 0x00000001
+multiple events wait with a live object: 0x80022005
+multiple events wait with a live object: the word it writes out: 0x0000DEAD
+multiple events wait with a live object: the working wait after it: 0x00000001
+multiple events wait with a live object: the event pattern after: 0x01000004
+multiple events wait with callbacks with an unknown id: 0x80022005
+multiple events wait with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+multiple events wait with callbacks with an unknown id: the working wait after it: 0x00000001
+multiple events wait with callbacks with a live object: 0x80022005
+multiple events wait with callbacks with a live object: the word it writes out: 0x0000DEAD
+multiple events wait with callbacks with a live object: the working wait after it: 0x00000001
+multiple events wait with callbacks with a live object: the event pattern after: 0x01000004
+thread end wait with an unknown id: 0x80022005
+thread end wait with an unknown id: the word it writes out: 0x0000DEAD
+thread end wait with a live object: 0x80022005
+thread end wait with a live object: the word it writes out: 0x0000DEAD
+thread end wait with callbacks with an unknown id: 0x80022005
+thread end wait with callbacks with an unknown id: the word it writes out: 0x0000DEAD
+thread end wait with callbacks with a live object: 0x80022005
+thread end wait with callbacks with a live object: the word it writes out: 0x0000DEAD
+signal wait with a signal sent before: 0x80022005
+signal wait with a signal sent before: a signal is left after: 0x00000001
+signal wait with no signal: 0x80022005
+signal wait with no signal: a signal is left after: 0x00000000
+signal wait with callbacks with a signal sent before: 0x80022005
+signal wait with callbacks with a signal sent before: a signal is left after: 0x00000001
+signal wait with callbacks with no signal: 0x80022005
+signal wait with callbacks with no signal: a signal is left after: 0x00000000
+DONE

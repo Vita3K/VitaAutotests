@@ -1,0 +1,14 @@
+blocker receives that returned 0: 0x00000008
+receivers waiting on the blocker: 0x00000008
+the receive with a timeout, DONT_WAIT: 0x00000000
+receivers still waiting on the blocker after the hold: 0x00000008
+poll for the error event after the hold: 0x80028202
+cancel the blocker: 0x00000000
+the receivers the cancel ended: 0x00000008
+wait for the error event: 0x00000000
+the event's bits: 0x00000010
+the low half of its user data: 0x80028005
+the high half of its user data: 0xFFFFFFFF
+time from the cancel to the event above 300 ms: 0x00000001
+time from the cancel to the event below 1200 ms: 0x00000001
+DONE

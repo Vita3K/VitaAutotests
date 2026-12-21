@@ -1,0 +1,63 @@
+allocate the original: 0x00000000
+open it read only: 0x00000000
+thread: make it: 0x00000000
+thread: delete it: 0x00000000
+thread, an id of no object: info into it: 0x80022005
+thread, an id of no object: the words changed: 0x00000000
+thread, a deleted id: info into it: 0x80022005
+thread, a deleted id: the words changed: 0x00000000
+semaphore: make it: 0x00000000
+semaphore: delete it: 0x00000000
+semaphore, an id of no object: info into it: 0x80022005
+semaphore, an id of no object: the words changed: 0x00000000
+semaphore, a deleted id: info into it: 0x80022005
+semaphore, a deleted id: the words changed: 0x00000000
+mutex: make it: 0x00000000
+mutex: delete it: 0x00000000
+mutex, an id of no object: info into it: 0x80022005
+mutex, an id of no object: the words changed: 0x00000000
+mutex, a deleted id: info into it: 0x80022005
+mutex, a deleted id: the words changed: 0x00000000
+event flag: make it: 0x00000000
+event flag: delete it: 0x00000000
+event flag, an id of no object: info into it: 0x80022005
+event flag, an id of no object: the words changed: 0x00000000
+event flag, a deleted id: info into it: 0x80022005
+event flag, a deleted id: the words changed: 0x00000000
+condition variable: make it: 0x00000000
+condition variable: delete it: 0x00000000
+condition variable, an id of no object: info into it: 0x80022005
+condition variable, an id of no object: the words changed: 0x00000000
+condition variable, a deleted id: info into it: 0x80022005
+condition variable, a deleted id: the words changed: 0x00000000
+reader/writer lock: make it: 0x00000000
+reader/writer lock: delete it: 0x00000000
+reader/writer lock, an id of no object: info into it: 0x80022005
+reader/writer lock, an id of no object: the words changed: 0x00000000
+reader/writer lock, a deleted id: info into it: 0x80022005
+reader/writer lock, a deleted id: the words changed: 0x00000000
+message pipe: make it: 0x00000000
+message pipe: delete it: 0x00000000
+message pipe, an id of no object: info into it: 0x80022005
+message pipe, an id of no object: the words changed: 0x00000000
+message pipe, a deleted id: info into it: 0x80022005
+message pipe, a deleted id: the words changed: 0x00000000
+callback: make it: 0x00000000
+callback: delete it: 0x00000000
+callback, an id of no object: info into it: 0x80022005
+callback, an id of no object: the words changed: 0x00000000
+callback, a deleted id: info into it: 0x80022005
+callback, a deleted id: the words changed: 0x00000000
+simple event: make it: 0x00000000
+simple event: delete it: 0x00000000
+simple event, an id of no object: info into it: 0x80022005
+simple event, an id of no object: the words changed: 0x00000000
+simple event, a deleted id: info into it: 0x80022005
+simple event, a deleted id: the words changed: 0x00000000
+lightweight mutex: make it: 0x00000000
+lightweight mutex: delete it: 0x00000000
+lightweight mutex, an id of no object: info into it: 0x80022005
+lightweight mutex, an id of no object: the words changed: 0x00000000
+lightweight mutex, a deleted id: info into it: 0x80022005
+lightweight mutex, a deleted id: the words changed: 0x00000000
+DONE

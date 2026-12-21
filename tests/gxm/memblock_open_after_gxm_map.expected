@@ -1,0 +1,26 @@
+initialize libgxm: 0x00000000
+USER_RW: allocate the original: 0x00000000
+USER_RW: map the original with READ and WRITE: 0x00000000
+USER_RW: open the original with 0x30: 0x00000000
+USER_RW: open the original with 0x10: 0x00000000
+USER_RW: map the block opened with 0x30: 0x00000000
+USER_RW: the block opened with 0x30 reads the word written through the original: 0x00000001
+USER_RW: map the block opened with 0x10: 0x00000000
+USER_RW: the block opened with 0x10 reads the word written through the original: 0x00000001
+USER_RW: unmap the block opened with 0x10: 0x00000000
+USER_RW: unmap the block opened with 0x30: 0x00000000
+USER_RW: unmap the original: 0x00000000
+USER_RW: close the block opened with 0x10: 0x00000000
+USER_RW: close the block opened with 0x30: 0x00000000
+USER_RW: free the original: 0x00000000
+USER_RW_UNCACHE: allocate the original: 0x00000000
+USER_RW_UNCACHE: map the original with READ and WRITE: 0x00000000
+USER_RW_UNCACHE: open the original with 0x30: 0x00000000
+USER_RW_UNCACHE: map the block opened with 0x30: 0x00000000
+USER_RW_UNCACHE: the block opened with 0x30 reads the word written through the original: 0x00000001
+USER_RW_UNCACHE: unmap the block opened with 0x30: 0x00000000
+USER_RW_UNCACHE: unmap the original: 0x00000000
+USER_RW_UNCACHE: close the block opened with 0x30: 0x00000000
+USER_RW_UNCACHE: free the original: 0x00000000
+terminate libgxm: 0x00000000
+DONE

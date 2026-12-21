@@ -1,0 +1,9 @@
+compare abcdefgh with abcdefgz, 8 bytes: 0xFFFFFFFF
+compare abcdefgz with abcdefgh, 8 bytes: 0x00000001
+compare abcdefgh with abcdefgz, 7 bytes: 0x00000000
+compare abcdefgh with abcdzzzz, 6 bytes: 0xFFFFEAEC
+compare abcdzzzz with abcdefgh, 6 bytes: 0x00001514
+compare abcdefgh with abcdzzzz, 5 bytes: 0xFFFFFFEB
+compare efgh with zzzz, 3 bytes: 0xFFFFFFEB
+compare abcdefgh at an odd address with abcdefgz, 8 bytes: 0xFFFFFFEE
+DONE

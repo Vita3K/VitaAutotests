@@ -1,0 +1,62 @@
+count 0x10000: create the pipe: 0x00000000
+count 0x10000: DONT_WAIT FULL send: 0x00000000
+count 0x10000: DONT_WAIT send, wait for the event: 0x00000000
+count 0x10000: DONT_WAIT send, the event's bits: 0x00000001
+count 0x10000: DONT_WAIT send, the low half of its user data: 0x00000000
+count 0x10000: DONT_WAIT send, the high half of its user data: 0x00000001
+count 0x10000: DONT_WAIT send, try receive: 0x00000000
+count 0x10000: DONT_WAIT send, bytes received: 0x00000001
+count 0x10000: delete the pipe: 0x00000000
+count 0x10000: create the second pipe: 0x00000000
+count 0x10000: try send: 0x00000000
+count 0x10000: try send, bytes sent: 0x00000001
+count 0x10000: try send, try receive: 0x00000000
+count 0x10000: try send, bytes received: 0x00000001
+count 0x10000: delete the second pipe: 0x00000000
+count 0x20000: create the pipe: 0x00000000
+count 0x20000: DONT_WAIT FULL send: 0x00000000
+count 0x20000: DONT_WAIT send, wait for the event: 0x00000000
+count 0x20000: DONT_WAIT send, the event's bits: 0x00000001
+count 0x20000: DONT_WAIT send, the low half of its user data: 0x00000000
+count 0x20000: DONT_WAIT send, the high half of its user data: 0x00000001
+count 0x20000: DONT_WAIT send, try receive: 0x00000000
+count 0x20000: DONT_WAIT send, bytes received: 0x00000001
+count 0x20000: delete the pipe: 0x00000000
+count 0x20000: create the second pipe: 0x00000000
+count 0x20000: try send: 0x00000000
+count 0x20000: try send, bytes sent: 0x00000001
+count 0x20000: try send, try receive: 0x00000000
+count 0x20000: try send, bytes received: 0x00000001
+count 0x20000: delete the second pipe: 0x00000000
+count 0x40000: create the pipe: 0x00000000
+count 0x40000: DONT_WAIT FULL send: 0x00000000
+count 0x40000: DONT_WAIT send, wait for the event: 0x00000000
+count 0x40000: DONT_WAIT send, the event's bits: 0x00000001
+count 0x40000: DONT_WAIT send, the low half of its user data: 0x00000000
+count 0x40000: DONT_WAIT send, the high half of its user data: 0x00000001
+count 0x40000: DONT_WAIT send, try receive: 0x00000000
+count 0x40000: DONT_WAIT send, bytes received: 0x00000001
+count 0x40000: delete the pipe: 0x00000000
+count 0x40000: create the second pipe: 0x00000000
+count 0x40000: try send: 0x00000000
+count 0x40000: try send, bytes sent: 0x00000001
+count 0x40000: try send, try receive: 0x00000000
+count 0x40000: try send, bytes received: 0x00000001
+count 0x40000: delete the second pipe: 0x00000000
+count 0x80000: create the pipe: 0x00000000
+count 0x80000: DONT_WAIT FULL send: 0x8002710B
+count 0x80000: DONT_WAIT send, wait for the event: 0x0000DEAD
+count 0x80000: DONT_WAIT send, the event's bits: 0x0000DEAD
+count 0x80000: DONT_WAIT send, the low half of its user data: 0xDEADDEAD
+count 0x80000: DONT_WAIT send, the high half of its user data: 0xDEADDEAD
+count 0x80000: DONT_WAIT send, try receive: 0x80028223
+count 0x80000: DONT_WAIT send, bytes received: 0x00000000
+count 0x80000: delete the pipe: 0x00000000
+count 0x80000: create the second pipe: 0x00000000
+count 0x80000: try send: 0x00000000
+count 0x80000: try send, bytes sent: 0x00000001
+count 0x80000: try send, try receive: 0x00000000
+count 0x80000: try send, bytes received: 0x00000001
+count 0x80000: delete the second pipe: 0x00000000
+free the block: 0x00000000
+DONE

@@ -1,0 +1,105 @@
+create the semaphore objects: 0x00000001
+semaphore info, block 0x3C, size word 0x4: 0x00000000
+semaphore info, block 0x3C, size word 0x4, bytes written: 0x00000008
+semaphore info, block 0x3C, size word 0x4, size left: 0x0000003C
+semaphore info, block 0x10, size word 0x3C: 0x00000000
+semaphore info, block 0x10, size word 0x3C, bytes written: 0x00000010
+semaphore info, block 0x10, size word 0x3C, size left: 0x0000003C
+semaphore info, block 0x40, size word 0x3C: 0x8002710B
+semaphore info, block 0x40, size word 0x3C, bytes written: 0x00000000
+semaphore info, block 0x40, size word 0x3C, size left: 0x0000003C
+semaphore info, block 0x10, size word 0x40: 0x8002000B
+semaphore info, block 0x10, size word 0x40, bytes written: 0x00000000
+semaphore info, block 0x10, size word 0x40, size left: 0x00000040
+create the mutex objects: 0x00000001
+mutex info, block 0x40, size word 0x4: 0x00000000
+mutex info, block 0x40, size word 0x4, bytes written: 0x00000008
+mutex info, block 0x40, size word 0x4, size left: 0x00000040
+mutex info, block 0x10, size word 0x40: 0x00000000
+mutex info, block 0x10, size word 0x40, bytes written: 0x00000010
+mutex info, block 0x10, size word 0x40, size left: 0x00000040
+mutex info, block 0x44, size word 0x40: 0x8002710B
+mutex info, block 0x44, size word 0x40, bytes written: 0x00000000
+mutex info, block 0x44, size word 0x40, size left: 0x00000040
+mutex info, block 0x10, size word 0x44: 0x8002000B
+mutex info, block 0x10, size word 0x44, bytes written: 0x00000000
+mutex info, block 0x10, size word 0x44, size left: 0x00000044
+create the condition objects: 0x00000001
+condition info, block 0x34, size word 0x4: 0x00000000
+condition info, block 0x34, size word 0x4, bytes written: 0x00000008
+condition info, block 0x34, size word 0x4, size left: 0x00000034
+condition info, block 0x10, size word 0x34: 0x00000000
+condition info, block 0x10, size word 0x34, bytes written: 0x00000010
+condition info, block 0x10, size word 0x34, size left: 0x00000034
+condition info, block 0x38, size word 0x34: 0x8002710B
+condition info, block 0x38, size word 0x34, bytes written: 0x00000000
+condition info, block 0x38, size word 0x34, size left: 0x00000034
+condition info, block 0x10, size word 0x38: 0x8002000B
+condition info, block 0x10, size word 0x38, bytes written: 0x00000000
+condition info, block 0x10, size word 0x38, size left: 0x00000038
+create the event flag objects: 0x00000001
+event flag info, block 0x38, size word 0x4: 0x00000000
+event flag info, block 0x38, size word 0x4, bytes written: 0x00000008
+event flag info, block 0x38, size word 0x4, size left: 0x00000038
+event flag info, block 0x10, size word 0x38: 0x00000000
+event flag info, block 0x10, size word 0x38, bytes written: 0x00000010
+event flag info, block 0x10, size word 0x38, size left: 0x00000038
+event flag info, block 0x3C, size word 0x38: 0x8002710B
+event flag info, block 0x3C, size word 0x38, bytes written: 0x00000000
+event flag info, block 0x3C, size word 0x38, size left: 0x00000038
+event flag info, block 0x10, size word 0x3C: 0x8002000B
+event flag info, block 0x10, size word 0x3C, bytes written: 0x00000000
+event flag info, block 0x10, size word 0x3C, size left: 0x0000003C
+create the simple event objects: 0x00000001
+simple event info, block 0x40, size word 0x4: 0x00000000
+simple event info, block 0x40, size word 0x4, bytes written: 0x00000008
+simple event info, block 0x40, size word 0x4, size left: 0x00000040
+simple event info, block 0x10, size word 0x40: 0x00000000
+simple event info, block 0x10, size word 0x40, bytes written: 0x00000010
+simple event info, block 0x10, size word 0x40, size left: 0x00000040
+simple event info, block 0x44, size word 0x40: 0x8002710B
+simple event info, block 0x44, size word 0x40, bytes written: 0x00000000
+simple event info, block 0x44, size word 0x40, size left: 0x00000040
+simple event info, block 0x10, size word 0x44: 0x8002000B
+simple event info, block 0x10, size word 0x44, bytes written: 0x00000000
+simple event info, block 0x10, size word 0x44, size left: 0x00000044
+create the callback objects: 0x00000001
+callback info, block 0x44, size word 0x4: 0x00000000
+callback info, block 0x44, size word 0x4, bytes written: 0x00000008
+callback info, block 0x44, size word 0x4, size left: 0x00000044
+callback info, block 0x10, size word 0x44: 0x00000000
+callback info, block 0x10, size word 0x44, bytes written: 0x00000010
+callback info, block 0x10, size word 0x44, size left: 0x00000044
+callback info, block 0x48, size word 0x44: 0x8002710B
+callback info, block 0x48, size word 0x44, bytes written: 0x00000000
+callback info, block 0x48, size word 0x44, size left: 0x00000044
+callback info, block 0x10, size word 0x48: 0x8002000B
+callback info, block 0x10, size word 0x48, bytes written: 0x00000000
+callback info, block 0x10, size word 0x48, size left: 0x00000048
+create the rwlock objects: 0x00000001
+rwlock info, block 0x3C, size word 0x4: 0x00000000
+rwlock info, block 0x3C, size word 0x4, bytes written: 0x00000008
+rwlock info, block 0x3C, size word 0x4, size left: 0x0000003C
+rwlock info, block 0x10, size word 0x3C: 0x00000000
+rwlock info, block 0x10, size word 0x3C, bytes written: 0x00000010
+rwlock info, block 0x10, size word 0x3C, size left: 0x0000003C
+rwlock info, block 0x40, size word 0x3C: 0x8002710B
+rwlock info, block 0x40, size word 0x3C, bytes written: 0x00000000
+rwlock info, block 0x40, size word 0x3C, size left: 0x0000003C
+rwlock info, block 0x10, size word 0x40: 0x8002000B
+rwlock info, block 0x10, size word 0x40, bytes written: 0x00000000
+rwlock info, block 0x10, size word 0x40, size left: 0x00000040
+create the message pipe objects: 0x00000001
+message pipe info, block 0x3C, size word 0x4: 0x00000000
+message pipe info, block 0x3C, size word 0x4, bytes written: 0x00000008
+message pipe info, block 0x3C, size word 0x4, size left: 0x0000003C
+message pipe info, block 0x10, size word 0x3C: 0x00000000
+message pipe info, block 0x10, size word 0x3C, bytes written: 0x00000010
+message pipe info, block 0x10, size word 0x3C, size left: 0x0000003C
+message pipe info, block 0x40, size word 0x3C: 0x8002710B
+message pipe info, block 0x40, size word 0x3C, bytes written: 0x00000000
+message pipe info, block 0x40, size word 0x3C, size left: 0x0000003C
+message pipe info, block 0x10, size word 0x40: 0x8002000B
+message pipe info, block 0x10, size word 0x40, bytes written: 0x00000000
+message pipe info, block 0x10, size word 0x40, size left: 0x00000040
+DONE

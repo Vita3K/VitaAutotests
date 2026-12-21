@@ -1,0 +1,5 @@
+first call value is nonzero: 0x00000001
+first call value differs from 0xFFFFFFFF: 0x00000001
+first call low 12 bits all set: 0x00000001
+second call matches the first: 0x00000001
+DONE

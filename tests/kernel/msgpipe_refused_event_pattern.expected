@@ -1,0 +1,74 @@
+a new pipe: the event pattern: 0x00000004
+waiting send of one piece of 8 KiB: the call: 0x8002000B
+waiting send of one piece of 8 KiB: its size: 0x0000DEAD
+waiting send of one piece of 8 KiB: the event pattern after it: 0x00000014
+waiting send of one piece with a NULL base: the call: 0x80020006
+waiting send of one piece with a NULL base: its size: 0x0000DEAD
+waiting send of one piece with a NULL base: the event pattern after it: 0x00000014
+waiting send of an unmapped vector array: the call: 0x80022005
+waiting send of an unmapped vector array: its size: 0x0000DEAD
+waiting send of an unmapped vector array: the event pattern after it: 0x00000014
+waiting with callbacks send of one piece of 8 KiB: the call: 0x8002000B
+waiting with callbacks send of one piece of 8 KiB: its size: 0x0000DEAD
+waiting with callbacks send of one piece of 8 KiB: the event pattern after it: 0x00000014
+waiting with callbacks send of one piece with a NULL base: the call: 0x80020006
+waiting with callbacks send of one piece with a NULL base: its size: 0x0000DEAD
+waiting with callbacks send of one piece with a NULL base: the event pattern after it: 0x00000014
+waiting with callbacks send of an unmapped vector array: the call: 0x80022005
+waiting with callbacks send of an unmapped vector array: its size: 0x0000DEAD
+waiting with callbacks send of an unmapped vector array: the event pattern after it: 0x00000014
+DONT_WAIT send of one piece of 8 KiB: the call: 0x00000000
+DONT_WAIT send of one piece of 8 KiB: its size: 0x0000DEAD
+DONT_WAIT send of one piece of 8 KiB: the event pattern after it: 0x00000014
+DONT_WAIT send of one piece with a NULL base: the call: 0x00000000
+DONT_WAIT send of one piece with a NULL base: its size: 0x0000DEAD
+DONT_WAIT send of one piece with a NULL base: the event pattern after it: 0x00000014
+DONT_WAIT send of an unmapped vector array: the call: 0x80022005
+DONT_WAIT send of an unmapped vector array: its size: 0x0000DEAD
+DONT_WAIT send of an unmapped vector array: the event pattern after it: 0x00000004
+try send of one piece of 8 KiB: the call: 0x8002000B
+try send of one piece of 8 KiB: its size: 0x0000DEAD
+try send of one piece of 8 KiB: the event pattern after it: 0x00000014
+try send of one piece with a NULL base: the call: 0x80020006
+try send of one piece with a NULL base: its size: 0x0000DEAD
+try send of one piece with a NULL base: the event pattern after it: 0x00000014
+try send of an unmapped vector array: the call: 0x80022005
+try send of an unmapped vector array: its size: 0x0000DEAD
+try send of an unmapped vector array: the event pattern after it: 0x00000014
+waiting receive of one piece of 8 KiB: the call: 0x8002000B
+waiting receive of one piece of 8 KiB: its size: 0x0000DEAD
+waiting receive of one piece of 8 KiB: the event pattern after it: 0x00000014
+waiting receive of one piece with a NULL base: the call: 0x80020006
+waiting receive of one piece with a NULL base: its size: 0x0000DEAD
+waiting receive of one piece with a NULL base: the event pattern after it: 0x00000014
+waiting receive of an unmapped vector array: the call: 0x80022005
+waiting receive of an unmapped vector array: its size: 0x0000DEAD
+waiting receive of an unmapped vector array: the event pattern after it: 0x00000014
+waiting with callbacks receive of one piece of 8 KiB: the call: 0x8002000B
+waiting with callbacks receive of one piece of 8 KiB: its size: 0x0000DEAD
+waiting with callbacks receive of one piece of 8 KiB: the event pattern after it: 0x00000014
+waiting with callbacks receive of one piece with a NULL base: the call: 0x80020006
+waiting with callbacks receive of one piece with a NULL base: its size: 0x0000DEAD
+waiting with callbacks receive of one piece with a NULL base: the event pattern after it: 0x00000014
+waiting with callbacks receive of an unmapped vector array: the call: 0x80022005
+waiting with callbacks receive of an unmapped vector array: its size: 0x0000DEAD
+waiting with callbacks receive of an unmapped vector array: the event pattern after it: 0x00000014
+DONT_WAIT receive of one piece of 8 KiB: the call: 0x00000000
+DONT_WAIT receive of one piece of 8 KiB: its size: 0x0000DEAD
+DONT_WAIT receive of one piece of 8 KiB: the event pattern after it: 0x00000014
+DONT_WAIT receive of one piece with a NULL base: the call: 0x00000000
+DONT_WAIT receive of one piece with a NULL base: its size: 0x0000DEAD
+DONT_WAIT receive of one piece with a NULL base: the event pattern after it: 0x00000014
+DONT_WAIT receive of an unmapped vector array: the call: 0x80022005
+DONT_WAIT receive of an unmapped vector array: its size: 0x0000DEAD
+DONT_WAIT receive of an unmapped vector array: the event pattern after it: 0x00000004
+try receive of one piece of 8 KiB: the call: 0x8002000B
+try receive of one piece of 8 KiB: its size: 0x0000DEAD
+try receive of one piece of 8 KiB: the event pattern after it: 0x00000014
+try receive of one piece with a NULL base: the call: 0x80020006
+try receive of one piece with a NULL base: its size: 0x0000DEAD
+try receive of one piece with a NULL base: the event pattern after it: 0x00000014
+try receive of an unmapped vector array: the call: 0x80022005
+try receive of an unmapped vector array: its size: 0x0000DEAD
+try receive of an unmapped vector array: the event pattern after it: 0x00000014
+DONE

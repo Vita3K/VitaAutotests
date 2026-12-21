@@ -1,0 +1,7 @@
+USER_CDRAM_RW, 256 KiB, alignment 0x30000: allocate: 0x80020005
+USER_CDRAM_RW, 256 KiB, alignment 0x30000: the KiB the CDRAM free size dropped by: 0x00000000
+USER_RW, 4 KiB, alignment 32 MiB: allocate: 0x80020005
+USER_RW, 4 KiB, alignment 32 MiB: the KiB the main free size dropped by: 0x00000000
+USER_RW, 4 KiB, alignment 64 MiB: allocate: 0x80020005
+USER_RW, 4 KiB, alignment 64 MiB: the KiB the main free size dropped by: 0x00000000
+DONE

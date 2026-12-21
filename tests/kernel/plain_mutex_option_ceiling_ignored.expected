@@ -1,0 +1,17 @@
+ceiling 0xC0 on a plain mutex: the create: 0x00000000
+ceiling 0xC0 on a plain mutex: the info call: 0x00000000
+ceiling 0xC0 on a plain mutex: the attribute in its info: 0x00000000
+ceiling 0xC0 on a plain mutex: the ceiling in its info: 0x00000000
+ceiling 0x100 on a plain mutex: the create: 0x00000000
+ceiling 0x100 on a plain mutex: the info call: 0x00000000
+ceiling 0x100 on a plain mutex: the attribute in its info: 0x00000000
+ceiling 0x100 on a plain mutex: the ceiling in its info: 0x00000000
+the priority change to 0xA0: 0x00000000
+the priority before the create: 0x000000A0
+plain mutex with initial count 1 and ceiling 0xC0: the create: 0x00000000
+plain mutex with initial count 1 and ceiling 0xC0: the priority after the create: 0x000000A0
+plain mutex with initial count 1 and ceiling 0xC0: the info call: 0x00000000
+plain mutex with initial count 1 and ceiling 0xC0: the current count in its info: 0x00000001
+plain mutex with initial count 1 and ceiling 0xC0: the ceiling in its info: 0x00000000
+plain mutex with initial count 1 and ceiling 0xC0: the unlock: 0x00000000
+DONE

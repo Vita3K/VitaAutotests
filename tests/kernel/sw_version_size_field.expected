@@ -1,0 +1,5 @@
+count of sizes the call accepts: 0x00000001
+return for size 0: 0x80020005
+return for size 0xFFFFFFFF: 0x80020005
+bytes after the size word untouched: 0x00000001
+DONE

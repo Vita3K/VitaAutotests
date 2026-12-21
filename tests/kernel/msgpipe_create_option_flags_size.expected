@@ -1,0 +1,9 @@
+flags 0x104: create: 0x00000000
+flags 0x104: delete: 0x00000000
+size 0x10: create: 0x00000000
+size 0x10: delete: 0x00000000
+size 0: create: 0x00000000
+size 0: delete: 0x00000000
+capability only: create: 0x00000000
+capability only: delete: 0x00000000
+DONE

@@ -1,0 +1,70 @@
+set up rendering: 0x00000000
+make the source memory: 0x00000000
+make the destination memory: 0x00000000
+linear to tiled 64x64: copy: 0x00000000
+linear to tiled 64x64: finish: 0x00000000
+linear to tiled 64x64: destination words changed: 0x00001000
+linear to tiled 64x64: pixels where a tiling in rows of the stride rounded up to 32 puts them: 0x00001000
+linear to tiled 64x64: pixels where a tiling in rows of the stride rounded down to 32 puts them: 0x00001000
+linear to tiled 64x64: source (0, 0) landed at index: 0x00000000
+linear to tiled 64x64: source (1, 0) landed at index: 0x00000001
+linear to tiled 64x64: source (0, 1) landed at index: 0x00000020
+linear to tiled 64x64: source (15, 15) landed at index: 0x000001EF
+linear to tiled 64x64: source (32, 0) landed at index: 0x00000400
+linear to tiled 64x64: source (0, 32) landed at index: 0x00000800
+linear to tiled 64x64: source (39, 39) landed at index: 0x00000CE7
+linear to tiled 64x64 at (32, 32), stride 128: copy: 0x805B0003
+linear to tiled 64x64 at (32, 32), stride 128: finish: 0x00000000
+linear to tiled 64x64, stride 128: copy: 0x805B0003
+linear to tiled 64x64, stride 128: finish: 0x00000000
+linear to tiled 32x32 at (32, 32), stride 64: copy: 0x805B0003
+linear to tiled 32x32 at (32, 32), stride 64: finish: 0x00000000
+linear to tiled 8x8 at (4, 4), stride 64: copy: 0x805B0005
+linear to tiled 8x8 at (4, 4), stride 64: finish: 0x00000000
+linear to tiled 40x40, stride 40: copy: 0x805B0005
+linear to tiled 40x40, stride 40: finish: 0x00000000
+linear to tiled 40x40, stride 64: copy: 0x805B0005
+linear to tiled 40x40, stride 64: finish: 0x00000000
+linear to swizzled 64x64: copy: 0x00000000
+linear to swizzled 64x64: finish: 0x00000000
+linear to swizzled 64x64: destination words changed: 0x00001000
+linear to swizzled 64x64: pixels where Morton order over the copy size puts them: 0x00001000
+linear to swizzled 64x64: pixels where Morton order over the stride squared puts them: 0x00001000
+linear to swizzled 64x64: source (0, 0) landed at index: 0x00000000
+linear to swizzled 64x64: source (1, 0) landed at index: 0x00000002
+linear to swizzled 64x64: source (0, 1) landed at index: 0x00000001
+linear to swizzled 64x64: source (15, 15) landed at index: 0x000000FF
+linear to swizzled 64x64: source (32, 0) landed at index: 0x00000800
+linear to swizzled 64x64: source (0, 32) landed at index: 0x00000400
+linear to swizzled 64x64: source (39, 39) landed at index: 0x00000C3F
+linear to swizzled 64x32: copy: 0x00000000
+linear to swizzled 64x32: finish: 0x00000000
+linear to swizzled 64x32: destination words changed: 0x00000800
+linear to swizzled 64x32: pixels where Morton order over the copy size puts them: 0x00000800
+linear to swizzled 64x32: pixels where Morton order over the stride squared puts them: 0x00000400
+linear to swizzled 64x32: source (0, 0) landed at index: 0x00000000
+linear to swizzled 64x32: source (1, 0) landed at index: 0x00000002
+linear to swizzled 64x32: source (0, 1) landed at index: 0x00000001
+linear to swizzled 64x32: source (15, 15) landed at index: 0x000000FF
+linear to swizzled 64x32: source (32, 0) landed at index: 0x00000400
+linear to swizzled 16x16 at (16, 16), stride 64: copy: 0x805B0003
+linear to swizzled 16x16 at (16, 16), stride 64: finish: 0x00000000
+linear to swizzled 16x16 at (16, 16), stride 16: copy: 0x805B0003
+linear to swizzled 16x16 at (16, 16), stride 16: finish: 0x00000000
+linear to swizzled 16x16, stride 64: copy: 0x805B0003
+linear to swizzled 16x16, stride 64: finish: 0x00000000
+tiled to linear 64x64: copy: 0x00000000
+tiled to linear 64x64: finish: 0x00000000
+tiled to linear 64x64: destination words changed: 0x00001000
+tiled to linear 64x64: pixels read from where the tiled model puts them: 0x00001000
+tiled to linear 64x64: index read for (1, 0): 0x00000001
+tiled to linear 64x64: index read for (0, 1): 0x00000020
+tiled to linear 64x64: index read for (32, 0): 0x00000400
+swizzled to linear 64x32: copy: 0x00000000
+swizzled to linear 64x32: finish: 0x00000000
+swizzled to linear 64x32: destination words changed: 0x00000800
+swizzled to linear 64x32: pixels read from where the Morton model puts them: 0x00000800
+swizzled to linear 64x32: index read for (1, 0): 0x00000002
+swizzled to linear 64x32: index read for (0, 1): 0x00000001
+swizzled to linear 64x32: index read for (32, 0): 0x00000400
+DONE
