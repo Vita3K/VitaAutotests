@@ -1,0 +1,258 @@
+set up rendering: 0x00000000
+create the color program: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+set up the color surface: 0x00000000
+set up the depth stencil surface: 0x00000000
+create the render target: 0x00000000
+control: scene 1 begin: 0x00000000
+control: scene 1 render: 0x00000000
+control: scene 1 P pixels: 0x00000000
+control: scene 1 G pixels: 0x00001000
+control: scene 1 X pixels: 0x00000000
+control: scene 1 map: GGGG/GGGG/GGGG/GGGG
+control: scene 2 begin: 0x00000000
+control: scene 2 render: 0x00000000
+control: scene 2 P pixels: 0x00000000
+control: scene 2 G pixels: 0x00001000
+control: scene 2 X pixels: 0x00000000
+control: scene 2 map: GGGG/GGGG/GGGG/GGGG
+viewport: scene 1 begin: 0x00000000
+viewport: scene 1 render: 0x00000000
+viewport: scene 1 P pixels: 0x00000C00
+viewport: scene 1 G pixels: 0x00000400
+viewport: scene 1 X pixels: 0x00000000
+viewport: scene 1 map: GGPP/GGPP/PPPP/PPPP
+viewport: scene 2 begin: 0x00000000
+viewport: scene 2 render: 0x00000000
+viewport: scene 2 P pixels: 0x00000000
+viewport: scene 2 G pixels: 0x00001000
+viewport: scene 2 X pixels: 0x00000000
+viewport: scene 2 map: GGGG/GGGG/GGGG/GGGG
+viewport disabled: scene 1 begin: 0x00000000
+viewport disabled: scene 1 render: 0x00000000
+viewport disabled: scene 1 P pixels: 0x00000FFF
+viewport disabled: scene 1 G pixels: 0x00000001
+viewport disabled: scene 1 first G pixel index: 0x00000000
+viewport disabled: scene 1 X pixels: 0x00000000
+viewport disabled: scene 1 map: +PPP/PPPP/PPPP/PPPP
+viewport disabled: scene 2 begin: 0x00000000
+viewport disabled: scene 2 render: 0x00000000
+viewport disabled: scene 2 P pixels: 0x00000FFF
+viewport disabled: scene 2 G pixels: 0x00000001
+viewport disabled: scene 2 first G pixel index: 0x00000000
+viewport disabled: scene 2 X pixels: 0x00000000
+viewport disabled: scene 2 map: +PPP/PPPP/PPPP/PPPP
+viewport enabled again: scene 1 begin: 0x00000000
+viewport enabled again: scene 1 render: 0x00000000
+viewport enabled again: scene 1 P pixels: 0x00000FFF
+viewport enabled again: scene 1 G pixels: 0x00000001
+viewport enabled again: scene 1 first G pixel index: 0x00000000
+viewport enabled again: scene 1 X pixels: 0x00000000
+viewport enabled again: scene 1 map: +PPP/PPPP/PPPP/PPPP
+viewport enabled again: scene 2 begin: 0x00000000
+viewport enabled again: scene 2 render: 0x00000000
+viewport enabled again: scene 2 P pixels: 0x00000000
+viewport enabled again: scene 2 G pixels: 0x00001000
+viewport enabled again: scene 2 X pixels: 0x00000000
+viewport enabled again: scene 2 map: GGGG/GGGG/GGGG/GGGG
+region clip: scene 1 begin: 0x00000000
+region clip: scene 1 render: 0x00000000
+region clip: scene 1 P pixels: 0x00000C00
+region clip: scene 1 G pixels: 0x00000400
+region clip: scene 1 X pixels: 0x00000000
+region clip: scene 1 map: PPGG/PPGG/PPPP/PPPP
+region clip: scene 2 begin: 0x00000000
+region clip: scene 2 render: 0x00000000
+region clip: scene 2 P pixels: 0x00000000
+region clip: scene 2 G pixels: 0x00001000
+region clip: scene 2 X pixels: 0x00000000
+region clip: scene 2 map: GGGG/GGGG/GGGG/GGGG
+cull clockwise: scene 1 begin: 0x00000000
+cull clockwise: scene 1 render: 0x00000000
+cull clockwise: scene 1 P pixels: 0x00000800
+cull clockwise: scene 1 G pixels: 0x00000800
+cull clockwise: scene 1 X pixels: 0x00000000
+cull clockwise: scene 1 map: PPGG/PPGG/PPGG/PPGG
+cull clockwise: scene 2 begin: 0x00000000
+cull clockwise: scene 2 render: 0x00000000
+cull clockwise: scene 2 P pixels: 0x00000800
+cull clockwise: scene 2 G pixels: 0x00000800
+cull clockwise: scene 2 X pixels: 0x00000000
+cull clockwise: scene 2 map: PPGG/PPGG/PPGG/PPGG
+front depth func never: scene 1 begin: 0x00000000
+front depth func never: scene 1 render: 0x00000000
+front depth func never: scene 1 P pixels: 0x00001000
+front depth func never: scene 1 G pixels: 0x00000000
+front depth func never: scene 1 X pixels: 0x00000000
+front depth func never: scene 1 map: PPPP/PPPP/PPPP/PPPP
+front depth func never: scene 2 begin: 0x00000000
+front depth func never: scene 2 render: 0x00000000
+front depth func never: scene 2 P pixels: 0x00001000
+front depth func never: scene 2 G pixels: 0x00000000
+front depth func never: scene 2 X pixels: 0x00000000
+front depth func never: scene 2 map: PPPP/PPPP/PPPP/PPPP
+front stencil func never: scene 1 begin: 0x00000000
+front stencil func never: scene 1 render: 0x00000000
+front stencil func never: scene 1 P pixels: 0x00001000
+front stencil func never: scene 1 G pixels: 0x00000000
+front stencil func never: scene 1 X pixels: 0x00000000
+front stencil func never: scene 1 map: PPPP/PPPP/PPPP/PPPP
+front stencil func never: scene 2 begin: 0x00000000
+front stencil func never: scene 2 render: 0x00000000
+front stencil func never: scene 2 P pixels: 0x00001000
+front stencil func never: scene 2 G pixels: 0x00000000
+front stencil func never: scene 2 X pixels: 0x00000000
+front stencil func never: scene 2 map: PPPP/PPPP/PPPP/PPPP
+front stencil equal: scene 1 begin: 0x00000000
+front stencil equal: scene 1 render: 0x00000000
+front stencil equal: scene 1 P pixels: 0x00000000
+front stencil equal: scene 1 G pixels: 0x00001000
+front stencil equal: scene 1 X pixels: 0x00000000
+front stencil equal: scene 1 map: GGGG/GGGG/GGGG/GGGG
+front stencil equal: scene 2 begin: 0x00000000
+front stencil equal: scene 2 render: 0x00000000
+front stencil equal: scene 2 P pixels: 0x00000000
+front stencil equal: scene 2 G pixels: 0x00001000
+front stencil equal: scene 2 X pixels: 0x00000000
+front stencil equal: scene 2 map: GGGG/GGGG/GGGG/GGGG
+front stencil ref: scene 1 begin: 0x00000000
+front stencil ref: scene 1 render: 0x00000000
+front stencil ref: scene 1 P pixels: 0x00001000
+front stencil ref: scene 1 G pixels: 0x00000000
+front stencil ref: scene 1 X pixels: 0x00000000
+front stencil ref: scene 1 map: PPPP/PPPP/PPPP/PPPP
+front stencil ref: scene 2 begin: 0x00000000
+front stencil ref: scene 2 render: 0x00000000
+front stencil ref: scene 2 P pixels: 0x00001000
+front stencil ref: scene 2 G pixels: 0x00000000
+front stencil ref: scene 2 X pixels: 0x00000000
+front stencil ref: scene 2 map: PPPP/PPPP/PPPP/PPPP
+two sided: scene 1 begin: 0x00000000
+two sided: scene 1 render: 0x00000000
+two sided: scene 1 P pixels: 0x00000800
+two sided: scene 1 G pixels: 0x00000800
+two sided: scene 1 X pixels: 0x00000000
+two sided: scene 1 map: GGPP/GGPP/GGPP/GGPP
+two sided: scene 2 begin: 0x00000000
+two sided: scene 2 render: 0x00000000
+two sided: scene 2 P pixels: 0x00000800
+two sided: scene 2 G pixels: 0x00000800
+two sided: scene 2 X pixels: 0x00000000
+two sided: scene 2 map: GGPP/GGPP/GGPP/GGPP
+back depth func: scene 1 begin: 0x00000000
+back depth func: scene 1 render: 0x00000000
+back depth func: scene 1 P pixels: 0x00000800
+back depth func: scene 1 G pixels: 0x00000800
+back depth func: scene 1 X pixels: 0x00000000
+back depth func: scene 1 map: GGPP/GGPP/GGPP/GGPP
+back depth func: scene 2 begin: 0x00000000
+back depth func: scene 2 render: 0x00000000
+back depth func: scene 2 P pixels: 0x00000800
+back depth func: scene 2 G pixels: 0x00000800
+back depth func: scene 2 X pixels: 0x00000000
+back depth func: scene 2 map: GGPP/GGPP/GGPP/GGPP
+two sided back depth func always: scene 1 begin: 0x00000000
+two sided back depth func always: scene 1 render: 0x00000000
+two sided back depth func always: scene 1 P pixels: 0x00000000
+two sided back depth func always: scene 1 G pixels: 0x00001000
+two sided back depth func always: scene 1 X pixels: 0x00000000
+two sided back depth func always: scene 1 map: GGGG/GGGG/GGGG/GGGG
+two sided back depth func always: scene 2 begin: 0x00000000
+two sided back depth func always: scene 2 render: 0x00000000
+two sided back depth func always: scene 2 P pixels: 0x00000000
+two sided back depth func always: scene 2 G pixels: 0x00001000
+two sided back depth func always: scene 2 X pixels: 0x00000000
+two sided back depth func always: scene 2 map: GGGG/GGGG/GGGG/GGGG
+front fragment program disabled: scene 1 begin: 0x00000000
+front fragment program disabled: scene 1 render: 0x00000000
+front fragment program disabled: scene 1 P pixels: 0x00001000
+front fragment program disabled: scene 1 G pixels: 0x00000000
+front fragment program disabled: scene 1 X pixels: 0x00000000
+front fragment program disabled: scene 1 map: PPPP/PPPP/PPPP/PPPP
+front fragment program disabled: scene 2 begin: 0x00000000
+front fragment program disabled: scene 2 render: 0x00000000
+front fragment program disabled: scene 2 P pixels: 0x00001000
+front fragment program disabled: scene 2 G pixels: 0x00000000
+front fragment program disabled: scene 2 X pixels: 0x00000000
+front fragment program disabled: scene 2 map: PPPP/PPPP/PPPP/PPPP
+region clip set between scenes: scene 1 begin: 0x00000000
+region clip set between scenes: scene 1 render: 0x00000000
+region clip set between scenes: scene 1 P pixels: 0x00000000
+region clip set between scenes: scene 1 G pixels: 0x00001000
+region clip set between scenes: scene 1 X pixels: 0x00000000
+region clip set between scenes: scene 1 map: GGGG/GGGG/GGGG/GGGG
+region clip set between scenes: scene 2 begin: 0x00000000
+region clip set between scenes: scene 2 render: 0x00000000
+region clip set between scenes: scene 2 P pixels: 0x00000000
+region clip set between scenes: scene 2 G pixels: 0x00001000
+region clip set between scenes: scene 2 X pixels: 0x00000000
+region clip set between scenes: scene 2 map: GGGG/GGGG/GGGG/GGGG
+viewport set between scenes: scene 1 begin: 0x00000000
+viewport set between scenes: scene 1 render: 0x00000000
+viewport set between scenes: scene 1 P pixels: 0x00000000
+viewport set between scenes: scene 1 G pixels: 0x00001000
+viewport set between scenes: scene 1 X pixels: 0x00000000
+viewport set between scenes: scene 1 map: GGGG/GGGG/GGGG/GGGG
+viewport set between scenes: scene 2 begin: 0x00000000
+viewport set between scenes: scene 2 render: 0x00000000
+viewport set between scenes: scene 2 P pixels: 0x00000000
+viewport set between scenes: scene 2 G pixels: 0x00001000
+viewport set between scenes: scene 2 X pixels: 0x00000000
+viewport set between scenes: scene 2 map: GGGG/GGGG/GGGG/GGGG
+cull clockwise set between scenes: scene 1 begin: 0x00000000
+cull clockwise set between scenes: scene 1 render: 0x00000000
+cull clockwise set between scenes: scene 1 P pixels: 0x00000000
+cull clockwise set between scenes: scene 1 G pixels: 0x00001000
+cull clockwise set between scenes: scene 1 X pixels: 0x00000000
+cull clockwise set between scenes: scene 1 map: GGGG/GGGG/GGGG/GGGG
+cull clockwise set between scenes: scene 2 begin: 0x00000000
+cull clockwise set between scenes: scene 2 render: 0x00000000
+cull clockwise set between scenes: scene 2 P pixels: 0x00000800
+cull clockwise set between scenes: scene 2 G pixels: 0x00000800
+cull clockwise set between scenes: scene 2 X pixels: 0x00000000
+cull clockwise set between scenes: scene 2 map: PPGG/PPGG/PPGG/PPGG
+viewport depth: scene 1 begin: 0x00000000
+viewport depth: scene 1 render: 0x00000000
+viewport depth: scene 1 P pixels: 0x00000000
+viewport depth: scene 1 G pixels: 0x00001000
+viewport depth: scene 1 X pixels: 0x00000000
+viewport depth: scene 1 map: GGGG/GGGG/GGGG/GGGG
+viewport depth: scene 2 begin: 0x00000000
+viewport depth: scene 2 render: 0x00000000
+viewport depth: scene 2 P pixels: 0x00001000
+viewport depth: scene 2 G pixels: 0x00000000
+viewport depth: scene 2 X pixels: 0x00000000
+viewport depth: scene 2 map: PPPP/PPPP/PPPP/PPPP
+valid region: scene 1 begin: 0x00000000
+valid region: scene 1 render: 0x00000000
+valid region: scene 1 P pixels: 0x00000000
+valid region: scene 1 G pixels: 0x00001000
+valid region: scene 1 X pixels: 0x00000000
+valid region: scene 1 map: GGGG/GGGG/GGGG/GGGG
+valid region: scene 2 begin: 0x00000000
+valid region: scene 2 render: 0x00000000
+valid region: scene 2 P pixels: 0x00000F00
+valid region: scene 2 G pixels: 0x00000100
+valid region: scene 2 X pixels: 0x00000000
+valid region: scene 2 map: GPPP/PPPP/PPPP/PPPP
+viewport across a mid scene flush: scene 1 begin: 0x00000000
+viewport across a mid scene flush: scene 1 render: 0x00000000
+viewport across a mid scene flush: mid scene flush: 0x00000000
+viewport across a mid scene flush: scene 1 P pixels: 0x00000C00
+viewport across a mid scene flush: scene 1 G pixels: 0x00000300
+viewport across a mid scene flush: scene 1 R pixels: 0x00000100
+viewport across a mid scene flush: scene 1 X pixels: 0x00000000
+viewport across a mid scene flush: scene 1 map: ++PP/GGPP/PPPP/PPPP
+region clip across a mid scene flush: scene 1 begin: 0x00000000
+region clip across a mid scene flush: scene 1 render: 0x00000000
+region clip across a mid scene flush: mid scene flush: 0x00000000
+region clip across a mid scene flush: scene 1 P pixels: 0x00000C00
+region clip across a mid scene flush: scene 1 G pixels: 0x00000200
+region clip across a mid scene flush: scene 1 R pixels: 0x00000200
+region clip across a mid scene flush: scene 1 X pixels: 0x00000000
+region clip across a mid scene flush: scene 1 map: PPRR/PPGG/PPPP/PPPP
+destroy the render target: 0x00000000
+free the color memory: 0x00000000
+free the depth memory: 0x00000000
+DONE

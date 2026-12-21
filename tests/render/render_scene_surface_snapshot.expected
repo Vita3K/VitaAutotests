@@ -1,0 +1,239 @@
+set up rendering: 0x00000000
+make the color program: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+color surface init on data A: 0x00000000
+color surface init on data B: 0x00000000
+depth stencil surface init: 0x00000000
+create the render target: 0x00000000
+no change: begin scene: 0x00000000
+no change: render: 0x00000000
+no change: data A red words: 0x00000100
+no change: data A swapped red words: 0x00000000
+no change: data A fill words: 0x00000F00
+no change: data A other words: 0x00000000
+no change: data A first red index: 0x00000208
+no change: data A last red index: 0x000005D7
+no change: data B red words: 0x00000000
+no change: data B swapped red words: 0x00000000
+no change: data B fill words: 0x00001000
+no change: data B other words: 0x00000000
+no change: changed words outside A and B: 0x00000000
+data B before begin: begin scene: 0x00000000
+data B before begin: surface call: 0x00000000
+data B before begin: render: 0x00000000
+data B before begin: data A red words: 0x00000000
+data B before begin: data A swapped red words: 0x00000000
+data B before begin: data A fill words: 0x00001000
+data B before begin: data A other words: 0x00000000
+data B before begin: data B red words: 0x00000100
+data B before begin: data B swapped red words: 0x00000000
+data B before begin: data B fill words: 0x00000F00
+data B before begin: data B other words: 0x00000000
+data B before begin: data B first red index: 0x00000208
+data B before begin: data B last red index: 0x000005D7
+data B before begin: changed words outside A and B: 0x00000000
+data B after begin: begin scene: 0x00000000
+data B after begin: surface call: 0x00000000
+data B after begin: render: 0x00000000
+data B after begin: data A red words: 0x00000100
+data B after begin: data A swapped red words: 0x00000000
+data B after begin: data A fill words: 0x00000F00
+data B after begin: data A other words: 0x00000000
+data B after begin: data A first red index: 0x00000208
+data B after begin: data A last red index: 0x000005D7
+data B after begin: data B red words: 0x00000000
+data B after begin: data B swapped red words: 0x00000000
+data B after begin: data B fill words: 0x00001000
+data B after begin: data B other words: 0x00000000
+data B after begin: changed words outside A and B: 0x00000000
+data B after the draw: begin scene: 0x00000000
+data B after the draw: surface call: 0x00000000
+data B after the draw: render: 0x00000000
+data B after the draw: data A red words: 0x00000100
+data B after the draw: data A swapped red words: 0x00000000
+data B after the draw: data A fill words: 0x00000F00
+data B after the draw: data A other words: 0x00000000
+data B after the draw: data A first red index: 0x00000208
+data B after the draw: data A last red index: 0x000005D7
+data B after the draw: data B red words: 0x00000000
+data B after the draw: data B swapped red words: 0x00000000
+data B after the draw: data B fill words: 0x00001000
+data B after the draw: data B other words: 0x00000000
+data B after the draw: changed words outside A and B: 0x00000000
+clip before begin: begin scene: 0x00000000
+clip before begin: render: 0x00000000
+clip before begin: data A red words: 0x00000040
+clip before begin: data A swapped red words: 0x00000000
+clip before begin: data A fill words: 0x00000FC0
+clip before begin: data A other words: 0x00000000
+clip before begin: data A first red index: 0x00000208
+clip before begin: data A last red index: 0x000003CF
+clip before begin: data B red words: 0x00000000
+clip before begin: data B swapped red words: 0x00000000
+clip before begin: data B fill words: 0x00001000
+clip before begin: data B other words: 0x00000000
+clip before begin: changed words outside A and B: 0x00000000
+clip after begin: begin scene: 0x00000000
+clip after begin: render: 0x00000000
+clip after begin: data A red words: 0x00000100
+clip after begin: data A swapped red words: 0x00000000
+clip after begin: data A fill words: 0x00000F00
+clip after begin: data A other words: 0x00000000
+clip after begin: data A first red index: 0x00000208
+clip after begin: data A last red index: 0x000005D7
+clip after begin: data B red words: 0x00000000
+clip after begin: data B swapped red words: 0x00000000
+clip after begin: data B fill words: 0x00001000
+clip after begin: data B other words: 0x00000000
+clip after begin: changed words outside A and B: 0x00000000
+clip (0, 0, 4096, 4096) before begin: begin scene: 0x00000000
+clip (0, 0, 4096, 4096) before begin: render: 0x00000000
+clip (0, 0, 4096, 4096) before begin: data A red words: 0x00000000
+clip (0, 0, 4096, 4096) before begin: data A swapped red words: 0x00000000
+clip (0, 0, 4096, 4096) before begin: data A fill words: 0x00001000
+clip (0, 0, 4096, 4096) before begin: data A other words: 0x00000000
+clip (0, 0, 4096, 4096) before begin: data B red words: 0x00000000
+clip (0, 0, 4096, 4096) before begin: data B swapped red words: 0x00000000
+clip (0, 0, 4096, 4096) before begin: data B fill words: 0x00001000
+clip (0, 0, 4096, 4096) before begin: data B other words: 0x00000000
+clip (0, 0, 4096, 4096) before begin: changed words outside A and B: 0x00000000
+copy of a B surface after begin: begin scene: 0x00000000
+copy of a B surface after begin: render: 0x00000000
+copy of a B surface after begin: data A red words: 0x00000100
+copy of a B surface after begin: data A swapped red words: 0x00000000
+copy of a B surface after begin: data A fill words: 0x00000F00
+copy of a B surface after begin: data A other words: 0x00000000
+copy of a B surface after begin: data A first red index: 0x00000208
+copy of a B surface after begin: data A last red index: 0x000005D7
+copy of a B surface after begin: data B red words: 0x00000000
+copy of a B surface after begin: data B swapped red words: 0x00000000
+copy of a B surface after begin: data B fill words: 0x00001000
+copy of a B surface after begin: data B other words: 0x00000000
+copy of a B surface after begin: changed words outside A and B: 0x00000000
+disabled after begin: begin scene: 0x00000000
+disabled after begin: surface call: 0x00000000
+disabled after begin: render: 0x00000000
+disabled after begin: data A red words: 0x00000100
+disabled after begin: data A swapped red words: 0x00000000
+disabled after begin: data A fill words: 0x00000F00
+disabled after begin: data A other words: 0x00000000
+disabled after begin: data A first red index: 0x00000208
+disabled after begin: data A last red index: 0x000005D7
+disabled after begin: data B red words: 0x00000000
+disabled after begin: data B swapped red words: 0x00000000
+disabled after begin: data B fill words: 0x00001000
+disabled after begin: data B other words: 0x00000000
+disabled after begin: changed words outside A and B: 0x00000000
+format before begin: begin scene: 0x00000000
+format before begin: surface call: 0x00000000
+format before begin: render: 0x00000000
+format before begin: data A red words: 0x00000000
+format before begin: data A swapped red words: 0x00000100
+format before begin: data A fill words: 0x00000F00
+format before begin: data A other words: 0x00000000
+format before begin: data B red words: 0x00000000
+format before begin: data B swapped red words: 0x00000000
+format before begin: data B fill words: 0x00001000
+format before begin: data B other words: 0x00000000
+format before begin: changed words outside A and B: 0x00000000
+format after begin: begin scene: 0x00000000
+format after begin: surface call: 0x00000000
+format after begin: render: 0x00000000
+format after begin: data A red words: 0x00000100
+format after begin: data A swapped red words: 0x00000000
+format after begin: data A fill words: 0x00000F00
+format after begin: data A other words: 0x00000000
+format after begin: data A first red index: 0x00000208
+format after begin: data A last red index: 0x000005D7
+format after begin: data B red words: 0x00000000
+format after begin: data B swapped red words: 0x00000000
+format after begin: data B fill words: 0x00001000
+format after begin: data B other words: 0x00000000
+format after begin: changed words outside A and B: 0x00000000
+depth control: begin scene: 0x00000000
+depth control: render: 0x00000000
+depth control: data A red words: 0x00000100
+depth control: data A fill words: 0x00000F00
+depth control: data A other words: 0x00000000
+depth control: depth fill elements: 0x00000C00
+depth control: depth elements of 0.25: 0x00000100
+depth control: depth elements of 1: 0x00000300
+depth control: depth elements of 0.5: 0x00000000
+depth control: depth other elements: 0x00000000
+depth control: changed depth elements outside tile (0, 0): 0x00000000
+depth control: changed depth words past the surface: 0x00000000
+force store on after begin: begin scene: 0x00000000
+force store on after begin: render: 0x00000000
+force store on after begin: data A red words: 0x00000100
+force store on after begin: data A fill words: 0x00000F00
+force store on after begin: data A other words: 0x00000000
+force store on after begin: depth fill elements: 0x00001000
+force store on after begin: depth elements of 0.25: 0x00000000
+force store on after begin: depth elements of 1: 0x00000000
+force store on after begin: depth elements of 0.5: 0x00000000
+force store on after begin: depth other elements: 0x00000000
+force store on after begin: changed depth elements outside tile (0, 0): 0x00000000
+force store on after begin: changed depth words past the surface: 0x00000000
+force store off after begin: begin scene: 0x00000000
+force store off after begin: render: 0x00000000
+force store off after begin: data A red words: 0x00000100
+force store off after begin: data A fill words: 0x00000F00
+force store off after begin: data A other words: 0x00000000
+force store off after begin: depth fill elements: 0x00000C00
+force store off after begin: depth elements of 0.25: 0x00000100
+force store off after begin: depth elements of 1: 0x00000300
+force store off after begin: depth elements of 0.5: 0x00000000
+force store off after begin: depth other elements: 0x00000000
+force store off after begin: changed depth elements outside tile (0, 0): 0x00000000
+force store off after begin: changed depth words past the surface: 0x00000000
+background 0.5 before begin: begin scene: 0x00000000
+background 0.5 before begin: render: 0x00000000
+background 0.5 before begin: data A red words: 0x00000100
+background 0.5 before begin: data A fill words: 0x00000F00
+background 0.5 before begin: data A other words: 0x00000000
+background 0.5 before begin: depth fill elements: 0x00000C00
+background 0.5 before begin: depth elements of 0.25: 0x00000100
+background 0.5 before begin: depth elements of 1: 0x00000000
+background 0.5 before begin: depth elements of 0.5: 0x00000300
+background 0.5 before begin: depth other elements: 0x00000000
+background 0.5 before begin: changed depth elements outside tile (0, 0): 0x00000000
+background 0.5 before begin: changed depth words past the surface: 0x00000000
+background 0.5 after begin: begin scene: 0x00000000
+background 0.5 after begin: render: 0x00000000
+background 0.5 after begin: data A red words: 0x00000100
+background 0.5 after begin: data A fill words: 0x00000F00
+background 0.5 after begin: data A other words: 0x00000000
+background 0.5 after begin: depth fill elements: 0x00000C00
+background 0.5 after begin: depth elements of 0.25: 0x00000100
+background 0.5 after begin: depth elements of 1: 0x00000300
+background 0.5 after begin: depth elements of 0.5: 0x00000000
+background 0.5 after begin: depth other elements: 0x00000000
+background 0.5 after begin: changed depth elements outside tile (0, 0): 0x00000000
+background 0.5 after begin: changed depth words past the surface: 0x00000000
+force load on after begin: begin scene: 0x00000000
+force load on after begin: render: 0x00000000
+force load on after begin: data A red words: 0x00000100
+force load on after begin: data A fill words: 0x00000F00
+force load on after begin: data A other words: 0x00000000
+force load on after begin: depth fill elements: 0x00000C00
+force load on after begin: depth elements of 0.25: 0x00000100
+force load on after begin: depth elements of 1: 0x00000300
+force load on after begin: depth elements of 0.5: 0x00000000
+force load on after begin: depth other elements: 0x00000000
+force load on after begin: changed depth elements outside tile (0, 0): 0x00000000
+force load on after begin: changed depth words past the surface: 0x00000000
+depth data moved after begin: begin scene: 0x00000000
+depth data moved after begin: surface call: 0x00000000
+depth data moved after begin: render: 0x00000000
+depth data moved after begin: data A red words: 0x00000100
+depth data moved after begin: data A fill words: 0x00000F00
+depth data moved after begin: data A other words: 0x00000000
+depth data moved after begin: depth fill elements: 0x00000C00
+depth data moved after begin: depth elements of 0.25: 0x00000100
+depth data moved after begin: depth elements of 1: 0x00000300
+depth data moved after begin: depth elements of 0.5: 0x00000000
+depth data moved after begin: depth other elements: 0x00000000
+depth data moved after begin: changed depth elements outside tile (0, 0): 0x00000000
+depth data moved after begin: changed depth words past the surface: 0x00000000
+DONE
