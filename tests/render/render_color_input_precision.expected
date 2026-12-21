@@ -1,0 +1,81 @@
+set up rendering: 0x00000000
+set up an F16F16F16F16 color surface: 0x00000000
+make the clear program: 0x00000001
+float color 0.5: register 0: 0x3F008000
+float color 0.5: register 1: 0x00000000
+float color 0.3: register 0: 0x3E9A9A00
+float color 0.3: register 1: 0x00000000
+float color 0.1: register 0: 0x3DD0D000
+float color 0.1: register 1: 0x00000000
+float color 0.001: register 0: 0x00000000
+float color 0.001: register 1: 0x00000000
+float color 1.5: register 0: 0x3F800000
+float color 1.5: register 1: 0x00000000
+float color 100: register 0: 0x3F800000
+float color 100: register 1: 0x00000000
+float color 0: register 0: 0x00000000
+float color 0: register 1: 0x00000000
+float strip pixel 0: register 0: 0x3B000000
+float strip pixel 0: register 1: 0x3F7F8000
+float strip pixel 1: register 0: 0x3BC00000
+float strip pixel 1: register 1: 0x3F7E8000
+float strip pixel 100: register 0: 0x3EC90000
+float strip pixel 100: register 1: 0x3F1B8000
+float strip pixel 255: register 0: 0x3F7F8000
+float strip pixel 255: register 1: 0x3B000000
+half color 0.5: register 0: 0x00003804
+half color 0.5: register 1: 0x3C003404
+half color 0.3: register 0: 0x000034D4
+half color 0.3: register 1: 0x3C003404
+half color 0.1: register 0: 0x00002E86
+half color 0.1: register 1: 0x3C003404
+half color 0.001: register 0: 0x00000000
+half color 0.001: register 1: 0x3C003404
+half color 1.5: register 0: 0x00003C00
+half color 1.5: register 1: 0x3C003404
+half color 100: register 0: 0x00003C00
+half color 100: register 1: 0x3C003404
+half color 0: register 0: 0x00000000
+half color 0: register 1: 0x3C003404
+half strip pixel 0: register 0: 0x3BFC1800
+half strip pixel 0: register 1: 0x3C003404
+half strip pixel 1: register 0: 0x3BF41E00
+half strip pixel 1: register 1: 0x3C003404
+half strip pixel 100: register 0: 0x38DC3648
+half strip pixel 100: register 1: 0x3C003404
+half strip pixel 255: register 0: 0x18003BFC
+half strip pixel 255: register 1: 0x3C003404
+fixed color 0.5: register 0: 0xC4000080
+fixed color 0.5: register 1: 0x0000003F
+fixed color 0.3: register 0: 0xC400004D
+fixed color 0.3: register 1: 0x0000003F
+fixed color 0.1: register 0: 0xC400001A
+fixed color 0.1: register 1: 0x0000003F
+fixed color 0.001: register 0: 0xC4000000
+fixed color 0.001: register 1: 0x0000003F
+fixed color 1.5: register 0: 0xC40000FF
+fixed color 1.5: register 1: 0x0000003F
+fixed color 100: register 0: 0xC40000FF
+fixed color 100: register 1: 0x0000003F
+fixed color 0: register 0: 0xC4000000
+fixed color 0: register 1: 0x0000003F
+fixed strip pixel 0: register 0: 0xC403FC00
+fixed strip pixel 0: register 1: 0x0000003F
+fixed strip pixel 1: register 0: 0xC403F801
+fixed strip pixel 1: register 1: 0x0000003F
+fixed strip pixel 100: register 0: 0xC4026C64
+fixed strip pixel 100: register 1: 0x0000003F
+fixed strip pixel 255: register 0: 0xC40000FF
+fixed strip pixel 255: register 1: 0x0000003F
+uchar color 0.5: register 0: 0xFF400080
+uchar color 0.3: register 0: 0xFF40004D
+uchar color 0.1: register 0: 0xFF40001A
+uchar color 0.001: register 0: 0xFF400000
+uchar color 1.5: register 0: 0xFF4000FF
+uchar color 100: register 0: 0xFF4000FF
+uchar color 0: register 0: 0xFF400000
+uchar strip pixel 0: register 0: 0xFF40FF00
+uchar strip pixel 1: register 0: 0xFF40FE01
+uchar strip pixel 100: register 0: 0xFF409B64
+uchar strip pixel 255: register 0: 0xFF4000FF
+DONE
