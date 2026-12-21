@@ -1,0 +1,93 @@
+set up rendering: 0x00000000
+set up an F16F16F16F16 color surface: 0x00000000
+make the half fragment programs: 0x00000001
+uniform 0: red, green: 0x00008000
+uniform 0: blue, alpha: 0x34003C00
+uniform 0.5: red, green: 0x3800B800
+uniform 0.5: blue, alpha: 0x34003C00
+uniform 1.5: red, green: 0x3E00BE00
+uniform 1.5: blue, alpha: 0x34003C00
+uniform 100: red, green: 0x5640D640
+uniform 100: blue, alpha: 0x34003C00
+uniform 1000.1: red, green: 0x63D0E3D0
+uniform 1000.1: blue, alpha: 0x34003C00
+uniform 65504: red, green: 0x7BFFFBFF
+uniform 65504: blue, alpha: 0x34003C00
+uniform 65519: red, green: 0x7BFFFBFF
+uniform 65519: blue, alpha: 0x34003C00
+uniform 65520: red, green: 0x7C00FC00
+uniform 65520: blue, alpha: 0x34003C00
+uniform 65521: red, green: 0x7C00FC00
+uniform 65521: blue, alpha: 0x34003C00
+uniform 65535: red, green: 0x7C00FC00
+uniform 65535: blue, alpha: 0x34003C00
+uniform 65536: red, green: 0x7BFFFBFF
+uniform 65536: blue, alpha: 0x34003C00
+uniform 65537: red, green: 0x7BFFFBFF
+uniform 65537: blue, alpha: 0x34003C00
+uniform 131072: red, green: 0x7BFFFBFF
+uniform 131072: blue, alpha: 0x34003C00
+uniform 70000: red, green: 0x7BFFFBFF
+uniform 70000: blue, alpha: 0x34003C00
+uniform 1e6: red, green: 0x7BFFFBFF
+uniform 1e6: blue, alpha: 0x34003C00
+uniform 1e30: red, green: 0x7BFFFBFF
+uniform 1e30: blue, alpha: 0x34003C00
+uniform inf: red, green: 0x7C00FC00
+uniform inf: blue, alpha: 0x34003C00
+uniform nan: red, green: 0x7FFFFFFF
+uniform nan: blue, alpha: 0x34003C00
+uniform 6.1e-5: red, green: 0x03FF83FF
+uniform 6.1e-5: blue, alpha: 0x34003C00
+uniform 6e-8: red, green: 0x00018001
+uniform 6e-8: blue, alpha: 0x34003C00
+uniform 2e-8: red, green: 0x00008000
+uniform 2e-8: blue, alpha: 0x34003C00
+uniform 1e-10: red, green: 0x00008000
+uniform 1e-10: blue, alpha: 0x34003C00
+draw the vertex colors: 0x00000000
+vertex color 0: red, green: 0x00000000
+vertex color 0: blue, alpha: 0x34043C00
+vertex color 0.5: red, green: 0x38040000
+vertex color 0.5: blue, alpha: 0x34043C00
+vertex color 1.5: red, green: 0x3C000000
+vertex color 1.5: blue, alpha: 0x34043C00
+vertex color 100: red, green: 0x3C000000
+vertex color 100: blue, alpha: 0x34043C00
+vertex color 1000.1: red, green: 0x3C000000
+vertex color 1000.1: blue, alpha: 0x34043C00
+vertex color 65504: red, green: 0x3C000000
+vertex color 65504: blue, alpha: 0x34043C00
+vertex color 65519: red, green: 0x3C000000
+vertex color 65519: blue, alpha: 0x34043C00
+vertex color 65520: red, green: 0x3C000000
+vertex color 65520: blue, alpha: 0x34043C00
+vertex color 65521: red, green: 0x3C000000
+vertex color 65521: blue, alpha: 0x34043C00
+vertex color 65535: red, green: 0x3C000000
+vertex color 65535: blue, alpha: 0x34043C00
+vertex color 65536: red, green: 0x3C000000
+vertex color 65536: blue, alpha: 0x34043C00
+vertex color 65537: red, green: 0x3C000000
+vertex color 65537: blue, alpha: 0x34043C00
+vertex color 131072: red, green: 0x3C000000
+vertex color 131072: blue, alpha: 0x34043C00
+vertex color 70000: red, green: 0x3C000000
+vertex color 70000: blue, alpha: 0x34043C00
+vertex color 1e6: red, green: 0x3C000000
+vertex color 1e6: blue, alpha: 0x34043C00
+vertex color 1e30: red, green: 0x3C000000
+vertex color 1e30: blue, alpha: 0x34043C00
+vertex color inf: red, green: 0x3C000000
+vertex color inf: blue, alpha: 0x34043C00
+vertex color nan: red, green: 0x3C000000
+vertex color nan: blue, alpha: 0x34043C00
+vertex color 6.1e-5: red, green: 0x00000000
+vertex color 6.1e-5: blue, alpha: 0x34043C00
+vertex color 6e-8: red, green: 0x00000000
+vertex color 6e-8: blue, alpha: 0x34043C00
+vertex color 2e-8: red, green: 0x00000000
+vertex color 2e-8: blue, alpha: 0x34043C00
+vertex color 1e-10: red, green: 0x00000000
+vertex color 1e-10: blue, alpha: 0x34043C00
+DONE
