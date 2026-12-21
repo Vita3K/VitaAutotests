@@ -1,0 +1,55 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+1x: create the render target: 0x00000000
+1x: make the color program: 0x00000000
+2x: create the render target: 0x00000000
+2x: make the color program: 0x00000000
+4x: create the render target: 0x00000000
+4x: make the color program: 0x00000000
+4x none: init: 0x00000000
+4x none: begin: 0x00000000
+4x none: end: 0x00000000
+4x none: pixel (2, 2), surface pixel (0, 0): 0xFF000010
+4x none: pixel (2, 2), surface pixel (1, 0): 0xFF000020
+4x none: pixel (2, 2), surface pixel (0, 1): 0xFF000030
+4x none: pixel (2, 2), surface pixel (1, 1): 0xFF000040
+4x downscale: init: 0x00000000
+4x downscale: begin: 0x00000000
+4x downscale: end: 0x00000000
+4x downscale: placement 0, red steps 1 1 0 2: 0xFF80A141
+4x downscale: placement 1, red steps 1 0 1 2: 0xFF80A141
+4x downscale: placement 2, red steps 1 0 2 1: 0xFF80A141
+4x downscale: placement 3, red steps 0 1 1 2: 0xFF80A141
+4x downscale: placement 4, red steps 0 1 2 1: 0xFF80A141
+4x downscale: placement 5, red steps 0 2 1 1: 0xFF80A141
+4x downscale: placement 6, red steps 1 1 2 0: 0xFF80A141
+4x downscale: placement 7, red steps 1 2 1 0: 0xFF80A141
+4x downscale: placement 8, red steps 1 2 0 1: 0xFF80A141
+4x downscale: placement 9, red steps 2 1 1 0: 0xFF80A141
+4x downscale: placement 10, red steps 2 1 0 1: 0xFF80A141
+4x downscale: placement 11, red steps 2 0 1 1: 0xFF80A141
+4x downscale: all samples red 41: 0xFF80A141
+4x downscale: all samples red 40: 0xFF80A040
+4x downscale: all samples red 42: 0xFF80A242
+4x downscale: all samples red 00: 0xFF800000
+2x downscale: init: 0x00000000
+2x downscale: begin: 0x00000000
+2x downscale: end: 0x00000000
+2x downscale: red 41 on s0, 40 on s1: 0xFF80A040
+2x downscale: red 41 on s1, 40 on s0: 0xFF80A040
+1x downscale: init: 0x00000000
+1x downscale: begin: 0x00000000
+1x downscale: end: 0x00000000
+1x downscale: placement 0, red steps 1 1 0 2: 0xFF80A141
+1x downscale: placement 1, red steps 1 0 1 2: 0xFF80A141
+1x downscale: placement 2, red steps 1 0 2 1: 0xFF80A141
+1x downscale: placement 3, red steps 0 1 1 2: 0xFF80A141
+1x downscale: placement 4, red steps 0 1 2 1: 0xFF80A141
+1x downscale: placement 5, red steps 0 2 1 1: 0xFF80A141
+1x downscale: placement 6, red steps 1 1 2 0: 0xFF80A141
+1x downscale: placement 7, red steps 1 2 1 0: 0xFF80A141
+1x downscale: placement 8, red steps 1 2 0 1: 0xFF80A141
+1x downscale: placement 9, red steps 2 1 1 0: 0xFF80A141
+1x downscale: placement 10, red steps 2 1 0 1: 0xFF80A141
+1x downscale: placement 11, red steps 2 0 1 1: 0xFF80A141
+DONE
