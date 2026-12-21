@@ -1,0 +1,137 @@
+set up rendering: 0x00000000
+make the color program: 0x00000001
+limit: render targets made: 0x0000002F
+limit: stopped at the cap: 0x00000000
+limit: the failing create: 0x805B0027
+limit: main memory taken with all of them alive: 0x00300000
+limit: one more create: 0x805B0027
+limit: a 2 by 2 macrotile target: create: 0x805B0027
+limit: a 1 by 1 macrotile target: create: 0x805B0003
+limit: destroy the first one: 0x00000000
+limit: create after the destroy: 0x00000000
+limit: create after that: 0x805B0027
+limit: destroys that failed: 0x00000000
+limit: a new one after destroying them all: create: 0x00000000
+limit: a new one after destroying them all: destroy it: 0x00000000
+limit: main memory taken after destroying them all: 0x00000000
+flags 0x0000, 1536 by 512: the size: 0x00043000
+flags 0x0000, 1536 by 512: create: 0x00000000
+flags 0x0000, 1536 by 512: destroy it: 0x00000000
+flags 0x1202, 1536 by 512: the size: 0x00053000
+flags 0x1202, 1536 by 512: create: 0x00000000
+flags 0x1202, 1536 by 512: destroy it: 0x00000000
+flags 0x1302, 1536 by 512: the size: 0x0008D000
+flags 0x1302, 1536 by 512: create: 0x00000000
+flags 0x1302, 1536 by 512: destroy it: 0x00000000
+flags 0x2202, 1536 by 512: the size: 0x00043000
+flags 0x2202, 1536 by 512: create: 0x00000000
+flags 0x2202, 1536 by 512: destroy it: 0x00000000
+flags 0x2302, 1536 by 512: the size: 0x0005D000
+flags 0x2302, 1536 by 512: create: 0x00000000
+flags 0x2302, 1536 by 512: destroy it: 0x00000000
+flags 0x2402, 1536 by 512: the size: 0x00053000
+flags 0x2402, 1536 by 512: create: 0x00000000
+flags 0x2402, 1536 by 512: destroy it: 0x00000000
+flags 0x4402, 1536 by 512: the size: 0x00043000
+flags 0x4402, 1536 by 512: create: 0x00000000
+flags 0x4402, 1536 by 512: destroy it: 0x00000000
+flags 0x4102, 1024 by 512: the size: 0x000BD000
+flags 0x4102, 1024 by 512: create: 0x00000000
+flags 0x4102, 1024 by 512: destroy it: 0x00000000
+flags 0x1402, 512 by 1024: the size: 0x000BD000
+flags 0x1402, 512 by 1024: create: 0x00000000
+flags 0x1402, 512 by 1024: destroy it: 0x00000000
+flags 0x1102, 512 by 512: the size error: 0x805B0003
+flags 0x1102, 512 by 512: create: 0x805B0003
+flags 0x1502, 640 by 128: the size error: 0x805B0003
+flags 0x1502, 640 by 128: create: 0x805B0003
+flags 0x2002, 512 by 256: the size error: 0x805B0003
+flags 0x2002, 512 by 256: create: 0x805B0003
+flags 0x2202, 960 by 544: the size error: 0x805B0003
+flags 0x2202, 960 by 544: create: 0x805B0003
+flags 0x4402, 512 by 512: the size: 0x00015000
+flags 0x4402, 512 by 512: create: 0x00000000
+flags 0x4402, 512 by 512: destroy it: 0x00000000
+flags 0x4402, 4096 by 4096: the size: 0x00213000
+flags 0x4402, 4096 by 4096: create: 0x00000000
+flags 0x4402, 4096 by 4096: destroy it: 0x00000000
+flags 0x2202, 256 by 256: the size: 0x0000B000
+flags 0x2202, 256 by 256: create: 0x00000000
+flags 0x2202, 256 by 256: destroy it: 0x00000000
+flags 0x0000, 256 by 256: the size: 0x00015000
+flags 0x0000, 256 by 256: create: 0x00000000
+flags 0x0000, 256 by 256: destroy it: 0x00000000
+flags 0x0000, 512 by 512: the size: 0x00015000
+flags 0x0000, 512 by 512: create: 0x00000000
+flags 0x0000, 512 by 512: destroy it: 0x00000000
+scenes: make the surface memory: 0x00000000
+scenes: color surface init: 0x00000000
+scenes: make the render target with no flags: 0x00000000
+scenes: make the render target with 2 by 2 macrotiles: 0x00000000
+no flags, no region: begin scene: 0x00000000
+no flags, no region: render: 0x00000000
+no flags, no region: top left red pixels: 0x00004000
+no flags, no region: bottom left green pixels: 0x00004000
+no flags, no region: top right blue pixels: 0x00004000
+no flags, no region: bottom right white pixels: 0x00004000
+no flags, no region: 0 pixels: 0x00000000
+no flags, no region: other pixels: 0x00000000
+no flags, region (255, 255): begin scene: 0x00000000
+no flags, region (255, 255): render: 0x00000000
+no flags, region (255, 255): top left red pixels: 0x00004000
+no flags, region (255, 255): bottom left green pixels: 0x00004000
+no flags, region (255, 255): top right blue pixels: 0x00004000
+no flags, region (255, 255): bottom right white pixels: 0x00004000
+no flags, region (255, 255): 0 pixels: 0x00000000
+no flags, region (255, 255): other pixels: 0x00000000
+no flags, region (127, 127): begin scene: 0x00000000
+no flags, region (127, 127): render: 0x00000000
+no flags, region (127, 127): top left red pixels: 0x00004000
+no flags, region (127, 127): bottom left green pixels: 0x00000000
+no flags, region (127, 127): top right blue pixels: 0x00000000
+no flags, region (127, 127): bottom right white pixels: 0x00000000
+no flags, region (127, 127): 0 pixels: 0x0000C000
+no flags, region (127, 127): other pixels: 0x00000000
+no flags, region (127, 255): begin scene: 0x00000000
+no flags, region (127, 255): render: 0x00000000
+no flags, region (127, 255): top left red pixels: 0x00004000
+no flags, region (127, 255): bottom left green pixels: 0x00004000
+no flags, region (127, 255): top right blue pixels: 0x00000000
+no flags, region (127, 255): bottom right white pixels: 0x00000000
+no flags, region (127, 255): 0 pixels: 0x00008000
+no flags, region (127, 255): other pixels: 0x00000000
+no flags, region (255, 127): begin scene: 0x00000000
+no flags, region (255, 127): render: 0x00000000
+no flags, region (255, 127): top left red pixels: 0x00004000
+no flags, region (255, 127): bottom left green pixels: 0x00000000
+no flags, region (255, 127): top right blue pixels: 0x00004000
+no flags, region (255, 127): bottom right white pixels: 0x00000000
+no flags, region (255, 127): 0 pixels: 0x00008000
+no flags, region (255, 127): other pixels: 0x00000000
+no flags, region (256, 255): begin scene: 0x805B0003
+2 by 2 macrotiles, no region: begin scene: 0x00000000
+2 by 2 macrotiles, no region: render: 0x00000000
+2 by 2 macrotiles, no region: top left red pixels: 0x00004000
+2 by 2 macrotiles, no region: bottom left green pixels: 0x00004000
+2 by 2 macrotiles, no region: top right blue pixels: 0x00004000
+2 by 2 macrotiles, no region: bottom right white pixels: 0x00004000
+2 by 2 macrotiles, no region: 0 pixels: 0x00000000
+2 by 2 macrotiles, no region: other pixels: 0x00000000
+2 by 2 macrotiles, region (255, 255): begin scene: 0x00000000
+2 by 2 macrotiles, region (255, 255): render: 0x00000000
+2 by 2 macrotiles, region (255, 255): top left red pixels: 0x00004000
+2 by 2 macrotiles, region (255, 255): bottom left green pixels: 0x00004000
+2 by 2 macrotiles, region (255, 255): top right blue pixels: 0x00004000
+2 by 2 macrotiles, region (255, 255): bottom right white pixels: 0x00004000
+2 by 2 macrotiles, region (255, 255): 0 pixels: 0x00000000
+2 by 2 macrotiles, region (255, 255): other pixels: 0x00000000
+2 by 2 macrotiles, region (127, 127): begin scene: 0x805B0003
+2 by 2 macrotiles, region (127, 255): begin scene: 0x805B0003
+2 by 2 macrotiles, region (255, 127): begin scene: 0x805B0003
+2 by 2 macrotiles, region (255, 254): begin scene: 0x805B0003
+2 by 2 macrotiles, region (254, 255): begin scene: 0x805B0003
+scenes: destroy the macrotile render target: 0x00000000
+scenes: destroy the render target with no flags: 0x00000000
+scenes: unmap the surface memory: 0x00000000
+scenes: free the surface memory: 0x00000000
+DONE
