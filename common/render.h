@@ -84,3 +84,24 @@ void render_textured_rect(SceGxmFragmentProgram *program, const SceGxmTexture *t
 // Ends the frame, waits for the GPU and shows the frame on the display. Returns 0, or the first error
 // of a call since the last render_end().
 int render_end(void);
+
+// Scenes on surfaces of any size, layout and format that the display never shows, for tests that read
+// what the GPU wrote to memory. A draw between render_begin_surface() and render_end_surface() takes
+// positions in pixels of that surface.
+
+// Memory for a surface, a block of type mapped with READ and WRITE, its size rounded up to what the
+// type needs. Returns NULL and sets *error when it can't be made.
+void *render_surface_memory(unsigned int type, unsigned int size, int *error);
+
+// Creates a render target of width by height pixels, for one scene a frame and no multisampling
+int render_create_target(unsigned int width, unsigned int height, SceGxmRenderTarget **target);
+
+// Starts a scene on color, a surface of width by height pixels, with depth a depth stencil surface or
+// NULL and region a valid region or NULL. target is a render target of the same size. It sets the
+// state render_begin() sets, with the viewport over the surface.
+int render_begin_surface(SceGxmRenderTarget *target, const SceGxmValidRegion *region, const SceGxmColorSurface *color,
+                         const SceGxmDepthStencilSurface *depth, unsigned int width, unsigned int height);
+
+// Ends the scene of render_begin_surface() and waits until the GPU is done with sceGxmFinish().
+// Returns 0, or the first error of a call since the scene began.
+int render_end_surface(void);

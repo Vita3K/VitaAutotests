@@ -305,10 +305,9 @@ static void *vertex_memory(unsigned int size) {
     return mem;
 }
 
-// Sets the state the header describes on context
-static void set_state(SceGxmContext *context) {
-    sceGxmSetViewport(context, RENDER_WIDTH / 2.0f, RENDER_WIDTH / 2.0f, RENDER_HEIGHT / 2.0f,
-                      -RENDER_HEIGHT / 2.0f, 0.0f, 1.0f);
+// Sets the state the header describes on context, with the viewport over width by height pixels
+static void set_state(SceGxmContext *context, unsigned int width, unsigned int height) {
+    sceGxmSetViewport(context, width / 2.0f, width / 2.0f, height / 2.0f, -(height / 2.0f), 0.0f, 1.0f);
     sceGxmSetCullMode(context, SCE_GXM_CULL_NONE);
     sceGxmSetTwoSidedEnable(context, SCE_GXM_TWO_SIDED_DISABLED);
     sceGxmSetFrontDepthFunc(context, SCE_GXM_DEPTH_FUNC_ALWAYS);
@@ -330,13 +329,13 @@ int render_begin(void) {
     const int result = sceGxmBeginScene(render_context, 0, target, NULL, NULL, syncs[back], &color_surfaces[back],
                                         &depth_surface);
     check(result);
-    set_state(render_context);
+    set_state(render_context, RENDER_WIDTH, RENDER_HEIGHT);
     return result;
 }
 
 void render_draw_into(SceGxmContext *context) {
     draw_context = context != NULL ? context : render_context;
-    set_state(draw_context);
+    set_state(draw_context, RENDER_WIDTH, RENDER_HEIGHT);
 }
 
 void render_clear(unsigned int color) {
@@ -419,6 +418,48 @@ int render_end(void) {
     check(sceGxmDisplayQueueFinish());
     sceGxmFinish(render_context);
     back ^= 1;
+    const int result = render_error;
+    render_error = 0;
+    return result;
+}
+
+void *render_surface_memory(unsigned int type, unsigned int size, int *error) {
+    return alloc_gpu(type, size, SCE_GXM_MEMORY_ATTRIB_RW, error);
+}
+
+int render_create_target(unsigned int width, unsigned int height, SceGxmRenderTarget **surface_target) {
+    SceGxmRenderTargetParams params = { 0 };
+    params.width = width;
+    params.height = height;
+    params.scenesPerFrame = 1;
+    params.multisampleMode = SCE_GXM_MULTISAMPLE_NONE;
+    params.driverMemBlock = -1;
+    return sceGxmCreateRenderTarget(&params, surface_target);
+}
+
+// The matrix of the draws into a surface of render_begin_surface(), pixels of the surface to clip space
+static float surface_wvp[16];
+
+int render_begin_surface(SceGxmRenderTarget *surface_target, const SceGxmValidRegion *region,
+                         const SceGxmColorSurface *color, const SceGxmDepthStencilSurface *depth, unsigned int width,
+                         unsigned int height) {
+    vertex_used = 0;
+    draw_context = render_context;
+    const float matrix[16] = {
+        2.0f / width, 0, 0, 0, 0, -2.0f / height, 0, 0, 0, 0, 1, 0, -1, 1, 0, 1,
+    };
+    sceClibMemcpy(surface_wvp, matrix, sizeof(matrix));
+    transform = surface_wvp;
+    const int result = sceGxmBeginScene(render_context, 0, surface_target, region, NULL, NULL, color, depth);
+    check(result);
+    set_state(render_context, width, height);
+    return result;
+}
+
+int render_end_surface(void) {
+    check(sceGxmEndScene(render_context, NULL, NULL));
+    sceGxmFinish(render_context);
+    transform = wvp;
     const int result = render_error;
     render_error = 0;
     return result;

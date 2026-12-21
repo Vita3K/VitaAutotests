@@ -2,7 +2,7 @@
 
 Small PS Vita homebrew tests, each checking one area of system behavior, with the output a real Vita gives. They can be useful to check an emulator against, or to understand how the system behaves.
 
-The tests so far cover the kernel thread manager and its sync primitives, memory blocks, file I/O, save data slots, fibers, system modules, audio output, the display, the RTC library, and the sceClib string, format and memory space calls. Render tests draw with libgxm and capture what they drew, to compare with the images a real Vita gives. Other areas can be added in the same format.
+The tests so far cover the kernel thread manager and its sync primitives, memory blocks, file I/O, save data slots, fibers, system modules, audio output, the display, the RTC library, and the sceClib string, format and memory space calls. Render tests draw with libgxm and capture what they drew, to compare with the images a real Vita gives, or print what the GPU wrote to memory. Other areas can be added in the same format.
 
 A test prints one line per value it observes, like `lock with a count of 0: 0x8002000F`, and ends with `DONE`. A run passes when the test exits with 0 and its output matches the `.expected` file next to its source. A test whose app the Vita ends with a fault, like `cpu_fetch_null_arm`, has an `.expected` file that stops at the last line before the fault, without `DONE`. `run_tests.py -g` saves the output of such a test, which times out, only when its `.expected` file already stops before `DONE`, so the first one is saved by hand. Tests print errors, counts and comparisons, never UIDs, addresses or times, so the output is the same on every run.
 
@@ -101,6 +101,8 @@ It runs the command for each test, and waits for it to end, for at most `--timeo
 ## Render tests
 
 The tests in `tests/render/` draw with libgxm, through `common/render.h`, and save what the display shows with `test_capture_display()` from `common/capture.h`, as `ux0:data/vita-autotests/output/<test>/<capture>.png`. The test writes the PNG itself, from the framebuffer in memory, so it holds exactly what the GPU wrote, alpha included, at 960x544. An emulator runs the same code, so its capture is the frame as it rendered it, at the Vita's resolution, whatever it shows on the screen.
+
+Some render tests make no capture. They draw into surfaces the display never shows, with `render_begin_surface()` and `render_end_surface()`, or copy with `sceGxmTransferCopy()`, and print what the GPU wrote to memory, so only their `.expected` file is compared.
 
 Each capture prints a line like `capture modes: 0x00000000`, which tells `run_tests.py` to compare it with `tests/render/<test>.<capture>.png`, the image a Vita gave, saved with `-g` along with the `.expected` file. A capture matches when every pixel does, unless `tests/tolerances.txt` allows a difference: the largest difference in a channel that still counts as the same, and how many pixels may differ by more. A Vita gives the same image every time, so a tolerance is for an emulator, where interpolation, blending and filtering may round differently.
 
