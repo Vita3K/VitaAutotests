@@ -45,6 +45,13 @@ int render_init(void);
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend);
 SceGxmFragmentProgram *render_texture_program(const SceGxmBlendInfo *blend);
 
+// The same programs with output registers of format instead of UCHAR4, for surfaces of other formats.
+// They return NULL and set *error when the program can't be made.
+SceGxmFragmentProgram *render_color_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                   int *error);
+SceGxmFragmentProgram *render_texture_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                     int *error);
+
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
 

@@ -1,0 +1,459 @@
+set up rendering: 0x00000000
+make the render target: 0x00000000
+make the surface memory: 0x00000000
+make the programs: 0x00000000
+A8B8G8R8: init: 0x00000000
+A8B8G8R8 add 1, one scene: render: 0x00000000
+A8B8G8R8 add 1, one scene: pixel (0, 0): 0xFF210604
+A8B8G8R8 add 1, one scene: pixels like it: 0x00000800
+A8B8G8R8 add 1, a scene each: render: 0x00000000
+A8B8G8R8 add 1, a scene each: pixel (0, 0): 0xFF210604
+A8B8G8R8 add 1, a scene each: pixels like it: 0x00000800
+A8B8G8R8 add 2, one scene: render: 0x00000000
+A8B8G8R8 add 2, one scene: pixel (0, 0): 0xFF420C08
+A8B8G8R8 add 2, one scene: pixels like it: 0x00000800
+A8B8G8R8 add 2, a scene each: render: 0x00000000
+A8B8G8R8 add 2, a scene each: pixel (0, 0): 0xFF420C08
+A8B8G8R8 add 2, a scene each: pixels like it: 0x00000800
+A8B8G8R8 add 4, one scene: render: 0x00000000
+A8B8G8R8 add 4, one scene: pixel (0, 0): 0xFF841810
+A8B8G8R8 add 4, one scene: pixels like it: 0x00000800
+A8B8G8R8 add 4, a scene each: render: 0x00000000
+A8B8G8R8 add 4, a scene each: pixel (0, 0): 0xFF841810
+A8B8G8R8 add 4, a scene each: pixels like it: 0x00000800
+A8B8G8R8 add 8, one scene: render: 0x00000000
+A8B8G8R8 add 8, one scene: pixel (0, 0): 0xFFFF3020
+A8B8G8R8 add 8, one scene: pixels like it: 0x00000800
+A8B8G8R8 add 8, a scene each: render: 0x00000000
+A8B8G8R8 add 8, a scene each: pixel (0, 0): 0xFFFF3020
+A8B8G8R8 add 8, a scene each: pixels like it: 0x00000800
+A8B8G8R8 add 16, one scene: render: 0x00000000
+A8B8G8R8 add 16, one scene: pixel (0, 0): 0xFFFF6040
+A8B8G8R8 add 16, one scene: pixels like it: 0x00000800
+A8B8G8R8 add 16, a scene each: render: 0x00000000
+A8B8G8R8 add 16, a scene each: pixel (0, 0): 0xFFFF6040
+A8B8G8R8 add 16, a scene each: pixels like it: 0x00000800
+A8B8G8R8 alpha 1, one scene: render: 0x00000000
+A8B8G8R8 alpha 1, one scene: pixel (0, 0): 0xFF403020
+A8B8G8R8 alpha 1, one scene: pixels like it: 0x00000800
+A8B8G8R8 alpha 1, a scene each: render: 0x00000000
+A8B8G8R8 alpha 1, a scene each: pixel (0, 0): 0xFF403020
+A8B8G8R8 alpha 1, a scene each: pixels like it: 0x00000800
+A8B8G8R8 alpha 2, one scene: render: 0x00000000
+A8B8G8R8 alpha 2, one scene: pixel (0, 0): 0xFF705438
+A8B8G8R8 alpha 2, one scene: pixels like it: 0x00000800
+A8B8G8R8 alpha 2, a scene each: render: 0x00000000
+A8B8G8R8 alpha 2, a scene each: pixel (0, 0): 0xFF705438
+A8B8G8R8 alpha 2, a scene each: pixels like it: 0x00000800
+A8B8G8R8 alpha 4, one scene: render: 0x00000000
+A8B8G8R8 alpha 4, one scene: pixel (0, 0): 0xFFAF8358
+A8B8G8R8 alpha 4, one scene: pixels like it: 0x00000800
+A8B8G8R8 alpha 4, a scene each: render: 0x00000000
+A8B8G8R8 alpha 4, a scene each: pixel (0, 0): 0xFFAF8358
+A8B8G8R8 alpha 4, a scene each: pixels like it: 0x00000800
+A8B8G8R8 alpha 8, one scene: render: 0x00000000
+A8B8G8R8 alpha 8, one scene: pixel (0, 0): 0xFFE6AD74
+A8B8G8R8 alpha 8, one scene: pixels like it: 0x00000800
+A8B8G8R8 alpha 8, a scene each: render: 0x00000000
+A8B8G8R8 alpha 8, a scene each: pixel (0, 0): 0xFFE6AD74
+A8B8G8R8 alpha 8, a scene each: pixels like it: 0x00000800
+A8B8G8R8 alpha 16, one scene: render: 0x00000000
+A8B8G8R8 alpha 16, one scene: pixel (0, 0): 0xFFFDBF7F
+A8B8G8R8 alpha 16, one scene: pixels like it: 0x00000800
+A8B8G8R8 alpha 16, a scene each: render: 0x00000000
+A8B8G8R8 alpha 16, a scene each: pixel (0, 0): 0xFFFDBF7F
+A8B8G8R8 alpha 16, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR: init: 0x00000000
+U5U6U5_BGR add 1, one scene: render: 0x00000000
+U5U6U5_BGR add 1, one scene: pixel (0, 0): 0x00002020
+U5U6U5_BGR add 1, one scene: pixels like it: 0x00000800
+U5U6U5_BGR add 1, a scene each: render: 0x00000000
+U5U6U5_BGR add 1, a scene each: pixel (0, 0): 0x00002020
+U5U6U5_BGR add 1, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR add 2, one scene: render: 0x00000000
+U5U6U5_BGR add 2, one scene: pixel (0, 0): 0x00004061
+U5U6U5_BGR add 2, one scene: pixels like it: 0x00000800
+U5U6U5_BGR add 2, a scene each: render: 0x00000000
+U5U6U5_BGR add 2, a scene each: pixel (0, 0): 0x00004040
+U5U6U5_BGR add 2, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR add 4, one scene: render: 0x00000000
+U5U6U5_BGR add 4, one scene: pixel (0, 0): 0x000080C2
+U5U6U5_BGR add 4, one scene: pixels like it: 0x00000800
+U5U6U5_BGR add 4, a scene each: render: 0x00000000
+U5U6U5_BGR add 4, a scene each: pixel (0, 0): 0x00008080
+U5U6U5_BGR add 4, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR add 8, one scene: render: 0x00000000
+U5U6U5_BGR add 8, one scene: pixel (0, 0): 0x0000F984
+U5U6U5_BGR add 8, one scene: pixels like it: 0x00000800
+U5U6U5_BGR add 8, a scene each: render: 0x00000000
+U5U6U5_BGR add 8, a scene each: pixel (0, 0): 0x0000F900
+U5U6U5_BGR add 8, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR add 16, one scene: render: 0x00000000
+U5U6U5_BGR add 16, one scene: pixel (0, 0): 0x0000FB08
+U5U6U5_BGR add 16, one scene: pixels like it: 0x00000800
+U5U6U5_BGR add 16, a scene each: render: 0x00000000
+U5U6U5_BGR add 16, a scene each: pixel (0, 0): 0x0000FA00
+U5U6U5_BGR add 16, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR alpha 1, one scene: render: 0x00000000
+U5U6U5_BGR alpha 1, one scene: pixel (0, 0): 0x00004184
+U5U6U5_BGR alpha 1, one scene: pixels like it: 0x00000800
+U5U6U5_BGR alpha 1, a scene each: render: 0x00000000
+U5U6U5_BGR alpha 1, a scene each: pixel (0, 0): 0x00004184
+U5U6U5_BGR alpha 1, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR alpha 2, one scene: render: 0x00000000
+U5U6U5_BGR alpha 2, one scene: pixel (0, 0): 0x000072A7
+U5U6U5_BGR alpha 2, one scene: pixels like it: 0x00000800
+U5U6U5_BGR alpha 2, a scene each: render: 0x00000000
+U5U6U5_BGR alpha 2, a scene each: pixel (0, 0): 0x000072A7
+U5U6U5_BGR alpha 2, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR alpha 4, one scene: render: 0x00000000
+U5U6U5_BGR alpha 4, one scene: pixel (0, 0): 0x0000AC0B
+U5U6U5_BGR alpha 4, one scene: pixels like it: 0x00000800
+U5U6U5_BGR alpha 4, a scene each: render: 0x00000000
+U5U6U5_BGR alpha 4, a scene each: pixel (0, 0): 0x0000AC2B
+U5U6U5_BGR alpha 4, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR alpha 8, one scene: render: 0x00000000
+U5U6U5_BGR alpha 8, one scene: pixel (0, 0): 0x0000E56E
+U5U6U5_BGR alpha 8, one scene: pixels like it: 0x00000800
+U5U6U5_BGR alpha 8, a scene each: render: 0x00000000
+U5U6U5_BGR alpha 8, a scene each: pixel (0, 0): 0x0000ED8E
+U5U6U5_BGR alpha 8, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR alpha 16, one scene: render: 0x00000000
+U5U6U5_BGR alpha 16, one scene: pixel (0, 0): 0x0000FDEF
+U5U6U5_BGR alpha 16, one scene: pixels like it: 0x00000800
+U5U6U5_BGR alpha 16, a scene each: render: 0x00000000
+U5U6U5_BGR alpha 16, a scene each: pixel (0, 0): 0x0000FDEE
+U5U6U5_BGR alpha 16, a scene each: pixels like it: 0x00000800
+U5U6U5_BGR widen: render: 0x00000000
+U5U6U5_BGR widen: pixels 0 and 1, were 08210000: 0x08210000
+U5U6U5_BGR widen: pixels 2 and 3, were 18631042: 0x18631042
+U5U6U5_BGR widen: pixels 4 and 5, were 28A52084: 0x28A52084
+U5U6U5_BGR widen: pixels 6 and 7, were 38E730C6: 0x38E730C6
+U5U6U5_BGR widen: pixels 8 and 9, were 49294108: 0x49294108
+U5U6U5_BGR widen: pixels 10 and 11, were 596B514A: 0x596B514A
+U5U6U5_BGR widen: pixels 12 and 13, were 69AD618C: 0x69AD618C
+U5U6U5_BGR widen: pixels 14 and 15, were 79EF71CE: 0x79EF71CE
+U5U6U5_BGR widen: pixels 16 and 17, were 8A318210: 0x92328A11
+U5U6U5_BGR widen: pixels 18 and 19, were 9A739252: 0xA2749A53
+U5U6U5_BGR widen: pixels 20 and 21, were AAB5A294: 0xB2B6AA95
+U5U6U5_BGR widen: pixels 22 and 23, were BAF7B2D6: 0xC2F8BAD7
+U5U6U5_BGR widen: pixels 24 and 25, were CB39C318: 0xD33ACB19
+U5U6U5_BGR widen: pixels 26 and 27, were DB7BD35A: 0xE37CDB5B
+U5U6U5_BGR widen: pixels 28 and 29, were EBBDE39C: 0xF3BEEB9D
+U5U6U5_BGR widen: pixels 30 and 31, were FBFFF3DE: 0xFBFFFBDF
+U5U6U5_BGR widen: pixels 32 and 33, were 0C210400: 0x0C410420
+U5U6U5_BGR widen: pixels 34 and 35, were 1C631442: 0x1C831462
+U5U6U5_BGR widen: pixels 36 and 37, were 2CA52484: 0x2CC524A4
+U5U6U5_BGR widen: pixels 38 and 39, were 3CE734C6: 0x3D0734E6
+U5U6U5_BGR widen: pixels 40 and 41, were 4D294508: 0x4D494528
+U5U6U5_BGR widen: pixels 42 and 43, were 5D6B554A: 0x5D8B556A
+U5U6U5_BGR widen: pixels 44 and 45, were 6DAD658C: 0x6DCD65AC
+U5U6U5_BGR widen: pixels 46 and 47, were 7DEF75CE: 0x7E0F75EE
+U5U6U5_BGR widen: pixels 48 and 49, were 8E318610: 0x96528E31
+U5U6U5_BGR widen: pixels 50 and 51, were 9E739652: 0xA6949E73
+U5U6U5_BGR widen: pixels 52 and 53, were AEB5A694: 0xB6D6AEB5
+U5U6U5_BGR widen: pixels 54 and 55, were BEF7B6D6: 0xC718BEF7
+U5U6U5_BGR widen: pixels 56 and 57, were CF39C718: 0xD75ACF39
+U5U6U5_BGR widen: pixels 58 and 59, were DF7BD75A: 0xE79CDF7B
+U5U6U5_BGR widen: pixels 60 and 61, were EFBDE79C: 0xF7DEEFBD
+U5U6U5_BGR widen: pixels 62 and 63, were FFFFF7DE: 0xFFFFFFFF
+U5U6U5_BGR widen: pixel pairs changed in row 0: 0x00000018
+U5U6U5_BGR widen: rows like row 0: 0x00000020
+U5U6U5_BGR add nothing: render: 0x00000000
+U5U6U5_BGR add nothing: pixels 0 and 1, were 08210000: 0x08210000
+U5U6U5_BGR add nothing: pixels 2 and 3, were 18631042: 0x18631042
+U5U6U5_BGR add nothing: pixels 4 and 5, were 28A52084: 0x28A52084
+U5U6U5_BGR add nothing: pixels 6 and 7, were 38E730C6: 0x38E730C6
+U5U6U5_BGR add nothing: pixels 8 and 9, were 49294108: 0x49294108
+U5U6U5_BGR add nothing: pixels 10 and 11, were 596B514A: 0x596B514A
+U5U6U5_BGR add nothing: pixels 12 and 13, were 69AD618C: 0x69AD618C
+U5U6U5_BGR add nothing: pixels 14 and 15, were 79EF71CE: 0x79EF71CE
+U5U6U5_BGR add nothing: pixels 16 and 17, were 8A318210: 0x8A318210
+U5U6U5_BGR add nothing: pixels 18 and 19, were 9A739252: 0x9A739252
+U5U6U5_BGR add nothing: pixels 20 and 21, were AAB5A294: 0xAAB5A294
+U5U6U5_BGR add nothing: pixels 22 and 23, were BAF7B2D6: 0xBAF7B2D6
+U5U6U5_BGR add nothing: pixels 24 and 25, were CB39C318: 0xCB39C318
+U5U6U5_BGR add nothing: pixels 26 and 27, were DB7BD35A: 0xDB7BD35A
+U5U6U5_BGR add nothing: pixels 28 and 29, were EBBDE39C: 0xEBBDE39C
+U5U6U5_BGR add nothing: pixels 30 and 31, were FBFFF3DE: 0xFBFFF3DE
+U5U6U5_BGR add nothing: pixels 32 and 33, were 0C210400: 0x0C210400
+U5U6U5_BGR add nothing: pixels 34 and 35, were 1C631442: 0x1C631442
+U5U6U5_BGR add nothing: pixels 36 and 37, were 2CA52484: 0x2CA52484
+U5U6U5_BGR add nothing: pixels 38 and 39, were 3CE734C6: 0x3CE734C6
+U5U6U5_BGR add nothing: pixels 40 and 41, were 4D294508: 0x4D294508
+U5U6U5_BGR add nothing: pixels 42 and 43, were 5D6B554A: 0x5D6B554A
+U5U6U5_BGR add nothing: pixels 44 and 45, were 6DAD658C: 0x6DAD658C
+U5U6U5_BGR add nothing: pixels 46 and 47, were 7DEF75CE: 0x7DEF75CE
+U5U6U5_BGR add nothing: pixels 48 and 49, were 8E318610: 0x8E318610
+U5U6U5_BGR add nothing: pixels 50 and 51, were 9E739652: 0x9E739652
+U5U6U5_BGR add nothing: pixels 52 and 53, were AEB5A694: 0xAEB5A694
+U5U6U5_BGR add nothing: pixels 54 and 55, were BEF7B6D6: 0xBEF7B6D6
+U5U6U5_BGR add nothing: pixels 56 and 57, were CF39C718: 0xCF39C718
+U5U6U5_BGR add nothing: pixels 58 and 59, were DF7BD75A: 0xDF7BD75A
+U5U6U5_BGR add nothing: pixels 60 and 61, were EFBDE79C: 0xEFBDE79C
+U5U6U5_BGR add nothing: pixels 62 and 63, were FFFFF7DE: 0xFFFFF7DE
+U5U6U5_BGR add nothing: pixel pairs changed in row 0: 0x00000000
+U5U6U5_BGR add nothing: rows like row 0: 0x00000020
+U4U4U4U4_ABGR: init: 0x00000000
+U4U4U4U4_ABGR add 1, one scene: render: 0x00000000
+U4U4U4U4_ABGR add 1, one scene: pixel (0, 0): 0x0000F200
+U4U4U4U4_ABGR add 1, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 1, a scene each: render: 0x00000000
+U4U4U4U4_ABGR add 1, a scene each: pixel (0, 0): 0x0000F200
+U4U4U4U4_ABGR add 1, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 2, one scene: render: 0x00000000
+U4U4U4U4_ABGR add 2, one scene: pixel (0, 0): 0x0000F400
+U4U4U4U4_ABGR add 2, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 2, a scene each: render: 0x00000000
+U4U4U4U4_ABGR add 2, a scene each: pixel (0, 0): 0x0000F400
+U4U4U4U4_ABGR add 2, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 4, one scene: render: 0x00000000
+U4U4U4U4_ABGR add 4, one scene: pixel (0, 0): 0x0000F811
+U4U4U4U4_ABGR add 4, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 4, a scene each: render: 0x00000000
+U4U4U4U4_ABGR add 4, a scene each: pixel (0, 0): 0x0000F800
+U4U4U4U4_ABGR add 4, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 8, one scene: render: 0x00000000
+U4U4U4U4_ABGR add 8, one scene: pixel (0, 0): 0x0000FF32
+U4U4U4U4_ABGR add 8, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 8, a scene each: render: 0x00000000
+U4U4U4U4_ABGR add 8, a scene each: pixel (0, 0): 0x0000FF00
+U4U4U4U4_ABGR add 8, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 16, one scene: render: 0x00000000
+U4U4U4U4_ABGR add 16, one scene: pixel (0, 0): 0x0000FF64
+U4U4U4U4_ABGR add 16, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR add 16, a scene each: render: 0x00000000
+U4U4U4U4_ABGR add 16, a scene each: pixel (0, 0): 0x0000FF00
+U4U4U4U4_ABGR add 16, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 1, one scene: render: 0x00000000
+U4U4U4U4_ABGR alpha 1, one scene: pixel (0, 0): 0x0000F432
+U4U4U4U4_ABGR alpha 1, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 1, a scene each: render: 0x00000000
+U4U4U4U4_ABGR alpha 1, a scene each: pixel (0, 0): 0x0000F432
+U4U4U4U4_ABGR alpha 1, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 2, one scene: render: 0x00000000
+U4U4U4U4_ABGR alpha 2, one scene: pixel (0, 0): 0x0000F753
+U4U4U4U4_ABGR alpha 2, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 2, a scene each: render: 0x00000000
+U4U4U4U4_ABGR alpha 2, a scene each: pixel (0, 0): 0x0000F753
+U4U4U4U4_ABGR alpha 2, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 4, one scene: render: 0x00000000
+U4U4U4U4_ABGR alpha 4, one scene: pixel (0, 0): 0x0000FA85
+U4U4U4U4_ABGR alpha 4, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 4, a scene each: render: 0x00000000
+U4U4U4U4_ABGR alpha 4, a scene each: pixel (0, 0): 0x0000FB85
+U4U4U4U4_ABGR alpha 4, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 8, one scene: render: 0x00000000
+U4U4U4U4_ABGR alpha 8, one scene: pixel (0, 0): 0x0000FEA7
+U4U4U4U4_ABGR alpha 8, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 8, a scene each: render: 0x00000000
+U4U4U4U4_ABGR alpha 8, a scene each: pixel (0, 0): 0x0000FFB6
+U4U4U4U4_ABGR alpha 8, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 16, one scene: render: 0x00000000
+U4U4U4U4_ABGR alpha 16, one scene: pixel (0, 0): 0x0000FFB7
+U4U4U4U4_ABGR alpha 16, one scene: pixels like it: 0x00000800
+U4U4U4U4_ABGR alpha 16, a scene each: render: 0x00000000
+U4U4U4U4_ABGR alpha 16, a scene each: pixel (0, 0): 0x0000FFB6
+U4U4U4U4_ABGR alpha 16, a scene each: pixels like it: 0x00000800
+U4U4U4U4_ABGR widen: render: 0x00000000
+U4U4U4U4_ABGR widen: pixels 0 and 1, were 11110000: 0x11110000
+U4U4U4U4_ABGR widen: pixels 2 and 3, were 33332222: 0x33332222
+U4U4U4U4_ABGR widen: pixels 4 and 5, were 55554444: 0x55554444
+U4U4U4U4_ABGR widen: pixels 6 and 7, were 77776666: 0x77776666
+U4U4U4U4_ABGR widen: pixels 8 and 9, were 99998888: 0xAAAA9999
+U4U4U4U4_ABGR widen: pixels 10 and 11, were BBBBAAAA: 0xCCCCBBBB
+U4U4U4U4_ABGR widen: pixels 12 and 13, were DDDDCCCC: 0xEEEEDDDD
+U4U4U4U4_ABGR widen: pixels 14 and 15, were FFFFEEEE: 0xFFFFFFFF
+U4U4U4U4_ABGR widen: pixels 16 and 17, were 11110000: 0x11110000
+U4U4U4U4_ABGR widen: pixels 18 and 19, were 33332222: 0x33332222
+U4U4U4U4_ABGR widen: pixels 20 and 21, were 55554444: 0x55554444
+U4U4U4U4_ABGR widen: pixels 22 and 23, were 77776666: 0x77776666
+U4U4U4U4_ABGR widen: pixels 24 and 25, were 99998888: 0xAAAA9999
+U4U4U4U4_ABGR widen: pixels 26 and 27, were BBBBAAAA: 0xCCCCBBBB
+U4U4U4U4_ABGR widen: pixels 28 and 29, were DDDDCCCC: 0xEEEEDDDD
+U4U4U4U4_ABGR widen: pixels 30 and 31, were FFFFEEEE: 0xFFFFFFFF
+U4U4U4U4_ABGR widen: pixels 32 and 33, were 11110000: 0x11110000
+U4U4U4U4_ABGR widen: pixels 34 and 35, were 33332222: 0x33332222
+U4U4U4U4_ABGR widen: pixels 36 and 37, were 55554444: 0x55554444
+U4U4U4U4_ABGR widen: pixels 38 and 39, were 77776666: 0x77776666
+U4U4U4U4_ABGR widen: pixels 40 and 41, were 99998888: 0xAAAA9999
+U4U4U4U4_ABGR widen: pixels 42 and 43, were BBBBAAAA: 0xCCCCBBBB
+U4U4U4U4_ABGR widen: pixels 44 and 45, were DDDDCCCC: 0xEEEEDDDD
+U4U4U4U4_ABGR widen: pixels 46 and 47, were FFFFEEEE: 0xFFFFFFFF
+U4U4U4U4_ABGR widen: pixels 48 and 49, were 11110000: 0x11110000
+U4U4U4U4_ABGR widen: pixels 50 and 51, were 33332222: 0x33332222
+U4U4U4U4_ABGR widen: pixels 52 and 53, were 55554444: 0x55554444
+U4U4U4U4_ABGR widen: pixels 54 and 55, were 77776666: 0x77776666
+U4U4U4U4_ABGR widen: pixels 56 and 57, were 99998888: 0xAAAA9999
+U4U4U4U4_ABGR widen: pixels 58 and 59, were BBBBAAAA: 0xCCCCBBBB
+U4U4U4U4_ABGR widen: pixels 60 and 61, were DDDDCCCC: 0xEEEEDDDD
+U4U4U4U4_ABGR widen: pixels 62 and 63, were FFFFEEEE: 0xFFFFFFFF
+U4U4U4U4_ABGR widen: pixel pairs changed in row 0: 0x00000010
+U4U4U4U4_ABGR widen: rows like row 0: 0x00000020
+U4U4U4U4_ABGR add nothing: render: 0x00000000
+U4U4U4U4_ABGR add nothing: pixels 0 and 1, were 11110000: 0x11110000
+U4U4U4U4_ABGR add nothing: pixels 2 and 3, were 33332222: 0x33332222
+U4U4U4U4_ABGR add nothing: pixels 4 and 5, were 55554444: 0x55554444
+U4U4U4U4_ABGR add nothing: pixels 6 and 7, were 77776666: 0x77776666
+U4U4U4U4_ABGR add nothing: pixels 8 and 9, were 99998888: 0x99998888
+U4U4U4U4_ABGR add nothing: pixels 10 and 11, were BBBBAAAA: 0xBBBBAAAA
+U4U4U4U4_ABGR add nothing: pixels 12 and 13, were DDDDCCCC: 0xDDDDCCCC
+U4U4U4U4_ABGR add nothing: pixels 14 and 15, were FFFFEEEE: 0xFFFFEEEE
+U4U4U4U4_ABGR add nothing: pixels 16 and 17, were 11110000: 0x11110000
+U4U4U4U4_ABGR add nothing: pixels 18 and 19, were 33332222: 0x33332222
+U4U4U4U4_ABGR add nothing: pixels 20 and 21, were 55554444: 0x55554444
+U4U4U4U4_ABGR add nothing: pixels 22 and 23, were 77776666: 0x77776666
+U4U4U4U4_ABGR add nothing: pixels 24 and 25, were 99998888: 0x99998888
+U4U4U4U4_ABGR add nothing: pixels 26 and 27, were BBBBAAAA: 0xBBBBAAAA
+U4U4U4U4_ABGR add nothing: pixels 28 and 29, were DDDDCCCC: 0xDDDDCCCC
+U4U4U4U4_ABGR add nothing: pixels 30 and 31, were FFFFEEEE: 0xFFFFEEEE
+U4U4U4U4_ABGR add nothing: pixels 32 and 33, were 11110000: 0x11110000
+U4U4U4U4_ABGR add nothing: pixels 34 and 35, were 33332222: 0x33332222
+U4U4U4U4_ABGR add nothing: pixels 36 and 37, were 55554444: 0x55554444
+U4U4U4U4_ABGR add nothing: pixels 38 and 39, were 77776666: 0x77776666
+U4U4U4U4_ABGR add nothing: pixels 40 and 41, were 99998888: 0x99998888
+U4U4U4U4_ABGR add nothing: pixels 42 and 43, were BBBBAAAA: 0xBBBBAAAA
+U4U4U4U4_ABGR add nothing: pixels 44 and 45, were DDDDCCCC: 0xDDDDCCCC
+U4U4U4U4_ABGR add nothing: pixels 46 and 47, were FFFFEEEE: 0xFFFFEEEE
+U4U4U4U4_ABGR add nothing: pixels 48 and 49, were 11110000: 0x11110000
+U4U4U4U4_ABGR add nothing: pixels 50 and 51, were 33332222: 0x33332222
+U4U4U4U4_ABGR add nothing: pixels 52 and 53, were 55554444: 0x55554444
+U4U4U4U4_ABGR add nothing: pixels 54 and 55, were 77776666: 0x77776666
+U4U4U4U4_ABGR add nothing: pixels 56 and 57, were 99998888: 0x99998888
+U4U4U4U4_ABGR add nothing: pixels 58 and 59, were BBBBAAAA: 0xBBBBAAAA
+U4U4U4U4_ABGR add nothing: pixels 60 and 61, were DDDDCCCC: 0xDDDDCCCC
+U4U4U4U4_ABGR add nothing: pixels 62 and 63, were FFFFEEEE: 0xFFFFEEEE
+U4U4U4U4_ABGR add nothing: pixel pairs changed in row 0: 0x00000000
+U4U4U4U4_ABGR add nothing: rows like row 0: 0x00000020
+U1U5U5U5_ABGR: init: 0x00000000
+U1U5U5U5_ABGR add 1, one scene: render: 0x00000000
+U1U5U5U5_ABGR add 1, one scene: pixel (0, 0): 0x00009000
+U1U5U5U5_ABGR add 1, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 1, a scene each: render: 0x00000000
+U1U5U5U5_ABGR add 1, a scene each: pixel (0, 0): 0x00009000
+U1U5U5U5_ABGR add 1, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 2, one scene: render: 0x00000000
+U1U5U5U5_ABGR add 2, one scene: pixel (0, 0): 0x0000A021
+U1U5U5U5_ABGR add 2, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 2, a scene each: render: 0x00000000
+U1U5U5U5_ABGR add 2, a scene each: pixel (0, 0): 0x0000A000
+U1U5U5U5_ABGR add 2, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 4, one scene: render: 0x00000000
+U1U5U5U5_ABGR add 4, one scene: pixel (0, 0): 0x0000C062
+U1U5U5U5_ABGR add 4, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 4, a scene each: render: 0x00000000
+U1U5U5U5_ABGR add 4, a scene each: pixel (0, 0): 0x0000C000
+U1U5U5U5_ABGR add 4, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 8, one scene: render: 0x00000000
+U1U5U5U5_ABGR add 8, one scene: pixel (0, 0): 0x0000FCC4
+U1U5U5U5_ABGR add 8, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 8, a scene each: render: 0x00000000
+U1U5U5U5_ABGR add 8, a scene each: pixel (0, 0): 0x0000FC00
+U1U5U5U5_ABGR add 8, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 16, one scene: render: 0x00000000
+U1U5U5U5_ABGR add 16, one scene: pixel (0, 0): 0x0000FD88
+U1U5U5U5_ABGR add 16, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR add 16, a scene each: render: 0x00000000
+U1U5U5U5_ABGR add 16, a scene each: pixel (0, 0): 0x0000FC00
+U1U5U5U5_ABGR add 16, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 1, one scene: render: 0x00000000
+U1U5U5U5_ABGR alpha 1, one scene: pixel (0, 0): 0x0000A0C4
+U1U5U5U5_ABGR alpha 1, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 1, a scene each: render: 0x00000000
+U1U5U5U5_ABGR alpha 1, a scene each: pixel (0, 0): 0x0000A0C4
+U1U5U5U5_ABGR alpha 1, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 2, one scene: render: 0x00000000
+U1U5U5U5_ABGR alpha 2, one scene: pixel (0, 0): 0x0000B947
+U1U5U5U5_ABGR alpha 2, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 2, a scene each: render: 0x00000000
+U1U5U5U5_ABGR alpha 2, a scene each: pixel (0, 0): 0x0000B947
+U1U5U5U5_ABGR alpha 2, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 4, one scene: render: 0x00000000
+U1U5U5U5_ABGR alpha 4, one scene: pixel (0, 0): 0x0000D60B
+U1U5U5U5_ABGR alpha 4, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 4, a scene each: render: 0x00000000
+U1U5U5U5_ABGR alpha 4, a scene each: pixel (0, 0): 0x0000D60B
+U1U5U5U5_ABGR alpha 4, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 8, one scene: render: 0x00000000
+U1U5U5U5_ABGR alpha 8, one scene: pixel (0, 0): 0x0000F2AE
+U1U5U5U5_ABGR alpha 8, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 8, a scene each: render: 0x00000000
+U1U5U5U5_ABGR alpha 8, a scene each: pixel (0, 0): 0x0000F6AE
+U1U5U5U5_ABGR alpha 8, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 16, one scene: render: 0x00000000
+U1U5U5U5_ABGR alpha 16, one scene: pixel (0, 0): 0x0000FEEF
+U1U5U5U5_ABGR alpha 16, one scene: pixels like it: 0x00000800
+U1U5U5U5_ABGR alpha 16, a scene each: render: 0x00000000
+U1U5U5U5_ABGR alpha 16, a scene each: pixel (0, 0): 0x0000FEEE
+U1U5U5U5_ABGR alpha 16, a scene each: pixels like it: 0x00000800
+U1U5U5U5_ABGR widen: render: 0x00000000
+U1U5U5U5_ABGR widen: pixels 0 and 1, were 84210000: 0x84210000
+U1U5U5U5_ABGR widen: pixels 2 and 3, were 8C630842: 0x8C630842
+U1U5U5U5_ABGR widen: pixels 4 and 5, were 94A51084: 0x94A51084
+U1U5U5U5_ABGR widen: pixels 6 and 7, were 9CE718C6: 0x9CE718C6
+U1U5U5U5_ABGR widen: pixels 8 and 9, were A5292108: 0xA5292108
+U1U5U5U5_ABGR widen: pixels 10 and 11, were AD6B294A: 0xAD6B294A
+U1U5U5U5_ABGR widen: pixels 12 and 13, were B5AD318C: 0xB5AD318C
+U1U5U5U5_ABGR widen: pixels 14 and 15, were BDEF39CE: 0xBDEF39CE
+U1U5U5U5_ABGR widen: pixels 16 and 17, were C6314210: 0xCA524631
+U1U5U5U5_ABGR widen: pixels 18 and 19, were CE734A52: 0xD2944E73
+U1U5U5U5_ABGR widen: pixels 20 and 21, were D6B55294: 0xDAD656B5
+U1U5U5U5_ABGR widen: pixels 22 and 23, were DEF75AD6: 0xE3185EF7
+U1U5U5U5_ABGR widen: pixels 24 and 25, were E7396318: 0xEB5A6739
+U1U5U5U5_ABGR widen: pixels 26 and 27, were EF7B6B5A: 0xF39C6F7B
+U1U5U5U5_ABGR widen: pixels 28 and 29, were F7BD739C: 0xFBDE77BD
+U1U5U5U5_ABGR widen: pixels 30 and 31, were FFFF7BDE: 0xFFFF7FFF
+U1U5U5U5_ABGR widen: pixels 32 and 33, were 84210000: 0x84210000
+U1U5U5U5_ABGR widen: pixels 34 and 35, were 8C630842: 0x8C630842
+U1U5U5U5_ABGR widen: pixels 36 and 37, were 94A51084: 0x94A51084
+U1U5U5U5_ABGR widen: pixels 38 and 39, were 9CE718C6: 0x9CE718C6
+U1U5U5U5_ABGR widen: pixels 40 and 41, were A5292108: 0xA5292108
+U1U5U5U5_ABGR widen: pixels 42 and 43, were AD6B294A: 0xAD6B294A
+U1U5U5U5_ABGR widen: pixels 44 and 45, were B5AD318C: 0xB5AD318C
+U1U5U5U5_ABGR widen: pixels 46 and 47, were BDEF39CE: 0xBDEF39CE
+U1U5U5U5_ABGR widen: pixels 48 and 49, were C6314210: 0xCA524631
+U1U5U5U5_ABGR widen: pixels 50 and 51, were CE734A52: 0xD2944E73
+U1U5U5U5_ABGR widen: pixels 52 and 53, were D6B55294: 0xDAD656B5
+U1U5U5U5_ABGR widen: pixels 54 and 55, were DEF75AD6: 0xE3185EF7
+U1U5U5U5_ABGR widen: pixels 56 and 57, were E7396318: 0xEB5A6739
+U1U5U5U5_ABGR widen: pixels 58 and 59, were EF7B6B5A: 0xF39C6F7B
+U1U5U5U5_ABGR widen: pixels 60 and 61, were F7BD739C: 0xFBDE77BD
+U1U5U5U5_ABGR widen: pixels 62 and 63, were FFFF7BDE: 0xFFFF7FFF
+U1U5U5U5_ABGR widen: pixel pairs changed in row 0: 0x00000010
+U1U5U5U5_ABGR widen: rows like row 0: 0x00000020
+U1U5U5U5_ABGR add nothing: render: 0x00000000
+U1U5U5U5_ABGR add nothing: pixels 0 and 1, were 84210000: 0x84210000
+U1U5U5U5_ABGR add nothing: pixels 2 and 3, were 8C630842: 0x8C630842
+U1U5U5U5_ABGR add nothing: pixels 4 and 5, were 94A51084: 0x94A51084
+U1U5U5U5_ABGR add nothing: pixels 6 and 7, were 9CE718C6: 0x9CE718C6
+U1U5U5U5_ABGR add nothing: pixels 8 and 9, were A5292108: 0xA5292108
+U1U5U5U5_ABGR add nothing: pixels 10 and 11, were AD6B294A: 0xAD6B294A
+U1U5U5U5_ABGR add nothing: pixels 12 and 13, were B5AD318C: 0xB5AD318C
+U1U5U5U5_ABGR add nothing: pixels 14 and 15, were BDEF39CE: 0xBDEF39CE
+U1U5U5U5_ABGR add nothing: pixels 16 and 17, were C6314210: 0xC6314210
+U1U5U5U5_ABGR add nothing: pixels 18 and 19, were CE734A52: 0xCE734A52
+U1U5U5U5_ABGR add nothing: pixels 20 and 21, were D6B55294: 0xD6B55294
+U1U5U5U5_ABGR add nothing: pixels 22 and 23, were DEF75AD6: 0xDEF75AD6
+U1U5U5U5_ABGR add nothing: pixels 24 and 25, were E7396318: 0xE7396318
+U1U5U5U5_ABGR add nothing: pixels 26 and 27, were EF7B6B5A: 0xEF7B6B5A
+U1U5U5U5_ABGR add nothing: pixels 28 and 29, were F7BD739C: 0xF7BD739C
+U1U5U5U5_ABGR add nothing: pixels 30 and 31, were FFFF7BDE: 0xFFFF7BDE
+U1U5U5U5_ABGR add nothing: pixels 32 and 33, were 84210000: 0x84210000
+U1U5U5U5_ABGR add nothing: pixels 34 and 35, were 8C630842: 0x8C630842
+U1U5U5U5_ABGR add nothing: pixels 36 and 37, were 94A51084: 0x94A51084
+U1U5U5U5_ABGR add nothing: pixels 38 and 39, were 9CE718C6: 0x9CE718C6
+U1U5U5U5_ABGR add nothing: pixels 40 and 41, were A5292108: 0xA5292108
+U1U5U5U5_ABGR add nothing: pixels 42 and 43, were AD6B294A: 0xAD6B294A
+U1U5U5U5_ABGR add nothing: pixels 44 and 45, were B5AD318C: 0xB5AD318C
+U1U5U5U5_ABGR add nothing: pixels 46 and 47, were BDEF39CE: 0xBDEF39CE
+U1U5U5U5_ABGR add nothing: pixels 48 and 49, were C6314210: 0xC6314210
+U1U5U5U5_ABGR add nothing: pixels 50 and 51, were CE734A52: 0xCE734A52
+U1U5U5U5_ABGR add nothing: pixels 52 and 53, were D6B55294: 0xD6B55294
+U1U5U5U5_ABGR add nothing: pixels 54 and 55, were DEF75AD6: 0xDEF75AD6
+U1U5U5U5_ABGR add nothing: pixels 56 and 57, were E7396318: 0xE7396318
+U1U5U5U5_ABGR add nothing: pixels 58 and 59, were EF7B6B5A: 0xEF7B6B5A
+U1U5U5U5_ABGR add nothing: pixels 60 and 61, were F7BD739C: 0xF7BD739C
+U1U5U5U5_ABGR add nothing: pixels 62 and 63, were FFFF7BDE: 0xFFFF7BDE
+U1U5U5U5_ABGR add nothing: pixel pairs changed in row 0: 0x00000000
+U1U5U5U5_ABGR add nothing: rows like row 0: 0x00000020
+DONE

@@ -267,19 +267,34 @@ int render_init(void) {
 }
 
 static SceGxmFragmentProgram *fragment_program(SceGxmShaderPatcherId id, const SceGxmProgram *vertex,
-                                               const SceGxmBlendInfo *blend) {
+                                               const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                               int *error) {
     SceGxmFragmentProgram *program = NULL;
-    check(sceGxmShaderPatcherCreateFragmentProgram(patcher, id, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4,
-                                                   SCE_GXM_MULTISAMPLE_NONE, blend, vertex, &program));
+    const int result = sceGxmShaderPatcherCreateFragmentProgram(patcher, id, output, SCE_GXM_MULTISAMPLE_NONE, blend,
+                                                                vertex, &program);
+    if (error != NULL)
+        *error = result;
+    else
+        check(result);
     return program;
 }
 
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend) {
-    return fragment_program(color_f_id, color_v_gxp, blend);
+    return fragment_program(color_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, NULL);
 }
 
 SceGxmFragmentProgram *render_texture_program(const SceGxmBlendInfo *blend) {
-    return fragment_program(texture_f_id, texture_v_gxp, blend);
+    return fragment_program(texture_f_id, texture_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, NULL);
+}
+
+SceGxmFragmentProgram *render_color_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                   int *error) {
+    return fragment_program(color_f_id, color_v_gxp, blend, output, error);
+}
+
+SceGxmFragmentProgram *render_texture_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                     int *error) {
+    return fragment_program(texture_f_id, texture_v_gxp, blend, output, error);
 }
 
 void *render_texture_memory(unsigned int size) {
