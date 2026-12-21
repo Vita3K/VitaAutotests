@@ -1,0 +1,283 @@
+set up rendering: 0x00000000
+make the color program: 0x00000000
+make the masked program: 0x00000000
+make the surface memory: 0x00000000
+A8B8G8R8 color surface init: 0x00000000
+SE5M9M9M9_BGR color surface init: 0x00000000
+make the render target: 0x00000000
+a clip: begin scene: 0x00000000
+a clip: render: 0x00000000
+a clip: tile (0, 0) inside the clip, changed of 256: 0x00000010
+a clip: tile (0, 0) inside the clip, draw color of 256: 0x00000010
+a clip: tile (0, 0) inside the clip, pattern of 256: 0x000000F0
+a clip: tile (0, 0) outside the clip, changed of 768: 0x00000000
+a clip: tile (0, 0) outside the clip, draw color of 768: 0x00000000
+a clip: tile (0, 0) outside the clip, pattern of 768: 0x00000300
+a clip: tile (1, 0) outside the clip, changed of 1024: 0x00000000
+a clip: tile (1, 0) outside the clip, draw color of 1024: 0x00000000
+a clip: tile (1, 0) outside the clip, pattern of 1024: 0x00000400
+a clip: tile (0, 1) outside the clip, changed of 1024: 0x00000000
+a clip: tile (0, 1) outside the clip, draw color of 1024: 0x00000000
+a clip: tile (0, 1) outside the clip, pattern of 1024: 0x00000400
+a clip: tile (1, 1) outside the clip, changed of 1024: 0x00000000
+a clip: tile (1, 1) outside the clip, draw color of 1024: 0x00000000
+a clip: tile (1, 1) outside the clip, pattern of 1024: 0x00000400
+a clip: changed value 1: 0xFF00FF00
+a clip: words with changed value 1: 0x00000010
+a clip: changed words with other values: 0x00000000
+a clip: words past the surface changed: 0x00000000
+a clip: pixel (4, 4): 0xA5000104
+a clip: pixel (7, 7): 0xA50001C7
+a clip: pixel (8, 8): 0xFF00FF00
+a clip: pixel (11, 11): 0xFF00FF00
+a clip: pixel (12, 12): 0xA500030C
+a clip: pixel (23, 23): 0xA50005D7
+a clip: pixel (24, 24): 0xA5000618
+a clip: pixel (31, 31): 0xA50007DF
+a clip: pixel (32, 32): 0xA5000820
+b clip masked: begin scene: 0x00000000
+b clip masked: render: 0x00000000
+b clip masked: tile (0, 0) inside the clip, changed of 256: 0x00000100
+b clip masked: tile (0, 0) inside the clip, pattern of 256: 0x00000000
+b clip masked: tile (0, 0) outside the clip, changed of 768: 0x00000000
+b clip masked: tile (0, 0) outside the clip, pattern of 768: 0x00000300
+b clip masked: tile (1, 0) outside the clip, changed of 1024: 0x00000000
+b clip masked: tile (1, 0) outside the clip, pattern of 1024: 0x00000400
+b clip masked: tile (0, 1) outside the clip, changed of 1024: 0x00000000
+b clip masked: tile (0, 1) outside the clip, pattern of 1024: 0x00000400
+b clip masked: tile (1, 1) outside the clip, changed of 1024: 0x00000000
+b clip masked: tile (1, 1) outside the clip, pattern of 1024: 0x00000400
+b clip masked: changed value 1: 0x44020100
+b clip masked: words with changed value 1: 0x00000100
+b clip masked: changed words with other values: 0x00000000
+b clip masked: words past the surface changed: 0x00000000
+b clip masked: pixel (4, 4): 0x80040201
+b clip masked: pixel (7, 7): 0x80040201
+b clip masked: pixel (8, 8): 0x44020100
+b clip masked: pixel (11, 11): 0x44020100
+b clip masked: pixel (12, 12): 0x44020100
+b clip masked: pixel (23, 23): 0x44020100
+b clip masked: pixel (24, 24): 0x80040201
+b clip masked: pixel (31, 31): 0x80040201
+b clip masked: pixel (32, 32): 0x80040201
+b2 clip masked outside: begin scene: 0x00000000
+b2 clip masked outside: render: 0x00000000
+b2 clip masked outside: tile (0, 0) inside the clip, changed of 256: 0x00000100
+b2 clip masked outside: tile (0, 0) inside the clip, pattern of 256: 0x00000000
+b2 clip masked outside: tile (0, 0) outside the clip, changed of 768: 0x00000000
+b2 clip masked outside: tile (0, 0) outside the clip, pattern of 768: 0x00000300
+b2 clip masked outside: tile (1, 0) outside the clip, changed of 1024: 0x00000000
+b2 clip masked outside: tile (1, 0) outside the clip, pattern of 1024: 0x00000400
+b2 clip masked outside: tile (0, 1) outside the clip, changed of 1024: 0x00000000
+b2 clip masked outside: tile (0, 1) outside the clip, pattern of 1024: 0x00000400
+b2 clip masked outside: tile (1, 1) outside the clip, changed of 1024: 0x00000000
+b2 clip masked outside: tile (1, 1) outside the clip, pattern of 1024: 0x00000400
+b2 clip masked outside: changed value 1: 0x44020100
+b2 clip masked outside: words with changed value 1: 0x00000100
+b2 clip masked outside: changed words with other values: 0x00000000
+b2 clip masked outside: words past the surface changed: 0x00000000
+b2 clip masked outside: pixel (8, 8): 0x44020100
+b2 clip masked outside: pixel (23, 23): 0x44020100
+b2 clip masked outside: pixel (24, 24): 0x80040201
+b2 clip masked outside: pixel (25, 25): 0x80040201
+b2 clip masked outside: pixel (26, 26): 0x80040201
+b2 clip masked outside: pixel (29, 29): 0x80040201
+b2 clip masked outside: pixel (30, 30): 0x80040201
+b2 clip masked outside: pixel (31, 31): 0x80040201
+b2 clip masked outside: pixel (32, 32): 0x80040201
+b3 wide clip masked: begin scene: 0x00000000
+b3 wide clip masked: render: 0x00000000
+b3 wide clip masked: tile (0, 0) inside the clip, changed of 576: 0x00000240
+b3 wide clip masked: tile (0, 0) inside the clip, pattern of 576: 0x00000000
+b3 wide clip masked: tile (0, 0) outside the clip, changed of 448: 0x00000000
+b3 wide clip masked: tile (0, 0) outside the clip, pattern of 448: 0x000001C0
+b3 wide clip masked: tile (1, 0) inside the clip, changed of 192: 0x00000000
+b3 wide clip masked: tile (1, 0) inside the clip, pattern of 192: 0x000000C0
+b3 wide clip masked: tile (1, 0) outside the clip, changed of 832: 0x00000000
+b3 wide clip masked: tile (1, 0) outside the clip, pattern of 832: 0x00000340
+b3 wide clip masked: tile (0, 1) inside the clip, changed of 192: 0x00000000
+b3 wide clip masked: tile (0, 1) inside the clip, pattern of 192: 0x000000C0
+b3 wide clip masked: tile (0, 1) outside the clip, changed of 832: 0x00000000
+b3 wide clip masked: tile (0, 1) outside the clip, pattern of 832: 0x00000340
+b3 wide clip masked: tile (1, 1) inside the clip, changed of 64: 0x00000000
+b3 wide clip masked: tile (1, 1) inside the clip, pattern of 64: 0x00000040
+b3 wide clip masked: tile (1, 1) outside the clip, changed of 960: 0x00000000
+b3 wide clip masked: tile (1, 1) outside the clip, pattern of 960: 0x000003C0
+b3 wide clip masked: changed value 1: 0x44020100
+b3 wide clip masked: words with changed value 1: 0x00000240
+b3 wide clip masked: changed words with other values: 0x00000000
+b3 wide clip masked: words past the surface changed: 0x00000000
+b3 wide clip masked: pixel (4, 4): 0x80040201
+b3 wide clip masked: pixel (7, 7): 0x80040201
+b3 wide clip masked: pixel (8, 8): 0x44020100
+b3 wide clip masked: pixel (12, 12): 0x44020100
+b3 wide clip masked: pixel (31, 31): 0x44020100
+b3 wide clip masked: pixel (32, 8): 0x80040201
+b3 wide clip masked: pixel (8, 32): 0x80040201
+b3 wide clip masked: pixel (39, 39): 0x80040201
+b3 wide clip masked: pixel (40, 40): 0x80040201
+c valid region: begin scene: 0x00000000
+c valid region: render: 0x00000000
+c valid region: tile (0, 0) inside the valid region, changed of 1024: 0x00000000
+c valid region: tile (0, 0) inside the valid region, draw color of 1024: 0x00000000
+c valid region: tile (0, 0) inside the valid region, pattern of 1024: 0x00000400
+c valid region: tile (1, 0) inside the valid region, changed of 512: 0x00000000
+c valid region: tile (1, 0) inside the valid region, draw color of 512: 0x00000000
+c valid region: tile (1, 0) inside the valid region, pattern of 512: 0x00000200
+c valid region: tile (1, 0) outside the valid region, changed of 512: 0x00000000
+c valid region: tile (1, 0) outside the valid region, draw color of 512: 0x00000000
+c valid region: tile (1, 0) outside the valid region, pattern of 512: 0x00000200
+c valid region: tile (0, 1) inside the valid region, changed of 512: 0x00000000
+c valid region: tile (0, 1) inside the valid region, draw color of 512: 0x00000000
+c valid region: tile (0, 1) inside the valid region, pattern of 512: 0x00000200
+c valid region: tile (0, 1) outside the valid region, changed of 512: 0x00000000
+c valid region: tile (0, 1) outside the valid region, draw color of 512: 0x00000000
+c valid region: tile (0, 1) outside the valid region, pattern of 512: 0x00000200
+c valid region: tile (1, 1) inside the valid region, changed of 256: 0x00000090
+c valid region: tile (1, 1) inside the valid region, draw color of 256: 0x00000090
+c valid region: tile (1, 1) inside the valid region, pattern of 256: 0x00000070
+c valid region: tile (1, 1) outside the valid region, changed of 768: 0x000001B0
+c valid region: tile (1, 1) outside the valid region, draw color of 768: 0x000001B0
+c valid region: tile (1, 1) outside the valid region, pattern of 768: 0x00000150
+c valid region: changed value 1: 0xFF00FF00
+c valid region: words with changed value 1: 0x00000240
+c valid region: changed words with other values: 0x00000000
+c valid region: words past the surface changed: 0x00000000
+c valid region: pixel (20, 20): 0xA5000514
+c valid region: pixel (56, 20): 0xA5000538
+c valid region: pixel (36, 36): 0xFF00FF00
+c valid region: pixel (47, 47): 0xFF00FF00
+c valid region: pixel (48, 47): 0xFF00FF00
+c valid region: pixel (47, 48): 0xFF00FF00
+c valid region: pixel (48, 48): 0xFF00FF00
+c valid region: pixel (59, 59): 0xFF00FF00
+c valid region: pixel (60, 60): 0xA5000F3C
+c valid region: pixel (63, 63): 0xA5000FFF
+c2 valid region default clip: begin scene: 0x00000000
+c2 valid region default clip: render: 0x00000000
+c2 valid region default clip: tile (0, 0) inside the valid region, changed of 1024: 0x00000000
+c2 valid region default clip: tile (0, 0) inside the valid region, draw color of 1024: 0x00000000
+c2 valid region default clip: tile (0, 0) inside the valid region, pattern of 1024: 0x00000400
+c2 valid region default clip: tile (1, 0) inside the valid region, changed of 512: 0x00000000
+c2 valid region default clip: tile (1, 0) inside the valid region, draw color of 512: 0x00000000
+c2 valid region default clip: tile (1, 0) inside the valid region, pattern of 512: 0x00000200
+c2 valid region default clip: tile (1, 0) outside the valid region, changed of 512: 0x00000000
+c2 valid region default clip: tile (1, 0) outside the valid region, draw color of 512: 0x00000000
+c2 valid region default clip: tile (1, 0) outside the valid region, pattern of 512: 0x00000200
+c2 valid region default clip: tile (0, 1) inside the valid region, changed of 512: 0x00000000
+c2 valid region default clip: tile (0, 1) inside the valid region, draw color of 512: 0x00000000
+c2 valid region default clip: tile (0, 1) inside the valid region, pattern of 512: 0x00000200
+c2 valid region default clip: tile (0, 1) outside the valid region, changed of 512: 0x00000000
+c2 valid region default clip: tile (0, 1) outside the valid region, draw color of 512: 0x00000000
+c2 valid region default clip: tile (0, 1) outside the valid region, pattern of 512: 0x00000200
+c2 valid region default clip: tile (1, 1) inside the valid region, changed of 256: 0x00000090
+c2 valid region default clip: tile (1, 1) inside the valid region, draw color of 256: 0x00000090
+c2 valid region default clip: tile (1, 1) inside the valid region, pattern of 256: 0x00000070
+c2 valid region default clip: tile (1, 1) outside the valid region, changed of 768: 0x000001B0
+c2 valid region default clip: tile (1, 1) outside the valid region, draw color of 768: 0x000001B0
+c2 valid region default clip: tile (1, 1) outside the valid region, pattern of 768: 0x00000150
+c2 valid region default clip: changed value 1: 0xFF00FF00
+c2 valid region default clip: words with changed value 1: 0x00000240
+c2 valid region default clip: changed words with other values: 0x00000000
+c2 valid region default clip: words past the surface changed: 0x00000000
+c2 valid region default clip: pixel (20, 20): 0xA5000514
+c2 valid region default clip: pixel (56, 20): 0xA5000538
+c2 valid region default clip: pixel (36, 36): 0xFF00FF00
+c2 valid region default clip: pixel (47, 47): 0xFF00FF00
+c2 valid region default clip: pixel (48, 47): 0xFF00FF00
+c2 valid region default clip: pixel (47, 48): 0xFF00FF00
+c2 valid region default clip: pixel (48, 48): 0xFF00FF00
+c2 valid region default clip: pixel (59, 59): 0xFF00FF00
+c2 valid region default clip: pixel (60, 60): 0xA5000F3C
+c2 valid region default clip: pixel (63, 63): 0xA5000FFF
+d valid region masked: begin scene: 0x00000000
+d valid region masked: render: 0x00000000
+d valid region masked: tile (0, 0) inside the valid region, changed of 1024: 0x00000000
+d valid region masked: tile (0, 0) inside the valid region, pattern of 1024: 0x00000400
+d valid region masked: tile (1, 0) inside the valid region, changed of 512: 0x00000000
+d valid region masked: tile (1, 0) inside the valid region, pattern of 512: 0x00000200
+d valid region masked: tile (1, 0) outside the valid region, changed of 512: 0x00000000
+d valid region masked: tile (1, 0) outside the valid region, pattern of 512: 0x00000200
+d valid region masked: tile (0, 1) inside the valid region, changed of 512: 0x00000000
+d valid region masked: tile (0, 1) inside the valid region, pattern of 512: 0x00000200
+d valid region masked: tile (0, 1) outside the valid region, changed of 512: 0x00000000
+d valid region masked: tile (0, 1) outside the valid region, pattern of 512: 0x00000200
+d valid region masked: tile (1, 1) inside the valid region, changed of 256: 0x00000100
+d valid region masked: tile (1, 1) inside the valid region, pattern of 256: 0x00000000
+d valid region masked: tile (1, 1) outside the valid region, changed of 768: 0x00000300
+d valid region masked: tile (1, 1) outside the valid region, pattern of 768: 0x00000000
+d valid region masked: changed value 1: 0x44020100
+d valid region masked: words with changed value 1: 0x00000400
+d valid region masked: changed words with other values: 0x00000000
+d valid region masked: words past the surface changed: 0x00000000
+d valid region masked: pixel (20, 20): 0x80040201
+d valid region masked: pixel (56, 20): 0x80040201
+d valid region masked: pixel (36, 36): 0x44020100
+d valid region masked: pixel (47, 47): 0x44020100
+d valid region masked: pixel (48, 47): 0x44020100
+d valid region masked: pixel (47, 48): 0x44020100
+d valid region masked: pixel (48, 48): 0x44020100
+d valid region masked: pixel (59, 59): 0x44020100
+d valid region masked: pixel (60, 60): 0x44020100
+d valid region masked: pixel (63, 63): 0x44020100
+e tile valid region: begin scene: 0x00000000
+e tile valid region: render: 0x00000000
+e tile valid region: tile (0, 0) inside the valid region, changed of 1024: 0x00000090
+e tile valid region: tile (0, 0) inside the valid region, draw color of 1024: 0x00000090
+e tile valid region: tile (0, 0) inside the valid region, pattern of 1024: 0x00000370
+e tile valid region: tile (1, 0) outside the valid region, changed of 1024: 0x00000000
+e tile valid region: tile (1, 0) outside the valid region, draw color of 1024: 0x00000000
+e tile valid region: tile (1, 0) outside the valid region, pattern of 1024: 0x00000400
+e tile valid region: tile (0, 1) inside the valid region, changed of 512: 0x000000C0
+e tile valid region: tile (0, 1) inside the valid region, draw color of 512: 0x000000C0
+e tile valid region: tile (0, 1) inside the valid region, pattern of 512: 0x00000140
+e tile valid region: tile (0, 1) outside the valid region, changed of 512: 0x00000090
+e tile valid region: tile (0, 1) outside the valid region, draw color of 512: 0x00000090
+e tile valid region: tile (0, 1) outside the valid region, pattern of 512: 0x00000170
+e tile valid region: tile (1, 1) outside the valid region, changed of 1024: 0x00000000
+e tile valid region: tile (1, 1) outside the valid region, draw color of 1024: 0x00000000
+e tile valid region: tile (1, 1) outside the valid region, pattern of 1024: 0x00000400
+e tile valid region: changed value 1: 0xFF00FF00
+e tile valid region: words with changed value 1: 0x000001E0
+e tile valid region: changed words with other values: 0x00000000
+e tile valid region: words past the surface changed: 0x00000000
+e tile valid region: pixel (20, 20): 0xFF00FF00
+e tile valid region: pixel (31, 20): 0xFF00FF00
+e tile valid region: pixel (32, 20): 0xA5000520
+e tile valid region: pixel (31, 47): 0xFF00FF00
+e tile valid region: pixel (31, 48): 0xFF00FF00
+e tile valid region: pixel (20, 59): 0xFF00FF00
+e tile valid region: pixel (31, 59): 0xFF00FF00
+e tile valid region: pixel (32, 59): 0xA5000EE0
+e tile valid region: pixel (59, 59): 0xA5000EFB
+e tile valid region: pixel (63, 63): 0xA5000FFF
+f tile valid region masked: begin scene: 0x00000000
+f tile valid region masked: render: 0x00000000
+f tile valid region masked: tile (0, 0) inside the valid region, changed of 1024: 0x00000400
+f tile valid region masked: tile (0, 0) inside the valid region, pattern of 1024: 0x00000000
+f tile valid region masked: tile (1, 0) outside the valid region, changed of 1024: 0x00000000
+f tile valid region masked: tile (1, 0) outside the valid region, pattern of 1024: 0x00000400
+f tile valid region masked: tile (0, 1) inside the valid region, changed of 512: 0x00000200
+f tile valid region masked: tile (0, 1) inside the valid region, pattern of 512: 0x00000000
+f tile valid region masked: tile (0, 1) outside the valid region, changed of 512: 0x00000200
+f tile valid region masked: tile (0, 1) outside the valid region, pattern of 512: 0x00000000
+f tile valid region masked: tile (1, 1) outside the valid region, changed of 1024: 0x00000000
+f tile valid region masked: tile (1, 1) outside the valid region, pattern of 1024: 0x00000400
+f tile valid region masked: changed value 1: 0x44020100
+f tile valid region masked: words with changed value 1: 0x00000800
+f tile valid region masked: changed words with other values: 0x00000000
+f tile valid region masked: words past the surface changed: 0x00000000
+f tile valid region masked: pixel (20, 20): 0x44020100
+f tile valid region masked: pixel (31, 20): 0x44020100
+f tile valid region masked: pixel (32, 20): 0x80040201
+f tile valid region masked: pixel (31, 47): 0x44020100
+f tile valid region masked: pixel (31, 48): 0x44020100
+f tile valid region masked: pixel (20, 59): 0x44020100
+f tile valid region masked: pixel (31, 59): 0x44020100
+f tile valid region masked: pixel (32, 59): 0x80040201
+f tile valid region masked: pixel (59, 59): 0x80040201
+f tile valid region masked: pixel (63, 63): 0x80040201
+destroy the render target: 0x00000000
+unmap the surface memory: 0x00000000
+free the surface memory: 0x00000000
+DONE
