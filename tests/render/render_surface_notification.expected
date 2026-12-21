@@ -1,0 +1,34 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+create the render target: 0x00000000
+init the color surface: 0x00000000
+scene 1: begin the scene: 0x00000000
+scene 1: end scene: 0x00000000
+scene 1: notification wait: 0x00000000
+scene 1: pixels drawn when the notification came: 0x00002000
+scene 1: notification value: 0x00000001
+scene 2: begin the scene: 0x00000000
+scene 2: end scene: 0x00000000
+scene 2: notification wait: 0x00000000
+scene 2: pixels drawn when the notification came: 0x00002000
+scene 2: notification value: 0x00000002
+scene 3: begin the scene: 0x00000000
+scene 3: end scene: 0x00000000
+scene 3: notification wait: 0x00000000
+scene 3: pixels drawn when the notification came: 0x00002000
+scene 3: notification value: 0x00000003
+scene 4: begin the scene: 0x00000000
+scene 4: end scene: 0x00000000
+scene 4: notification wait: 0x00000000
+scene 4: pixels drawn when the notification came: 0x00002000
+scene 4: notification value: 0x00000004
+cpu write after the notification: begin the scene: 0x00000000
+cpu write after the notification: end scene: 0x00000000
+cpu write after the notification: notification wait: 0x00000000
+cpu write after the notification: pattern pixels after the finish: 0x00002000
+cpu write after the notification: drawn pixels after the finish: 0x00000000
+vertex notification: begin the scene: 0x00000000
+vertex notification: end scene: 0x00000000
+vertex notification: notification wait: 0x00000000
+vertex notification: pixels drawn after the finish: 0x00002000
+DONE

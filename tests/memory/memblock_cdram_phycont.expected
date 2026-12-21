@@ -1,0 +1,25 @@
+256 KiB without PHYCONT: allocate: 0x00000000
+256 KiB without PHYCONT: the KiB the CDRAM free size dropped by: 0x00000100
+256 KiB without PHYCONT: the mapped size: 0x00040000
+256 KiB without PHYCONT: the free size is back after the free: 0x00000001
+768 KiB without PHYCONT: allocate: 0x00000000
+768 KiB without PHYCONT: the KiB the CDRAM free size dropped by: 0x00000300
+768 KiB without PHYCONT: the mapped size: 0x000C0000
+768 KiB without PHYCONT: the free size is back after the free: 0x00000001
+1280 KiB without PHYCONT: allocate: 0x00000000
+1280 KiB without PHYCONT: the KiB the CDRAM free size dropped by: 0x00000500
+1280 KiB without PHYCONT: the mapped size: 0x00140000
+1280 KiB without PHYCONT: the free size is back after the free: 0x00000001
+256 KiB with PHYCONT: allocate: 0x00000000
+256 KiB with PHYCONT: the KiB the CDRAM free size dropped by: 0x00000100
+256 KiB with PHYCONT: the mapped size: 0x00040000
+256 KiB with PHYCONT: the free size is back after the free: 0x00000001
+768 KiB with PHYCONT: allocate: 0x00000000
+768 KiB with PHYCONT: the KiB the CDRAM free size dropped by: 0x00000300
+768 KiB with PHYCONT: the mapped size: 0x000C0000
+768 KiB with PHYCONT: the free size is back after the free: 0x00000001
+1280 KiB with PHYCONT: allocate: 0x00000000
+1280 KiB with PHYCONT: the KiB the CDRAM free size dropped by: 0x00000500
+1280 KiB with PHYCONT: the mapped size: 0x00140000
+1280 KiB with PHYCONT: the free size is back after the free: 0x00000001
+DONE

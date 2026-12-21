@@ -1,0 +1,13 @@
+dprintf to descriptor -1: 0x00000003
+open a read only descriptor: 0x80010016
+dprintf to read only descriptor: 0x00000005
+size after read only dprintf: 0x80010002
+dprintf return for 1023: 0x000003FF
+size for 1023: 0x000003FF
+dprintf return for 1024: 0x00000400
+size for 1024: 0x00000400
+dprintf return for 1025: 0x00000401
+size for 1025: 0x00000401
+dprintf return for 1100: 0x0000044C
+size for 1100: 0x0000044C
+DONE

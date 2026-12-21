@@ -1,0 +1,540 @@
+set up rendering: 0x00000000
+create the color program: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+allocate the stencil memory: 0x00000000
+set up the color surface: 0x00000000
+create the render target: 0x00000000
+S8D24 tiled: depth stencil surface init: 0x00000000
+S8D24 linear: depth stencil surface init: 0x00000000
+D16 tiled: depth stencil surface init: 0x00000000
+D16 linear: depth stencil surface init: 0x00000000
+DF32 tiled: depth stencil surface init: 0x00000000
+DF32 linear: depth stencil surface init: 0x00000000
+DF32M tiled: depth stencil surface init: 0x00000000
+DF32M linear: depth stencil surface init: 0x00000000
+S8 tiled: depth stencil surface init: 0x00000000
+S8 linear: depth stencil surface init: 0x00000000
+DF32_S8 tiled: depth stencil surface init: 0x00000000
+DF32_S8 linear: depth stencil surface init: 0x00000000
+DF32M_S8 tiled: depth stencil surface init: 0x00000000
+DF32M_S8 linear: depth stencil surface init: 0x00000000
+S8D24 tiled, rect: begin scene: 0x00000000
+S8D24 tiled, rect: render: 0x00000000
+S8D24 tiled, rect: depth changed elements: 0x00000400
+S8D24 tiled, rect: depth value 1: 0x00FFFFFF
+S8D24 tiled, rect: depth elements with value 1: 0x000003C0
+S8D24 tiled, rect: depth value 2: 0x42400000
+S8D24 tiled, rect: depth elements with value 2: 0x00000040
+S8D24 tiled, rect: depth changed elements in elements 0 to 1023: 0x00000400
+S8D24 tiled, no draws: begin scene: 0x00000000
+S8D24 tiled, no draws: render: 0x00000000
+S8D24 tiled, no draws: depth changed elements: 0x00000000
+S8D24 tiled, rect without writes: begin scene: 0x00000000
+S8D24 tiled, rect without writes: render: 0x00000000
+S8D24 tiled, rect without writes: depth changed elements: 0x00000400
+S8D24 tiled, rect without writes: depth value 1: 0x00FFFFFF
+S8D24 tiled, rect without writes: depth elements with value 1: 0x00000400
+S8D24 tiled, rect without writes: depth changed elements in elements 0 to 1023: 0x00000400
+S8D24 tiled, probe (37, 5): begin scene: 0x00000000
+S8D24 tiled, probe (37, 5): render: 0x00000000
+S8D24 tiled, probe (37, 5): depth changed elements: 0x00000400
+S8D24 tiled, probe (37, 5): depth changed elements in elements 1024 to 2047: 0x00000400
+S8D24 tiled, probe (37, 5): depth probe value: 0x42400000
+S8D24 tiled, probe (37, 5): depth elements with the probe value: 0x00000001
+S8D24 tiled, probe (37, 5): depth probe value index 1: 0x000004A5
+S8D24 tiled, probe (5, 37): begin scene: 0x00000000
+S8D24 tiled, probe (5, 37): render: 0x00000000
+S8D24 tiled, probe (5, 37): depth changed elements: 0x00000400
+S8D24 tiled, probe (5, 37): depth changed elements in elements 4096 to 5119: 0x00000400
+S8D24 tiled, probe (5, 37): depth probe value: 0x42400000
+S8D24 tiled, probe (5, 37): depth elements with the probe value: 0x00000001
+S8D24 tiled, probe (5, 37): depth probe value index 1: 0x000010A5
+S8D24 linear, rect: begin scene: 0x00000000
+S8D24 linear, rect: render: 0x00000000
+S8D24 linear, rect: depth changed elements: 0x00000400
+S8D24 linear, rect: depth value 1: 0x00FFFFFF
+S8D24 linear, rect: depth elements with value 1: 0x000003C0
+S8D24 linear, rect: depth value 2: 0x42400000
+S8D24 linear, rect: depth elements with value 2: 0x00000040
+S8D24 linear, rect: depth changed elements in tile (0, 0): 0x00000400
+S8D24 linear, no draws: begin scene: 0x00000000
+S8D24 linear, no draws: render: 0x00000000
+S8D24 linear, no draws: depth changed elements: 0x00000000
+S8D24 linear, rect without writes: begin scene: 0x00000000
+S8D24 linear, rect without writes: render: 0x00000000
+S8D24 linear, rect without writes: depth changed elements: 0x00000400
+S8D24 linear, rect without writes: depth value 1: 0x00FFFFFF
+S8D24 linear, rect without writes: depth elements with value 1: 0x00000400
+S8D24 linear, rect without writes: depth changed elements in tile (0, 0): 0x00000400
+S8D24 linear, probe (37, 5): begin scene: 0x00000000
+S8D24 linear, probe (37, 5): render: 0x00000000
+S8D24 linear, probe (37, 5): depth changed elements: 0x00000400
+S8D24 linear, probe (37, 5): depth changed elements in tile (1, 0): 0x00000400
+S8D24 linear, probe (37, 5): depth probe value: 0x42400000
+S8D24 linear, probe (37, 5): depth elements with the probe value: 0x00000001
+S8D24 linear, probe (37, 5): depth probe value index 1: 0x000002A5
+S8D24 linear, probe (5, 37): begin scene: 0x00000000
+S8D24 linear, probe (5, 37): render: 0x00000000
+S8D24 linear, probe (5, 37): depth changed elements: 0x00000400
+S8D24 linear, probe (5, 37): depth changed elements in tile (0, 1): 0x00000400
+S8D24 linear, probe (5, 37): depth probe value: 0x42400000
+S8D24 linear, probe (5, 37): depth elements with the probe value: 0x00000001
+S8D24 linear, probe (5, 37): depth probe value index 1: 0x00001285
+D16 tiled, rect: begin scene: 0x00000000
+D16 tiled, rect: render: 0x00000000
+D16 tiled, rect: depth changed elements: 0x00000400
+D16 tiled, rect: depth value 1: 0x0000FFFF
+D16 tiled, rect: depth elements with value 1: 0x000003C0
+D16 tiled, rect: depth value 2: 0x00004000
+D16 tiled, rect: depth elements with value 2: 0x00000040
+D16 tiled, rect: depth changed elements in elements 0 to 1023: 0x00000400
+D16 tiled, no draws: begin scene: 0x00000000
+D16 tiled, no draws: render: 0x00000000
+D16 tiled, no draws: depth changed elements: 0x00000000
+D16 tiled, rect without writes: begin scene: 0x00000000
+D16 tiled, rect without writes: render: 0x00000000
+D16 tiled, rect without writes: depth changed elements: 0x00000400
+D16 tiled, rect without writes: depth value 1: 0x0000FFFF
+D16 tiled, rect without writes: depth elements with value 1: 0x00000400
+D16 tiled, rect without writes: depth changed elements in elements 0 to 1023: 0x00000400
+D16 tiled, probe (37, 5): begin scene: 0x00000000
+D16 tiled, probe (37, 5): render: 0x00000000
+D16 tiled, probe (37, 5): depth changed elements: 0x00000400
+D16 tiled, probe (37, 5): depth changed elements in elements 1024 to 2047: 0x00000400
+D16 tiled, probe (37, 5): depth probe value: 0x00004000
+D16 tiled, probe (37, 5): depth elements with the probe value: 0x00000001
+D16 tiled, probe (37, 5): depth probe value index 1: 0x000004A5
+D16 tiled, probe (5, 37): begin scene: 0x00000000
+D16 tiled, probe (5, 37): render: 0x00000000
+D16 tiled, probe (5, 37): depth changed elements: 0x00000400
+D16 tiled, probe (5, 37): depth changed elements in elements 4096 to 5119: 0x00000400
+D16 tiled, probe (5, 37): depth probe value: 0x00004000
+D16 tiled, probe (5, 37): depth elements with the probe value: 0x00000001
+D16 tiled, probe (5, 37): depth probe value index 1: 0x000010A5
+D16 linear, rect: begin scene: 0x00000000
+D16 linear, rect: render: 0x00000000
+D16 linear, rect: depth changed elements: 0x00000400
+D16 linear, rect: depth value 1: 0x0000FFFF
+D16 linear, rect: depth elements with value 1: 0x000003C0
+D16 linear, rect: depth value 2: 0x00004000
+D16 linear, rect: depth elements with value 2: 0x00000040
+D16 linear, rect: depth changed elements in tile (0, 0): 0x00000400
+D16 linear, no draws: begin scene: 0x00000000
+D16 linear, no draws: render: 0x00000000
+D16 linear, no draws: depth changed elements: 0x00000000
+D16 linear, rect without writes: begin scene: 0x00000000
+D16 linear, rect without writes: render: 0x00000000
+D16 linear, rect without writes: depth changed elements: 0x00000400
+D16 linear, rect without writes: depth value 1: 0x0000FFFF
+D16 linear, rect without writes: depth elements with value 1: 0x00000400
+D16 linear, rect without writes: depth changed elements in tile (0, 0): 0x00000400
+D16 linear, probe (37, 5): begin scene: 0x00000000
+D16 linear, probe (37, 5): render: 0x00000000
+D16 linear, probe (37, 5): depth changed elements: 0x00000400
+D16 linear, probe (37, 5): depth changed elements in tile (1, 0): 0x00000400
+D16 linear, probe (37, 5): depth probe value: 0x00004000
+D16 linear, probe (37, 5): depth elements with the probe value: 0x00000001
+D16 linear, probe (37, 5): depth probe value index 1: 0x000002A5
+D16 linear, probe (5, 37): begin scene: 0x00000000
+D16 linear, probe (5, 37): render: 0x00000000
+D16 linear, probe (5, 37): depth changed elements: 0x00000400
+D16 linear, probe (5, 37): depth changed elements in tile (0, 1): 0x00000400
+D16 linear, probe (5, 37): depth probe value: 0x00004000
+D16 linear, probe (5, 37): depth elements with the probe value: 0x00000001
+D16 linear, probe (5, 37): depth probe value index 1: 0x00001285
+DF32 tiled, rect: begin scene: 0x00000000
+DF32 tiled, rect: render: 0x00000000
+DF32 tiled, rect: depth changed elements: 0x00000400
+DF32 tiled, rect: depth value 1: 0x3F800000
+DF32 tiled, rect: depth elements with value 1: 0x000003C0
+DF32 tiled, rect: depth value 2: 0x3E800000
+DF32 tiled, rect: depth elements with value 2: 0x00000040
+DF32 tiled, rect: depth changed elements in elements 0 to 1023: 0x00000400
+DF32 tiled, no draws: begin scene: 0x00000000
+DF32 tiled, no draws: render: 0x00000000
+DF32 tiled, no draws: depth changed elements: 0x00000000
+DF32 tiled, rect without writes: begin scene: 0x00000000
+DF32 tiled, rect without writes: render: 0x00000000
+DF32 tiled, rect without writes: depth changed elements: 0x00000400
+DF32 tiled, rect without writes: depth value 1: 0x3F800000
+DF32 tiled, rect without writes: depth elements with value 1: 0x00000400
+DF32 tiled, rect without writes: depth changed elements in elements 0 to 1023: 0x00000400
+DF32 tiled, probe (37, 5): begin scene: 0x00000000
+DF32 tiled, probe (37, 5): render: 0x00000000
+DF32 tiled, probe (37, 5): depth changed elements: 0x00000400
+DF32 tiled, probe (37, 5): depth changed elements in elements 1024 to 2047: 0x00000400
+DF32 tiled, probe (37, 5): depth probe value: 0x3E800000
+DF32 tiled, probe (37, 5): depth elements with the probe value: 0x00000001
+DF32 tiled, probe (37, 5): depth probe value index 1: 0x000004A5
+DF32 tiled, probe (5, 37): begin scene: 0x00000000
+DF32 tiled, probe (5, 37): render: 0x00000000
+DF32 tiled, probe (5, 37): depth changed elements: 0x00000400
+DF32 tiled, probe (5, 37): depth changed elements in elements 4096 to 5119: 0x00000400
+DF32 tiled, probe (5, 37): depth probe value: 0x3E800000
+DF32 tiled, probe (5, 37): depth elements with the probe value: 0x00000001
+DF32 tiled, probe (5, 37): depth probe value index 1: 0x000010A5
+DF32 linear, rect: begin scene: 0x00000000
+DF32 linear, rect: render: 0x00000000
+DF32 linear, rect: depth changed elements: 0x00000400
+DF32 linear, rect: depth value 1: 0x3F800000
+DF32 linear, rect: depth elements with value 1: 0x000003C0
+DF32 linear, rect: depth value 2: 0x3E800000
+DF32 linear, rect: depth elements with value 2: 0x00000040
+DF32 linear, rect: depth changed elements in tile (0, 0): 0x00000400
+DF32 linear, no draws: begin scene: 0x00000000
+DF32 linear, no draws: render: 0x00000000
+DF32 linear, no draws: depth changed elements: 0x00000000
+DF32 linear, rect without writes: begin scene: 0x00000000
+DF32 linear, rect without writes: render: 0x00000000
+DF32 linear, rect without writes: depth changed elements: 0x00000400
+DF32 linear, rect without writes: depth value 1: 0x3F800000
+DF32 linear, rect without writes: depth elements with value 1: 0x00000400
+DF32 linear, rect without writes: depth changed elements in tile (0, 0): 0x00000400
+DF32 linear, probe (37, 5): begin scene: 0x00000000
+DF32 linear, probe (37, 5): render: 0x00000000
+DF32 linear, probe (37, 5): depth changed elements: 0x00000400
+DF32 linear, probe (37, 5): depth changed elements in tile (1, 0): 0x00000400
+DF32 linear, probe (37, 5): depth probe value: 0x3E800000
+DF32 linear, probe (37, 5): depth elements with the probe value: 0x00000001
+DF32 linear, probe (37, 5): depth probe value index 1: 0x000002A5
+DF32 linear, probe (5, 37): begin scene: 0x00000000
+DF32 linear, probe (5, 37): render: 0x00000000
+DF32 linear, probe (5, 37): depth changed elements: 0x00000400
+DF32 linear, probe (5, 37): depth changed elements in tile (0, 1): 0x00000400
+DF32 linear, probe (5, 37): depth probe value: 0x3E800000
+DF32 linear, probe (5, 37): depth elements with the probe value: 0x00000001
+DF32 linear, probe (5, 37): depth probe value index 1: 0x00001285
+DF32M tiled, rect: begin scene: 0x00000000
+DF32M tiled, rect: render: 0x00000000
+DF32M tiled, rect: depth changed elements: 0x00000400
+DF32M tiled, rect: depth value 1: 0xBF800000
+DF32M tiled, rect: depth elements with value 1: 0x000003C0
+DF32M tiled, rect: depth value 2: 0xBE800000
+DF32M tiled, rect: depth elements with value 2: 0x00000040
+DF32M tiled, rect: depth changed elements in elements 0 to 1023: 0x00000400
+DF32M tiled, no draws: begin scene: 0x00000000
+DF32M tiled, no draws: render: 0x00000000
+DF32M tiled, no draws: depth changed elements: 0x00000000
+DF32M tiled, rect without writes: begin scene: 0x00000000
+DF32M tiled, rect without writes: render: 0x00000000
+DF32M tiled, rect without writes: depth changed elements: 0x00000400
+DF32M tiled, rect without writes: depth value 1: 0xBF800000
+DF32M tiled, rect without writes: depth elements with value 1: 0x00000400
+DF32M tiled, rect without writes: depth changed elements in elements 0 to 1023: 0x00000400
+DF32M tiled, probe (37, 5): begin scene: 0x00000000
+DF32M tiled, probe (37, 5): render: 0x00000000
+DF32M tiled, probe (37, 5): depth changed elements: 0x00000400
+DF32M tiled, probe (37, 5): depth changed elements in elements 1024 to 2047: 0x00000400
+DF32M tiled, probe (37, 5): depth probe value: 0xBE800000
+DF32M tiled, probe (37, 5): depth elements with the probe value: 0x00000001
+DF32M tiled, probe (37, 5): depth probe value index 1: 0x000004A5
+DF32M tiled, probe (5, 37): begin scene: 0x00000000
+DF32M tiled, probe (5, 37): render: 0x00000000
+DF32M tiled, probe (5, 37): depth changed elements: 0x00000400
+DF32M tiled, probe (5, 37): depth changed elements in elements 4096 to 5119: 0x00000400
+DF32M tiled, probe (5, 37): depth probe value: 0xBE800000
+DF32M tiled, probe (5, 37): depth elements with the probe value: 0x00000001
+DF32M tiled, probe (5, 37): depth probe value index 1: 0x000010A5
+DF32M linear, rect: begin scene: 0x00000000
+DF32M linear, rect: render: 0x00000000
+DF32M linear, rect: depth changed elements: 0x00000400
+DF32M linear, rect: depth value 1: 0xBF800000
+DF32M linear, rect: depth elements with value 1: 0x000003C0
+DF32M linear, rect: depth value 2: 0xBE800000
+DF32M linear, rect: depth elements with value 2: 0x00000040
+DF32M linear, rect: depth changed elements in tile (0, 0): 0x00000400
+DF32M linear, no draws: begin scene: 0x00000000
+DF32M linear, no draws: render: 0x00000000
+DF32M linear, no draws: depth changed elements: 0x00000000
+DF32M linear, rect without writes: begin scene: 0x00000000
+DF32M linear, rect without writes: render: 0x00000000
+DF32M linear, rect without writes: depth changed elements: 0x00000400
+DF32M linear, rect without writes: depth value 1: 0xBF800000
+DF32M linear, rect without writes: depth elements with value 1: 0x00000400
+DF32M linear, rect without writes: depth changed elements in tile (0, 0): 0x00000400
+DF32M linear, probe (37, 5): begin scene: 0x00000000
+DF32M linear, probe (37, 5): render: 0x00000000
+DF32M linear, probe (37, 5): depth changed elements: 0x00000400
+DF32M linear, probe (37, 5): depth changed elements in tile (1, 0): 0x00000400
+DF32M linear, probe (37, 5): depth probe value: 0xBE800000
+DF32M linear, probe (37, 5): depth elements with the probe value: 0x00000001
+DF32M linear, probe (37, 5): depth probe value index 1: 0x000002A5
+DF32M linear, probe (5, 37): begin scene: 0x00000000
+DF32M linear, probe (5, 37): render: 0x00000000
+DF32M linear, probe (5, 37): depth changed elements: 0x00000400
+DF32M linear, probe (5, 37): depth changed elements in tile (0, 1): 0x00000400
+DF32M linear, probe (5, 37): depth probe value: 0xBE800000
+DF32M linear, probe (5, 37): depth elements with the probe value: 0x00000001
+DF32M linear, probe (5, 37): depth probe value index 1: 0x00001285
+S8 tiled, rect: begin scene: 0x00000000
+S8 tiled, rect: render: 0x00000000
+S8 tiled, rect: stencil changed elements: 0x00000400
+S8 tiled, rect: stencil value 1: 0x00000000
+S8 tiled, rect: stencil elements with value 1: 0x000003C0
+S8 tiled, rect: stencil value 2: 0x00000042
+S8 tiled, rect: stencil elements with value 2: 0x00000040
+S8 tiled, rect: stencil changed elements in elements 0 to 1023: 0x00000400
+S8 tiled, no draws: begin scene: 0x00000000
+S8 tiled, no draws: render: 0x00000000
+S8 tiled, no draws: stencil changed elements: 0x00000000
+S8 tiled, rect without writes: begin scene: 0x00000000
+S8 tiled, rect without writes: render: 0x00000000
+S8 tiled, rect without writes: stencil changed elements: 0x00000400
+S8 tiled, rect without writes: stencil value 1: 0x00000000
+S8 tiled, rect without writes: stencil elements with value 1: 0x00000400
+S8 tiled, rect without writes: stencil changed elements in elements 0 to 1023: 0x00000400
+S8 tiled, probe (37, 5): begin scene: 0x00000000
+S8 tiled, probe (37, 5): render: 0x00000000
+S8 tiled, probe (37, 5): stencil changed elements: 0x00000400
+S8 tiled, probe (37, 5): stencil changed elements in elements 1024 to 2047: 0x00000400
+S8 tiled, probe (37, 5): stencil probe value: 0x00000042
+S8 tiled, probe (37, 5): stencil elements with the probe value: 0x00000001
+S8 tiled, probe (37, 5): stencil probe value index 1: 0x000004A5
+S8 tiled, probe (5, 37): begin scene: 0x00000000
+S8 tiled, probe (5, 37): render: 0x00000000
+S8 tiled, probe (5, 37): stencil changed elements: 0x00000400
+S8 tiled, probe (5, 37): stencil changed elements in elements 4096 to 5119: 0x00000400
+S8 tiled, probe (5, 37): stencil probe value: 0x00000042
+S8 tiled, probe (5, 37): stencil elements with the probe value: 0x00000001
+S8 tiled, probe (5, 37): stencil probe value index 1: 0x000010A5
+S8 linear, rect: begin scene: 0x00000000
+S8 linear, rect: render: 0x00000000
+S8 linear, rect: stencil changed elements: 0x00000400
+S8 linear, rect: stencil value 1: 0x00000000
+S8 linear, rect: stencil elements with value 1: 0x000003C0
+S8 linear, rect: stencil value 2: 0x00000042
+S8 linear, rect: stencil elements with value 2: 0x00000040
+S8 linear, rect: stencil changed elements in tile (0, 0): 0x00000400
+S8 linear, no draws: begin scene: 0x00000000
+S8 linear, no draws: render: 0x00000000
+S8 linear, no draws: stencil changed elements: 0x00000000
+S8 linear, rect without writes: begin scene: 0x00000000
+S8 linear, rect without writes: render: 0x00000000
+S8 linear, rect without writes: stencil changed elements: 0x00000400
+S8 linear, rect without writes: stencil value 1: 0x00000000
+S8 linear, rect without writes: stencil elements with value 1: 0x00000400
+S8 linear, rect without writes: stencil changed elements in tile (0, 0): 0x00000400
+S8 linear, probe (37, 5): begin scene: 0x00000000
+S8 linear, probe (37, 5): render: 0x00000000
+S8 linear, probe (37, 5): stencil changed elements: 0x00000400
+S8 linear, probe (37, 5): stencil changed elements in tile (1, 0): 0x00000400
+S8 linear, probe (37, 5): stencil probe value: 0x00000042
+S8 linear, probe (37, 5): stencil elements with the probe value: 0x00000001
+S8 linear, probe (37, 5): stencil probe value index 1: 0x000002A5
+S8 linear, probe (5, 37): begin scene: 0x00000000
+S8 linear, probe (5, 37): render: 0x00000000
+S8 linear, probe (5, 37): stencil changed elements: 0x00000400
+S8 linear, probe (5, 37): stencil changed elements in tile (0, 1): 0x00000400
+S8 linear, probe (5, 37): stencil probe value: 0x00000042
+S8 linear, probe (5, 37): stencil elements with the probe value: 0x00000001
+S8 linear, probe (5, 37): stencil probe value index 1: 0x00001285
+DF32_S8 tiled, rect: begin scene: 0x00000000
+DF32_S8 tiled, rect: render: 0x00000000
+DF32_S8 tiled, rect: depth changed elements: 0x00000400
+DF32_S8 tiled, rect: depth value 1: 0x3F800000
+DF32_S8 tiled, rect: depth elements with value 1: 0x000003C0
+DF32_S8 tiled, rect: depth value 2: 0x3E800000
+DF32_S8 tiled, rect: depth elements with value 2: 0x00000040
+DF32_S8 tiled, rect: depth changed elements in elements 0 to 1023: 0x00000400
+DF32_S8 tiled, rect: stencil changed elements: 0x00000400
+DF32_S8 tiled, rect: stencil value 1: 0x00000000
+DF32_S8 tiled, rect: stencil elements with value 1: 0x000003C0
+DF32_S8 tiled, rect: stencil value 2: 0x00000042
+DF32_S8 tiled, rect: stencil elements with value 2: 0x00000040
+DF32_S8 tiled, rect: stencil changed elements in elements 0 to 1023: 0x00000400
+DF32_S8 tiled, no draws: begin scene: 0x00000000
+DF32_S8 tiled, no draws: render: 0x00000000
+DF32_S8 tiled, no draws: depth changed elements: 0x00000000
+DF32_S8 tiled, no draws: stencil changed elements: 0x00000000
+DF32_S8 tiled, rect without writes: begin scene: 0x00000000
+DF32_S8 tiled, rect without writes: render: 0x00000000
+DF32_S8 tiled, rect without writes: depth changed elements: 0x00000400
+DF32_S8 tiled, rect without writes: depth value 1: 0x3F800000
+DF32_S8 tiled, rect without writes: depth elements with value 1: 0x00000400
+DF32_S8 tiled, rect without writes: depth changed elements in elements 0 to 1023: 0x00000400
+DF32_S8 tiled, rect without writes: stencil changed elements: 0x00000400
+DF32_S8 tiled, rect without writes: stencil value 1: 0x00000000
+DF32_S8 tiled, rect without writes: stencil elements with value 1: 0x00000400
+DF32_S8 tiled, rect without writes: stencil changed elements in elements 0 to 1023: 0x00000400
+DF32_S8 tiled, probe (37, 5): begin scene: 0x00000000
+DF32_S8 tiled, probe (37, 5): render: 0x00000000
+DF32_S8 tiled, probe (37, 5): depth changed elements: 0x00000400
+DF32_S8 tiled, probe (37, 5): depth changed elements in elements 1024 to 2047: 0x00000400
+DF32_S8 tiled, probe (37, 5): depth probe value: 0x3E800000
+DF32_S8 tiled, probe (37, 5): depth elements with the probe value: 0x00000001
+DF32_S8 tiled, probe (37, 5): depth probe value index 1: 0x000004A5
+DF32_S8 tiled, probe (37, 5): stencil changed elements: 0x00000400
+DF32_S8 tiled, probe (37, 5): stencil changed elements in elements 1024 to 2047: 0x00000400
+DF32_S8 tiled, probe (37, 5): stencil probe value: 0x00000042
+DF32_S8 tiled, probe (37, 5): stencil elements with the probe value: 0x00000001
+DF32_S8 tiled, probe (37, 5): stencil probe value index 1: 0x000004A5
+DF32_S8 tiled, probe (5, 37): begin scene: 0x00000000
+DF32_S8 tiled, probe (5, 37): render: 0x00000000
+DF32_S8 tiled, probe (5, 37): depth changed elements: 0x00000400
+DF32_S8 tiled, probe (5, 37): depth changed elements in elements 4096 to 5119: 0x00000400
+DF32_S8 tiled, probe (5, 37): depth probe value: 0x3E800000
+DF32_S8 tiled, probe (5, 37): depth elements with the probe value: 0x00000001
+DF32_S8 tiled, probe (5, 37): depth probe value index 1: 0x000010A5
+DF32_S8 tiled, probe (5, 37): stencil changed elements: 0x00000400
+DF32_S8 tiled, probe (5, 37): stencil changed elements in elements 4096 to 5119: 0x00000400
+DF32_S8 tiled, probe (5, 37): stencil probe value: 0x00000042
+DF32_S8 tiled, probe (5, 37): stencil elements with the probe value: 0x00000001
+DF32_S8 tiled, probe (5, 37): stencil probe value index 1: 0x000010A5
+DF32_S8 linear, rect: begin scene: 0x00000000
+DF32_S8 linear, rect: render: 0x00000000
+DF32_S8 linear, rect: depth changed elements: 0x00000400
+DF32_S8 linear, rect: depth value 1: 0x3F800000
+DF32_S8 linear, rect: depth elements with value 1: 0x000003C0
+DF32_S8 linear, rect: depth value 2: 0x3E800000
+DF32_S8 linear, rect: depth elements with value 2: 0x00000040
+DF32_S8 linear, rect: depth changed elements in tile (0, 0): 0x00000400
+DF32_S8 linear, rect: stencil changed elements: 0x00000400
+DF32_S8 linear, rect: stencil value 1: 0x00000000
+DF32_S8 linear, rect: stencil elements with value 1: 0x000003C0
+DF32_S8 linear, rect: stencil value 2: 0x00000042
+DF32_S8 linear, rect: stencil elements with value 2: 0x00000040
+DF32_S8 linear, rect: stencil changed elements in tile (0, 0): 0x00000400
+DF32_S8 linear, no draws: begin scene: 0x00000000
+DF32_S8 linear, no draws: render: 0x00000000
+DF32_S8 linear, no draws: depth changed elements: 0x00000000
+DF32_S8 linear, no draws: stencil changed elements: 0x00000000
+DF32_S8 linear, rect without writes: begin scene: 0x00000000
+DF32_S8 linear, rect without writes: render: 0x00000000
+DF32_S8 linear, rect without writes: depth changed elements: 0x00000400
+DF32_S8 linear, rect without writes: depth value 1: 0x3F800000
+DF32_S8 linear, rect without writes: depth elements with value 1: 0x00000400
+DF32_S8 linear, rect without writes: depth changed elements in tile (0, 0): 0x00000400
+DF32_S8 linear, rect without writes: stencil changed elements: 0x00000400
+DF32_S8 linear, rect without writes: stencil value 1: 0x00000000
+DF32_S8 linear, rect without writes: stencil elements with value 1: 0x00000400
+DF32_S8 linear, rect without writes: stencil changed elements in tile (0, 0): 0x00000400
+DF32_S8 linear, probe (37, 5): begin scene: 0x00000000
+DF32_S8 linear, probe (37, 5): render: 0x00000000
+DF32_S8 linear, probe (37, 5): depth changed elements: 0x00000400
+DF32_S8 linear, probe (37, 5): depth changed elements in tile (1, 0): 0x00000400
+DF32_S8 linear, probe (37, 5): depth probe value: 0x3E800000
+DF32_S8 linear, probe (37, 5): depth elements with the probe value: 0x00000001
+DF32_S8 linear, probe (37, 5): depth probe value index 1: 0x000002A5
+DF32_S8 linear, probe (37, 5): stencil changed elements: 0x00000400
+DF32_S8 linear, probe (37, 5): stencil changed elements in tile (1, 0): 0x00000400
+DF32_S8 linear, probe (37, 5): stencil probe value: 0x00000042
+DF32_S8 linear, probe (37, 5): stencil elements with the probe value: 0x00000001
+DF32_S8 linear, probe (37, 5): stencil probe value index 1: 0x000002A5
+DF32_S8 linear, probe (5, 37): begin scene: 0x00000000
+DF32_S8 linear, probe (5, 37): render: 0x00000000
+DF32_S8 linear, probe (5, 37): depth changed elements: 0x00000400
+DF32_S8 linear, probe (5, 37): depth changed elements in tile (0, 1): 0x00000400
+DF32_S8 linear, probe (5, 37): depth probe value: 0x3E800000
+DF32_S8 linear, probe (5, 37): depth elements with the probe value: 0x00000001
+DF32_S8 linear, probe (5, 37): depth probe value index 1: 0x00001285
+DF32_S8 linear, probe (5, 37): stencil changed elements: 0x00000400
+DF32_S8 linear, probe (5, 37): stencil changed elements in tile (0, 1): 0x00000400
+DF32_S8 linear, probe (5, 37): stencil probe value: 0x00000042
+DF32_S8 linear, probe (5, 37): stencil elements with the probe value: 0x00000001
+DF32_S8 linear, probe (5, 37): stencil probe value index 1: 0x00001285
+DF32M_S8 tiled, rect: begin scene: 0x00000000
+DF32M_S8 tiled, rect: render: 0x00000000
+DF32M_S8 tiled, rect: depth changed elements: 0x00000400
+DF32M_S8 tiled, rect: depth value 1: 0xBF800000
+DF32M_S8 tiled, rect: depth elements with value 1: 0x000003C0
+DF32M_S8 tiled, rect: depth value 2: 0xBE800000
+DF32M_S8 tiled, rect: depth elements with value 2: 0x00000040
+DF32M_S8 tiled, rect: depth changed elements in elements 0 to 1023: 0x00000400
+DF32M_S8 tiled, rect: stencil changed elements: 0x00000400
+DF32M_S8 tiled, rect: stencil value 1: 0x00000000
+DF32M_S8 tiled, rect: stencil elements with value 1: 0x000003C0
+DF32M_S8 tiled, rect: stencil value 2: 0x00000042
+DF32M_S8 tiled, rect: stencil elements with value 2: 0x00000040
+DF32M_S8 tiled, rect: stencil changed elements in elements 0 to 1023: 0x00000400
+DF32M_S8 tiled, no draws: begin scene: 0x00000000
+DF32M_S8 tiled, no draws: render: 0x00000000
+DF32M_S8 tiled, no draws: depth changed elements: 0x00000000
+DF32M_S8 tiled, no draws: stencil changed elements: 0x00000000
+DF32M_S8 tiled, rect without writes: begin scene: 0x00000000
+DF32M_S8 tiled, rect without writes: render: 0x00000000
+DF32M_S8 tiled, rect without writes: depth changed elements: 0x00000400
+DF32M_S8 tiled, rect without writes: depth value 1: 0xBF800000
+DF32M_S8 tiled, rect without writes: depth elements with value 1: 0x00000400
+DF32M_S8 tiled, rect without writes: depth changed elements in elements 0 to 1023: 0x00000400
+DF32M_S8 tiled, rect without writes: stencil changed elements: 0x00000400
+DF32M_S8 tiled, rect without writes: stencil value 1: 0x00000000
+DF32M_S8 tiled, rect without writes: stencil elements with value 1: 0x00000400
+DF32M_S8 tiled, rect without writes: stencil changed elements in elements 0 to 1023: 0x00000400
+DF32M_S8 tiled, probe (37, 5): begin scene: 0x00000000
+DF32M_S8 tiled, probe (37, 5): render: 0x00000000
+DF32M_S8 tiled, probe (37, 5): depth changed elements: 0x00000400
+DF32M_S8 tiled, probe (37, 5): depth changed elements in elements 1024 to 2047: 0x00000400
+DF32M_S8 tiled, probe (37, 5): depth probe value: 0xBE800000
+DF32M_S8 tiled, probe (37, 5): depth elements with the probe value: 0x00000001
+DF32M_S8 tiled, probe (37, 5): depth probe value index 1: 0x000004A5
+DF32M_S8 tiled, probe (37, 5): stencil changed elements: 0x00000400
+DF32M_S8 tiled, probe (37, 5): stencil changed elements in elements 1024 to 2047: 0x00000400
+DF32M_S8 tiled, probe (37, 5): stencil probe value: 0x00000042
+DF32M_S8 tiled, probe (37, 5): stencil elements with the probe value: 0x00000001
+DF32M_S8 tiled, probe (37, 5): stencil probe value index 1: 0x000004A5
+DF32M_S8 tiled, probe (5, 37): begin scene: 0x00000000
+DF32M_S8 tiled, probe (5, 37): render: 0x00000000
+DF32M_S8 tiled, probe (5, 37): depth changed elements: 0x00000400
+DF32M_S8 tiled, probe (5, 37): depth changed elements in elements 4096 to 5119: 0x00000400
+DF32M_S8 tiled, probe (5, 37): depth probe value: 0xBE800000
+DF32M_S8 tiled, probe (5, 37): depth elements with the probe value: 0x00000001
+DF32M_S8 tiled, probe (5, 37): depth probe value index 1: 0x000010A5
+DF32M_S8 tiled, probe (5, 37): stencil changed elements: 0x00000400
+DF32M_S8 tiled, probe (5, 37): stencil changed elements in elements 4096 to 5119: 0x00000400
+DF32M_S8 tiled, probe (5, 37): stencil probe value: 0x00000042
+DF32M_S8 tiled, probe (5, 37): stencil elements with the probe value: 0x00000001
+DF32M_S8 tiled, probe (5, 37): stencil probe value index 1: 0x000010A5
+DF32M_S8 linear, rect: begin scene: 0x00000000
+DF32M_S8 linear, rect: render: 0x00000000
+DF32M_S8 linear, rect: depth changed elements: 0x00000400
+DF32M_S8 linear, rect: depth value 1: 0xBF800000
+DF32M_S8 linear, rect: depth elements with value 1: 0x000003C0
+DF32M_S8 linear, rect: depth value 2: 0xBE800000
+DF32M_S8 linear, rect: depth elements with value 2: 0x00000040
+DF32M_S8 linear, rect: depth changed elements in tile (0, 0): 0x00000400
+DF32M_S8 linear, rect: stencil changed elements: 0x00000400
+DF32M_S8 linear, rect: stencil value 1: 0x00000000
+DF32M_S8 linear, rect: stencil elements with value 1: 0x000003C0
+DF32M_S8 linear, rect: stencil value 2: 0x00000042
+DF32M_S8 linear, rect: stencil elements with value 2: 0x00000040
+DF32M_S8 linear, rect: stencil changed elements in tile (0, 0): 0x00000400
+DF32M_S8 linear, no draws: begin scene: 0x00000000
+DF32M_S8 linear, no draws: render: 0x00000000
+DF32M_S8 linear, no draws: depth changed elements: 0x00000000
+DF32M_S8 linear, no draws: stencil changed elements: 0x00000000
+DF32M_S8 linear, rect without writes: begin scene: 0x00000000
+DF32M_S8 linear, rect without writes: render: 0x00000000
+DF32M_S8 linear, rect without writes: depth changed elements: 0x00000400
+DF32M_S8 linear, rect without writes: depth value 1: 0xBF800000
+DF32M_S8 linear, rect without writes: depth elements with value 1: 0x00000400
+DF32M_S8 linear, rect without writes: depth changed elements in tile (0, 0): 0x00000400
+DF32M_S8 linear, rect without writes: stencil changed elements: 0x00000400
+DF32M_S8 linear, rect without writes: stencil value 1: 0x00000000
+DF32M_S8 linear, rect without writes: stencil elements with value 1: 0x00000400
+DF32M_S8 linear, rect without writes: stencil changed elements in tile (0, 0): 0x00000400
+DF32M_S8 linear, probe (37, 5): begin scene: 0x00000000
+DF32M_S8 linear, probe (37, 5): render: 0x00000000
+DF32M_S8 linear, probe (37, 5): depth changed elements: 0x00000400
+DF32M_S8 linear, probe (37, 5): depth changed elements in tile (1, 0): 0x00000400
+DF32M_S8 linear, probe (37, 5): depth probe value: 0xBE800000
+DF32M_S8 linear, probe (37, 5): depth elements with the probe value: 0x00000001
+DF32M_S8 linear, probe (37, 5): depth probe value index 1: 0x000002A5
+DF32M_S8 linear, probe (37, 5): stencil changed elements: 0x00000400
+DF32M_S8 linear, probe (37, 5): stencil changed elements in tile (1, 0): 0x00000400
+DF32M_S8 linear, probe (37, 5): stencil probe value: 0x00000042
+DF32M_S8 linear, probe (37, 5): stencil elements with the probe value: 0x00000001
+DF32M_S8 linear, probe (37, 5): stencil probe value index 1: 0x000002A5
+DF32M_S8 linear, probe (5, 37): begin scene: 0x00000000
+DF32M_S8 linear, probe (5, 37): render: 0x00000000
+DF32M_S8 linear, probe (5, 37): depth changed elements: 0x00000400
+DF32M_S8 linear, probe (5, 37): depth changed elements in tile (0, 1): 0x00000400
+DF32M_S8 linear, probe (5, 37): depth probe value: 0xBE800000
+DF32M_S8 linear, probe (5, 37): depth elements with the probe value: 0x00000001
+DF32M_S8 linear, probe (5, 37): depth probe value index 1: 0x00001285
+DF32M_S8 linear, probe (5, 37): stencil changed elements: 0x00000400
+DF32M_S8 linear, probe (5, 37): stencil changed elements in tile (0, 1): 0x00000400
+DF32M_S8 linear, probe (5, 37): stencil probe value: 0x00000042
+DF32M_S8 linear, probe (5, 37): stencil elements with the probe value: 0x00000001
+DF32M_S8 linear, probe (5, 37): stencil probe value index 1: 0x00001285
+DONE

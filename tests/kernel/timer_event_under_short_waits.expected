@@ -1,0 +1,5 @@
+rounds whose wait for the event returned 0: 0x0000000A
+rounds whose event came after 250 ms and under 1 s: 0x0000000A
+every looper did at least one wait: 0x00000001
+every semaphore wait of the loopers ended with WAIT_TIMEOUT: 0x00000001
+DONE

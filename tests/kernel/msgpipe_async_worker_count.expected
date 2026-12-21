@@ -1,0 +1,17 @@
+7 receives: the calls that returned 0: 0x00000007
+7 receives: the receivers waiting: 0x00000007
+7 receives: the second pipe holds the bytes before the cancel: 0x00000001
+7 receives: the receivers the first cancel ended: 0x00000007
+7 receives: the receivers the second cancel ended: 0x00000000
+7 receives: the second pipe holds the bytes at the end: 0x00000001
+8 receives: the calls that returned 0: 0x00000008
+8 receives: the receivers waiting: 0x00000008
+8 receives: the receivers the first cancel ended: 0x00000008
+8 receives: the receivers the second cancel ended: 0x00000000
+8 receives: the second pipe holds the bytes at the end: 0x00000001
+9 receives: the calls that returned 0: 0x00000009
+9 receives: the receivers waiting: 0x00000008
+9 receives: the receivers the first cancel ended: 0x00000008
+9 receives: the receivers the second cancel ended: 0x00000001
+9 receives: the second pipe holds the bytes at the end: 0x00000001
+DONE

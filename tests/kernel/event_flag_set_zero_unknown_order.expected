@@ -1,0 +1,10 @@
+set unknown UID with pattern 0: 0x800280E1
+create the flag to delete: 0x00000000
+delete the flag: 0x00000000
+set deleted flag with pattern 0: 0x800280E1
+create the live flag: 0x00000000
+set live flag with pattern 0: 0x00000000
+poll after the zero set: 0x00000000
+bits after the zero set: 0x00000003
+delete the live flag: 0x00000000
+DONE

@@ -1,0 +1,9 @@
+create the worker: 0x00000000
+start the worker: 0x00000000
+wait for the worker to end: 0x80028005
+the worker's status: 0x00000100
+wait for type 2 with no info block: 0x8002000C
+the take with no info block ended in time: 0x00000001
+the take with no info block gave: 0x00000000
+wait for type 1 after the take: 0x80028005
+DONE

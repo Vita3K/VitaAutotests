@@ -1,0 +1,11 @@
+create with attribute 0x1 the error: 0x8002000E
+create with attribute 0x1 tpidruro unchanged: 0x00000001
+create with option word 5 the error: 0x8002000B
+create with option word 5 tpidruro unchanged: 0x00000001
+create with no option the result: 0x00000000
+create with no option tpidruro unchanged: 0x00000001
+delete the timer the result: 0x00000000
+delete the timer tpidruro unchanged: 0x00000001
+delete the timer again the error: 0x80028241
+delete the timer again tpidruro unchanged: 0x00000001
+DONE

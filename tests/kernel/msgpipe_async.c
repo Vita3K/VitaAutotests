@@ -1,5 +1,9 @@
 // Message pipe sends and receives that don't wait: what they return, and how their end shows up
-// as an event of the pipe, in its user data and to callbacks registered to it
+// as an event of the pipe, in its user data and to callbacks registered to it. A call that doesn't
+// wait may end in the background, so the test never reads the pipe's event or a callback's count
+// before the call's own event is there. The send to a full pipe clears the prefill's event first, so
+// the later wait sees only the send's event, and the callback case waits for the receive's OUT event
+// before it reads the callback's count.
 #include <psp2/kernel/threadmgr.h>
 
 #include "test.h"
@@ -52,6 +56,7 @@ int main(void) {
     // A send to a full pipe that doesn't wait, then a receive
     pipe = sceKernelCreateMsgPipe("pipe", MSG_PIPE_TYPE_USER, 0, sizeof(fill), NULL);
     sceKernelTrySendMsgPipe(pipe, fill, sizeof(fill), MSG_PIPE_MODE_FULL, NULL);
+    sceKernelClearEvent(pipe, 0);
     size = 0xDEAD;
     PRINT("send without waiting to a full pipe", sceKernelSendMsgPipe(pipe, message, sizeof(message), MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, &size, NULL));
     PRINT("the size it wrote", size);
@@ -73,6 +78,10 @@ int main(void) {
     PRINT("register a callback to the pipe", sceKernelRegisterCallbackToEvent(pipe, cb));
     sceKernelReceiveMsgPipe(pipe, buf, sizeof(buf), MSG_PIPE_MODE_FULL | MSG_PIPE_MODE_DONT_WAIT, &size, NULL);
     sceKernelTrySendMsgPipe(pipe, message, sizeof(message), MSG_PIPE_MODE_FULL, NULL);
+    SceUInt32 out_bits = 0;
+    SceUInt64 out_data = 0;
+    SceUInt32 out_timeout = 1000000;
+    sceKernelWaitEvent(pipe, EVENT_OUT, &out_bits, &out_data, &out_timeout);
     PRINT("the callback's notifications after the receive ended", sceKernelGetCallbackCount(cb));
     sceKernelCheckCallback();
     PRINT("runs of the callback", calls);

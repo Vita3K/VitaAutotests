@@ -1,0 +1,347 @@
+set up rendering: 0x00000000
+make the render target: 0x00000000
+make the surface memory: 0x00000000
+make the copy memory: 0x00000000
+A8B8G8R8: make the color program: 0x00000000
+A8B8G8R8: make the keeping program: 0x00000000
+A8B8G8R8: make the masked program: 0x00000000
+A8B8G8R8: make the texture program: 0x00000000
+A8B8G8R8: init: 0x00000000
+A8B8G8R8 empty: render: 0x00000000
+A8B8G8R8 empty: changed elsewhere, of 8192: 0x00000000
+A8B8G8R8 empty: bytes changed past the surface: 0x00000000
+A8B8G8R8 one tile: render: 0x00000000
+A8B8G8R8 one tile: drawn pixel (4, 4): 0xFF808080
+A8B8G8R8 one tile: changed under the rectangles, of 64: 0x00000040
+A8B8G8R8 one tile: changed in the rest of their tiles, of 960: 0x00000000
+A8B8G8R8 one tile: changed elsewhere, of 7168: 0x00000000
+A8B8G8R8 one tile: bytes changed past the surface: 0x00000000
+A8B8G8R8 two tiles: render: 0x00000000
+A8B8G8R8 two tiles: changed under the rectangles, of 128: 0x00000080
+A8B8G8R8 two tiles: changed in the rest of their tiles, of 1920: 0x00000000
+A8B8G8R8 two tiles: changed elsewhere, of 6144: 0x00000000
+A8B8G8R8 two tiles: bytes changed past the surface: 0x00000000
+A8B8G8R8 keep all: render: 0x00000000
+A8B8G8R8 keep all: changed elsewhere, of 8192: 0x00000000
+A8B8G8R8 keep all: bytes changed past the surface: 0x00000000
+A8B8G8R8 masked all: render: 0x00000000
+A8B8G8R8 masked all: changed elsewhere, of 8192: 0x00000000
+A8B8G8R8 masked all: bytes changed past the surface: 0x00000000
+A8B8G8R8: init the texture: 0x00000000
+A8B8G8R8 texture copy: render: 0x00000000
+A8B8G8R8 texture copy: changed elsewhere, of 8192: 0x00000000
+A8B8G8R8 texture copy: bytes changed past the surface: 0x00000000
+A8B8G8R8 gamma: make the color program: 0x00000000
+A8B8G8R8 gamma: make the keeping program: 0x00000000
+A8B8G8R8 gamma: make the masked program: 0x00000000
+A8B8G8R8 gamma: make the texture program: 0x00000000
+A8B8G8R8 gamma: init: 0x00000000
+A8B8G8R8 gamma: set gamma mode 1000: 0x805B0003
+A8B8G8R8 gamma: set gamma mode 2000: 0x805B0003
+A8B8G8R8 gamma: set gamma mode 3000: 0x805B0003
+U8U8_GR gamma: make the color program: 0x00000000
+U8U8_GR gamma: make the keeping program: 0x00000000
+U8U8_GR gamma: make the masked program: 0x00000000
+U8U8_GR gamma: make the texture program: 0x00000000
+U8U8_GR gamma: init: 0x00000000
+U8U8_GR gamma: set gamma mode 1000: 0x00000000
+U8U8_GR gamma: gamma mode: 0x00001000
+U8U8_GR gamma empty: render: 0x00000000
+U8U8_GR gamma empty: changed elsewhere, of 8192: 0x00000000
+U8U8_GR gamma empty: bytes changed past the surface: 0x00000000
+U8U8_GR gamma one tile: render: 0x00000000
+U8U8_GR gamma one tile: drawn pixel (4, 4): 0x00000000
+U8U8_GR gamma one tile: (8, 0) was 0000F1B8: 0x0000F2B8
+U8U8_GR gamma one tile: (21, 0) was 0000FA83: 0x0000FB83
+U8U8_GR gamma one tile: (14, 1) was 0000F3C3: 0x0000F4C3
+U8U8_GR gamma one tile: (27, 1) was 0000FC8E: 0x0000FD8E
+U8U8_GR gamma one tile: (20, 2) was 0000F5CE: 0x0000F6CE
+U8U8_GR gamma one tile: (5, 3) was 0000FD56: 0x0000FE56
+U8U8_GR gamma one tile: changed under the rectangles, of 64: 0x00000040
+U8U8_GR gamma one tile: changed in the rest of their tiles, of 960: 0x00000038
+U8U8_GR gamma one tile: changed elsewhere, of 7168: 0x00000000
+U8U8_GR gamma one tile: bytes changed past the surface: 0x00000000
+U8U8_GR gamma two tiles: render: 0x00000000
+U8U8_GR gamma two tiles: (8, 0) was 0000F1B8: 0x0000F2B8
+U8U8_GR gamma two tiles: (21, 0) was 0000FA83: 0x0000FB83
+U8U8_GR gamma two tiles: (14, 1) was 0000F3C3: 0x0000F4C3
+U8U8_GR gamma two tiles: (27, 1) was 0000FC8E: 0x0000FD8E
+U8U8_GR gamma two tiles: (20, 2) was 0000F5CE: 0x0000F6CE
+U8U8_GR gamma two tiles: (5, 3) was 0000FD56: 0x0000FE56
+U8U8_GR gamma two tiles: changed under the rectangles, of 128: 0x00000080
+U8U8_GR gamma two tiles: changed in the rest of their tiles, of 1920: 0x00000072
+U8U8_GR gamma two tiles: changed elsewhere, of 6144: 0x00000000
+U8U8_GR gamma two tiles: bytes changed past the surface: 0x00000000
+U8U8_GR gamma keep all: render: 0x00000000
+U8U8_GR gamma keep all: (8, 0) was 0000F1B8: 0x0000F2B8
+U8U8_GR gamma keep all: (21, 0) was 0000FA83: 0x0000FB83
+U8U8_GR gamma keep all: (42, 0) was 0000F506: 0x0000F606
+U8U8_GR gamma keep all: (55, 0) was 0000FDD1: 0x0000FED1
+U8U8_GR gamma keep all: (76, 0) was 0000F854: 0x0000F954
+U8U8_GR gamma keep all: (97, 0) was 0000F2D7: 0x0000F3D7
+U8U8_GR gamma keep all: changed elsewhere, of 8192: 0x000001E1
+U8U8_GR gamma keep all: bytes changed past the surface: 0x00000000
+U8U8_GR gamma masked all: render: 0x00000000
+U8U8_GR gamma masked all: (8, 0) was 0000F1B8: 0x0000F2B8
+U8U8_GR gamma masked all: (21, 0) was 0000FA83: 0x0000FB83
+U8U8_GR gamma masked all: (42, 0) was 0000F506: 0x0000F606
+U8U8_GR gamma masked all: (55, 0) was 0000FDD1: 0x0000FED1
+U8U8_GR gamma masked all: (76, 0) was 0000F854: 0x0000F954
+U8U8_GR gamma masked all: (97, 0) was 0000F2D7: 0x0000F3D7
+U8U8_GR gamma masked all: changed elsewhere, of 8192: 0x000001E1
+U8U8_GR gamma masked all: bytes changed past the surface: 0x00000000
+U5U6U5_BGR: make the color program: 0x00000000
+U5U6U5_BGR: make the keeping program: 0x00000000
+U5U6U5_BGR: make the masked program: 0x00000000
+U5U6U5_BGR: make the texture program: 0x00000000
+U5U6U5_BGR: init: 0x00000000
+U5U6U5_BGR empty: render: 0x00000000
+U5U6U5_BGR empty: changed elsewhere, of 8192: 0x00000000
+U5U6U5_BGR empty: bytes changed past the surface: 0x00000000
+U5U6U5_BGR one tile: render: 0x00000000
+U5U6U5_BGR one tile: drawn pixel (4, 4): 0x00008410
+U5U6U5_BGR one tile: changed under the rectangles, of 64: 0x00000040
+U5U6U5_BGR one tile: changed in the rest of their tiles, of 960: 0x00000000
+U5U6U5_BGR one tile: changed elsewhere, of 7168: 0x00000000
+U5U6U5_BGR one tile: bytes changed past the surface: 0x00000000
+U5U6U5_BGR two tiles: render: 0x00000000
+U5U6U5_BGR two tiles: changed under the rectangles, of 128: 0x00000080
+U5U6U5_BGR two tiles: changed in the rest of their tiles, of 1920: 0x00000000
+U5U6U5_BGR two tiles: changed elsewhere, of 6144: 0x00000000
+U5U6U5_BGR two tiles: bytes changed past the surface: 0x00000000
+U5U6U5_BGR keep all: render: 0x00000000
+U5U6U5_BGR keep all: changed elsewhere, of 8192: 0x00000000
+U5U6U5_BGR keep all: bytes changed past the surface: 0x00000000
+U5U6U5_BGR masked all: render: 0x00000000
+U5U6U5_BGR masked all: changed elsewhere, of 8192: 0x00000000
+U5U6U5_BGR masked all: bytes changed past the surface: 0x00000000
+U5U6U5_BGR: init the texture: 0x00000000
+U5U6U5_BGR texture copy: render: 0x00000000
+U5U6U5_BGR texture copy: changed elsewhere, of 8192: 0x00000000
+U5U6U5_BGR texture copy: bytes changed past the surface: 0x00000000
+U5U6U5_BGR dither: make the color program: 0x00000000
+U5U6U5_BGR dither: make the keeping program: 0x00000000
+U5U6U5_BGR dither: make the masked program: 0x00000000
+U5U6U5_BGR dither: make the texture program: 0x00000000
+U5U6U5_BGR dither: init: 0x00000000
+U5U6U5_BGR dither: set the dither mode: 0x00000000
+U5U6U5_BGR dither empty: render: 0x00000000
+U5U6U5_BGR dither empty: changed elsewhere, of 8192: 0x00000000
+U5U6U5_BGR dither empty: bytes changed past the surface: 0x00000000
+U5U6U5_BGR dither one tile: render: 0x00000000
+U5U6U5_BGR dither one tile: drawn pixel (4, 4): 0x0000840F
+U5U6U5_BGR dither one tile: changed under the rectangles, of 64: 0x00000040
+U5U6U5_BGR dither one tile: changed in the rest of their tiles, of 960: 0x00000000
+U5U6U5_BGR dither one tile: changed elsewhere, of 7168: 0x00000000
+U5U6U5_BGR dither one tile: bytes changed past the surface: 0x00000000
+U5U6U5_BGR dither two tiles: render: 0x00000000
+U5U6U5_BGR dither two tiles: changed under the rectangles, of 128: 0x00000080
+U5U6U5_BGR dither two tiles: changed in the rest of their tiles, of 1920: 0x00000000
+U5U6U5_BGR dither two tiles: changed elsewhere, of 6144: 0x00000000
+U5U6U5_BGR dither two tiles: bytes changed past the surface: 0x00000000
+U5U6U5_BGR dither keep all: render: 0x00000000
+U5U6U5_BGR dither keep all: changed elsewhere, of 8192: 0x00000000
+U5U6U5_BGR dither keep all: bytes changed past the surface: 0x00000000
+U5U6U5_BGR dither masked all: render: 0x00000000
+U5U6U5_BGR dither masked all: changed elsewhere, of 8192: 0x00000000
+U5U6U5_BGR dither masked all: bytes changed past the surface: 0x00000000
+U5U6U5_BGR dither: init the texture: 0x00000000
+U5U6U5_BGR dither texture copy: render: 0x00000000
+U5U6U5_BGR dither texture copy: changed elsewhere, of 8192: 0x00000000
+U5U6U5_BGR dither texture copy: bytes changed past the surface: 0x00000000
+U4U4U4U4_ABGR dither: make the color program: 0x00000000
+U4U4U4U4_ABGR dither: make the keeping program: 0x00000000
+U4U4U4U4_ABGR dither: make the masked program: 0x00000000
+U4U4U4U4_ABGR dither: make the texture program: 0x00000000
+U4U4U4U4_ABGR dither: init: 0x00000000
+U4U4U4U4_ABGR dither: set the dither mode: 0x00000000
+U4U4U4U4_ABGR dither empty: render: 0x00000000
+U4U4U4U4_ABGR dither empty: changed elsewhere, of 8192: 0x00000000
+U4U4U4U4_ABGR dither empty: bytes changed past the surface: 0x00000000
+U4U4U4U4_ABGR dither one tile: render: 0x00000000
+U4U4U4U4_ABGR dither one tile: drawn pixel (4, 4): 0x0000F887
+U4U4U4U4_ABGR dither one tile: changed under the rectangles, of 64: 0x00000040
+U4U4U4U4_ABGR dither one tile: changed in the rest of their tiles, of 960: 0x00000000
+U4U4U4U4_ABGR dither one tile: changed elsewhere, of 7168: 0x00000000
+U4U4U4U4_ABGR dither one tile: bytes changed past the surface: 0x00000000
+U4U4U4U4_ABGR dither two tiles: render: 0x00000000
+U4U4U4U4_ABGR dither two tiles: changed under the rectangles, of 128: 0x00000080
+U4U4U4U4_ABGR dither two tiles: changed in the rest of their tiles, of 1920: 0x00000000
+U4U4U4U4_ABGR dither two tiles: changed elsewhere, of 6144: 0x00000000
+U4U4U4U4_ABGR dither two tiles: bytes changed past the surface: 0x00000000
+U4U4U4U4_ABGR dither keep all: render: 0x00000000
+U4U4U4U4_ABGR dither keep all: changed elsewhere, of 8192: 0x00000000
+U4U4U4U4_ABGR dither keep all: bytes changed past the surface: 0x00000000
+U4U4U4U4_ABGR dither masked all: render: 0x00000000
+U4U4U4U4_ABGR dither masked all: changed elsewhere, of 8192: 0x00000000
+U4U4U4U4_ABGR dither masked all: bytes changed past the surface: 0x00000000
+U4U4U4U4_ABGR dither: init the texture: 0x00000000
+U4U4U4U4_ABGR dither texture copy: render: 0x00000000
+U4U4U4U4_ABGR dither texture copy: changed elsewhere, of 8192: 0x00000000
+U4U4U4U4_ABGR dither texture copy: bytes changed past the surface: 0x00000000
+F16F16F16F16_ABGR: make the color program: 0x00000000
+F16F16F16F16_ABGR: make the keeping program: 0x00000000
+F16F16F16F16_ABGR: make the masked program: 0x00000000
+F16F16F16F16_ABGR: make the texture program: 0x00000000
+F16F16F16F16_ABGR: init: 0x00000000
+F16F16F16F16_ABGR empty: render: 0x00000000
+F16F16F16F16_ABGR empty: changed elsewhere, of 8192: 0x00000000
+F16F16F16F16_ABGR empty: bytes changed past the surface: 0x00000000
+F16F16F16F16_ABGR one tile: render: 0x00000000
+F16F16F16F16_ABGR one tile: drawn pixel (4, 4), low word: 0x38043804
+F16F16F16F16_ABGR one tile: drawn pixel (4, 4), high word: 0x3C003804
+F16F16F16F16_ABGR one tile: changed under the rectangles, of 64: 0x00000040
+F16F16F16F16_ABGR one tile: changed in the rest of their tiles, of 960: 0x00000000
+F16F16F16F16_ABGR one tile: changed elsewhere, of 7168: 0x00000000
+F16F16F16F16_ABGR one tile: bytes changed past the surface: 0x00000000
+F16F16F16F16_ABGR two tiles: render: 0x00000000
+F16F16F16F16_ABGR two tiles: changed under the rectangles, of 128: 0x00000080
+F16F16F16F16_ABGR two tiles: changed in the rest of their tiles, of 1920: 0x00000000
+F16F16F16F16_ABGR two tiles: changed elsewhere, of 6144: 0x00000000
+F16F16F16F16_ABGR two tiles: bytes changed past the surface: 0x00000000
+F16F16F16F16_ABGR keep all: render: 0x00000000
+F16F16F16F16_ABGR keep all: changed elsewhere, of 8192: 0x00000000
+F16F16F16F16_ABGR keep all: bytes changed past the surface: 0x00000000
+F16F16F16F16_ABGR masked all: render: 0x00000000
+F16F16F16F16_ABGR masked all: changed elsewhere, of 8192: 0x00000000
+F16F16F16F16_ABGR masked all: bytes changed past the surface: 0x00000000
+F16F16F16F16_ABGR: init the texture: 0x00000000
+F16F16F16F16_ABGR texture copy: render: 0x00000000
+F16F16F16F16_ABGR texture copy: changed elsewhere, of 8192: 0x00000000
+F16F16F16F16_ABGR texture copy: bytes changed past the surface: 0x00000000
+F16F16_GR: make the color program: 0x00000000
+F16F16_GR: make the keeping program: 0x805B0009
+F16F16_GR: make the masked program: 0x805B0009
+F16F16_GR: make the texture program: 0x00000000
+F16F16_GR: init: 0x00000000
+F16F16_GR empty: render: 0x00000000
+F16F16_GR empty: changed elsewhere, of 8192: 0x00000000
+F16F16_GR empty: bytes changed past the surface: 0x00000000
+F16F16_GR one tile: render: 0x00000000
+F16F16_GR one tile: drawn pixel (4, 4): 0x38043804
+F16F16_GR one tile: changed under the rectangles, of 64: 0x00000040
+F16F16_GR one tile: changed in the rest of their tiles, of 960: 0x00000000
+F16F16_GR one tile: changed elsewhere, of 7168: 0x00000000
+F16F16_GR one tile: bytes changed past the surface: 0x00000000
+F16F16_GR two tiles: render: 0x00000000
+F16F16_GR two tiles: changed under the rectangles, of 128: 0x00000080
+F16F16_GR two tiles: changed in the rest of their tiles, of 1920: 0x00000000
+F16F16_GR two tiles: changed elsewhere, of 6144: 0x00000000
+F16F16_GR two tiles: bytes changed past the surface: 0x00000000
+F16F16_GR: init the texture: 0x00000000
+F16F16_GR texture copy: render: 0x00000000
+F16F16_GR texture copy: changed elsewhere, of 8192: 0x00000000
+F16F16_GR texture copy: bytes changed past the surface: 0x00000000
+F32_R: make the color program: 0x00000000
+F32_R: make the keeping program: 0x805B0009
+F32_R: make the masked program: 0x805B0009
+F32_R: make the texture program: 0x00000000
+F32_R: init: 0x00000000
+F32_R empty: render: 0x00000000
+F32_R empty: changed elsewhere, of 8192: 0x00000000
+F32_R empty: bytes changed past the surface: 0x00000000
+F32_R one tile: render: 0x00000000
+F32_R one tile: drawn pixel (4, 4): 0x3F008000
+F32_R one tile: changed under the rectangles, of 64: 0x00000040
+F32_R one tile: changed in the rest of their tiles, of 960: 0x00000000
+F32_R one tile: changed elsewhere, of 7168: 0x00000000
+F32_R one tile: bytes changed past the surface: 0x00000000
+F32_R two tiles: render: 0x00000000
+F32_R two tiles: changed under the rectangles, of 128: 0x00000080
+F32_R two tiles: changed in the rest of their tiles, of 1920: 0x00000000
+F32_R two tiles: changed elsewhere, of 6144: 0x00000000
+F32_R two tiles: bytes changed past the surface: 0x00000000
+F32_R: init the texture: 0x00000000
+F32_R texture copy: render: 0x00000000
+F32_R texture copy: (0, 0) was 7FC00001: 0x3B808000
+F32_R texture copy: (1, 0) was 7F800001: 0x3B808000
+F32_R texture copy: (2, 0) was 80000000: 0x00000000
+F32_R texture copy: (3, 0) was 00000001: 0x3B808000
+F32_R texture copy: (4, 0) was 007FFFFF: 0x3F800000
+F32_R texture copy: (5, 0) was FF800000: 0x00000000
+F32_R texture copy: changed elsewhere, of 8192: 0x00002000
+F32_R texture copy: bytes changed past the surface: 0x00000000
+SE5M9M9M9_BGR 32 bit: make the color program: 0x00000000
+SE5M9M9M9_BGR 32 bit: make the keeping program: 0x00000000
+SE5M9M9M9_BGR 32 bit: make the masked program: 0x00000000
+SE5M9M9M9_BGR 32 bit: make the texture program: 0x00000000
+SE5M9M9M9_BGR 32 bit: init: 0x805B0009
+SE5M9M9M9_BGR 64 bit: make the color program: 0x00000000
+SE5M9M9M9_BGR 64 bit: make the keeping program: 0x00000000
+SE5M9M9M9_BGR 64 bit: make the masked program: 0x00000000
+SE5M9M9M9_BGR 64 bit: make the texture program: 0x00000000
+SE5M9M9M9_BGR 64 bit: init: 0x00000000
+SE5M9M9M9_BGR 64 bit empty: render: 0x00000000
+SE5M9M9M9_BGR 64 bit empty: changed elsewhere, of 8192: 0x00000000
+SE5M9M9M9_BGR 64 bit empty: bytes changed past the surface: 0x00000000
+SE5M9M9M9_BGR 64 bit one tile: render: 0x00000000
+SE5M9M9M9_BGR 64 bit one tile: drawn pixel (4, 4): 0x7C060301
+SE5M9M9M9_BGR 64 bit one tile: (0, 0) was 80040201: 0x44020100
+SE5M9M9M9_BGR 64 bit one tile: (1, 0) was F8000000: 0x04020100
+SE5M9M9M9_BGR 64 bit one tile: (3, 0) was 00000001: 0x04020100
+SE5M9M9M9_BGR 64 bit one tile: (4, 0) was A0040003: 0x6A000180
+SE5M9M9M9_BGR 64 bit one tile: changed under the rectangles, of 64: 0x00000040
+SE5M9M9M9_BGR 64 bit one tile: changed in the rest of their tiles, of 960: 0x000001E0
+SE5M9M9M9_BGR 64 bit one tile: changed elsewhere, of 7168: 0x00000000
+SE5M9M9M9_BGR 64 bit one tile: bytes changed past the surface: 0x00000000
+SE5M9M9M9_BGR 64 bit two tiles: render: 0x00000000
+SE5M9M9M9_BGR 64 bit two tiles: (0, 0) was 80040201: 0x44020100
+SE5M9M9M9_BGR 64 bit two tiles: (1, 0) was F8000000: 0x04020100
+SE5M9M9M9_BGR 64 bit two tiles: (3, 0) was 00000001: 0x04020100
+SE5M9M9M9_BGR 64 bit two tiles: (4, 0) was A0040003: 0x6A000180
+SE5M9M9M9_BGR 64 bit two tiles: changed under the rectangles, of 128: 0x00000080
+SE5M9M9M9_BGR 64 bit two tiles: changed in the rest of their tiles, of 1920: 0x000003C0
+SE5M9M9M9_BGR 64 bit two tiles: changed elsewhere, of 6144: 0x00000000
+SE5M9M9M9_BGR 64 bit two tiles: bytes changed past the surface: 0x00000000
+SE5M9M9M9_BGR 64 bit keep all: render: 0x00000000
+SE5M9M9M9_BGR 64 bit keep all: (0, 0) was 80040201: 0x44020100
+SE5M9M9M9_BGR 64 bit keep all: (1, 0) was F8000000: 0x04020100
+SE5M9M9M9_BGR 64 bit keep all: (3, 0) was 00000001: 0x04020100
+SE5M9M9M9_BGR 64 bit keep all: (4, 0) was A0040003: 0x6A000180
+SE5M9M9M9_BGR 64 bit keep all: changed elsewhere, of 8192: 0x00001000
+SE5M9M9M9_BGR 64 bit keep all: bytes changed past the surface: 0x00000000
+SE5M9M9M9_BGR 64 bit masked all: render: 0x00000000
+SE5M9M9M9_BGR 64 bit masked all: (0, 0) was 80040201: 0x44020100
+SE5M9M9M9_BGR 64 bit masked all: (1, 0) was F8000000: 0x04020100
+SE5M9M9M9_BGR 64 bit masked all: (3, 0) was 00000001: 0x04020100
+SE5M9M9M9_BGR 64 bit masked all: (4, 0) was A0040003: 0x6A000180
+SE5M9M9M9_BGR 64 bit masked all: changed elsewhere, of 8192: 0x00001000
+SE5M9M9M9_BGR 64 bit masked all: bytes changed past the surface: 0x00000000
+SE5M9M9M9_BGR 64 bit: init the texture: 0x00000000
+SE5M9M9M9_BGR 64 bit texture copy: render: 0x00000000
+SE5M9M9M9_BGR 64 bit texture copy: (0, 0) was 80040201: 0x44020100
+SE5M9M9M9_BGR 64 bit texture copy: (1, 0) was F8000000: 0x04020100
+SE5M9M9M9_BGR 64 bit texture copy: (3, 0) was 00000001: 0x04020100
+SE5M9M9M9_BGR 64 bit texture copy: (4, 0) was A0040003: 0x6A000180
+SE5M9M9M9_BGR 64 bit texture copy: changed elsewhere, of 8192: 0x00001000
+SE5M9M9M9_BGR 64 bit texture copy: bytes changed past the surface: 0x00000000
+U2U10U10U10_ABGR 64 bit: make the color program: 0x00000000
+U2U10U10U10_ABGR 64 bit: make the keeping program: 0x00000000
+U2U10U10U10_ABGR 64 bit: make the masked program: 0x00000000
+U2U10U10U10_ABGR 64 bit: make the texture program: 0x00000000
+U2U10U10U10_ABGR 64 bit: init: 0x00000000
+U2U10U10U10_ABGR 64 bit empty: render: 0x00000000
+U2U10U10U10_ABGR 64 bit empty: changed elsewhere, of 8192: 0x00000000
+U2U10U10U10_ABGR 64 bit empty: bytes changed past the surface: 0x00000000
+U2U10U10U10_ABGR 64 bit one tile: render: 0x00000000
+U2U10U10U10_ABGR 64 bit one tile: drawn pixel (4, 4): 0xE0280A02
+U2U10U10U10_ABGR 64 bit one tile: changed under the rectangles, of 64: 0x00000040
+U2U10U10U10_ABGR 64 bit one tile: changed in the rest of their tiles, of 960: 0x00000000
+U2U10U10U10_ABGR 64 bit one tile: changed elsewhere, of 7168: 0x00000000
+U2U10U10U10_ABGR 64 bit one tile: bytes changed past the surface: 0x00000000
+U2U10U10U10_ABGR 64 bit two tiles: render: 0x00000000
+U2U10U10U10_ABGR 64 bit two tiles: changed under the rectangles, of 128: 0x00000080
+U2U10U10U10_ABGR 64 bit two tiles: changed in the rest of their tiles, of 1920: 0x00000000
+U2U10U10U10_ABGR 64 bit two tiles: changed elsewhere, of 6144: 0x00000000
+U2U10U10U10_ABGR 64 bit two tiles: bytes changed past the surface: 0x00000000
+U2U10U10U10_ABGR 64 bit keep all: render: 0x00000000
+U2U10U10U10_ABGR 64 bit keep all: changed elsewhere, of 8192: 0x00000000
+U2U10U10U10_ABGR 64 bit keep all: bytes changed past the surface: 0x00000000
+U2U10U10U10_ABGR 64 bit masked all: render: 0x00000000
+U2U10U10U10_ABGR 64 bit masked all: changed elsewhere, of 8192: 0x00000000
+U2U10U10U10_ABGR 64 bit masked all: bytes changed past the surface: 0x00000000
+U2U10U10U10_ABGR 64 bit: init the texture: 0x00000000
+U2U10U10U10_ABGR 64 bit texture copy: render: 0x00000000
+U2U10U10U10_ABGR 64 bit texture copy: changed elsewhere, of 8192: 0x00000000
+U2U10U10U10_ABGR 64 bit texture copy: bytes changed past the surface: 0x00000000
+DONE

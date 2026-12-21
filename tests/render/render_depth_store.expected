@@ -1,0 +1,45 @@
+set up rendering: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+set up the color surface: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+load off store off: set up the depth surface: 0x00000000
+load off store off: first scene: 0x00000000
+load off store off: depth words unchanged: 0x00001000
+load off store off: depth words changed: 0x00000000
+load off store off: second scene: 0x00000000
+load off store off: green pixels after the second scene: 0x00000000
+load off store off: blue pixels after the second scene: 0x00001000
+load off store off: other pixels after the second scene: 0x00000000
+load off store on: set up the depth surface: 0x00000000
+load off store on: first scene: 0x00000000
+load off store on: depth words unchanged: 0x00000000
+load off store on: depth words changed: 0x00001000
+load off store on: depth value 1: 0x00FFFFFF
+load off store on: words with depth value 1: 0x00000C00
+load off store on: depth value 2: 0x42400000
+load off store on: words with depth value 2: 0x00000400
+load off store on: second scene: 0x00000000
+load off store on: green pixels after the second scene: 0x00000000
+load off store on: blue pixels after the second scene: 0x00001000
+load off store on: other pixels after the second scene: 0x00000000
+load on store off: set up the depth surface: 0x00000000
+load on store off: first scene: 0x00000000
+load on store off: depth words unchanged: 0x00001000
+load on store off: depth words changed: 0x00000000
+load on store off: second scene: 0x00000000
+load on store off: green pixels after the second scene: 0x00000400
+load on store off: blue pixels after the second scene: 0x00000000
+load on store off: other pixels after the second scene: 0x00000C00
+load on store on: set up the depth surface: 0x00000000
+load on store on: first scene: 0x00000000
+load on store on: depth words unchanged: 0x00000C00
+load on store on: depth words changed: 0x00000400
+load on store on: depth value 1: 0x42400000
+load on store on: words with depth value 1: 0x00000400
+load on store on: second scene: 0x00000000
+load on store on: green pixels after the second scene: 0x00000400
+load on store on: blue pixels after the second scene: 0x00000000
+load on store on: other pixels after the second scene: 0x00000C00
+DONE
