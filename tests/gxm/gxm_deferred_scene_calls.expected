@@ -1,0 +1,22 @@
+set up rendering: 0x00000000
+allocate the ring memory: 0x00000000
+allocate the color memory: 0x00000000
+create the render target: 0x00000000
+set up the color surface: 0x00000000
+create the deferred context: 0x00000000
+outside a command list: begin scene: 0x805B0003
+outside a command list: mid scene flush: 0x805B0003
+outside a command list: end scene: 0x805B0003
+inside a command list: set the buffers: 0x00000000
+inside a command list: begin the command list: 0x00000000
+inside a command list: begin scene: 0x805B0003
+inside a command list: mid scene flush: 0x805B0003
+inside a command list: end scene: 0x805B0003
+inside a command list: end the command list: 0x00000000
+immediate context: begin a command list: 0x805B0003
+immediate context: end a command list: 0x805B0003
+immediate scene: begin scene on the immediate context: 0x00000000
+immediate scene: begin scene on the deferred context: 0x805B0003
+immediate scene: end scene on the immediate context: 0x00000000
+destroy the deferred context: 0x00000000
+DONE
