@@ -1,0 +1,244 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the memory of A: 0x00000000
+make the memory of B: 0x00000000
+make the render target: 0x00000000
+init the color surface: 0x00000000
+make the sync object: 0x00000000
+init texture B: 0x00000000
+make the texture program: 0x00000000
+scene then copy, finish between: begin the scene: 0x00000000
+scene then copy, finish between: end the scene: 0x00000000
+scene then copy, finish between: copy: 0x00000000
+scene then copy, finish between: transfer finish: 0x00000000
+scene then copy, finish between: copied words of the scene color: 0x00001000
+scene then copy, finish between: copied words with the old pattern: 0x00000000
+scene then copy, finish between: destination words with the fill word: 0x00000000
+scene then copy, finish between: destination words with another value: 0x00000000
+scene then copy, finish between: surface words of the scene color: 0x00001000
+scene then copy, fragment notification wait between: begin the scene: 0x00000000
+scene then copy, fragment notification wait between: end the scene: 0x00000000
+scene then copy, fragment notification wait between: notification wait: 0x00000000
+scene then copy, fragment notification wait between: copy: 0x00000000
+scene then copy, fragment notification wait between: transfer finish: 0x00000000
+scene then copy, fragment notification wait between: copied words of the scene color: 0x00001000
+scene then copy, fragment notification wait between: copied words with the old pattern: 0x00000000
+scene then copy, fragment notification wait between: destination words with the fill word: 0x00000000
+scene then copy, fragment notification wait between: destination words with another value: 0x00000000
+scene then copy, fragment notification wait between: surface words of the scene color: 0x00001000
+scene then copy, one sync object: begin the scene: 0x00000000
+scene then copy, one sync object: end the scene: 0x00000000
+scene then copy, one sync object: copy: 0x00000000
+scene then copy, one sync object: transfer finish: 0x00000000
+scene then copy, one sync object: copied words of the scene color: 0x00001000
+scene then copy, one sync object: copied words with the old pattern: 0x00000000
+scene then copy, one sync object: destination words with the fill word: 0x00000000
+scene then copy, one sync object: destination words with another value: 0x00000000
+scene then copy, one sync object: surface words of the scene color: 0x00001000
+scene then copy, fragment transfer sync flags: begin the scene: 0x00000000
+scene then copy, fragment transfer sync flags: end the scene: 0x00000000
+scene then copy, fragment transfer sync flags: copy: 0x00000000
+scene then copy, fragment transfer sync flags: transfer finish: 0x00000000
+scene then copy, fragment transfer sync flags: copied words of the scene color: 0x00001000
+scene then copy, fragment transfer sync flags: copied words with the old pattern: 0x00000000
+scene then copy, fragment transfer sync flags: destination words with the fill word: 0x00000000
+scene then copy, fragment transfer sync flags: destination words with another value: 0x00000000
+scene then copy, fragment transfer sync flags: surface words of the scene color: 0x00001000
+fill then scene, transfer finish between: fill: 0x00000000
+fill then scene, transfer finish between: transfer finish between: 0x00000000
+fill then scene, transfer finish between: begin the scene: 0x00000000
+fill then scene, transfer finish between: end the scene: 0x00000000
+fill then scene, transfer finish between: transfer finish: 0x00000000
+fill then scene, transfer finish between: surface words of the fill color: 0x00001000
+fill then scene, transfer finish between: surface words with the old pattern: 0x00000000
+fill then scene, transfer finish between: surface words with 0: 0x00000000
+fill then scene, transfer finish between: surface words with another value: 0x00000000
+fill then scene, transfer finish between: texture words of the fill color: 0x00001000
+fill then scene, fill notification wait between: fill: 0x00000000
+fill then scene, fill notification wait between: notification wait: 0x00000000
+fill then scene, fill notification wait between: begin the scene: 0x00000000
+fill then scene, fill notification wait between: end the scene: 0x00000000
+fill then scene, fill notification wait between: transfer finish: 0x00000000
+fill then scene, fill notification wait between: surface words of the fill color: 0x00001000
+fill then scene, fill notification wait between: surface words with the old pattern: 0x00000000
+fill then scene, fill notification wait between: surface words with 0: 0x00000000
+fill then scene, fill notification wait between: surface words with another value: 0x00000000
+fill then scene, fill notification wait between: texture words of the fill color: 0x00001000
+fill then scene, one sync object: fill: 0x00000000
+fill then scene, one sync object: begin the scene: 0x00000000
+fill then scene, one sync object: end the scene: 0x00000000
+fill then scene, one sync object: transfer finish: 0x00000000
+fill then scene, one sync object: surface words of the fill color: 0x00001000
+fill then scene, one sync object: surface words with the old pattern: 0x00000000
+fill then scene, one sync object: surface words with 0: 0x00000000
+fill then scene, one sync object: surface words with another value: 0x00000000
+fill then scene, one sync object: texture words of the fill color: 0x00001000
+fill then scene, fragment transfer sync flags: fill: 0x00000000
+fill then scene, fragment transfer sync flags: begin the scene: 0x00000000
+fill then scene, fragment transfer sync flags: end the scene: 0x00000000
+fill then scene, fragment transfer sync flags: transfer finish: 0x00000000
+fill then scene, fragment transfer sync flags: surface words of the fill color: 0x00001000
+fill then scene, fragment transfer sync flags: surface words with the old pattern: 0x00000000
+fill then scene, fragment transfer sync flags: surface words with 0: 0x00000000
+fill then scene, fragment transfer sync flags: surface words with another value: 0x00000000
+fill then scene, fragment transfer sync flags: texture words of the fill color: 0x00001000
+fill then scene, vertex transfer sync flags: fill: 0x00000000
+fill then scene, vertex transfer sync flags: begin the scene: 0x00000000
+fill then scene, vertex transfer sync flags: end the scene: 0x00000000
+fill then scene, vertex transfer sync flags: transfer finish: 0x00000000
+fill then scene, vertex transfer sync flags: surface words of the fill color: 0x00001000
+fill then scene, vertex transfer sync flags: surface words with the old pattern: 0x00000000
+fill then scene, vertex transfer sync flags: surface words with 0: 0x00000000
+fill then scene, vertex transfer sync flags: surface words with another value: 0x00000000
+fill then scene, vertex transfer sync flags: texture words of the fill color: 0x00001000
+fill then copy, one sync object: fill: 0x00000000
+fill then copy, one sync object: copy: 0x00000000
+fill then copy, one sync object: transfer finish: 0x00000000
+fill then copy, one sync object: copied words of the fill color: 0x00001000
+fill then copy, one sync object: copied words with the old pattern: 0x00000000
+fill then copy, one sync object: destination words with the fill word: 0x00000000
+fill then copy, one sync object: destination words with another value: 0x00000000
+fill then copy, fragment sync flags: fill: 0x00000000
+fill then copy, fragment sync flags: copy: 0x00000000
+fill then copy, fragment sync flags: transfer finish: 0x00000000
+fill then copy, fragment sync flags: copied words of the fill color: 0x00001000
+fill then copy, fragment sync flags: copied words with the old pattern: 0x00000000
+fill then copy, fragment sync flags: destination words with the fill word: 0x00000000
+fill then copy, fragment sync flags: destination words with another value: 0x00000000
+fill then copy, vertex sync flags: fill: 0x00000000
+fill then copy, vertex sync flags: copy: 0x00000000
+fill then copy, vertex sync flags: transfer finish: 0x00000000
+fill then copy, vertex sync flags: copied words of the fill color: 0x00001000
+fill then copy, vertex sync flags: copied words with the old pattern: 0x00000000
+fill then copy, vertex sync flags: destination words with the fill word: 0x00000000
+fill then copy, vertex sync flags: destination words with another value: 0x00000000
+fill U8_R: fill: 0x00000000
+fill U8_R: transfer finish: 0x00000000
+fill U8_R: bytes changed: 0x00000008
+fill U8_R: first changed byte: 0x00000012
+fill U8_R: pixel (2, 1): 0x00000021
+fill U8_R: pixel (5, 2): 0x00000021
+fill U4U4U4U4_ABGR: fill: 0x00000000
+fill U4U4U4U4_ABGR: transfer finish: 0x00000000
+fill U4U4U4U4_ABGR: bytes changed: 0x00000010
+fill U4U4U4U4_ABGR: first changed byte: 0x00000024
+fill U4U4U4U4_ABGR: pixel (2, 1): 0x00008642
+fill U4U4U4U4_ABGR: pixel (5, 2): 0x00008642
+fill U1U5U5U5_ABGR: fill: 0x00000000
+fill U1U5U5U5_ABGR: transfer finish: 0x00000000
+fill U1U5U5U5_ABGR: bytes changed: 0x00000010
+fill U1U5U5U5_ABGR: first changed byte: 0x00000024
+fill U1U5U5U5_ABGR: pixel (2, 1): 0x0000B104
+fill U1U5U5U5_ABGR: pixel (5, 2): 0x0000B104
+fill U5U6U5_BGR: fill: 0x00000000
+fill U5U6U5_BGR: transfer finish: 0x00000000
+fill U5U6U5_BGR: bytes changed: 0x00000010
+fill U5U6U5_BGR: first changed byte: 0x00000024
+fill U5U6U5_BGR: pixel (2, 1): 0x00006204
+fill U5U6U5_BGR: pixel (5, 2): 0x00006204
+fill U8U8_GR: fill: 0x00000000
+fill U8U8_GR: transfer finish: 0x00000000
+fill U8U8_GR: bytes changed: 0x00000010
+fill U8U8_GR: first changed byte: 0x00000024
+fill U8U8_GR: pixel (2, 1): 0x00004321
+fill U8U8_GR: pixel (5, 2): 0x00004321
+fill U8U8U8_BGR: fill: 0x00000000
+fill U8U8U8_BGR: transfer finish: 0x00000000
+fill U8U8U8_BGR: bytes changed: 0x00000018
+fill U8U8U8_BGR: first changed byte: 0x00000036
+fill U8U8U8_BGR: pixel (2, 1): 0x00654321
+fill U8U8U8_BGR: pixel (5, 2): 0x00654321
+fill U8U8U8U8_ABGR: fill: 0x00000000
+fill U8U8U8U8_ABGR: transfer finish: 0x00000000
+fill U8U8U8U8_ABGR: bytes changed: 0x00000020
+fill U8U8U8U8_ABGR: first changed byte: 0x00000048
+fill U8U8U8U8_ABGR: pixel (2, 1): 0x87654321
+fill U8U8U8U8_ABGR: pixel (5, 2): 0x87654321
+fill U2U10U10U10_ABGR: fill: 0x00000000
+fill U2U10U10U10_ABGR: transfer finish: 0x00000000
+fill U2U10U10U10_ABGR: bytes changed: 0x00000020
+fill U2U10U10U10_ABGR: first changed byte: 0x00000048
+fill U2U10U10U10_ABGR: pixel (2, 1): 0x87654321
+fill U2U10U10U10_ABGR: pixel (5, 2): 0x87654321
+downscale: downscale: 0x00000000
+downscale: transfer finish: 0x00000000
+downscale: destination words changed: 0x00000040
+downscale: channels that match the average of the four rounded down: 0x000000C0
+downscale: channels that match the average of the four rounded to nearest with halves up: 0x00000040
+downscale: channels that match the average of the two row averages, all rounded to nearest with halves up: 0x00000020
+downscale: channels that match the average of the two row averages, all rounded down: 0x00000100
+downscale: channels that match the top left pixel: 0x00000002
+downscale: block 1: 0xC0026D00
+downscale: block 2: 0xC1045200
+downscale: block 3: 0xC3067700
+downscale: block 5: 0xC50A8101
+color key none: copy: 0x00000000
+color key none: transfer finish: 0x00000000
+color key none: pixels of the key copied: 0x00000040
+color key none: pixels of the key with alpha 0 copied: 0x00000040
+color key none: pixels of the key with red 1 copied: 0x00000040
+color key none: pixels of 0xFF123456 copied: 0x00000040
+color key none: pixels with the fill word: 0x00000000
+color key none: pixels with another value: 0x00000000
+color key none: words past the copy changed: 0x00000000
+color key reject: copy: 0x00000000
+color key reject: transfer finish: 0x00000000
+color key reject: pixels of the key copied: 0x00000000
+color key reject: pixels of the key with alpha 0 copied: 0x00000000
+color key reject: pixels of the key with red 1 copied: 0x00000040
+color key reject: pixels of 0xFF123456 copied: 0x00000040
+color key reject: pixels with the fill word: 0x00000080
+color key reject: pixels with another value: 0x00000000
+color key reject: words past the copy changed: 0x00000000
+color key pass: copy: 0x00000000
+color key pass: transfer finish: 0x00000000
+color key pass: pixels of the key copied: 0x00000040
+color key pass: pixels of the key with alpha 0 copied: 0x00000040
+color key pass: pixels of the key with red 1 copied: 0x00000000
+color key pass: pixels of 0xFF123456 copied: 0x00000000
+color key pass: pixels with the fill word: 0x00000080
+color key pass: pixels with another value: 0x00000000
+color key pass: words past the copy changed: 0x00000000
+color key reject, mask 0xFFFFFFFF: copy: 0x00000000
+color key reject, mask 0xFFFFFFFF: transfer finish: 0x00000000
+color key reject, mask 0xFFFFFFFF: pixels of the key copied: 0x00000000
+color key reject, mask 0xFFFFFFFF: pixels of the key with alpha 0 copied: 0x00000040
+color key reject, mask 0xFFFFFFFF: pixels of the key with red 1 copied: 0x00000040
+color key reject, mask 0xFFFFFFFF: pixels of 0xFF123456 copied: 0x00000040
+color key reject, mask 0xFFFFFFFF: pixels with the fill word: 0x00000040
+color key reject, mask 0xFFFFFFFF: pixels with another value: 0x00000000
+color key reject, mask 0xFFFFFFFF: words past the copy changed: 0x00000000
+color key pass, mask 0xFFFFFFFF: copy: 0x00000000
+color key pass, mask 0xFFFFFFFF: transfer finish: 0x00000000
+color key pass, mask 0xFFFFFFFF: pixels of the key copied: 0x00000040
+color key pass, mask 0xFFFFFFFF: pixels of the key with alpha 0 copied: 0x00000000
+color key pass, mask 0xFFFFFFFF: pixels of the key with red 1 copied: 0x00000000
+color key pass, mask 0xFFFFFFFF: pixels of 0xFF123456 copied: 0x00000000
+color key pass, mask 0xFFFFFFFF: pixels with the fill word: 0x000000C0
+color key pass, mask 0xFFFFFFFF: pixels with another value: 0x00000000
+color key pass, mask 0xFFFFFFFF: words past the copy changed: 0x00000000
+color key reject, mask 0x0000FF00: copy: 0x00000000
+color key reject, mask 0x0000FF00: transfer finish: 0x00000000
+color key reject, mask 0x0000FF00: pixels of the key copied: 0x00000000
+color key reject, mask 0x0000FF00: pixels of the key with alpha 0 copied: 0x00000000
+color key reject, mask 0x0000FF00: pixels of the key with red 1 copied: 0x00000000
+color key reject, mask 0x0000FF00: pixels of 0xFF123456 copied: 0x00000040
+color key reject, mask 0x0000FF00: pixels with the fill word: 0x000000C0
+color key reject, mask 0x0000FF00: pixels with another value: 0x00000000
+color key reject, mask 0x0000FF00: words past the copy changed: 0x00000000
+fill notification: transfer: 0x00000000
+fill notification: notification wait: 0x00000000
+fill notification: pixels written when the wait returned: 0x00001000
+fill notification: notification value: 0x00000003
+fill notification: transfer finish: 0x00000000
+copy notification: transfer: 0x00000000
+copy notification: notification wait: 0x00000000
+copy notification: pixels written when the wait returned: 0x00001000
+copy notification: notification value: 0x00000004
+copy notification: transfer finish: 0x00000000
+downscale notification: transfer: 0x00000000
+downscale notification: notification wait: 0x00000000
+downscale notification: pixels written when the wait returned: 0x00000400
+downscale notification: notification value: 0x00000005
+downscale notification: transfer finish: 0x00000000
+DONE
