@@ -1,0 +1,167 @@
+initialize libgxm: 0x00000000
+allocate the block: 0x00000000
+map the block: 0x00000000
+data at 0x1000: set data: 0x00000000
+data at 0x1000: data offset: 0x00001000
+data at 0x1000: background texture data offset: 0x00001000
+data at 0x1001: set data: 0x805B0003
+data at 0x1001: data offset: 0x00000000
+data at 0x1001: background texture data offset: 0x00000000
+data at 0x1002: set data: 0x805B0003
+data at 0x1002: data offset: 0x00000000
+data at 0x1002: background texture data offset: 0x00000000
+data at 0x1004: set data: 0x00000000
+data at 0x1004: data offset: 0x00001004
+data at 0x1004: background texture data offset: 0x00001004
+data at 0x1008: set data: 0x00000000
+data at 0x1008: data offset: 0x00001008
+data at 0x1008: background texture data offset: 0x00001008
+data at 0x1010: set data: 0x00000000
+data at 0x1010: data offset: 0x00001010
+data at 0x1010: background texture data offset: 0x00001010
+NULL data: set data: 0x00000000
+NULL data: data is NULL: 0x00000001
+NULL data: background texture data is NULL: 0x00000001
+U5U6U5_RGB, data at 0x1002: set data: 0x805B0003
+U5U6U5_RGB, data at 0x1002: data offset: 0x00000000
+U5U6U5_RGB, data at 0x1002: background texture data offset: 0x00000000
+F16F16F16F16_ABGR, data at 0x1004: set data: 0x00000000
+F16F16F16F16_ABGR, data at 0x1004: data offset: 0x00001004
+F16F16F16F16_ABGR, data at 0x1004: background texture data offset: 0x00000000
+disabled, data at 0x1000: set data: 0x805B0009
+disabled, data at 0x1000: data is NULL: 0x00000001
+disabled, data at 0x1000: background texture data is NULL: 0x00000001
+disabled, data at 0x1000: enabled: 0x00000000
+disabled, data at 0x1002: set data: 0x805B0009
+disabled, data at 0x1002: data is NULL: 0x00000001
+disabled, data at 0x1002: background texture data is NULL: 0x00000001
+disabled, data at 0x1002: enabled: 0x00000000
+to U8U8U8U8_ARGB: set format: 0x00000000
+to U8U8U8U8_ARGB: format: 0x00100000
+to U8U8U8U8_ARGB: background texture format: 0x0C001000
+to F32_R: set format: 0x00000000
+to F32_R: format: 0x10800000
+to F32_R: background texture format: 0x12001000
+to U5U6U5_RGB: set format: 0x805B0009
+to U5U6U5_RGB: format: 0x00000000
+to U5U6U5_RGB: background texture format: 0x0C000000
+to U8U8U8_BGR: set format: 0x805B0009
+to U8U8U8_BGR: format: 0x00000000
+to U8U8U8_BGR: background texture format: 0x0C000000
+to F16F16F16F16_ABGR: set format: 0x805B0009
+to F16F16F16F16_ABGR: format: 0x00000000
+to F16F16F16F16_ABGR: background texture format: 0x0C000000
+to U8U8_GR: set format: 0x805B0009
+to U8U8_GR: format: 0x00000000
+to U8U8_GR: background texture format: 0x0C000000
+to U2U10U10U10_ABGR: set format: 0x00000000
+to U2U10U10U10_ABGR: format: 0x60800000
+to U2U10U10U10_ABGR: background texture format: 0x0E000000
+to 0x70000000: set format: 0x805B0003
+to 0x70000000: format: 0x00000000
+to 0x70000000: background texture format: 0x0C000000
+MSAA downscale, to F32_R: set format: 0x805B0009
+MSAA downscale, to F32_R: format: 0x00000000
+MSAA downscale, to F32_R: background texture format: 0x0C000000
+MSAA downscale, to U8U8U8U8_ARGB: set format: 0x00000000
+MSAA downscale, to U8U8U8U8_ARGB: format: 0x00100000
+MSAA downscale, to U8U8U8U8_ARGB: background texture format: 0x0C001000
+64 bit F16F16F16F16_ABGR, to U8U8U8U8_ABGR: set format: 0x805B0009
+64 bit F16F16F16F16_ABGR, to U8U8U8U8_ABGR: format: 0x01000000
+64 bit F16F16F16F16_ABGR, to U8U8U8U8_ABGR: background texture format: 0x1B000000
+64 bit U8U8U8U8_ABGR, to F16F16F16F16_ABGR: set format: 0x805B0009
+64 bit U8U8U8U8_ABGR, to F16F16F16F16_ABGR: format: 0x00000000
+64 bit U8U8U8U8_ABGR, to F16F16F16F16_ABGR: background texture format: 0x0C000000
+disabled, to U8U8U8U8_ARGB: set format: 0x805B0009
+disabled, to U8U8U8U8_ARGB: format: 0x00000000
+disabled, to U8U8U8U8_ARGB: background texture format: 0x0C003000
+disabled, to 0x70000000: set format: 0x805B0009
+disabled, to 0x70000000: format: 0x00000000
+disabled, to 0x70000000: background texture format: 0x0C003000
+clip after init: clip x min: 0x00000000
+clip after init: clip y min: 0x00000000
+clip after init: clip x max: 0x0000003F
+clip after init: clip y max: 0x0000003F
+clip (8, 16, 31, 47): clip x min: 0x00000008
+clip (8, 16, 31, 47): clip y min: 0x00000010
+clip (8, 16, 31, 47): clip x max: 0x0000001F
+clip (8, 16, 31, 47): clip y max: 0x0000002F
+clip (10, 20, 200, 100): clip x min: 0x0000000A
+clip (10, 20, 200, 100): clip y min: 0x00000014
+clip (10, 20, 200, 100): clip x max: 0x000000C8
+clip (10, 20, 200, 100): clip y max: 0x00000064
+clip (0, 0, 4095, 4095): clip x min: 0x00000000
+clip (0, 0, 4095, 4095): clip y min: 0x00000000
+clip (0, 0, 4095, 4095): clip x max: 0x00000FFF
+clip (0, 0, 4095, 4095): clip y max: 0x00000FFF
+clip (0, 0, 4096, 4097): clip x min: 0x00000000
+clip (0, 0, 4096, 4097): clip y min: 0x00000000
+clip (0, 0, 4096, 4097): clip x max: 0x00000000
+clip (0, 0, 4096, 4097): clip y max: 0x00000001
+clip (4100, 4101, 63, 63): clip x min: 0x00000004
+clip (4100, 4101, 63, 63): clip y min: 0x00000005
+clip (4100, 4101, 63, 63): clip x max: 0x0000003F
+clip (4100, 4101, 63, 63): clip y max: 0x0000003F
+clip (50, 40, 10, 5): clip x min: 0x00000032
+clip (50, 40, 10, 5): clip y min: 0x00000028
+clip (50, 40, 10, 5): clip x max: 0x0000000A
+clip (50, 40, 10, 5): clip y max: 0x00000005
+clip of all bits set: clip x min: 0x00000FFF
+clip of all bits set: clip y min: 0x00000FFF
+clip of all bits set: clip x max: 0x00000FFF
+clip of all bits set: clip y max: 0x00000FFF
+clip of all bits set: data offset: 0x00000000
+clip of all bits set: format: 0x00000000
+clip of all bits set: gamma mode: 0x00000000
+clip of all bits set: scale mode: 0x00000000
+clip of all bits set: enabled: 0x00000001
+disabled, clip after init: clip x min: 0x00000000
+disabled, clip after init: clip y min: 0x00000000
+disabled, clip after init: clip x max: 0x00000000
+disabled, clip after init: clip y max: 0x00000000
+disabled, clip (8, 16, 31, 47): clip x min: 0x00000008
+disabled, clip (8, 16, 31, 47): clip y min: 0x00000010
+disabled, clip (8, 16, 31, 47): clip x max: 0x0000001F
+disabled, clip (8, 16, 31, 47): clip y max: 0x0000002F
+scale mode after init: scale mode: 0x00000000
+scale mode after init: enabled: 0x00000001
+scale mode MSAA downscale: scale mode: 0x00000001
+scale mode MSAA downscale: enabled: 0x00000001
+scale mode 2: scale mode: 0x00000002
+scale mode 2: enabled: 0x00000001
+scale mode 3: scale mode: 0x00000003
+scale mode 3: enabled: 0x00000001
+scale mode 4: scale mode: 0x00000000
+scale mode 4: enabled: 0x00000001
+scale mode none: scale mode: 0x00000000
+scale mode none: enabled: 0x00000001
+F32_R, scale mode MSAA downscale: scale mode: 0x00000001
+F32_R, scale mode MSAA downscale: enabled: 0x00000001
+disabled, scale mode MSAA downscale: scale mode: 0x00000001
+disabled, scale mode MSAA downscale: enabled: 0x00000000
+disabled, scale mode 4: scale mode: 0x00000000
+disabled, scale mode 4: enabled: 0x00000000
+disabled, gamma: output register size after init: 0x00000000
+disabled, gamma mode after init: 0x00000000
+disabled, gamma R: set gamma mode: 0x805B0003
+disabled, gamma R: gamma mode: 0x00000000
+disabled, gamma GR: set gamma mode: 0x805B0003
+disabled, gamma GR: gamma mode: 0x00000000
+disabled, gamma 0x2000: set gamma mode: 0x805B0003
+disabled, gamma 0x2000: gamma mode: 0x00000000
+disabled, gamma none: set gamma mode: 0x00000000
+disabled, gamma none: gamma mode: 0x00000000
+disabled, gamma: enabled: 0x00000000
+disabled, 64 bit output, gamma R: set gamma mode: 0x00000000
+disabled, 64 bit output, gamma R: gamma mode: 0x00001000
+disabled, 64 bit output, gamma R: enabled: 0x00000000
+64 bit output, gamma R: set gamma mode: 0x00000000
+64 bit output, gamma R: gamma mode: 0x00001000
+64 bit output, gamma GR: set gamma mode: 0x00000000
+64 bit output, gamma GR: gamma mode: 0x00003000
+set data on a NULL surface: 0x805B0004
+set format on a NULL surface: 0x805B0004
+set gamma mode on a NULL surface: 0x805B0004
+unmap the block: 0x00000000
+terminate libgxm: 0x00000000
+DONE
