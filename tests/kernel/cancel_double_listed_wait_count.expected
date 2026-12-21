@@ -1,0 +1,7 @@
+and mode, event listed twice: the cancel: 0x00000000
+and mode, event listed twice: the count: 0x00000002
+and mode, event listed twice: the wait: 0x00000002
+or mode, event listed twice: the cancel: 0x00000000
+or mode, event listed twice: the count: 0x00000001
+or mode, event listed twice: the wait: 0x00000001
+DONE

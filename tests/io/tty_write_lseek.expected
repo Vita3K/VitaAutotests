@@ -1,0 +1,7 @@
+open tty0: 0x00000000
+write of zero bytes: 0x00000000
+write of 16 bytes: 0x00000010
+lseek to 0x100 from SET: 0x00000000
+lseek by 0 from END: 0x00000000
+close the tty: 0x00000000
+DONE

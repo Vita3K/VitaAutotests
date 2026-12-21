@@ -1,0 +1,48 @@
+plain mutex free: try lock with count -1: 0x8002000F
+plain mutex free: words 0 to 2 unchanged after try lock with count -1: 0x00000001
+plain mutex free: try lock with count 0x80000000: 0x8002000F
+plain mutex free: words 0 to 2 unchanged after try lock with count 0x80000000: 0x00000001
+plain mutex free: unlock with count 2: 0x8002000F
+plain mutex free: words 0 to 2 unchanged after unlock with count 2: 0x00000001
+plain mutex free: unlock with count 0x7FFFFFFF: 0x8002000F
+plain mutex free: words 0 to 2 unchanged after unlock with count 0x7FFFFFFF: 0x00000001
+plain mutex held by main: lock with count 1: 0x00000000
+plain mutex held by main: try lock with count 0: 0x8002000F
+plain mutex held by main: words 0 to 2 unchanged after try lock with count 0: 0x00000001
+plain mutex held by main: try lock with count -1: 0x8002000F
+plain mutex held by main: words 0 to 2 unchanged after try lock with count -1: 0x00000001
+plain mutex held by main: try lock with count 0x80000000: 0x8002000F
+plain mutex held by main: words 0 to 2 unchanged after try lock with count 0x80000000: 0x00000001
+plain mutex held by another thread: try lock with count 0: 0x8002000F
+plain mutex held by another thread: words 0 to 2 unchanged after try lock with count 0: 0x00000001
+plain mutex held by another thread: try lock with count -1: 0x8002000F
+plain mutex held by another thread: words 0 to 2 unchanged after try lock with count -1: 0x00000001
+plain mutex held by another thread: try lock with count 0x80000000: 0x8002000F
+plain mutex held by another thread: words 0 to 2 unchanged after try lock with count 0x80000000: 0x00000001
+plain mutex held by another thread: try lock with count 1: 0x80028185
+plain mutex held by another thread: unlock with count 2: 0x8002000F
+plain mutex held by another thread: words 0 to 2 unchanged after unlock with count 2: 0x00000001
+plain mutex held by another thread: unlock with count 0x7FFFFFFF: 0x8002000F
+plain mutex held by another thread: words 0 to 2 unchanged after unlock with count 0x7FFFFFFF: 0x00000001
+plain mutex held by another thread: info names the holder as owner: 0x00000001
+recursive mutex free: try lock with count 0: 0x8002000F
+recursive mutex free: words 0 to 2 unchanged after try lock with count 0: 0x00000001
+recursive mutex free: try lock with count -1: 0x8002000F
+recursive mutex free: words 0 to 2 unchanged after try lock with count -1: 0x00000001
+recursive mutex free: try lock with count 0x80000000: 0x8002000F
+recursive mutex free: words 0 to 2 unchanged after try lock with count 0x80000000: 0x00000001
+recursive mutex held by main: lock with count 1: 0x00000000
+recursive mutex held by main: try lock with count 0: 0x8002000F
+recursive mutex held by main: words 0 to 2 unchanged after try lock with count 0: 0x00000001
+recursive mutex held by main: try lock with count -1: 0x8002000F
+recursive mutex held by main: words 0 to 2 unchanged after try lock with count -1: 0x00000001
+recursive mutex held by main: try lock with count 0x80000000: 0x8002000F
+recursive mutex held by main: words 0 to 2 unchanged after try lock with count 0x80000000: 0x00000001
+recursive mutex held by another thread: try lock with count 0: 0x8002000F
+recursive mutex held by another thread: words 0 to 2 unchanged after try lock with count 0: 0x00000001
+recursive mutex held by another thread: try lock with count -1: 0x8002000F
+recursive mutex held by another thread: words 0 to 2 unchanged after try lock with count -1: 0x00000001
+recursive mutex held by another thread: try lock with count 0x80000000: 0x8002000F
+recursive mutex held by another thread: words 0 to 2 unchanged after try lock with count 0x80000000: 0x00000001
+try lock with count 0 on a work area never created: 0x80028181
+DONE

@@ -80,7 +80,7 @@ int main(void) {
     if (setup < 0)
         test_exit();
 
-    unsigned short *surface_data = render_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
+    unsigned short *surface_data = render_uncached_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
     if (surface_data == NULL)
         test_exit();
     SceGxmColorSurface surface;
@@ -123,7 +123,7 @@ int main(void) {
             continue;
         }
 
-        render_begin_surface(&surface);
+        render_begin_full_surface(&surface);
         render_clear_float(clear_half, zero);
         // The first TEXELS texels of each texture in a row of TEXELS pixels, one row a texture
         for (int i = 0; i < FORMAT_COUNT; i++)

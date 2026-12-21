@@ -1,0 +1,5 @@
+find the base of a freed block: 0x80022007
+module info there: 0x80022005
+load a module, the path there: 0x80022005
+load and start a module, the path there: 0x80022005
+DONE

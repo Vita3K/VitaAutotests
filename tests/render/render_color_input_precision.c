@@ -51,7 +51,7 @@ int main(void) {
     if (setup < 0)
         test_exit();
 
-    surface_data = render_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
+    surface_data = render_uncached_surface_memory(RENDER_WIDTH * RENDER_HEIGHT * PIXEL_BYTES);
     if (surface_data == NULL)
         test_exit();
     SceGxmColorSurface surface;
@@ -71,7 +71,7 @@ int main(void) {
         }
 
         static const float zero[4] = { 0, 0, 0, 0 };
-        render_begin_surface(&surface);
+        render_begin_full_surface(&surface);
         render_clear_float(clear_half, zero);
         // A 16x16 square for each value in the first row
         for (int i = 0; i < VALUE_COUNT; i++) {

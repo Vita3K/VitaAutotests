@@ -1,0 +1,57 @@
+send, 1 piece: receivers waiting on the blocker pipe: 0x00000008
+send, 1 piece: DONT_WAIT call with empty pieces: 0x00000000
+send, 1 piece: DONT_WAIT FULL send of 4 to the sentinel pipe: 0x00000000
+send, 1 piece: free one worker: 0x00000000
+send, 1 piece: wait for the sentinel's event: 0x00000000
+send, 1 piece: the pattern after the empty call: 0x00000004
+send, 1 piece: poll for IN, OUT and error after the empty call: 0x80028202
+send, 1 piece: DONT_WAIT FULL send of 4: 0x00000000
+send, 1 piece: wait for the real send's event: 0x00000000
+send, 1 piece: the pattern after the real send: 0x00010005
+send, 1 piece: poll for IN, OUT and error after the real send: 0x00000000
+send, 1 piece: the bits it got after the real send: 0x00000001
+send, 1 piece: the low half of the user data after the real send: 0x00000000
+send, 1 piece: the high half of the user data after the real send: 0x00000004
+send, 3 pieces: receivers waiting on the blocker pipe: 0x00000008
+send, 3 pieces: DONT_WAIT call with empty pieces: 0x00000000
+send, 3 pieces: DONT_WAIT FULL send of 4 to the sentinel pipe: 0x00000000
+send, 3 pieces: free one worker: 0x00000000
+send, 3 pieces: wait for the sentinel's event: 0x00000000
+send, 3 pieces: the pattern after the empty call: 0x00000004
+send, 3 pieces: poll for IN, OUT and error after the empty call: 0x80028202
+send, 3 pieces: DONT_WAIT FULL send of 4: 0x00000000
+send, 3 pieces: wait for the real send's event: 0x00000000
+send, 3 pieces: the pattern after the real send: 0x00010005
+send, 3 pieces: poll for IN, OUT and error after the real send: 0x00000000
+send, 3 pieces: the bits it got after the real send: 0x00000001
+send, 3 pieces: the low half of the user data after the real send: 0x00000000
+send, 3 pieces: the high half of the user data after the real send: 0x00000004
+receive, 1 piece: receivers waiting on the blocker pipe: 0x00000008
+receive, 1 piece: DONT_WAIT call with empty pieces: 0x00000000
+receive, 1 piece: DONT_WAIT FULL send of 4 to the sentinel pipe: 0x00000000
+receive, 1 piece: free one worker: 0x00000000
+receive, 1 piece: wait for the sentinel's event: 0x00000000
+receive, 1 piece: the pattern after the empty call: 0x00000004
+receive, 1 piece: poll for IN, OUT and error after the empty call: 0x80028202
+receive, 1 piece: DONT_WAIT FULL send of 4: 0x00000000
+receive, 1 piece: wait for the real send's event: 0x00000000
+receive, 1 piece: the pattern after the real send: 0x00010005
+receive, 1 piece: poll for IN, OUT and error after the real send: 0x00000000
+receive, 1 piece: the bits it got after the real send: 0x00000001
+receive, 1 piece: the low half of the user data after the real send: 0x00000000
+receive, 1 piece: the high half of the user data after the real send: 0x00000004
+receive, 3 pieces: receivers waiting on the blocker pipe: 0x00000008
+receive, 3 pieces: DONT_WAIT call with empty pieces: 0x00000000
+receive, 3 pieces: DONT_WAIT FULL send of 4 to the sentinel pipe: 0x00000000
+receive, 3 pieces: free one worker: 0x00000000
+receive, 3 pieces: wait for the sentinel's event: 0x00000000
+receive, 3 pieces: the pattern after the empty call: 0x00000004
+receive, 3 pieces: poll for IN, OUT and error after the empty call: 0x80028202
+receive, 3 pieces: DONT_WAIT FULL send of 4: 0x00000000
+receive, 3 pieces: wait for the real send's event: 0x00000000
+receive, 3 pieces: the pattern after the real send: 0x00010005
+receive, 3 pieces: poll for IN, OUT and error after the real send: 0x00000000
+receive, 3 pieces: the bits it got after the real send: 0x00000001
+receive, 3 pieces: the low half of the user data after the real send: 0x00000000
+receive, 3 pieces: the high half of the user data after the real send: 0x00000004
+DONE

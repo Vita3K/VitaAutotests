@@ -1,0 +1,3 @@
+the stored time equals the returned time: 0x00000001
+the time with a NULL pointer is not -1: 0x00000001
+DONE

@@ -62,6 +62,18 @@ int render_init(void);
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend);
 SceGxmFragmentProgram *render_texture_program(const SceGxmBlendInfo *blend);
 
+// The same programs with output registers of format instead of UCHAR4, for surfaces of other formats.
+// They return NULL and set *error when the program can't be made.
+SceGxmFragmentProgram *render_color_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                   int *error);
+SceGxmFragmentProgram *render_texture_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                     int *error);
+
+// The color program with UCHAR4 output for a render target of the multisample mode. It returns NULL
+// and sets *error when the program can't be made.
+SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *blend, SceGxmMultisampleMode multisample,
+                                                        int *error);
+
 // Fragment programs for the clear and color shaders, unblended, that write format, for a color surface
 // of another format than the frame's
 SceGxmFragmentProgram *render_clear_program_format(SceGxmOutputRegisterFormat format);
@@ -74,7 +86,7 @@ SceGxmFragmentProgram *render_texture_program_format(SceGxmOutputRegisterFormat 
 
 // Memory the GPU writes and the CPU reads, uncached, for color surfaces of the full frame size.
 // Returns NULL, after it printed the error, when it can't be had.
-void *render_surface_memory(unsigned int size);
+void *render_uncached_surface_memory(unsigned int size);
 
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
@@ -96,8 +108,7 @@ extern const float render_perspective[16];
 
 // Starts a scene that draws into surface, a color surface of the frame's size, with the state of
 // render_begin(). render_end_surface() ends it and waits for the GPU, without showing anything.
-int render_begin_surface(SceGxmColorSurface *surface);
-int render_end_surface(void);
+int render_begin_full_surface(SceGxmColorSurface *surface);
 
 // Fills the frame with color, drawn with the state as it is
 void render_clear(unsigned int color);
@@ -127,3 +138,28 @@ void render_textured_rect(SceGxmFragmentProgram *program, const SceGxmTexture *t
 // Ends the frame, waits for the GPU and shows the frame on the display. Returns 0, or the first error
 // of a call since the last render_end().
 int render_end(void);
+
+// Scenes on surfaces of any size, layout and format that the display never shows, for tests that read
+// what the GPU wrote to memory. A draw between render_begin_surface() and render_end_surface() takes
+// positions in pixels of that surface.
+
+// Memory for a surface, a block of type mapped with READ and WRITE, its size rounded up to what the
+// type needs. Returns NULL and sets *error when it can't be made.
+void *render_surface_memory(unsigned int type, unsigned int size, int *error);
+
+// Creates a render target of width by height pixels, for one scene a frame and no multisampling
+int render_create_target(unsigned int width, unsigned int height, SceGxmRenderTarget **target);
+
+// The same with the multisample mode, for width by height pixels of that many samples each
+int render_create_target_multisample(unsigned int width, unsigned int height, SceGxmMultisampleMode multisample,
+                                     SceGxmRenderTarget **target);
+
+// Starts a scene on color, a surface of width by height pixels, with depth a depth stencil surface or
+// NULL and region a valid region or NULL. target is a render target of the same size. It sets the
+// state render_begin() sets, with the viewport over the surface.
+int render_begin_surface(SceGxmRenderTarget *target, const SceGxmValidRegion *region, const SceGxmColorSurface *color,
+                         const SceGxmDepthStencilSurface *depth, unsigned int width, unsigned int height);
+
+// Ends the scene of render_begin_surface() and waits until the GPU is done with sceGxmFinish().
+// Returns 0, or the first error of a call since the scene began.
+int render_end_surface(void);

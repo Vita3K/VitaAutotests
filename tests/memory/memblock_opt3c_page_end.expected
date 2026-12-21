@@ -1,0 +1,14 @@
+find the base of a freed spacer: 0x80022007
+option size 0x38, attr 0: 4 KiB USER_RW allocate: 0x00000000
+option size 0x38, attr 0: 256 KiB USER_CDRAM_RW allocate: 0x00000000
+option size 0x38, attr 0: the KiB the CDRAM free size dropped by: 0x00000100
+option size 0x3C, attr 0: 4 KiB USER_RW allocate: 0x80022005
+option size 0x3C, attr 0: 256 KiB USER_CDRAM_RW allocate: 0x80022005
+option size 0x3C, attr 0: the KiB the CDRAM free size dropped by: 0x00000000
+option size 0x3C with HAS_ROUNDUP: 4 KiB USER_RW allocate: 0x80022005
+option size 0x3C with HAS_ROUNDUP: 256 KiB USER_CDRAM_RW allocate: 0x80022005
+option size 0x3C with HAS_ROUNDUP: the KiB the CDRAM free size dropped by: 0x00000000
+option size 0x40, 0x3C bytes mapped: 4 KiB USER_RW allocate: 0x80022005
+option size 0x40, 0x3C bytes mapped: 256 KiB USER_CDRAM_RW allocate: 0x80022005
+option size 0x40, 0x3C bytes mapped: the KiB the CDRAM free size dropped by: 0x00000000
+DONE

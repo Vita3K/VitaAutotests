@@ -1,0 +1,10 @@
+with arg load 1 flags 1: 0x805A10FE
+result after the refused load: 0x00000000
+with arg unload 1 flags 0x10: 0x805A10FE
+result after the refused unload: 0x00000000
+with arg load of an id with no module: 0x805A1000
+result after the load of an id with no module: 0x00000000
+with arg unload of an id with no module: 0x805A1000
+result after the unload of an id with no module: 0x00000000
+with arg load 1 flags 1 and no result pointer: 0x805A10FE
+DONE

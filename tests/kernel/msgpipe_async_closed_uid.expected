@@ -1,0 +1,47 @@
+close the opened UID: create the pipe: 0x00000000
+close the opened UID: open it: 0x00000000
+close the opened UID: receivers waiting on the blocker pipe: 0x00000008
+close the opened UID: DONT_WAIT FULL send of 4: 0x00000000
+close the opened UID: close the opened UID: 0x00000000
+close the opened UID: DONT_WAIT FULL send of 4 to the sentinel pipe: 0x00000000
+close the opened UID: free one worker: 0x00000000
+close the opened UID: wait for the sentinel's event: 0x00000000
+close the opened UID: the pattern of the pipe that is left: 0x00010305
+close the opened UID: try receive: 0x00000000
+close the opened UID: the size it got: 0x00000004
+close the opened UID: the bytes start with ABCD: 0x00000001
+delete the creating UID, send through the opened UID: create the pipe: 0x00000000
+delete the creating UID, send through the opened UID: open it: 0x00000000
+delete the creating UID, send through the opened UID: receivers waiting on the blocker pipe: 0x00000008
+delete the creating UID, send through the opened UID: DONT_WAIT FULL send of 4: 0x00000000
+delete the creating UID, send through the opened UID: delete the creating UID: 0x00000000
+delete the creating UID, send through the opened UID: DONT_WAIT FULL send of 4 to the sentinel pipe: 0x00000000
+delete the creating UID, send through the opened UID: free one worker: 0x00000000
+delete the creating UID, send through the opened UID: wait for the sentinel's event: 0x00000000
+delete the creating UID, send through the opened UID: the pattern of the pipe that is left: 0x0001010D
+delete the creating UID, send through the opened UID: try receive: 0x00000000
+delete the creating UID, send through the opened UID: the size it got: 0x00000004
+delete the creating UID, send through the opened UID: the bytes start with ABCD: 0x00000001
+delete the creating UID, send through it: create the pipe: 0x00000000
+delete the creating UID, send through it: open it: 0x00000000
+delete the creating UID, send through it: receivers waiting on the blocker pipe: 0x00000008
+delete the creating UID, send through it: DONT_WAIT FULL send of 4: 0x00000000
+delete the creating UID, send through it: delete the creating UID: 0x00000000
+delete the creating UID, send through it: DONT_WAIT FULL send of 4 to the sentinel pipe: 0x00000000
+delete the creating UID, send through it: free one worker: 0x00000000
+delete the creating UID, send through it: wait for the sentinel's event: 0x00000000
+delete the creating UID, send through it: the pattern of the pipe that is left: 0x0001010D
+delete the creating UID, send through it: try receive: 0x00000000
+delete the creating UID, send through it: the size it got: 0x00000004
+delete the creating UID, send through it: the bytes start with ABCD: 0x00000001
+delete the only UID: create the pipe: 0x00000000
+delete the only UID: receivers waiting on the blocker pipe: 0x00000008
+delete the only UID: DONT_WAIT FULL send of 4: 0x00000000
+delete the only UID: delete the creating UID: 0x00000000
+delete the only UID: DONT_WAIT FULL send of 4 to the sentinel pipe: 0x00000000
+delete the only UID: free one worker: 0x00000000
+delete the only UID: wait for the sentinel's event: 0x00000000
+delete the only UID: create a new pipe with the name: 0x00000000
+delete the only UID: the pattern of the pipe that is left: 0x00000004
+delete the only UID: try receive: 0x80028223
+DONE

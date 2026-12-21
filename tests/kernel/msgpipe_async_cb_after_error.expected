@@ -1,0 +1,39 @@
+create the callback: 0x00000000
+send, a count of 0: the call: 0x8002000F
+send, a count of 0: runs of the callback during it: 0x00000000
+send, an unknown mode bit: the call: 0x80020010
+send, an unknown mode bit: runs of the callback during it: 0x00000000
+send: delete the pipe: 0x00000000
+send, a call that works: the call: 0x00000000
+send, a call that works: runs of the callback during it: 0x00000001
+send, a call that works: wait for the event: 0x00000000
+send: delete the second pipe: 0x00000000
+receive, a count of 0: the call: 0x8002000F
+receive, a count of 0: runs of the callback during it: 0x00000000
+receive, an unknown mode bit: the call: 0x80020010
+receive, an unknown mode bit: runs of the callback during it: 0x00000000
+receive: delete the pipe: 0x00000000
+receive, a call that works: the call: 0x00000000
+receive, a call that works: runs of the callback during it: 0x00000001
+receive, a call that works: wait for the event: 0x00000000
+receive: delete the second pipe: 0x00000000
+pending receives accepted: 0x000000FF
+send, 255 calls pending: the call: 0x80028225
+send, 255 calls pending: runs of the callback during it: 0x00000001
+receive, 255 calls pending: the call: 0x80028225
+receive, 255 calls pending: runs of the callback during it: 0x00000001
+delete the pipe the receives wait on: 0x00000000
+end, the requests: wait for the event: 0x00000000
+delete the last pipe: 0x00000000
+send, a NULL list: the call: 0x80020006
+send, a NULL list: runs of the callback during it: 0x00000000
+send, an unmapped list: the call: 0x80022005
+send, an unmapped list: runs of the callback during it: 0x00000001
+send: delete the pipe of the unreadable lists: 0x00000000
+receive, a NULL list: the call: 0x80020006
+receive, a NULL list: runs of the callback during it: 0x00000000
+receive, an unmapped list: the call: 0x80022005
+receive, an unmapped list: runs of the callback during it: 0x00000001
+receive: delete the pipe of the unreadable lists: 0x00000000
+delete the callback: 0x00000000
+DONE

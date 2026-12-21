@@ -1,0 +1,16 @@
+create the file: 0x00000000
+write 16 bytes: 0x00000010
+close the created file: 0x00000000
+descriptors opened before the first failure: 0x0000003C
+the limit was reached: 0x00000001
+the first failing open: 0x80010018
+open the directory at the limit: 0x80010018
+close the first descriptor: 0x00000000
+reopen after one close: 0x00000000
+open at the limit after the reopen: 0x80010018
+open a missing file at the limit: 0x80010018
+closes of every descriptor that returned 0: 0x0000003C
+open after the closes: 0x00000000
+remove the file: 0x00000000
+remove the directory: 0x00000000
+DONE

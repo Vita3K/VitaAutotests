@@ -1,0 +1,49 @@
+semaphore: create an openable object: 0x00000000
+semaphore: open it by its name: 0x00000000
+semaphore through the creating UID: 0x00000000
+semaphore through the creating UID: the id word is the UID: 0x00000001
+semaphore through the creating UID: the attr word: 0x00000000
+semaphore through the opened UID: 0x00000000
+semaphore through the opened UID: the id word is the UID: 0x00000001
+semaphore through the opened UID: the attr word: 0x00080000
+event flag: create an openable object: 0x00000000
+event flag: open it by its name: 0x00000000
+event flag through the creating UID: 0x00000000
+event flag through the creating UID: the id word is the UID: 0x00000001
+event flag through the creating UID: the attr word: 0x00000000
+event flag through the opened UID: 0x00000000
+event flag through the opened UID: the id word is the UID: 0x00000001
+event flag through the opened UID: the attr word: 0x00080000
+mutex: create an openable object: 0x00000000
+mutex: open it by its name: 0x00000000
+mutex through the creating UID: 0x00000000
+mutex through the creating UID: the id word is the UID: 0x00000001
+mutex through the creating UID: the attr word: 0x00000000
+mutex through the opened UID: 0x00000000
+mutex through the opened UID: the id word is the UID: 0x00000001
+mutex through the opened UID: the attr word: 0x00080000
+rwlock: create an openable object: 0x00000000
+rwlock: open it by its name: 0x00000000
+rwlock through the creating UID: 0x00000000
+rwlock through the creating UID: the id word is the UID: 0x00000001
+rwlock through the creating UID: the attr word: 0x00000000
+rwlock through the opened UID: 0x00000000
+rwlock through the opened UID: the id word is the UID: 0x00000001
+rwlock through the opened UID: the attr word: 0x00080000
+message pipe: create an openable object: 0x00000000
+message pipe: open it by its name: 0x00000000
+message pipe through the creating UID: 0x00000000
+message pipe through the creating UID: the id word is the UID: 0x00000001
+message pipe through the creating UID: the attr word: 0x00000000
+message pipe through the opened UID: 0x00000000
+message pipe through the opened UID: the id word is the UID: 0x00000001
+message pipe through the opened UID: the attr word: 0x00080000
+simple event: create an openable object: 0x00000000
+simple event: open it by its name: 0x00000000
+simple event through the creating UID: 0x00000000
+simple event through the creating UID: the id word is the UID: 0x00000001
+simple event through the creating UID: the attr word: 0x00000000
+simple event through the opened UID: 0x00000000
+simple event through the opened UID: the id word is the UID: 0x00000001
+simple event through the opened UID: the attr word: 0x00080000
+DONE
