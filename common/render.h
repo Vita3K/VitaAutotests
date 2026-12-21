@@ -52,6 +52,11 @@ SceGxmFragmentProgram *render_color_program_output(const SceGxmBlendInfo *blend,
 SceGxmFragmentProgram *render_texture_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
                                                      int *error);
 
+// The color program with UCHAR4 output for a render target of the multisample mode. It returns NULL
+// and sets *error when the program can't be made.
+SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *blend, SceGxmMultisampleMode multisample,
+                                                        int *error);
+
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
 
@@ -102,6 +107,10 @@ void *render_surface_memory(unsigned int type, unsigned int size, int *error);
 
 // Creates a render target of width by height pixels, for one scene a frame and no multisampling
 int render_create_target(unsigned int width, unsigned int height, SceGxmRenderTarget **target);
+
+// The same with the multisample mode, for width by height pixels of that many samples each
+int render_create_target_multisample(unsigned int width, unsigned int height, SceGxmMultisampleMode multisample,
+                                     SceGxmRenderTarget **target);
 
 // Starts a scene on color, a surface of width by height pixels, with depth a depth stencil surface or
 // NULL and region a valid region or NULL. target is a render target of the same size. It sets the
