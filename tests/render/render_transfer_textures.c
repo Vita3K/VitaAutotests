@@ -11,6 +11,14 @@
 // Then sceGxmFinish and sceGxmTransferFinish return, and the test counts the pixels of each half that
 // hold the color of the round. It runs 8 rounds, each with two colors that weren't used before, and
 // prints the sums.
+// Then it runs 8 rounds with a texture that is a 64x64 surface too. It does so twice, with surface C, which
+// the CPU reads after a scene of its own first, and with surface D, which the CPU never accesses. In a
+// round, ordered the same way:
+// - a scene clears the surface to one color
+// - sceGxmTransferFill fills the lower half of the surface with another color
+// - a scene draws the surface over the small surface
+// The test counts the pixels of the upper half of the small surface that hold the color of the scene, and
+// the ones of the lower half that hold the color of the fill, and prints the sums.
 #include <psp2/kernel/sysmem.h>
 
 #include "render.h"
@@ -23,6 +31,8 @@
 #define ROUNDS 8
 #define COPY_COLOR(round) (0xFF000000u | ((round) + 1) * 0x10u)
 #define FILL_COLOR(round) (0xFF000000u | ((round) + 1) * 0x1000u)
+#define SCENE_COLOR(round) (0xFF000000u | ((round) + 1) * 0x100000u)
+#define LOWER_COLOR(round) (0xFF000000u | ((round) + 1) * 0x101000u)
 #define WHITE 0xFFFFFFFFu
 #define FORMAT SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR
 #define LINEAR SCE_GXM_TRANSFER_LINEAR
@@ -88,6 +98,43 @@ static volatile unsigned int *surface_memory(unsigned int size) {
     return memory;
 }
 
+// The rounds with a texture that is a surface too
+static void filled_surface(char name, int read_first, SceGxmRenderTarget *target, SceGxmFragmentProgram *program,
+                           volatile unsigned int *drawn) {
+    volatile unsigned int *surface = surface_memory(PIXELS * 4);
+    SceGxmTexture texture;
+    PRINTF(sceGxmTextureInitLinear(&texture, (const void *)surface, SCE_GXM_TEXTURE_FORMAT_U8U8U8U8_ABGR, SIZE, SIZE,
+                                   0),
+           "init texture %c", name);
+    sceGxmTextureSetMinFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);
+    sceGxmTextureSetMagFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);
+
+    int error = clear_surface(target, surface, SIZE, WHITE);
+    sceGxmFinish(render_context);
+    if (read_first)
+        PRINTF(count_color(surface, PIXELS, WHITE), "pixels of surface %c alone", name);
+
+    unsigned int upper = 0, lower = 0;
+    for (unsigned int round = 0; round < ROUNDS && error == 0; round++) {
+        error = clear_surface(target, surface, SIZE, SCENE_COLOR(round));
+        const int fill = sceGxmTransferFill(LOWER_COLOR(round), FORMAT, (void *)surface, 0, SIZE / 2, SIZE, SIZE / 2,
+                                            SIZE * 4, NULL, SCE_GXM_TRANSFER_FRAGMENT_SYNC, NULL);
+        const int begin = begin_scene(target, drawn, SIZE);
+        if (begin == 0)
+            render_textured_rect(program, &texture, 0, 0, SIZE, SIZE, 0, 0, 1, 1);
+        const int end = begin == 0 ? sceGxmEndScene(render_context, NULL, NULL) : begin;
+        sceGxmFinish(render_context);
+        const int finish = sceGxmTransferFinish();
+        if (error == 0)
+            error = fill < 0 ? fill : end < 0 ? end : finish;
+        upper += count_color(drawn, PIXELS / 2, SCENE_COLOR(round));
+        lower += count_color(drawn + PIXELS / 2, PIXELS / 2, LOWER_COLOR(round));
+    }
+    PRINTF(error, "scenes and transfers with surface %c", name);
+    PRINTF(upper, "pixels drawn with the color of the scene, surface %c", name);
+    PRINTF(lower, "pixels drawn with the color of the fill, surface %c", name);
+}
+
 int main(void) {
     const int setup = render_init();
     PRINT("set up rendering", setup);
@@ -149,6 +196,8 @@ int main(void) {
     PRINT("scenes and transfers", error);
     PRINT("pixels drawn with the copied color", copied);
     PRINT("pixels drawn with the filled color", filled);
+    filled_surface('C', 1, small_target, program, drawn);
+    filled_surface('D', 0, small_target, program, drawn);
     test_exit();
     return 0;
 }
