@@ -8,7 +8,8 @@
 // Nothing waits on the CPU between them. The first scene sets the dependency the last one waits for, and with
 // a transfer both scenes and the transfer have the transfer sync flags. After sceGxmFinish and
 // sceGxmTransferFinish the test counts the pixels of the output surface that hold the color.
-// Each input runs 8 rounds without the transfer, and 8 with it, and prints the sums.
+// Each input runs 8 rounds without the transfer, and 8 with it, and prints the sums. The vertices run once more
+// with indices from 1 on, and the stream one vertex before A or B.
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -27,7 +28,7 @@ enum { VERTICES, INDICES, MATRIX };
 static const float matrix[16] = {
     2.0f / SIZE, 0, 0, 0, 0, -2.0f / SIZE, 0, 0, 0, 0, 1, 0, -1, 1, 0, 1,
 };
-static const unsigned short indices[4] = { 0, 1, 2, 3 };
+static const unsigned short indices[8] = { 0, 1, 2, 3, 1, 2, 3, 4 };
 
 static SceGxmRenderTarget *target;
 static SceGxmFragmentProgram *color_program, *texture_program;
@@ -63,12 +64,12 @@ static int begin_scene(volatile unsigned int *memory, unsigned int flags) {
     return 0;
 }
 
-static void run_case(const char *name, int input, int transfer) {
-    volatile unsigned int *memory = surface_memory(3 * ROUNDS * PIXELS * 4);
+static void run_case(const char *name, int input, int transfer, int first_vertex) {
+    volatile unsigned int *memory = surface_memory((3 * ROUNDS + 1) * PIXELS * 4);
     unsigned int drawn = 0;
     int error = 0;
     for (unsigned int round = 0; round < ROUNDS && error == 0; round++) {
-        volatile unsigned int *a = memory + 3 * round * PIXELS;
+        volatile unsigned int *a = memory + (3 * round + 1) * PIXELS;
         volatile unsigned int *b = a + PIXELS;
         volatile unsigned int *output = b + PIXELS;
         const render_color_vertex vertices[4] = {
@@ -96,6 +97,10 @@ static void run_case(const char *name, int input, int transfer) {
                                        (const void *)a, 0, 0, SIZE * 4, FORMAT, LINEAR, (void *)b, 0, 0, SIZE * 4, NULL,
                                        SCE_GXM_TRANSFER_FRAGMENT_SYNC | SCE_GXM_TRANSFER_VERTEX_SYNC, NULL);
         inputs[input] = (const void *)(transfer ? b : a);
+        if (first_vertex) {
+            inputs[VERTICES] = (const render_color_vertex *)inputs[VERTICES] - first_vertex;
+            inputs[INDICES] = (const unsigned short *)inputs[INDICES] + 4;
+        }
         if (error == 0)
             error = begin_scene(output, SCE_GXM_SCENE_VERTEX_WAIT_FOR_DEPENDENCY
                                             | (transfer ? SCE_GXM_SCENE_VERTEX_TRANSFER_SYNC : 0));
@@ -148,7 +153,8 @@ int main(void) {
     static const char *const names[3] = { "vertices", "indices", "matrix" };
     for (int transfer = 0; transfer < 2; transfer++) {
         for (int input = VERTICES; input <= MATRIX; input++)
-            run_case(names[input], input, transfer);
+            run_case(names[input], input, transfer, 0);
+        run_case("later vertices", VERTICES, transfer, 1);
     }
     test_exit();
     return 0;
