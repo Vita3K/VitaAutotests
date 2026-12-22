@@ -5,9 +5,10 @@
 // - linear to tiled, 64x64 with a stride of 64 or 128 pixels, 64x64 at (32, 32) with a stride of
 //   128, 32x32 at (32, 32) and 8x8 at (4, 4) with a stride of 64, and 40x40 with a stride of 40,
 //   which isn't a multiple of 32, or 64
+// - linear to tiled 32x64 with a stride of 40 or 72
 // - linear to swizzled, 64x64, 64x32, 16x16 at (16, 16) with a stride of 64 or 16 pixels, and 16x16
 //   with a stride of 64
-// - tiled to linear 64x64 and swizzled to linear 64x32
+// - tiled to linear 64x64, 32x64 with a stride of 40 or 72, and swizzled to linear 64x32
 // For each case: the copy result and the sceGxmTransferFinish() result. A case the copy takes also prints how many destination words
 // changed, how many pixels match each model, and where a few source pixels landed. A case it refuses
 // only shows the error, so the placement of offsets, other strides and smaller rectangles in tiled
@@ -44,12 +45,16 @@ static const struct transfer_case cases[] = {
     { "linear to tiled 8x8 at (4, 4), stride 64", LINEAR, TILED, 8, 8, 8, 64, 4, 4 },
     { "linear to tiled 40x40, stride 40", LINEAR, TILED, 40, 40, 40, 40, 0, 0 },
     { "linear to tiled 40x40, stride 64", LINEAR, TILED, 40, 40, 40, 64, 0, 0 },
+    { "linear to tiled 32x64, stride 40", LINEAR, TILED, 32, 64, 32, 40, 0, 0 },
+    { "linear to tiled 32x64, stride 72", LINEAR, TILED, 32, 64, 32, 72, 0, 0 },
     { "linear to swizzled 64x64", LINEAR, SWIZZLED, 64, 64, 64, 64, 0, 0 },
     { "linear to swizzled 64x32", LINEAR, SWIZZLED, 64, 32, 64, 64, 0, 0 },
     { "linear to swizzled 16x16 at (16, 16), stride 64", LINEAR, SWIZZLED, 16, 16, 16, 64, 16, 16 },
     { "linear to swizzled 16x16 at (16, 16), stride 16", LINEAR, SWIZZLED, 16, 16, 16, 16, 16, 16 },
     { "linear to swizzled 16x16, stride 64", LINEAR, SWIZZLED, 16, 16, 16, 64, 0, 0 },
     { "tiled to linear 64x64", TILED, LINEAR, 64, 64, 64, 64, 0, 0 },
+    { "tiled to linear 32x64, stride 40", TILED, LINEAR, 32, 64, 40, 32, 0, 0 },
+    { "tiled to linear 32x64, stride 72", TILED, LINEAR, 32, 64, 72, 32, 0, 0 },
     { "swizzled to linear 64x32", SWIZZLED, LINEAR, 64, 32, 64, 64, 0, 0 },
 };
 
@@ -149,6 +154,8 @@ static void run_case(const struct transfer_case *tc) {
         PRINTF(dst_mem[1] & 0xFFFF, "%s: index read for (1, 0)", tc->name);
         PRINTF(dst_mem[tc->dst_stride] & 0xFFFF, "%s: index read for (0, 1)", tc->name);
         PRINTF(dst_mem[32] & 0xFFFF, "%s: index read for (32, 0)", tc->name);
+        if (tc->height > 32)
+            PRINTF(dst_mem[32 * tc->dst_stride] & 0xFFFF, "%s: index read for (0, 32)", tc->name);
     }
 }
 

@@ -25,6 +25,10 @@ linear to tiled 40x40, stride 40: copy: 0x805B0005
 linear to tiled 40x40, stride 40: finish: 0x00000000
 linear to tiled 40x40, stride 64: copy: 0x805B0005
 linear to tiled 40x40, stride 64: finish: 0x00000000
+linear to tiled 32x64, stride 40: copy: 0x805B0003
+linear to tiled 32x64, stride 40: finish: 0x00000000
+linear to tiled 32x64, stride 72: copy: 0x805B0003
+linear to tiled 32x64, stride 72: finish: 0x00000000
 linear to swizzled 64x64: copy: 0x00000000
 linear to swizzled 64x64: finish: 0x00000000
 linear to swizzled 64x64: destination words changed: 0x00001000
@@ -60,6 +64,11 @@ tiled to linear 64x64: pixels read from where the tiled model puts them: 0x00001
 tiled to linear 64x64: index read for (1, 0): 0x00000001
 tiled to linear 64x64: index read for (0, 1): 0x00000020
 tiled to linear 64x64: index read for (32, 0): 0x00000400
+tiled to linear 64x64: index read for (0, 32): 0x00000800
+tiled to linear 32x64, stride 40: copy: 0x805B0003
+tiled to linear 32x64, stride 40: finish: 0x00000000
+tiled to linear 32x64, stride 72: copy: 0x805B0003
+tiled to linear 32x64, stride 72: finish: 0x00000000
 swizzled to linear 64x32: copy: 0x00000000
 swizzled to linear 64x32: finish: 0x00000000
 swizzled to linear 64x32: destination words changed: 0x00000800
