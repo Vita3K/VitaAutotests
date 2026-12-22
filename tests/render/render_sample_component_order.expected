@@ -1,0 +1,38 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+A8R3G3B2 as A8R3G3B2: scenes: 0x00000000
+A8R3G3B2 as A8R3G3B2: drawn pixel 0: 0xFF5500FF
+A8R3G3B2 as A8R3G3B2: drawn pixel 1: 0xFF5500FF
+A8R3G3B2 as A8R3G3B2: drawn pixel 2: 0xFF5500FF
+A8R3G3B2 as A8R3G3B2: drawn pixel 3: 0xFF5500FF
+A8R3G3B2 as A8R3G3B2: pixels equal to those: 0x00004000
+A8R3G3B2 as A8R3G3B2: first pixel in memory: 0x0000FFE1
+A8R8G8B8 as G16R16F: scenes: 0x00000000
+A8R8G8B8 as G16R16F: drawn pixel 0: 0xBFDFBFDF
+A8R8G8B8 as G16R16F: drawn pixel 1: 0xBFDFBFDF
+A8R8G8B8 as G16R16F: drawn pixel 2: 0xBFDFBFDF
+A8R8G8B8 as G16R16F: drawn pixel 3: 0xBFDFBFDF
+A8R8G8B8 as G16R16F: pixels equal to those: 0x00004000
+A8R8G8B8 as G16R16F: first pixel in memory: 0x3A003AFF
+A8B8G8R8 as G16R16F: scenes: 0x00000000
+A8B8G8R8 as G16R16F: drawn pixel 0: 0xDFBFDFBF
+A8B8G8R8 as G16R16F: drawn pixel 1: 0xDFBFDFBF
+A8B8G8R8 as G16R16F: drawn pixel 2: 0xDFBFDFBF
+A8B8G8R8 as G16R16F: drawn pixel 3: 0xDFBFDFBF
+A8B8G8R8 as G16R16F: pixels equal to those: 0x00004000
+A8B8G8R8 as G16R16F: first pixel in memory: 0x3AFF3A00
+A8R8G8B8 as R8: scenes: 0x00000000
+A8R8G8B8 as R8: drawn pixel 0: 0x55555555
+A8R8G8B8 as R8: drawn pixel 1: 0x00000000
+A8R8G8B8 as R8: drawn pixel 2: 0xFFFFFFFF
+A8R8G8B8 as R8: drawn pixel 3: 0xFFFFFFFF
+A8R8G8B8 as R8: pixels equal to those: 0x00004000
+A8R8G8B8 as R8: first pixel in memory: 0xFFFF0055
+A8B8G8R8 as R8: scenes: 0x00000000
+A8B8G8R8 as R8: drawn pixel 0: 0xFFFFFFFF
+A8B8G8R8 as R8: drawn pixel 1: 0x00000000
+A8B8G8R8 as R8: drawn pixel 2: 0x55555555
+A8B8G8R8 as R8: drawn pixel 3: 0xFFFFFFFF
+A8B8G8R8 as R8: pixels equal to those: 0x00004000
+A8B8G8R8 as R8: first pixel in memory: 0xFF5500FF
+DONE

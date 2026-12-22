@@ -9,4 +9,7 @@ format: words of the narrow surface: 0x00004000
 tiled: scenes: 0x00000000
 tiled: words of the wide surface next to the narrow one: 0x00004000
 tiled: words of the narrow surface: 0x00004000
+part of a tile: scenes: 0x00000000
+part of a tile: words of the wide surface next to the narrow one: 0x00003000
+part of a tile: words of the narrow surface: 0x00005000
 DONE
