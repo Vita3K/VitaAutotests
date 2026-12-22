@@ -19,6 +19,7 @@ tiled 64x64: words with a pixel color: 0x00001000
 tiled 64x64: words not a pixel color or the marker: 0x00000000
 tiled 64x64: pixels where the tiled by width model puts them: 0x00001000
 tiled 64x64: pixels where the tiled by stride model puts them: 0x00001000
+tiled 64x64: pixels where the tiled by stride rounded down model puts them: 0x00001000
 tiled 64x64: pixels missing: 0x00000000
 tiled 64x64: changed words past the surface size: 0x00000000
 tiled 96x64 stride 128: color surface init: 0x00000000
@@ -30,6 +31,7 @@ tiled 96x64 stride 128: words with a pixel color: 0x00001800
 tiled 96x64 stride 128: words not a pixel color or the marker: 0x00000000
 tiled 96x64 stride 128: pixels where the tiled by width model puts them: 0x00000C00
 tiled 96x64 stride 128: pixels where the tiled by stride model puts them: 0x00001800
+tiled 96x64 stride 128: pixels where the tiled by stride rounded down model puts them: 0x00001800
 tiled 96x64 stride 128: pixels missing: 0x00000000
 tiled 96x64 stride 128: changed words past the surface size: 0x00000000
 tiled 40x40: color surface init: 0x00000000
@@ -41,6 +43,7 @@ tiled 40x40: words with a pixel color: 0x00000640
 tiled 40x40: words not a pixel color or the marker: 0x00000000
 tiled 40x40: pixels where the tiled by width model puts them: 0x00000640
 tiled 40x40: pixels where the tiled by stride model puts them: 0x00000640
+tiled 40x40: pixels where the tiled by stride rounded down model puts them: 0x00000640
 tiled 40x40: pixels missing: 0x00000000
 tiled 40x40: changed words past the surface size: 0x00000000
 tiled 32x32: color surface init: 0x00000000
@@ -52,6 +55,31 @@ tiled 32x32: words with a pixel color: 0x00000400
 tiled 32x32: words not a pixel color or the marker: 0x00000000
 tiled 32x32: pixels where the tiled by width model puts them: 0x00000400
 tiled 32x32: pixels where the tiled by stride model puts them: 0x00000400
+tiled 32x32: pixels where the tiled by stride rounded down model puts them: 0x00000400
 tiled 32x32: pixels missing: 0x00000000
 tiled 32x32: changed words past the surface size: 0x00000000
+tiled 40x64 stride 40: color surface init: 0x00000000
+tiled 40x64 stride 40: render target create: 0x00000000
+tiled 40x64 stride 40: begin scene: 0x00000000
+tiled 40x64 stride 40: render: 0x00000000
+tiled 40x64 stride 40: words untouched: 0x00003700
+tiled 40x64 stride 40: words with a pixel color: 0x00000900
+tiled 40x64 stride 40: words not a pixel color or the marker: 0x00000000
+tiled 40x64 stride 40: pixels where the tiled by width model puts them: 0x00000400
+tiled 40x64 stride 40: pixels where the tiled by stride model puts them: 0x00000400
+tiled 40x64 stride 40: pixels where the tiled by stride rounded down model puts them: 0x00000900
+tiled 40x64 stride 40: pixels missing: 0x00000100
+tiled 40x64 stride 40: changed words past the surface size: 0x00000000
+tiled 64x64 stride 72: color surface init: 0x00000000
+tiled 64x64 stride 72: render target create: 0x00000000
+tiled 64x64 stride 72: begin scene: 0x00000000
+tiled 64x64 stride 72: render: 0x00000000
+tiled 64x64 stride 72: words untouched: 0x00003000
+tiled 64x64 stride 72: words with a pixel color: 0x00001000
+tiled 64x64 stride 72: words not a pixel color or the marker: 0x00000000
+tiled 64x64 stride 72: pixels where the tiled by width model puts them: 0x00001000
+tiled 64x64 stride 72: pixels where the tiled by stride model puts them: 0x00000800
+tiled 64x64 stride 72: pixels where the tiled by stride rounded down model puts them: 0x00001000
+tiled 64x64 stride 72: pixels missing: 0x00000000
+tiled 64x64 stride 72: changed words past the surface size: 0x00000000
 DONE

@@ -1,14 +1,16 @@
 // The memory layout the GPU writes for color surfaces, linear and tiled. Each pixel (x, y) is drawn
 // as two triangles covering (x, y) to (x + 1, y + 1) in its own color, 0xFF800000 | (y << 8) | x,
 // so the word a color lands in shows where the GPU put that pixel. The block is filled with a marker
-// before each scene and scanned after it, and the scan checks the words against three layout models:
-// linear (y * stride + x), tiled with the surface width, and tiled with the stride rounded up to 32.
+// before each scene and scanned after it, and the scan checks the words against four layout models:
+// linear (y * stride + x), tiled with the surface width, and tiled with the stride rounded up or down
+// to 32.
 // The cases, all A8B8G8R8 with a 32 bit output register:
 // - linear 64x64 with stride 64, as a control for the drawing
 // - tiled 64x64 with stride 64
 // - tiled 96x64 with stride 128
 // - tiled 40x40 with stride 64
 // - tiled 32x32 with stride 32
+// - tiled 40x64 with stride 40, and 64x64 with stride 72
 // Each case prints the results of its color surface init and render target create, the begin and
 // end of its scene, then the counts of untouched, pixel colored and other words, the pixels each
 // model puts in their words, the pixels whose color is in no word, the changed words past the
@@ -28,7 +30,7 @@
 #define PIXEL_HIGH 0xFF80u
 #define BATCH_PIXELS 680
 #define MAX_PIXELS (96 * 64)
-#define MODELS 3
+#define MODELS 4
 
 typedef struct surface_case {
     const char *name;
@@ -42,9 +44,12 @@ static const surface_case cases[] = {
     { "tiled 96x64 stride 128", SCE_GXM_COLOR_SURFACE_TILED, 96, 64, 128 },
     { "tiled 40x40", SCE_GXM_COLOR_SURFACE_TILED, 40, 40, 64 },
     { "tiled 32x32", SCE_GXM_COLOR_SURFACE_TILED, 32, 32, 32 },
+    { "tiled 40x64 stride 40", SCE_GXM_COLOR_SURFACE_TILED, 40, 64, 40 },
+    { "tiled 64x64 stride 72", SCE_GXM_COLOR_SURFACE_TILED, 64, 64, 72 },
 };
 
-static const char *const model_names[MODELS] = { "linear", "tiled by width", "tiled by stride" };
+static const char *const model_names[MODELS] = { "linear", "tiled by width", "tiled by stride",
+                                                   "tiled by stride rounded down" };
 
 static void *block_base;
 static volatile unsigned int *words;
@@ -102,25 +107,28 @@ static unsigned int tiled_index(unsigned int x, unsigned int y, unsigned int til
     return tile * 1024 + (y % 32) * 32 + (x % 32);
 }
 
-// Word index of pixel (x, y) under layout model, 0 linear, 1 tiled by width, 2 tiled by stride
+// Word index of pixel (x, y) under layout model, 0 linear, 1 tiled by width, 2 tiled by stride, 3 tiled by
+// stride rounded down
 static unsigned int model_index(const surface_case *c, unsigned int model, unsigned int x, unsigned int y) {
     if (model == 0)
         return linear_index(x, y, c->stride);
     if (model == 1)
         return tiled_index(x, y, (c->width + 31) / 32);
-    return tiled_index(x, y, ((c->stride + 31) & ~31u) / 32);
+    if (model == 2)
+        return tiled_index(x, y, (c->stride + 31) / 32);
+    return tiled_index(x, y, c->stride / 32);
 }
 
 // Scans the whole block after the scene and prints what the GPU wrote
 static void scan_case(const surface_case *c) {
     const int linear = c->type == SCE_GXM_COLOR_SURFACE_LINEAR;
     const unsigned int first_model = linear ? 0 : 1;
-    const unsigned int last_model = linear ? 0 : 2;
+    const unsigned int last_model = linear ? 0 : MODELS - 1;
     const unsigned int limit = linear ? c->stride * c->height
                                       : ((c->stride + 31) & ~31u) * ((c->height + 31) & ~31u);
     const unsigned int pixels = c->width * c->height;
     unsigned int untouched = 0, pixel_words = 0, other = 0, past = 0, unique = 0;
-    unsigned int matches[MODELS] = { 0, 0, 0 };
+    unsigned int matches[MODELS] = { 0 };
     int bad_index[4] = { 0 }, bad_x[4] = { 0 }, bad_y[4] = { 0 };
     int bad_count = 0;
 
