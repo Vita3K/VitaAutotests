@@ -1,0 +1,19 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+A8R3G3B2 as R5G6B5: scenes: 0x00000000
+A8R3G3B2 as R5G6B5: first drawn pixel: 0xFF18FFFF
+A8R3G3B2 as R5G6B5: pixels equal to it: 0x00004000
+A8R3G3B2 as R5G6B5: first pixel in memory: 0x0000FFE3
+R5G6B5 as A8R3G3B2: scenes: 0x00000000
+R5G6B5 as A8R3G3B2: first drawn pixel: 0xF8FFFF00
+R5G6B5 as A8R3G3B2: pixels equal to it: 0x00004000
+R5G6B5 as A8R3G3B2: first pixel in memory: 0x0000F81F
+A4B4G4R4 as R5G6B5: scenes: 0x00000000
+A4B4G4R4 as R5G6B5: first drawn pixel: 0xFF7BE3FF
+A4B4G4R4 as R5G6B5: pixels equal to it: 0x00004000
+A4B4G4R4 as R5G6B5: first pixel in memory: 0x0000FF0F
+A2B10G10R10F as A8B8G8R8: scenes: 0x00000000
+A2B10G10R10F as A8B8G8R8: first drawn pixel: 0xDE0001E0
+A2B10G10R10F as A8B8G8R8: pixels equal to it: 0x00004000
+A2B10G10R10F as A8B8G8R8: first pixel in memory: 0xDE0001E0
+DONE
