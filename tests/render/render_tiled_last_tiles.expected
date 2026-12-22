@@ -1,0 +1,11 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+CPU: scenes: 0x00000000
+CPU: pixels of the first row of tiles in memory: 0x00010000
+CPU: drawn pixels of the last tile: 0x00000400
+CPU: drawn pixels of the other tiles: 0x00013C00
+fill: scenes: 0x00000000
+fill: pixels of the first row of tiles in memory: 0x00010000
+fill: drawn pixels of the last tile: 0x00000400
+fill: drawn pixels of the other tiles: 0x00013C00
+DONE

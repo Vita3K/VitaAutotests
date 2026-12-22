@@ -1,0 +1,8 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+pixels of the large surface alone: 0x00100000
+pixels of the surface alone: 0x00001000
+scenes and transfers: 0x00000000
+copied pixels of the first scene: 0x00008000
+pixels of the second scene in memory: 0x00008000
+DONE

@@ -1,0 +1,12 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+middle: scenes: 0x00000000
+middle: words of the big surface around the small one: 0x00078000
+middle: words of the small surface: 0x00008000
+start: scenes: 0x00000000
+start: words of the big surface around the small one: 0x00078000
+start: words of the small surface: 0x00008000
+format: scenes: 0x00000000
+format: words of the big surface around the small one: 0x0007C000
+format: words of the small surface: 0x00004000
+DONE
