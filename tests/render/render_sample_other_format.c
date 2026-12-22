@@ -1,13 +1,11 @@
-// Checks what a texture of one format samples from the memory of a surface of
-// another format with the same pixel size, when nothing read the surface
-// before. Every surface is linear, 64x64 pixels, in USER_RW_UNCACHE memory
-// mapped for GPU reads and writes. A round uses memory that nothing used
-// before. A scene fills the surface with a color of red, blue and alpha at 1
-// and green at 0, and the next draws it, as a texture of the other format with
-// point filtering, over an A8B8G8R8 surface, with no wait between them. After
-// sceGxmFinish the test compares the drawn pixels. A case runs 4 rounds and
-// prints the first drawn pixel, and how many pixels of all rounds are equal to
-// it. Then it prints the first pixel of the surface in memory.
+// Checks what a texture of one format samples from the memory of a surface of another format with the same
+// pixel size, when nothing read the surface before. Every surface is linear, 64x64 pixels, in USER_RW_UNCACHE
+// memory mapped for GPU reads and writes.
+// A round uses memory that nothing used before. A scene fills the surface with a color of red, blue and alpha
+// at 1 and green at 0, and the next draws it, as a texture of the other format with point filtering, over an
+// A8B8G8R8 surface, with no wait between them. After sceGxmFinish the test compares the drawn pixels.
+// A case runs 4 rounds and prints the first drawn pixel, and how many pixels of all rounds are equal to it.
+// Then it prints the first pixel of the surface in memory.
 #include <psp2/kernel/sysmem.h>
 
 #include "render.h"

@@ -1,17 +1,14 @@
-// Checks that a draw uses the vertices, the indices and the matrix that the GPU
-// wrote to memory just before, when the CPU never read them. Everything is in
-// USER_RW_UNCACHE memory mapped for GPU reads and writes, and every surface is
-// A8B8G8R8 linear, 64x64 pixels. The CPU puts the input in a texture. A round
-// uses memory that nothing used before:
-// - a scene draws the texture over surface A with point filtering, so A holds
-// the input
+// Checks that a draw uses the vertices, the indices and the matrix that the GPU wrote to memory just before,
+// when the CPU never read them. Everything is in USER_RW_UNCACHE memory mapped for GPU reads and writes, and
+// every surface is A8B8G8R8 linear, 64x64 pixels.
+// The CPU puts the input in a texture. A round uses memory that nothing used before:
+// - a scene draws the texture over surface A with point filtering, so A holds the input
 // - with a transfer, sceGxmTransferCopy copies A to B
-// - a scene draws a rectangle over the whole output surface in one color, with
-// the input in A or B Nothing waits on the CPU between them. The first scene
-// sets the dependency the last one waits for, and the scenes and the transfer
-// have the transfer sync flags. After sceGxmFinish and sceGxmTransferFinish the
-// test counts the pixels of the output surface that hold the color. Each input
-// runs 8 rounds without the transfer, and 8 with it, and prints the sums.
+// - a scene draws a rectangle over the whole output surface in one color, with the input in A or B
+// Nothing waits on the CPU between them. The first scene sets the dependency the last one waits for, and with
+// a transfer both scenes and the transfer have the transfer sync flags. After sceGxmFinish and
+// sceGxmTransferFinish the test counts the pixels of the output surface that hold the color.
+// Each input runs 8 rounds without the transfer, and 8 with it, and prints the sums.
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
 
