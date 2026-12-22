@@ -1,0 +1,12 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+linear: scenes: 0x00000000
+linear: words of the wide surface next to the narrow one: 0x00004000
+linear: words of the narrow surface: 0x00004000
+format: scenes: 0x00000000
+format: words of the wide surface next to the narrow one: 0x00004000
+format: words of the narrow surface: 0x00004000
+tiled: scenes: 0x00000000
+tiled: words of the wide surface next to the narrow one: 0x00004000
+tiled: words of the narrow surface: 0x00004000
+DONE

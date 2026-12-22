@@ -1,0 +1,15 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+vertices from a scene: scenes: 0x00000000
+vertices from a scene: pixels drawn: 0x00008000
+indices from a scene: scenes: 0x00000000
+indices from a scene: pixels drawn: 0x00008000
+matrix from a scene: scenes: 0x00000000
+matrix from a scene: pixels drawn: 0x00008000
+vertices from a transfer: scenes: 0x00000000
+vertices from a transfer: pixels drawn: 0x00008000
+indices from a transfer: scenes: 0x00000000
+indices from a transfer: pixels drawn: 0x00008000
+matrix from a transfer: scenes: 0x00000000
+matrix from a transfer: pixels drawn: 0x00008000
+DONE
