@@ -1,0 +1,9 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+allocate memory: 0x00000000
+scenes: 0x00000000
+pixels of the big surface alone: 0x00100000
+pixels of the small surface alone: 0x00001000
+pixels of the small surface after both scenes: 0x00008000
+pixels of the big surface around it: 0x007F8000
+DONE
