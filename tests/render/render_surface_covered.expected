@@ -1,0 +1,15 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+middle, small surface read first: scenes: 0x00000000
+middle, small surface read first: pixels where the small surface is: 0x00008000
+middle, small surface read first: pixels around it: 0x00078000
+middle, small surface read last: scenes: 0x00000000
+middle, small surface read last: pixels where the small surface is: 0x00008000
+middle, small surface read last: pixels around it: 0x00078000
+start, small surface read first: scenes: 0x00000000
+start, small surface read first: pixels where the small surface is: 0x00008000
+start, small surface read first: pixels around it: 0x00078000
+start, small surface read last: scenes: 0x00000000
+start, small surface read last: pixels where the small surface is: 0x00008000
+start, small surface read last: pixels around it: 0x00078000
+DONE
