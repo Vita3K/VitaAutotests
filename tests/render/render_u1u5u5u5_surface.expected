@@ -1,0 +1,130 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+map the surface: 0x00000000
+960x544: set up the surface: 0x00000000
+960x544: create the render target: 0x00000000
+960x544: set up the texture: 0x00000000
+960x544: step 0, scene: begin the scene: 0x00000000
+960x544: step 0, scene: end the scene: 0x00000000
+960x544: step 0, scene: left: surface pixel: 0x0000FFFF
+960x544: step 0, scene: middle: surface pixel: 0x00007FE0
+960x544: step 0, scene: right: surface pixel: 0x00007FE0
+960x544: step 0, scene: begin a frame: 0x00000000
+960x544: step 0, scene: end the frame: 0x00000000
+960x544: step 0, scene: left: on the display: 0xFFFFFFFF
+960x544: step 0, scene: middle: on the display: 0x00FF0000
+960x544: step 0, scene: right: on the display: 0x00FF0000
+960x544: step 1, scene: begin the scene: 0x00000000
+960x544: step 1, scene: end the scene: 0x00000000
+960x544: step 1, scene: left: surface pixel: 0x00007FE0
+960x544: step 1, scene: middle: surface pixel: 0x00007FE0
+960x544: step 1, scene: right: surface pixel: 0x0000FFFF
+960x544: step 1, scene: begin a frame: 0x00000000
+960x544: step 1, scene: end the frame: 0x00000000
+960x544: step 1, scene: left: on the display: 0x00FF0000
+960x544: step 1, scene: middle: on the display: 0x00FF0000
+960x544: step 1, scene: right: on the display: 0xFFFFFFFF
+960x544: step 2, CPU: left: surface pixel: 0x00007FE0
+960x544: step 2, CPU: middle: surface pixel: 0x0000FFFF
+960x544: step 2, CPU: right: surface pixel: 0x00007FE0
+960x544: step 2, CPU: begin a frame: 0x00000000
+960x544: step 2, CPU: end the frame: 0x00000000
+960x544: step 2, CPU: left: on the display: 0x00FF0000
+960x544: step 2, CPU: middle: on the display: 0xFFFFFFFF
+960x544: step 2, CPU: right: on the display: 0x00FF0000
+960x544: step 3, scene: begin the scene: 0x00000000
+960x544: step 3, scene: end the scene: 0x00000000
+960x544: step 3, scene: left: surface pixel: 0x0000FFFF
+960x544: step 3, scene: middle: surface pixel: 0x00007FE0
+960x544: step 3, scene: right: surface pixel: 0x00007FE0
+960x544: step 3, scene: begin a frame: 0x00000000
+960x544: step 3, scene: end the frame: 0x00000000
+960x544: step 3, scene: left: on the display: 0xFFFFFFFF
+960x544: step 3, scene: middle: on the display: 0x00FF0000
+960x544: step 3, scene: right: on the display: 0x00FF0000
+960x544: destroy the render target: 0x00000000
+32x32 in a page: set up the surface: 0x00000000
+32x32 in a page: create the render target: 0x00000000
+32x32 in a page: set up the texture: 0x00000000
+32x32 in a page: step 0, scene: begin the scene: 0x00000000
+32x32 in a page: step 0, scene: end the scene: 0x00000000
+32x32 in a page: step 0, scene: left: surface pixel: 0x0000FFFF
+32x32 in a page: step 0, scene: middle: surface pixel: 0x00007FE0
+32x32 in a page: step 0, scene: right: surface pixel: 0x00007FE0
+32x32 in a page: step 0, scene: begin a frame: 0x00000000
+32x32 in a page: step 0, scene: end the frame: 0x00000000
+32x32 in a page: step 0, scene: left: on the display: 0xFFFFFFFF
+32x32 in a page: step 0, scene: middle: on the display: 0x00FF0000
+32x32 in a page: step 0, scene: right: on the display: 0x00FF0000
+32x32 in a page: step 1, scene: begin the scene: 0x00000000
+32x32 in a page: step 1, scene: end the scene: 0x00000000
+32x32 in a page: step 1, scene: left: surface pixel: 0x00007FE0
+32x32 in a page: step 1, scene: middle: surface pixel: 0x00007FE0
+32x32 in a page: step 1, scene: right: surface pixel: 0x0000FFFF
+32x32 in a page: step 1, scene: begin a frame: 0x00000000
+32x32 in a page: step 1, scene: end the frame: 0x00000000
+32x32 in a page: step 1, scene: left: on the display: 0x00FF0000
+32x32 in a page: step 1, scene: middle: on the display: 0x00FF0000
+32x32 in a page: step 1, scene: right: on the display: 0xFFFFFFFF
+32x32 in a page: step 2, CPU: left: surface pixel: 0x00007FE0
+32x32 in a page: step 2, CPU: middle: surface pixel: 0x0000FFFF
+32x32 in a page: step 2, CPU: right: surface pixel: 0x00007FE0
+32x32 in a page: step 2, CPU: begin a frame: 0x00000000
+32x32 in a page: step 2, CPU: end the frame: 0x00000000
+32x32 in a page: step 2, CPU: left: on the display: 0x00FF0000
+32x32 in a page: step 2, CPU: middle: on the display: 0xFFFFFFFF
+32x32 in a page: step 2, CPU: right: on the display: 0x00FF0000
+32x32 in a page: step 3, scene: begin the scene: 0x00000000
+32x32 in a page: step 3, scene: end the scene: 0x00000000
+32x32 in a page: step 3, scene: left: surface pixel: 0x0000FFFF
+32x32 in a page: step 3, scene: middle: surface pixel: 0x00007FE0
+32x32 in a page: step 3, scene: right: surface pixel: 0x00007FE0
+32x32 in a page: step 3, scene: begin a frame: 0x00000000
+32x32 in a page: step 3, scene: end the frame: 0x00000000
+32x32 in a page: step 3, scene: left: on the display: 0xFFFFFFFF
+32x32 in a page: step 3, scene: middle: on the display: 0x00FF0000
+32x32 in a page: step 3, scene: right: on the display: 0x00FF0000
+32x32 in a page: destroy the render target: 0x00000000
+32x32 after a write below it: set up the surface: 0x00000000
+32x32 after a write below it: create the render target: 0x00000000
+32x32 after a write below it: set up the texture: 0x00000000
+32x32 after a write below it: step 0, scene: begin the scene: 0x00000000
+32x32 after a write below it: step 0, scene: end the scene: 0x00000000
+32x32 after a write below it: step 0, scene: left: surface pixel: 0x0000FFFF
+32x32 after a write below it: step 0, scene: middle: surface pixel: 0x00007FE0
+32x32 after a write below it: step 0, scene: right: surface pixel: 0x00007FE0
+32x32 after a write below it: step 0, scene: begin a frame: 0x00000000
+32x32 after a write below it: step 0, scene: end the frame: 0x00000000
+32x32 after a write below it: step 0, scene: left: on the display: 0xFFFFFFFF
+32x32 after a write below it: step 0, scene: middle: on the display: 0x00FF0000
+32x32 after a write below it: step 0, scene: right: on the display: 0x00FF0000
+32x32 after a write below it: step 1, scene: begin the scene: 0x00000000
+32x32 after a write below it: step 1, scene: end the scene: 0x00000000
+32x32 after a write below it: step 1, scene: left: surface pixel: 0x00007FE0
+32x32 after a write below it: step 1, scene: middle: surface pixel: 0x00007FE0
+32x32 after a write below it: step 1, scene: right: surface pixel: 0x0000FFFF
+32x32 after a write below it: step 1, scene: begin a frame: 0x00000000
+32x32 after a write below it: step 1, scene: end the frame: 0x00000000
+32x32 after a write below it: step 1, scene: left: on the display: 0x00FF0000
+32x32 after a write below it: step 1, scene: middle: on the display: 0x00FF0000
+32x32 after a write below it: step 1, scene: right: on the display: 0xFFFFFFFF
+32x32 after a write below it: step 2, CPU: left: surface pixel: 0x00007FE0
+32x32 after a write below it: step 2, CPU: middle: surface pixel: 0x0000FFFF
+32x32 after a write below it: step 2, CPU: right: surface pixel: 0x00007FE0
+32x32 after a write below it: step 2, CPU: begin a frame: 0x00000000
+32x32 after a write below it: step 2, CPU: end the frame: 0x00000000
+32x32 after a write below it: step 2, CPU: left: on the display: 0x00FF0000
+32x32 after a write below it: step 2, CPU: middle: on the display: 0xFFFFFFFF
+32x32 after a write below it: step 2, CPU: right: on the display: 0x00FF0000
+32x32 after a write below it: step 3, scene: begin the scene: 0x00000000
+32x32 after a write below it: step 3, scene: end the scene: 0x00000000
+32x32 after a write below it: step 3, scene: left: surface pixel: 0x0000FFFF
+32x32 after a write below it: step 3, scene: middle: surface pixel: 0x00007FE0
+32x32 after a write below it: step 3, scene: right: surface pixel: 0x00007FE0
+32x32 after a write below it: step 3, scene: begin a frame: 0x00000000
+32x32 after a write below it: step 3, scene: end the frame: 0x00000000
+32x32 after a write below it: step 3, scene: left: on the display: 0xFFFFFFFF
+32x32 after a write below it: step 3, scene: middle: on the display: 0x00FF0000
+32x32 after a write below it: step 3, scene: right: on the display: 0x00FF0000
+32x32 after a write below it: destroy the render target: 0x00000000
+DONE
