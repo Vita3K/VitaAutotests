@@ -7,4 +7,13 @@ pixels of the small surface alone: 0x00001000
 scenes and transfers: 0x00000000
 pixels drawn with the copied color: 0x00004000
 pixels drawn with the filled color: 0x00004000
+init texture C: 0x00000000
+pixels of surface C alone: 0x00001000
+scenes and transfers with surface C: 0x00000000
+pixels drawn with the color of the scene, surface C: 0x00004000
+pixels drawn with the color of the fill, surface C: 0x00004000
+init texture D: 0x00000000
+scenes and transfers with surface D: 0x00000000
+pixels drawn with the color of the scene, surface D: 0x00004000
+pixels drawn with the color of the fill, surface D: 0x00004000
 DONE
