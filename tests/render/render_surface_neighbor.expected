@@ -1,0 +1,9 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+write: scenes: 0x00000000
+write: pixels of the last scenes: 0x00007800
+write: words after the surfaces: 0x00000008
+read: scenes: 0x00000000
+read: pixels of the last scenes: 0x00007800
+read: words after the surfaces: 0x00000008
+DONE
