@@ -1250,6 +1250,7 @@ vita_test(strings clib/strings.c)
 vita_test(format clib/format.c)
 vita_test(mspace clib/mspace.c)
 vita_test(format_float clib/format_float.c)
+vita_test(format_conversions clib/format_conversions.c)
 
 vita_test(sysmodule sysmodule/sysmodule.c)
 
