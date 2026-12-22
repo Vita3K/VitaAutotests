@@ -1249,6 +1249,7 @@ vita_test(unmapped_rtc rtc/unmapped_rtc.c)
 vita_test(strings clib/strings.c)
 vita_test(format clib/format.c)
 vita_test(mspace clib/mspace.c)
+vita_test(format_float clib/format_float.c)
 
 vita_test(sysmodule sysmodule/sysmodule.c)
 
