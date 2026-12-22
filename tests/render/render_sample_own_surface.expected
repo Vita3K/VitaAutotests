@@ -1,0 +1,131 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+A8R8G8B8 as A8R8G8B8: scenes: 0x00000000
+A8R8G8B8 as A8R8G8B8: word 0 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8: word 1 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8: word 2 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8: word 3 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8: words equal to those: 0x00000800
+A8R8G8B8 as A8R8G8B8: first word of the surface: 0xFF88CC22
+A8R8G8B8 as A8R8G8B8: words of the upper halves equal to it: 0x00000800
+A8R8G8B8 as R8: scenes: 0x00000000
+A8R8G8B8 as R8: word 0 of the lower half: 0x55555555
+A8R8G8B8 as R8: word 1 of the lower half: 0x00000000
+A8R8G8B8 as R8: word 2 of the lower half: 0xFFFFFFFF
+A8R8G8B8 as R8: word 3 of the lower half: 0xFFFFFFFF
+A8R8G8B8 as R8: words equal to those: 0x00000800
+A8R8G8B8 as R8: first word of the surface: 0xFF88CC22
+A8R8G8B8 as R8: words of the upper halves equal to it: 0x00000800
+A8R8G8B8 as A8R8G8B8 of its upper half: scenes: 0x00000000
+A8R8G8B8 as A8R8G8B8 of its upper half: word 0 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8 of its upper half: word 1 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8 of its upper half: word 2 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8 of its upper half: word 3 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8 of its upper half: words equal to those: 0x00000800
+A8R8G8B8 as A8R8G8B8 of its upper half: first word of the surface: 0xFF88CC22
+A8R8G8B8 as A8R8G8B8 of its upper half: words of the upper halves equal to it: 0x00000800
+A8R8G8B8 as G16R16F of its upper half: scenes: 0x00000000
+A8R8G8B8 as G16R16F of its upper half: word 0 of the lower half: 0xBFDFBFDF
+A8R8G8B8 as G16R16F of its upper half: word 1 of the lower half: 0xBFDFBFDF
+A8R8G8B8 as G16R16F of its upper half: word 2 of the lower half: 0xBFDFBFDF
+A8R8G8B8 as G16R16F of its upper half: word 3 of the lower half: 0xBFDFBFDF
+A8R8G8B8 as G16R16F of its upper half: words equal to those: 0x00000800
+A8R8G8B8 as G16R16F of its upper half: first word of the surface: 0x39003B00
+A8R8G8B8 as G16R16F of its upper half: words of the upper halves equal to it: 0x00000800
+A8B8G8R8 as A8B8G8R8: scenes: 0x00000000
+A8B8G8R8 as A8B8G8R8: word 0 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8: word 1 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8: word 2 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8: word 3 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8: words equal to those: 0x00000800
+A8B8G8R8 as A8B8G8R8: first word of the surface: 0xFF22CC88
+A8B8G8R8 as A8B8G8R8: words of the upper halves equal to it: 0x00000800
+A8B8G8R8 as R8: scenes: 0x00000000
+A8B8G8R8 as R8: word 0 of the lower half: 0xFFFFFFFF
+A8B8G8R8 as R8: word 1 of the lower half: 0x00000000
+A8B8G8R8 as R8: word 2 of the lower half: 0x55555555
+A8B8G8R8 as R8: word 3 of the lower half: 0xFFFFFFFF
+A8B8G8R8 as R8: words equal to those: 0x00000800
+A8B8G8R8 as R8: first word of the surface: 0xFF22CC88
+A8B8G8R8 as R8: words of the upper halves equal to it: 0x00000800
+A8B8G8R8 as A8B8G8R8 of its upper half: scenes: 0x00000000
+A8B8G8R8 as A8B8G8R8 of its upper half: word 0 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8 of its upper half: word 1 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8 of its upper half: word 2 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8 of its upper half: word 3 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8 of its upper half: words equal to those: 0x00000800
+A8B8G8R8 as A8B8G8R8 of its upper half: first word of the surface: 0xFF22CC88
+A8B8G8R8 as A8B8G8R8 of its upper half: words of the upper halves equal to it: 0x00000800
+A8B8G8R8 as G16R16F of its upper half: scenes: 0x00000000
+A8B8G8R8 as G16R16F of its upper half: word 0 of the lower half: 0xDFBFDFBF
+A8B8G8R8 as G16R16F of its upper half: word 1 of the lower half: 0xDFBFDFBF
+A8B8G8R8 as G16R16F of its upper half: word 2 of the lower half: 0xDFBFDFBF
+A8B8G8R8 as G16R16F of its upper half: word 3 of the lower half: 0xDFBFDFBF
+A8B8G8R8 as G16R16F of its upper half: words equal to those: 0x00000800
+A8B8G8R8 as G16R16F of its upper half: first word of the surface: 0x39003B00
+A8B8G8R8 as G16R16F of its upper half: words of the upper halves equal to it: 0x00000800
+A8R8G8B8 as A8R8G8B8, twice: scenes: 0x00000000
+A8R8G8B8 as A8R8G8B8, twice: word 0 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8, twice: word 1 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8, twice: word 2 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8, twice: word 3 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8, twice: words equal to those: 0x00000800
+A8R8G8B8 as A8R8G8B8, twice: first word of the surface: 0xFF88CC22
+A8R8G8B8 as A8R8G8B8, twice: words of the upper halves equal to it: 0x00000800
+A8R8G8B8 as R8, twice: scenes: 0x00000000
+A8R8G8B8 as R8, twice: word 0 of the lower half: 0x55555555
+A8R8G8B8 as R8, twice: word 1 of the lower half: 0x00000000
+A8R8G8B8 as R8, twice: word 2 of the lower half: 0xFFFFFFFF
+A8R8G8B8 as R8, twice: word 3 of the lower half: 0xFFFFFFFF
+A8R8G8B8 as R8, twice: words equal to those: 0x00000800
+A8R8G8B8 as R8, twice: first word of the surface: 0xFF88CC22
+A8R8G8B8 as R8, twice: words of the upper halves equal to it: 0x00000800
+A8R8G8B8 as A8R8G8B8 of its upper half, twice: scenes: 0x00000000
+A8R8G8B8 as A8R8G8B8 of its upper half, twice: word 0 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8 of its upper half, twice: word 1 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8 of its upper half, twice: word 2 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8 of its upper half, twice: word 3 of the lower half: 0xFFFF0055
+A8R8G8B8 as A8R8G8B8 of its upper half, twice: words equal to those: 0x00000800
+A8R8G8B8 as A8R8G8B8 of its upper half, twice: first word of the surface: 0xFF88CC22
+A8R8G8B8 as A8R8G8B8 of its upper half, twice: words of the upper halves equal to it: 0x00000800
+A8R8G8B8 as G16R16F of its upper half, twice: scenes: 0x00000000
+A8R8G8B8 as G16R16F of its upper half, twice: word 0 of the lower half: 0xBFDFBFDF
+A8R8G8B8 as G16R16F of its upper half, twice: word 1 of the lower half: 0xBFDFBFDF
+A8R8G8B8 as G16R16F of its upper half, twice: word 2 of the lower half: 0xBFDFBFDF
+A8R8G8B8 as G16R16F of its upper half, twice: word 3 of the lower half: 0xBFDFBFDF
+A8R8G8B8 as G16R16F of its upper half, twice: words equal to those: 0x00000800
+A8R8G8B8 as G16R16F of its upper half, twice: first word of the surface: 0x39003B00
+A8R8G8B8 as G16R16F of its upper half, twice: words of the upper halves equal to it: 0x00000800
+A8B8G8R8 as A8B8G8R8, twice: scenes: 0x00000000
+A8B8G8R8 as A8B8G8R8, twice: word 0 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8, twice: word 1 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8, twice: word 2 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8, twice: word 3 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8, twice: words equal to those: 0x00000800
+A8B8G8R8 as A8B8G8R8, twice: first word of the surface: 0xFF22CC88
+A8B8G8R8 as A8B8G8R8, twice: words of the upper halves equal to it: 0x00000800
+A8B8G8R8 as R8, twice: scenes: 0x00000000
+A8B8G8R8 as R8, twice: word 0 of the lower half: 0xFFFFFFFF
+A8B8G8R8 as R8, twice: word 1 of the lower half: 0x00000000
+A8B8G8R8 as R8, twice: word 2 of the lower half: 0x55555555
+A8B8G8R8 as R8, twice: word 3 of the lower half: 0xFFFFFFFF
+A8B8G8R8 as R8, twice: words equal to those: 0x00000800
+A8B8G8R8 as R8, twice: first word of the surface: 0xFF22CC88
+A8B8G8R8 as R8, twice: words of the upper halves equal to it: 0x00000800
+A8B8G8R8 as A8B8G8R8 of its upper half, twice: scenes: 0x00000000
+A8B8G8R8 as A8B8G8R8 of its upper half, twice: word 0 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8 of its upper half, twice: word 1 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8 of its upper half, twice: word 2 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8 of its upper half, twice: word 3 of the lower half: 0xFF5500FF
+A8B8G8R8 as A8B8G8R8 of its upper half, twice: words equal to those: 0x00000800
+A8B8G8R8 as A8B8G8R8 of its upper half, twice: first word of the surface: 0xFF22CC88
+A8B8G8R8 as A8B8G8R8 of its upper half, twice: words of the upper halves equal to it: 0x00000800
+A8B8G8R8 as G16R16F of its upper half, twice: scenes: 0x00000000
+A8B8G8R8 as G16R16F of its upper half, twice: word 0 of the lower half: 0xDFBFDFBF
+A8B8G8R8 as G16R16F of its upper half, twice: word 1 of the lower half: 0xDFBFDFBF
+A8B8G8R8 as G16R16F of its upper half, twice: word 2 of the lower half: 0xDFBFDFBF
+A8B8G8R8 as G16R16F of its upper half, twice: word 3 of the lower half: 0xDFBFDFBF
+A8B8G8R8 as G16R16F of its upper half, twice: words equal to those: 0x00000800
+A8B8G8R8 as G16R16F of its upper half, twice: first word of the surface: 0x39003B00
+A8B8G8R8 as G16R16F of its upper half, twice: words of the upper halves equal to it: 0x00000800
+DONE
