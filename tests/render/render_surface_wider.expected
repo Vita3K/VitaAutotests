@@ -1,0 +1,9 @@
+set up rendering: 0x00000000
+create the first render target: 0x00000000
+wider: create the render target: 0x00000000
+wider: scenes: 0x00000000
+wider: pixels of the second color: 0x00000880
+higher: create the render target: 0x00000000
+higher: scenes: 0x00000000
+higher: pixels of the second color: 0x00000880
+DONE
