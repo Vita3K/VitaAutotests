@@ -1,0 +1,7 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+pixels of the source surface alone: 0x00100000
+scenes and transfers: 0x00000000
+pixels of the scenes in memory: 0x00008000
+pixels of the scenes sampled: 0x00008000
+DONE
