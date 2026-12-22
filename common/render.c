@@ -59,7 +59,13 @@ typedef struct display_data {
     void *address;
 } display_data;
 
+static void (*test_display_callback)(void);
+
 static void display_callback(const void *callback_data) {
+    if (test_display_callback != NULL) {
+        test_display_callback();
+        return;
+    }
     const display_data *data = callback_data;
     SceDisplayFrameBuf fb = { sizeof(fb), data->address, STRIDE, SCE_DISPLAY_PIXELFORMAT_A8B8G8R8, RENDER_WIDTH,
                               RENDER_HEIGHT };
@@ -454,6 +460,10 @@ int render_end(void) {
     const int result = render_error;
     render_error = 0;
     return result;
+}
+
+void render_set_display_callback(void (*callback)(void)) {
+    test_display_callback = callback;
 }
 
 void *render_surface_memory(unsigned int type, unsigned int size, int *error) {
