@@ -1,0 +1,174 @@
+set up rendering: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+1x: create the render target: 0x00000000
+1x: create the color program: 0x00000000
+1x: create the masked color program: 0x00000000
+1x: create the discard program: 0x00000000
+4x: create the render target: 0x00000000
+4x: create the color program: 0x00000000
+4x: create the masked color program: 0x00000000
+4x: create the discard program: 0x00000000
+scene 1, 1x: set up the surfaces: 0x00000000
+scene 1, 1x: begin scene: 0x00000000
+scene 1, 1x: render: 0x00000000
+scene 1, 1x: color rows   0 to  15: 0x36640CB5
+scene 1, 1x: color rows  16 to  31: 0x5AA980C5
+scene 1, 1x: color rows  32 to  47: 0x0A7E2184
+scene 1, 1x: color rows  48 to  63: 0xD5393636
+scene 1, 1x: color rows  64 to  79: 0xDC384201
+scene 1, 1x: color rows  80 to  95: 0x7DBCC0C5
+scene 1, 1x: color rows  96 to 111: 0x1517A4C5
+scene 1, 1x: color rows 112 to 127: 0xCF5138C5
+scene 1, 1x: depth rows   0 to  15: 0x14FB41B3
+scene 1, 1x: depth rows  16 to  31: 0xFF69B5C5
+scene 1, 1x: depth rows  32 to  47: 0xD53A9E29
+scene 1, 1x: depth rows  48 to  63: 0x540AF61F
+scene 1, 1x: depth rows  64 to  79: 0x3F3E0CE6
+scene 1, 1x: depth rows  80 to  95: 0x5369B5C5
+scene 1, 1x: depth rows  96 to 111: 0x4890DC30
+scene 1, 1x: depth rows 112 to 127: 0xC61DD0C5
+scene 2, 1x: set up the surfaces: 0x00000000
+scene 2, 1x: begin scene: 0x00000000
+scene 2, 1x: render: 0x00000000
+scene 2, 1x: color rows   0 to  15: 0x0EA04017
+scene 2, 1x: color rows  16 to  31: 0x5AA980C5
+scene 2, 1x: color rows  32 to  47: 0xA0E03631
+scene 2, 1x: color rows  48 to  63: 0xE5505F1F
+scene 2, 1x: color rows  64 to  79: 0x0200E053
+scene 2, 1x: color rows  80 to  95: 0xD41F4A00
+scene 2, 1x: color rows  96 to 111: 0x55608F8A
+scene 2, 1x: color rows 112 to 127: 0xC0CC2B55
+scene 2, 1x: depth rows   0 to  15: 0x55C499A7
+scene 2, 1x: depth rows  16 to  31: 0x6169B5C5
+scene 2, 1x: depth rows  32 to  47: 0x57CF4D7A
+scene 2, 1x: depth rows  48 to  63: 0xB8C23A81
+scene 2, 1x: depth rows  64 to  79: 0x7A343FBA
+scene 2, 1x: depth rows  80 to  95: 0xD760CFF0
+scene 2, 1x: depth rows  96 to 111: 0xA490DC30
+scene 2, 1x: depth rows 112 to 127: 0x80F7899B
+scene 3, 1x: set up the surfaces: 0x00000000
+scene 3, 1x: begin scene: 0x00000000
+scene 3, 1x: render: 0x00000000
+scene 3, 1x: color rows   0 to  15: 0x80CE18BC
+scene 3, 1x: color rows  16 to  31: 0xDA3C7F11
+scene 3, 1x: color rows  32 to  47: 0x67F5F60A
+scene 3, 1x: color rows  48 to  63: 0xD131061E
+scene 3, 1x: color rows  64 to  79: 0x69FA9EA3
+scene 3, 1x: color rows  80 to  95: 0x2F1CD4E8
+scene 3, 1x: color rows  96 to 111: 0x97B1E6C5
+scene 3, 1x: color rows 112 to 127: 0xEF7781E6
+scene 3, 1x: depth rows   0 to  15: 0x1AA80CF9
+scene 3, 1x: depth rows  16 to  31: 0x406472B7
+scene 3, 1x: depth rows  32 to  47: 0x163E64D3
+scene 3, 1x: depth rows  48 to  63: 0xB8421D9A
+scene 3, 1x: depth rows  64 to  79: 0x7131126D
+scene 3, 1x: depth rows  80 to  95: 0x3FB7FAC5
+scene 3, 1x: depth rows  96 to 111: 0x208944C5
+scene 3, 1x: depth rows 112 to 127: 0xB52EE150
+scene 1, 4x: set up the surfaces: 0x00000000
+scene 1, 4x: begin scene: 0x00000000
+scene 1, 4x: render: 0x00000000
+scene 1, 4x: color rows   0 to  15: 0x6BD3D3C5
+scene 1, 4x: color rows  16 to  31: 0xFDEB08C5
+scene 1, 4x: color rows  32 to  47: 0xB28886C9
+scene 1, 4x: color rows  48 to  63: 0x3B3D29D8
+scene 1, 4x: color rows  64 to  79: 0x5C370FA0
+scene 1, 4x: color rows  80 to  95: 0x1418200A
+scene 1, 4x: color rows  96 to 111: 0xA8D324B5
+scene 1, 4x: color rows 112 to 127: 0x13EFD931
+scene 1, 4x: color rows 128 to 143: 0x6823510A
+scene 1, 4x: color rows 144 to 159: 0xEFF5D8B8
+scene 1, 4x: color rows 160 to 175: 0x001B759C
+scene 1, 4x: color rows 176 to 191: 0x30813211
+scene 1, 4x: color rows 192 to 207: 0x18FD6F4E
+scene 1, 4x: color rows 208 to 223: 0x03178D15
+scene 1, 4x: color rows 224 to 239: 0x2EDD3E97
+scene 1, 4x: color rows 240 to 255: 0xBF7900C5
+scene 1, 4x: depth rows   0 to  15: 0xA1A34DC5
+scene 1, 4x: depth rows  16 to  31: 0x2FFC91C5
+scene 1, 4x: depth rows  32 to  47: 0x6F711707
+scene 1, 4x: depth rows  48 to  63: 0x3F308BB2
+scene 1, 4x: depth rows  64 to  79: 0x3E50C622
+scene 1, 4x: depth rows  80 to  95: 0xF959B917
+scene 1, 4x: depth rows  96 to 111: 0x13BEB556
+scene 1, 4x: depth rows 112 to 127: 0x00CB1582
+scene 1, 4x: depth rows 128 to 143: 0x0CE4CC28
+scene 1, 4x: depth rows 144 to 159: 0x86E66B4B
+scene 1, 4x: depth rows 160 to 175: 0x391F48AC
+scene 1, 4x: depth rows 176 to 191: 0xD5DF3DE6
+scene 1, 4x: depth rows 192 to 207: 0x8C331DD1
+scene 1, 4x: depth rows 208 to 223: 0xDB3C5E4D
+scene 1, 4x: depth rows 224 to 239: 0x13123D1B
+scene 1, 4x: depth rows 240 to 255: 0x87BD7FC5
+scene 2, 4x: set up the surfaces: 0x00000000
+scene 2, 4x: begin scene: 0x00000000
+scene 2, 4x: render: 0x00000000
+scene 2, 4x: color rows   0 to  15: 0xBFF9BB23
+scene 2, 4x: color rows  16 to  31: 0x345DEF86
+scene 2, 4x: color rows  32 to  47: 0x2AC3EA60
+scene 2, 4x: color rows  48 to  63: 0xB6A88969
+scene 2, 4x: color rows  64 to  79: 0x5C370FA0
+scene 2, 4x: color rows  80 to  95: 0x1418200A
+scene 2, 4x: color rows  96 to 111: 0xA8D324B5
+scene 2, 4x: color rows 112 to 127: 0x1218F863
+scene 2, 4x: color rows 128 to 143: 0x50E3A59C
+scene 2, 4x: color rows 144 to 159: 0xBBAE4345
+scene 2, 4x: color rows 160 to 175: 0xA4504401
+scene 2, 4x: color rows 176 to 191: 0x30813211
+scene 2, 4x: color rows 192 to 207: 0x18FD6F4E
+scene 2, 4x: color rows 208 to 223: 0x03178D15
+scene 2, 4x: color rows 224 to 239: 0x47EEF2A8
+scene 2, 4x: color rows 240 to 255: 0xFE6C8CBB
+scene 2, 4x: depth rows   0 to  15: 0x7307AC53
+scene 2, 4x: depth rows  16 to  31: 0xD7110BE5
+scene 2, 4x: depth rows  32 to  47: 0x18C09465
+scene 2, 4x: depth rows  48 to  63: 0x89A6A521
+scene 2, 4x: depth rows  64 to  79: 0x3E50C622
+scene 2, 4x: depth rows  80 to  95: 0xE245CD08
+scene 2, 4x: depth rows  96 to 111: 0x667FA6D4
+scene 2, 4x: depth rows 112 to 127: 0xB66C18EF
+scene 2, 4x: depth rows 128 to 143: 0x75B6860D
+scene 2, 4x: depth rows 144 to 159: 0xF863FCDD
+scene 2, 4x: depth rows 160 to 175: 0x3B584096
+scene 2, 4x: depth rows 176 to 191: 0xE4DF3DE6
+scene 2, 4x: depth rows 192 to 207: 0x8C331DD1
+scene 2, 4x: depth rows 208 to 223: 0xDB3C5E4D
+scene 2, 4x: depth rows 224 to 239: 0x723CD2A5
+scene 2, 4x: depth rows 240 to 255: 0x2F8C3976
+scene 3, 4x: set up the surfaces: 0x00000000
+scene 3, 4x: begin scene: 0x00000000
+scene 3, 4x: render: 0x00000000
+scene 3, 4x: color rows   0 to  15: 0x6EEDEE66
+scene 3, 4x: color rows  16 to  31: 0x7ADB1D79
+scene 3, 4x: color rows  32 to  47: 0x006C2609
+scene 3, 4x: color rows  48 to  63: 0xDECD3D5E
+scene 3, 4x: color rows  64 to  79: 0x7505BABA
+scene 3, 4x: color rows  80 to  95: 0xFD1B64C3
+scene 3, 4x: color rows  96 to 111: 0xA934F4C5
+scene 3, 4x: color rows 112 to 127: 0x8CB156C5
+scene 3, 4x: color rows 128 to 143: 0xD6AB801A
+scene 3, 4x: color rows 144 to 159: 0x091CD1C5
+scene 3, 4x: color rows 160 to 175: 0x3ACC5CC5
+scene 3, 4x: color rows 176 to 191: 0x38F020C5
+scene 3, 4x: color rows 192 to 207: 0x916A0A3B
+scene 3, 4x: color rows 208 to 223: 0x85BC0713
+scene 3, 4x: color rows 224 to 239: 0x8BD8F90F
+scene 3, 4x: color rows 240 to 255: 0x642F28E1
+scene 3, 4x: depth rows   0 to  15: 0x54C74B56
+scene 3, 4x: depth rows  16 to  31: 0x6374E96C
+scene 3, 4x: depth rows  32 to  47: 0x37252F3A
+scene 3, 4x: depth rows  48 to  63: 0x20F1CE15
+scene 3, 4x: depth rows  64 to  79: 0x3B1C54A5
+scene 3, 4x: depth rows  80 to  95: 0x2A0EB2A0
+scene 3, 4x: depth rows  96 to 111: 0x17D671C5
+scene 3, 4x: depth rows 112 to 127: 0xB9E82CC5
+scene 3, 4x: depth rows 128 to 143: 0x55A8088E
+scene 3, 4x: depth rows 144 to 159: 0x0917287A
+scene 3, 4x: depth rows 160 to 175: 0xF68791C5
+scene 3, 4x: depth rows 176 to 191: 0x065F8AC5
+scene 3, 4x: depth rows 192 to 207: 0x5B7A54C5
+scene 3, 4x: depth rows 208 to 223: 0xE15C2F9A
+scene 3, 4x: depth rows 224 to 239: 0x6EBE586F
+scene 3, 4x: depth rows 240 to 255: 0x7FF762A8
+DONE

@@ -63,6 +63,11 @@ SceGxmFragmentProgram *render_discard_program_output(const SceGxmBlendInfo *blen
 SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *blend, SceGxmMultisampleMode multisample,
                                                         int *error);
 
+// The discarding program with UCHAR4 output for a render target of the multisample mode. It returns
+// NULL and sets *error when the program can't be made.
+SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo *blend,
+                                                          SceGxmMultisampleMode multisample, int *error);
+
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
 

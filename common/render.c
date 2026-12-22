@@ -310,6 +310,11 @@ SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *b
     return fragment_program(color_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, multisample, error);
 }
 
+SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo *blend,
+                                                          SceGxmMultisampleMode multisample, int *error) {
+    return fragment_program(discard_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, multisample, error);
+}
+
 void *render_texture_memory(unsigned int size) {
     size = (size + 255) & ~255u;
     if (texture_mem == NULL || texture_used + size > TEXTURE_MEM_SIZE) {
