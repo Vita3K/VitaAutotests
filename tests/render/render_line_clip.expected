@@ -1,0 +1,17 @@
+set up rendering: 0x00000000
+begin a frame: 0x00000000
+draw lines that leave the frame: 0x00000000
+capture offscreen: 0x00000000
+begin a frame: 0x00000000
+draw lines that go behind the eye: 0x00000000
+capture behind: 0x00000000
+begin a frame: 0x00000000
+draw lines through a small viewport: 0x00000000
+capture viewport: 0x00000000
+begin a frame: 0x00000000
+draw lines into the stencil: 0x00000000
+capture stencil: 0x00000000
+begin a frame: 0x00000000
+draw lines into the depth: 0x00000000
+capture depth: 0x00000000
+DONE
