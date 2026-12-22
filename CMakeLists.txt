@@ -43,7 +43,7 @@ function(vita_tests_vpk title_id)
 
 	# The shader binaries the render tests draw with, as arrays named <name>_gxp in shaders.c
 	set(shaders "#include \"render.h\"\n")
-	foreach(name clear_v clear_f color_v color_f texture_v texture_f)
+	foreach(name clear_v clear_f color_v color_f texture_v texture_f discard_f)
 		set(gxp ${PROJECT_SOURCE_DIR}/common/shaders/${name}.gxp)
 		set_property(DIRECTORY APPEND PROPERTY CMAKE_CONFIGURE_DEPENDS ${gxp})
 		file(READ ${gxp} hex HEX)

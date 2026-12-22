@@ -22,6 +22,7 @@ extern const SceGxmProgram *const color_v_gxp;
 extern const SceGxmProgram *const color_f_gxp;
 extern const SceGxmProgram *const texture_v_gxp;
 extern const SceGxmProgram *const texture_f_gxp;
+extern const SceGxmProgram *const discard_f_gxp;
 
 // A color is 0xAABBGGRR, as A8B8G8R8 holds it
 typedef struct render_color_vertex {
@@ -50,6 +51,11 @@ SceGxmFragmentProgram *render_texture_program(const SceGxmBlendInfo *blend);
 SceGxmFragmentProgram *render_color_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
                                                    int *error);
 SceGxmFragmentProgram *render_texture_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                     int *error);
+
+// A program for the color vertex program that discards every fragment, with output registers of
+// format. It returns NULL and sets *error when the program can't be made.
+SceGxmFragmentProgram *render_discard_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
                                                      int *error);
 
 // The color program with UCHAR4 output for a render target of the multisample mode. It returns NULL
