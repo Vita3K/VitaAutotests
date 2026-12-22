@@ -108,6 +108,11 @@ void render_textured_rect(SceGxmFragmentProgram *program, const SceGxmTexture *t
 // of a call since the last render_end().
 int render_end(void);
 
+// The display queue calls callback instead of showing a frame, until a call with NULL. The entries a test
+// adds need RENDER_DISPLAY_DATA_SIZE bytes of data, which the callback doesn't get.
+#define RENDER_DISPLAY_DATA_SIZE 64
+void render_set_display_callback(void (*callback)(void));
+
 // Scenes on surfaces of any size, layout and format that the display never shows, for tests that read
 // what the GPU wrote to memory. A draw between render_begin_surface() and render_end_surface() takes
 // positions in pixels of that surface.
