@@ -1,0 +1,9 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+pixels of the first surface alone: 0x00100000
+pixels of the third surface alone: 0x00100000
+calls: 0x00000000
+filled pixels: 0x00008000
+pixels the callbacks saw: 0x00400000
+pixels of the second surface: 0x00100000
+DONE

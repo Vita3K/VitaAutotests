@@ -1,0 +1,10 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+init texture A: 0x00000000
+init texture B: 0x00000000
+pixels of the source surface alone: 0x00100000
+pixels of the small surface alone: 0x00001000
+scenes and transfers: 0x00000000
+pixels drawn with the copied color: 0x00004000
+pixels drawn with the filled color: 0x00004000
+DONE
