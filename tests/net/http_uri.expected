@@ -1,0 +1,649 @@
+escape [abcXYZ019] size 10: 0x00000000
+escape [abcXYZ019] 1024: [abcXYZ019] 10: 0x00000000
+escape [-_.!~*'()] size 20: 0x00000000
+escape [-_.!~*'()] 1024: [-_.%21~%2A%27%28%29] 20: 0x00000000
+escape [a b] size 6: 0x00000000
+escape [a b] 1024: [a%20b] 6: 0x00000000
+escape ["#$%&+,/:;] size 31: 0x00000000
+escape ["#$%&+,/:;] 1024: [%22%23%24%25%26%2B%2C%2F%3A%3B] 31: 0x00000000
+escape [<=>?@[]^`{|}] size 37: 0x00000000
+escape [<=>?@[]^`{|}] 1024: [%3C%3D%3E%3F%40%5B%5D%5E%60%7B%7C%7D] 37: 0x00000000
+escape [\x5c] size 4: 0x00000000
+escape [\x5c] 1024: [%5C] 4: 0x00000000
+escape [\x7f\x80\xff] size 10: 0x00000000
+escape [\x7f\x80\xff] 1024: [%7F%80%FF] 10: 0x00000000
+escape [%41] size 6: 0x00000000
+escape [%41] 1024: [%2541] 6: 0x00000000
+escape [] size 1: 0x00000000
+escape [] 1024: [] 1: 0x00000000
+escape every byte: 634: 0x00000000
+  [%01%02%03%04%05%06%07%08%09%0A%0B%0C%0D%0E%0F%10%11%12%13%14%15%16%17%18%19%1A%1]: 0x00000000
+  [B%1C%1D%1E%1F%20%21%22%23%24%25%26%27%28%29%2A%2B%2C-.%2F0123456789%3A%3B%3C%3D%]: 0x00000050
+  [3E%3F%40ABCDEFGHIJKLMNOPQRSTUVWXYZ%5B%5C%5D%5E_%60abcdefghijklmnopqrstuvwxyz%7B%]: 0x000000A0
+  [7C%7D~%7F%80%81%82%83%84%85%86%87%88%89%8A%8B%8C%8D%8E%8F%90%91%92%93%94%95%96%9]: 0x000000F0
+  [7%98%99%9A%9B%9C%9D%9E%9F%A0%A1%A2%A3%A4%A5%A6%A7%A8%A9%AA%AB%AC%AD%AE%AF%B0%B1%]: 0x00000140
+  [B2%B3%B4%B5%B6%B7%B8%B9%BA%BB%BC%BD%BE%BF%C0%C1%C2%C3%C4%C5%C6%C7%C8%C9%CA%CB%CC]: 0x00000190
+  [%CD%CE%CF%D0%D1%D2%D3%D4%D5%D6%D7%D8%D9%DA%DB%DC%DD%DE%DF%E0%E1%E2%E3%E4%E5%E6%E]: 0x000001E0
+  [7%E8%E9%EA%EB%EC%ED%EE%EF%F0%F1%F2%F3%F4%F5%F6%F7%F8%F9%FA%FB%FC%FD%FE%FF]: 0x00000230
+escape [a b] 6: [a%20b] 6: 0x00000000
+escape [a b] 5: [a%20b|] 30583: 0x80431022
+escape [a b] 3: [a|] 30583: 0x80431022
+escape [a b] 1: [a|] 30583: 0x80431022
+escape [ab] 0: [|] 30583: 0x80431022
+escape without require: 0x00000000
+escape without output or require: 0x804311FE
+unescape [a%20b] size 4: 0x00000000
+unescape [a%20b] 1024: [a b] 4: 0x00000000
+unescape [%41%4a%4A] size 4: 0x00000000
+unescape [%41%4a%4A] 1024: [AJJ] 4: 0x00000000
+unescape [%2] size 30583: 0x80433060
+unescape [%2] 1024: [|] 30583: 0x80433060
+unescape [%zz] size 30583: 0x80433060
+unescape [%zz] 1024: [|] 30583: 0x80433060
+unescape [%] size 30583: 0x80433060
+unescape [%] 1024: [|] 30583: 0x80433060
+unescape [a+b] size 4: 0x00000000
+unescape [a+b] 1024: [a+b] 4: 0x00000000
+unescape [%00x] size 3: 0x00000000
+unescape [%00x] 1024: [] 3: 0x00000000
+unescape [%e3%81%82] size 4: 0x00000000
+unescape [%e3%81%82] 1024: [\xe3\x81\x82] 4: 0x00000000
+unescape [abc] size 4: 0x00000000
+unescape [abc] 1024: [abc] 4: 0x00000000
+unescape [] size 1: 0x00000000
+unescape [] 1024: [] 1: 0x00000000
+unescape [%%41] size 30583: 0x80433060
+unescape [%%41] 1024: [|] 30583: 0x80433060
+unescape [%G1] size 30583: 0x80433060
+unescape [%G1] 1024: [|] 30583: 0x80433060
+unescape [%1G] size 30583: 0x80433060
+unescape [%1G] 1024: [|] 30583: 0x80433060
+unescape [a%2] size 30583: 0x80433060
+unescape [a%2] 1024: [|] 30583: 0x80433060
+unescape [%-1] size 30583: 0x80433060
+unescape [%-1] 1024: [|] 30583: 0x80433060
+unescape [% 1] size 30583: 0x80433060
+unescape [% 1] 1024: [|] 30583: 0x80433060
+unescape [%%] size 30583: 0x80433060
+unescape [%%] 1024: [|] 30583: 0x80433060
+unescape [%ff%FF] size 3: 0x00000000
+unescape [%ff%FF] 1024: [\xff\xff] 3: 0x00000000
+unescape [%41%] size 30583: 0x80433060
+unescape [%41%] 1024: [|] 30583: 0x80433060
+unescape [a%20bc] 5: [a bc] 5: 0x00000000
+unescape [a%20bc] 4: [a bc|] 30583: 0x80431022
+unescape [a%20bc] 3: [a b|] 30583: 0x80431022
+unescape [a%20bc] 0: [|] 30583: 0x80431022
+parse [http://user:pass@host:8080/path/a?q=1#frag] size 39: 0x00000000
+parse [http://user:pass@host:8080/path/a?q=1#frag]: 39: 0x00000000
+  [http] [user] [pass] [host] port 8080: 0x00000000
+  [/path/a] [?q=1] [#frag]: 0x00000000
+  at 0 5 10 15 20 28 33: 0x00000000
+  reserved: 0x00000000
+parse [https://host] size 16: 0x00000000
+parse [https://host]: 16: 0x00000000
+  [https] [] [] [host] port 443: 0x00000000
+  [] [] []: 0x00000000
+  at 0 6 7 8 13 14 15: 0x00000000
+  reserved: 0x00000000
+parse [http://host] size 15: 0x00000000
+parse [http://host]: 15: 0x00000000
+  [http] [] [] [host] port 80: 0x00000000
+  [] [] []: 0x00000000
+  at 0 5 6 7 12 13 14: 0x00000000
+  reserved: 0x00000000
+parse [HTTP://Host/] size 16: 0x00000000
+parse [HTTP://Host/]: 16: 0x00000000
+  [HTTP] [] [] [Host] port 80: 0x00000000
+  [/] [] []: 0x00000000
+  at 0 5 6 7 12 14 15: 0x00000000
+  reserved: 0x00000000
+parse [HTTPS://h] size 13: 0x00000000
+parse [HTTPS://h]: 13: 0x00000000
+  [HTTPS] [] [] [h] port 443: 0x00000000
+  [] [] []: 0x00000000
+  at 0 6 7 8 10 11 12: 0x00000000
+  reserved: 0x00000000
+parse [hTtPs://h] size 13: 0x00000000
+parse [hTtPs://h]: 13: 0x00000000
+  [hTtPs] [] [] [h] port 443: 0x00000000
+  [] [] []: 0x00000000
+  at 0 6 7 8 10 11 12: 0x00000000
+  reserved: 0x00000000
+parse [ftp://h/] size 12: 0x00000000
+parse [ftp://h/]: 12: 0x00000000
+  [ftp] [] [] [h] port 0: 0x00000000
+  [/] [] []: 0x00000000
+  at 0 4 5 6 8 10 11: 0x00000000
+  reserved: 0x00000000
+parse [file:///a/b] size 15: 0x00000000
+parse [file:///a/b]: 15: 0x00000000
+  [file] [] [] [] port 0: 0x00000000
+  [/a/b] [] []: 0x00000000
+  at 0 5 6 7 8 13 14: 0x00000000
+  reserved: 0x00000000
+parse [mailto:a@b] size 15: 0x00000000
+parse [mailto:a@b]: 15: 0x00000000
+  [mailto] [a] [] [b] port 0: 0x00000001
+  [] [] []: 0x00000000
+  at 0 7 9 10 12 13 14: 0x00000000
+  reserved: 0x00000000
+parse [mailto:a@b/c?d#e] size 21: 0x00000000
+parse [mailto:a@b/c?d#e]: 21: 0x00000000
+  [mailto] [a] [] [b] port 0: 0x00000001
+  [/c] [?d] [#e]: 0x00000000
+  at 0 7 9 10 12 15 18: 0x00000000
+  reserved: 0x00000000
+parse [urn:a:b] size 30583: 0x80433060
+parse [urn:a:b]: 30583: 0x80433060
+parse [http://[::1]:80/] size 20: 0x00000000
+parse [http://[::1]:80/]: 20: 0x00000000
+  [http] [] [] [] port 80: 0x00000000
+  [[::1]:80/] [] []: 0x00000000
+  at 0 5 6 7 8 18 19: 0x00000000
+  reserved: 0x00000000
+parse [http://host:/] size 16: 0x00000000
+parse [http://host:/]: 16: 0x00000000
+  [http] [] [] [host] port 80: 0x00000000
+  [/] [] []: 0x00000000
+  at 0 5 6 7 12 14 15: 0x00000000
+  reserved: 0x00000000
+parse [http://h:] size 12: 0x00000000
+parse [http://h:]: 12: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [] [] []: 0x00000000
+  at 0 5 6 7 9 10 11: 0x00000000
+  reserved: 0x00000000
+parse [http://h:0/] size 13: 0x00000000
+parse [http://h:0/]: 13: 0x00000000
+  [http] [] [] [h] port 0: 0x00000000
+  [/] [] []: 0x00000000
+  at 0 5 6 7 9 11 12: 0x00000000
+  reserved: 0x00000000
+parse [http://h:0080/] size 13: 0x00000000
+parse [http://h:0080/]: 13: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [/] [] []: 0x00000000
+  at 0 5 6 7 9 11 12: 0x00000000
+  reserved: 0x00000000
+parse [http://host:65535/] size 16: 0x00000000
+parse [http://host:65535/]: 16: 0x00000000
+  [http] [] [] [host] port 65535: 0x00000000
+  [/] [] []: 0x00000000
+  at 0 5 6 7 12 14 15: 0x00000000
+  reserved: 0x00000000
+parse [http://host:65536/] size 16: 0x00000000
+parse [http://host:65536/]: 16: 0x00000000
+  [http] [] [] [host] port 0: 0x00000000
+  [/] [] []: 0x00000000
+  at 0 5 6 7 12 14 15: 0x00000000
+  reserved: 0x00000000
+parse [http://h:123456/] size 30583: 0x80433060
+parse [http://h:123456/]: 30583: 0x80433060
+parse [http://host:abc/] size 30583: 0x80433060
+parse [http://host:abc/]: 30583: 0x80433060
+parse [http://h:+1/] size 30583: 0x80433060
+parse [http://h:+1/]: 30583: 0x80433060
+parse [http://h:-1/] size 30583: 0x80433060
+parse [http://h:-1/]: 30583: 0x80433060
+parse [http://h:1:2/] size 30583: 0x80433060
+parse [http://h:1:2/]: 30583: 0x80433060
+parse [http://a@b@c/] size 16: 0x00000000
+parse [http://a@b@c/]: 16: 0x00000000
+  [http] [a] [] [b] port 80: 0x00000000
+  [@c/] [] []: 0x00000000
+  at 0 5 7 8 10 14 15: 0x00000000
+  reserved: 0x00000000
+parse [http://a:b:c@h/] size 17: 0x00000000
+parse [http://a:b:c@h/]: 17: 0x00000000
+  [http] [a] [b:c] [h] port 80: 0x00000000
+  [/] [] []: 0x00000000
+  at 0 5 7 11 13 15 16: 0x00000000
+  reserved: 0x00000000
+parse [x://u:@h] size 10: 0x00000000
+parse [x://u:@h]: 10: 0x00000000
+  [x] [u] [] [h] port 0: 0x00000000
+  [] [] []: 0x00000000
+  at 0 2 4 5 7 8 9: 0x00000000
+  reserved: 0x00000000
+parse [http://:p@h] size 13: 0x00000000
+parse [http://:p@h]: 13: 0x00000000
+  [http] [] [p] [h] port 80: 0x00000000
+  [] [] []: 0x00000000
+  at 0 5 6 8 10 11 12: 0x00000000
+  reserved: 0x00000000
+parse [http://u:p@] size 13: 0x00000000
+parse [http://u:p@]: 13: 0x00000000
+  [http] [u] [p] [] port 80: 0x00000000
+  [] [] []: 0x00000000
+  at 0 5 7 9 10 11 12: 0x00000000
+  reserved: 0x00000000
+parse [http://u@h] size 13: 0x00000000
+parse [http://u@h]: 13: 0x00000000
+  [http] [u] [] [h] port 80: 0x00000000
+  [] [] []: 0x00000000
+  at 0 5 7 8 10 11 12: 0x00000000
+  reserved: 0x00000000
+parse [http://h/p@q] size 16: 0x00000000
+parse [http://h/p@q]: 16: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [/p@q] [] []: 0x00000000
+  at 0 5 6 7 9 14 15: 0x00000000
+  reserved: 0x00000000
+parse [http://h/p:q] size 16: 0x00000000
+parse [http://h/p:q]: 16: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [/p:q] [] []: 0x00000000
+  at 0 5 6 7 9 14 15: 0x00000000
+  reserved: 0x00000000
+parse [http://h\x5cp] size 14: 0x00000000
+parse [http://h\x5cp]: 14: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [\x5cp] [] []: 0x00000000
+  at 0 5 6 7 9 12 13: 0x00000000
+  reserved: 0x00000000
+parse [http://h/p q] size 16: 0x00000000
+parse [http://h/p q]: 16: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [/p q] [] []: 0x00000000
+  at 0 5 6 7 9 14 15: 0x00000000
+  reserved: 0x00000000
+parse [http://h/\x80] size 14: 0x00000000
+parse [http://h/\x80]: 14: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [/\x80] [] []: 0x00000000
+  at 0 5 6 7 9 12 13: 0x00000000
+  reserved: 0x00000000
+parse [host/path] size 16: 0x00000000
+parse [host/path]: 16: 0x00000000
+  [] [] [] [host] port 0: 0x00000001
+  [/path] [] []: 0x00000000
+  at 0 1 2 3 8 14 15: 0x00000000
+  reserved: 0x00000000
+parse [/path] size 12: 0x00000000
+parse [/path]: 12: 0x00000000
+  [] [] [] [] port 0: 0x00000001
+  [/path] [] []: 0x00000000
+  at 0 1 2 3 4 10 11: 0x00000000
+  reserved: 0x00000000
+parse [] size 7: 0x00000000
+parse []: 7: 0x00000000
+  [] [] [] [] port 0: 0x00000001
+  [] [] []: 0x00000000
+  at 0 1 2 3 4 5 6: 0x00000000
+  reserved: 0x00000000
+parse [a:b] size 9: 0x00000000
+parse [a:b]: 9: 0x00000000
+  [a] [] [] [b] port 0: 0x00000001
+  [] [] []: 0x00000000
+  at 0 2 3 4 6 7 8: 0x00000000
+  reserved: 0x00000000
+parse [:x] size 8: 0x00000000
+parse [:x]: 8: 0x00000000
+  [] [] [] [x] port 0: 0x00000001
+  [] [] []: 0x00000000
+  at 0 1 2 3 5 6 7: 0x00000000
+  reserved: 0x00000000
+parse [1http://h] size 15: 0x00000000
+parse [1http://h]: 15: 0x00000000
+  [] [] [] [1http] port 0: 0x00000001
+  [//h] [] []: 0x00000000
+  at 0 1 2 3 9 13 14: 0x00000000
+  reserved: 0x00000000
+parse [ht-tp://h] size 13: 0x00000000
+parse [ht-tp://h]: 13: 0x00000000
+  [ht-tp] [] [] [h] port 0: 0x00000000
+  [] [] []: 0x00000000
+  at 0 6 7 8 10 11 12: 0x00000000
+  reserved: 0x00000000
+parse [h+t.t://h] size 13: 0x00000000
+parse [h+t.t://h]: 13: 0x00000000
+  [h+t.t] [] [] [h] port 0: 0x00000000
+  [] [] []: 0x00000000
+  at 0 6 7 8 10 11 12: 0x00000000
+  reserved: 0x00000000
+parse [a/b:c] size 12: 0x00000000
+parse [a/b:c]: 12: 0x00000000
+  [] [] [] [a] port 0: 0x00000001
+  [/b:c] [] []: 0x00000000
+  at 0 1 2 3 5 10 11: 0x00000000
+  reserved: 0x00000000
+parse [a?b:c] size 12: 0x00000000
+parse [a?b:c]: 12: 0x00000000
+  [] [] [] [a] port 0: 0x00000001
+  [] [?b:c] []: 0x00000000
+  at 0 1 2 3 5 6 11: 0x00000000
+  reserved: 0x00000000
+parse [//h/p] size 10: 0x00000000
+parse [//h/p]: 10: 0x00000000
+  [] [] [] [h] port 0: 0x00000000
+  [/p] [] []: 0x00000000
+  at 0 1 2 3 5 8 9: 0x00000000
+  reserved: 0x00000000
+parse [http://] size 11: 0x00000000
+parse [http://]: 11: 0x00000000
+  [http] [] [] [] port 80: 0x00000000
+  [] [] []: 0x00000000
+  at 0 5 6 7 8 9 10: 0x00000000
+  reserved: 0x00000000
+parse [http:host] size 15: 0x00000000
+parse [http:host]: 15: 0x00000000
+  [http] [] [] [host] port 80: 0x00000001
+  [] [] []: 0x00000000
+  at 0 5 6 7 12 13 14: 0x00000000
+  reserved: 0x00000000
+parse [http:/p] size 13: 0x00000000
+parse [http:/p]: 13: 0x00000000
+  [http] [] [] [] port 80: 0x00000001
+  [/p] [] []: 0x00000000
+  at 0 5 6 7 8 11 12: 0x00000000
+  reserved: 0x00000000
+parse [http:///p] size 13: 0x00000000
+parse [http:///p]: 13: 0x00000000
+  [http] [] [] [] port 80: 0x00000000
+  [/p] [] []: 0x00000000
+  at 0 5 6 7 8 11 12: 0x00000000
+  reserved: 0x00000000
+parse [http:?q] size 13: 0x00000000
+parse [http:?q]: 13: 0x00000000
+  [http] [] [] [] port 80: 0x00000001
+  [] [?q] []: 0x00000000
+  at 0 5 6 7 8 9 12: 0x00000000
+  reserved: 0x00000000
+parse [http:#f] size 13: 0x00000000
+parse [http:#f]: 13: 0x00000000
+  [http] [] [] [] port 80: 0x00000001
+  [] [] [#f]: 0x00000000
+  at 0 5 6 7 8 9 10: 0x00000000
+  reserved: 0x00000000
+parse [https:] size 12: 0x00000000
+parse [https:]: 12: 0x00000000
+  [https] [] [] [] port 443: 0x00000001
+  [] [] []: 0x00000000
+  at 0 6 7 8 9 10 11: 0x00000000
+  reserved: 0x00000000
+parse [http://h/p?#] size 16: 0x00000000
+parse [http://h/p?#]: 16: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [/p] [?] [#]: 0x00000000
+  at 0 5 6 7 9 12 14: 0x00000000
+  reserved: 0x00000000
+parse [http://h#f?x] size 16: 0x00000000
+parse [http://h#f?x]: 16: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [] [] [#f?x]: 0x00000000
+  at 0 5 6 7 9 10 11: 0x00000000
+  reserved: 0x00000000
+parse [http://h?q] size 14: 0x00000000
+parse [http://h?q]: 14: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [] [?q] []: 0x00000000
+  at 0 5 6 7 9 10 13: 0x00000000
+  reserved: 0x00000000
+parse [http://h?a/b] size 16: 0x00000000
+parse [http://h?a/b]: 16: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [] [?a/b] []: 0x00000000
+  at 0 5 6 7 9 10 15: 0x00000000
+  reserved: 0x00000000
+parse [http://h/p?a?b#c#d] size 22: 0x00000000
+parse [http://h/p?a?b#c#d]: 22: 0x00000000
+  [http] [] [] [h] port 80: 0x00000000
+  [/p] [?a?b] [#c#d]: 0x00000000
+  at 0 5 6 7 9 12 17: 0x00000000
+  reserved: 0x00000000
+parse [http://user:pass@host:8080/path/a?q=1#frag] prepare 39: 39: 0x00000000
+parse [http://user:pass@host:8080/path/a?q=1#frag] prepare 38: 30583: 0x80431022
+parse [http://host] prepare 14: 30583: 0x80431022
+merge [http://h/a/b/c?q#f] [d] 0 size 62: 0x00000000
+merge [http://h/a/b/c?q#f] [d] 0 256: [http://h/a/b/d] 62: 0x00000000
+merge [http://h/a/b/c?q#f] [] 0 size 60: 0x00000000
+merge [http://h/a/b/c?q#f] [] 0 256: [http://h/a/b/] 60: 0x00000000
+merge [http://h/] [d] 0 size 35: 0x00000000
+merge [http://h/] [d] 0 256: [http://h/d] 35: 0x00000000
+merge [http://h/] [] 0 size 33: 0x00000000
+merge [http://h/] [] 0 256: [http://h/] 33: 0x00000000
+merge [http://h] [d] 0 size 32: 0x00000000
+merge [http://h] [d] 0 256: [http://h/d] 32: 0x00000000
+merge [http://h] [] 0 size 30: 0x00000000
+merge [http://h] [] 0 256: [http://h/] 30: 0x00000000
+merge [http://host/a] [d] 0 size 47: 0x00000000
+merge [http://host/a] [d] 0 256: [http://host/d] 47: 0x00000000
+merge [http://host/a] [] 0 size 45: 0x00000000
+merge [http://host/a] [] 0 256: [http://host/] 45: 0x00000000
+merge [https://user:pw@host:99/x/y?z#w] [d] 0 size 96: 0x00000000
+merge [https://user:pw@host:99/x/y?z#w] [d] 0 256: [https://user:pw@host:99/x/d] 96: 0x00000000
+merge [https://user:pw@host:99/x/y?z#w] [] 0 size 94: 0x00000000
+merge [https://user:pw@host:99/x/y?z#w] [] 0 256: [https://user:pw@host:99/x/] 94: 0x00000000
+merge [] [d] 0 size 11: 0x00000000
+merge [] [d] 0 256: [/d] 11: 0x00000000
+merge [] [] 0 size 9: 0x00000000
+merge [] [] 0 256: [/] 9: 0x00000000
+merge [h/a] [d] 0 size 20: 0x00000000
+merge [h/a] [d] 0 256: [h/d] 20: 0x00000000
+merge [h/a] [] 0 size 18: 0x00000000
+merge [h/a] [] 0 256: [h/] 18: 0x00000000
+merge [/a/b] [d] 0 size 23: 0x00000000
+merge [/a/b] [d] 0 256: [/a/d] 23: 0x00000000
+merge [/a/b] [] 0 size 21: 0x00000000
+merge [/a/b] [] 0 256: [/a/] 21: 0x00000000
+merge [http://h/a/b/] [d] 0 size 47: 0x00000000
+merge [http://h/a/b/] [d] 0 256: [http://h/a/b/d] 47: 0x00000000
+merge [http://h/a/b/] [] 0 size 45: 0x00000000
+merge [http://h/a/b/] [] 0 256: [http://h/a/b/] 45: 0x00000000
+merge [mailto:x@y] [d] 0 size 39: 0x00000000
+merge [mailto:x@y] [d] 0 256: [mailto:x@y/d] 39: 0x00000000
+merge [mailto:x@y] [] 0 size 37: 0x00000000
+merge [mailto:x@y] [] 0 256: [mailto:x@y/] 37: 0x00000000
+merge [http://h/a/b/c?q#f] [../d] 0 size 68: 0x00000000
+merge [http://h/a/b/c?q#f] [../d] 0 256: [http://h/a/b/../d] 68: 0x00000000
+merge [http://h/a/b/c?q#f] [/d] 0 size 64: 0x00000000
+merge [http://h/a/b/c?q#f] [/d] 0 256: [http://h/d] 64: 0x00000000
+merge [http://h/a/b/c?q#f] [?x] 0 size 64: 0x00000000
+merge [http://h/a/b/c?q#f] [?x] 0 256: [http://h/a/b/?x] 64: 0x00000000
+merge [http://h/a/b/c?q#f] [#y] 0 size 64: 0x00000000
+merge [http://h/a/b/c?q#f] [#y] 0 256: [http://h/a/b/#y] 64: 0x00000000
+merge [http://h/a/b/c?q#f] [//other/x] 0 size 78: 0x00000000
+merge [http://h/a/b/c?q#f] [//other/x] 0 256: [//other/x] 10: 0x00000000
+merge [http://h/a/b/c?q#f] [https://x/y] 0 size 82: 0x00000000
+merge [http://h/a/b/c?q#f] [https://x/y] 0 256: [https://x/y] 12: 0x00000000
+merge [http://h/a/b/c?q#f] [./] 0 size 64: 0x00000000
+merge [http://h/a/b/c?q#f] [./] 0 256: [http://h/a/b/./] 64: 0x00000000
+merge [http://h/a/b/c?q#f] [../../../d] 0 size 80: 0x00000000
+merge [http://h/a/b/c?q#f] [../../../d] 0 256: [http://h/a/b/../../../d] 80: 0x00000000
+merge [http://h/a/b/c?q#f] [d?x#y] 0 size 70: 0x00000000
+merge [http://h/a/b/c?q#f] [d?x#y] 0 256: [http://h/a/b/d?x#y] 70: 0x00000000
+merge [http://h/a/b/c?q#f] [.] 0 size 62: 0x00000000
+merge [http://h/a/b/c?q#f] [.] 0 256: [http://h/a/b/.] 62: 0x00000000
+merge [http://h/a/b/c?q#f] [D:x] 0 size 66: 0x00000000
+merge [http://h/a/b/c?q#f] [D:x] 0 256: [http://h/a/b/D:x] 66: 0x00000000
+merge [http://h/a/b/c?q#f] [mailto:x] 0 size 76: 0x00000000
+merge [http://h/a/b/c?q#f] [mailto:x] 0 256: [http://h/a/b/mailto:x] 76: 0x00000000
+merge [http://h/a/b/c?q#f] [/] 0 size 62: 0x00000000
+merge [http://h/a/b/c?q#f] [/] 0 256: [http://h/] 62: 0x00000000
+merge [http://h/a/b/c?q#f] [//] 0 size 64: 0x00000000
+merge [http://h/a/b/c?q#f] [//] 0 256: [//] 3: 0x00000000
+merge [http://h/a/b/c?q#f] [///x] 0 size 68: 0x00000000
+merge [http://h/a/b/c?q#f] [///x] 0 256: [///x] 5: 0x00000000
+merge [http://h/a/b/c?q#f] [http:d] 0 size 72: 0x00000000
+merge [http://h/a/b/c?q#f] [http:d] 0 256: [http://h/a/b/http:d] 72: 0x00000000
+merge [http://h/a/b/c?q#f] [http:/d] 0 size 74: 0x00000000
+merge [http://h/a/b/c?q#f] [http:/d] 0 256: [http://h/a/b/http:/d] 74: 0x00000000
+merge [http://h/a/b/c?q#f] [/../d] 0 size 70: 0x00000000
+merge [http://h/a/b/c?q#f] [/../d] 0 256: [http://h/../d] 70: 0x00000000
+merge [http://h/a/b/c] [../d] 1 size 30583: 0x804311FE
+merge [http://h/a/b/c] [../d] 1 256: [|] 30583: 0x804311FE
+merge [http://h/a/b/c] [../d] 2 size 30583: 0x804311FE
+merge [http://h/a/b/c] [../d] 2 256: [|] 30583: 0x804311FE
+merge [http://h/a/b/c] [../d] 80000000 size 30583: 0x804311FE
+merge [http://h/a/b/c] [../d] 80000000 256: [|] 30583: 0x804311FE
+merge [http://h/a/b/c] [d] 0 50: [http://h/a/b/d] 50: 0x00000000
+merge [http://h/a/b/c] [d] 0 49: [|] 50: 0x80431022
+merge [http://h/a/b/c] [d] 0 15: [|] 50: 0x80431022
+merge [http://h/a/b/c] [http://x/y] 0 68: [http://x/y] 11: 0x00000000
+merge [http://h/a/b/c] [http://x/y] 0 67: [|] 68: 0x80431022
+build full ffff size 43: 0x00000000
+build full ffff 256: [http://user:pass@host:8080/path/a?q=1#frag] 43: 0x00000000
+build full ff size 43: 0x00000000
+build full ff 256: [http://user:pass@host:8080/path/a?q=1#frag] 43: 0x00000000
+build full 0 size 3: 0x00000000
+build full 0 256: [//] 3: 0x00000000
+build full 1 size 8: 0x00000000
+build full 1 256: [http://] 8: 0x00000000
+build full 2 size 7: 0x00000000
+build full 2 256: [//host] 7: 0x00000000
+build full 4 size 8: 0x00000000
+build full 4 256: [//:8080] 8: 0x00000000
+build full 8 size 10: 0x00000000
+build full 8 256: [///path/a] 10: 0x00000000
+build full 10 size 8: 0x00000000
+build full 10 256: [//user@] 8: 0x00000000
+build full 20 size 9: 0x00000000
+build full 20 256: [//:pass@] 9: 0x00000000
+build full 40 size 7: 0x00000000
+build full 40 256: [//?q=1] 7: 0x00000000
+build full 80 size 8: 0x00000000
+build full 80 256: [//#frag] 8: 0x00000000
+build full f size 24: 0x00000000
+build full f 256: [http://host:8080/path/a] 24: 0x00000000
+build full 3 size 12: 0x00000000
+build full 3 256: [http://host] 12: 0x00000000
+build full 12 size 12: 0x00000000
+build full 12 256: [//user@host] 12: 0x00000000
+build full 22 size 13: 0x00000000
+build full 22 256: [//:pass@host] 13: 0x00000000
+build full 30 size 13: 0x00000000
+build full 30 256: [//user:pass@] 13: 0x00000000
+build full ffff 43: [http://user:pass@host:8080/path/a?q=1#frag] 43: 0x00000000
+build full ffff 42: [|] 43: 0x80431022
+build full ffff 0: [|] 43: 0x80431022
+build http:80 ffff size 11: 0x00000000
+build http:80 ffff 256: [http://h/p] 11: 0x00000000
+build http:80 4 size 3: 0x00000000
+build http:80 4 256: [//] 3: 0x00000000
+build https:80 ffff size 15: 0x00000000
+build https:80 ffff 256: [https://h:80/p] 15: 0x00000000
+build https:443 ffff size 12: 0x00000000
+build https:443 ffff 256: [https://h/p] 12: 0x00000000
+build HTTP:80 ffff size 11: 0x00000000
+build HTTP:80 ffff 256: [HTTP://h/p] 11: 0x00000000
+build ftp:21 ffff size 13: 0x00000000
+build ftp:21 ffff 256: [ftp://h:21/p] 13: 0x00000000
+build ftp:0 ffff size 10: 0x00000000
+build ftp:0 ffff 256: [ftp://h/p] 10: 0x00000000
+build empty scheme ffff size 7: 0x00000000
+build empty scheme ffff 256: [//h/p] 7: 0x00000000
+build empty scheme fffe size 6: 0x00000000
+build empty scheme fffe 256: [//h/p] 6: 0x00000000
+build empty scheme ffff 6: [|] 7: 0x80431022
+build null parts ffff size 4: 0x00000000
+build null parts ffff 256: [//h] 4: 0x00000000
+build opaque mailto ffff size 11: 0x00000000
+build opaque mailto ffff 256: [mailto:a@b] 11: 0x00000000
+build opaque http ffff size 9: 0x00000000
+build opaque http ffff 256: [http:h/p] 9: 0x00000000
+build bare parts ffff size 19: 0x00000000
+build bare parts ffff 256: [http://u@h:8080pqf] 19: 0x00000000
+build password only ffff size 21: 0x00000000
+build password only ffff 256: [http://:pw@h:1/p?q#f] 21: 0x00000000
+sweep [/a/b/../c] 10: [/a/c]: 0x00000000
+  2f 61 2f 63 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/./b] 7: [/a/b]: 0x00000000
+  2f 61 2f 62 00 ee ee ee ee ee ee ee: 0x00000000
+sweep [/../a] 6: [/a]: 0x00000000
+  2f 61 00 ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [a/../b] 7: [a/../b]: 0x00000000
+  61 2f 2e 2e 2f 62 00 ee ee ee ee ee: 0x00000000
+sweep [/a//b] 6: [/a//b]: 0x00000000
+  2f 61 2f 2f 62 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/] 6: [/a/b/]: 0x00000000
+  2f 61 2f 62 2f 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/..] 8: [/a/b/..]: 0x00000000
+  2f 61 2f 62 2f 2e 2e 00 ee ee ee ee: 0x00000000
+sweep [/] 2: [/]: 0x00000000
+  2f 00 ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [] 1: []: 0x00000000
+  00 ee ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [//] 3: [//]: 0x00000000
+  2f 2f 00 ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/c/../../d] 15: [/a/d]: 0x00000000
+  2f 61 2f 64 00 00 00 00 ee ee ee ee: 0x00000000
+sweep [/a/b/.] 7: [/a/b/.]: 0x00000000
+  2f 61 2f 62 2f 2e 00 ee ee ee ee ee: 0x00000000
+sweep [/./] 4: [/]: 0x00000000
+  2f 00 ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/..] 6: [/a/..]: 0x00000000
+  2f 61 2f 2e 2e 00 ee ee ee ee ee ee: 0x00000000
+sweep [../a] 5: [../a]: 0x00000000
+  2e 2e 2f 61 00 ee ee ee ee ee ee ee: 0x00000000
+sweep [./a] 4: [./a]: 0x00000000
+  2e 2f 61 00 ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/../] 7: [/]: 0x00000000
+  2f 00 00 00 ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../] 9: [/a/]: 0x00000000
+  2f 61 2f 00 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/./b/../c/./] 15: [/a/c/]: 0x00000000
+  2f 61 2f 63 2f 00 ee ee ee ee ee ee: 0x00000000
+sweep [/..] 4: [/..]: 0x00000000
+  2f 2e 2e 00 ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/.] 3: [/.]: 0x00000000
+  2f 2e 00 ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/.../b] 9: [/a/.../b]: 0x00000000
+  2f 61 2f 2e 2e 2e 2f 62 00 ee ee ee: 0x00000000
+sweep [/a/..b/c] 9: [/a/..b/c]: 0x00000000
+  2f 61 2f 2e 2e 62 2f 63 00 ee ee ee: 0x00000000
+sweep [/a/b/../../..] 14: [/..]: 0x00000000
+  2f 2e 2e 00 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../../../c] 16: [/c]: 0x00000000
+  2f 63 00 00 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/./../b] 10: [/b]: 0x00000000
+  2f 62 00 00 ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/./../c] 12: [/a/c]: 0x00000000
+  2f 61 2f 63 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/./a] 5: [/a]: 0x00000000
+  2f 61 00 ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/.b] 6: [/a/.b]: 0x00000000
+  2f 61 2f 2e 62 00 ee ee ee ee ee ee: 0x00000000
+sweep [/x/y/../] 9: [/x/]: 0x00000000
+  2f 78 2f 00 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 0: [|]: 0x00000000
+  ee ee ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 1: [/]: 0x00000000
+  2f 00 ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 2: [/]: 0x00000000
+  2f 00 ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 3: [/a]: 0x00000000
+  2f 61 00 ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 4: [/a/]: 0x00000000
+  2f 61 2f 00 ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 5: [/a/b]: 0x00000000
+  2f 61 2f 62 00 ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 6: [/a/b/]: 0x00000000
+  2f 61 2f 62 2f 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 7: [/a/]: 0x00000000
+  2f 61 2f 00 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 8: [/a/]: 0x00000000
+  2f 61 2f 00 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 9: [/a/]: 0x00000000
+  2f 61 2f 00 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 10: [/a/c]: 0x00000000
+  2f 61 2f 63 00 00 ee ee ee ee ee ee: 0x00000000
+sweep [/ab] 1: [/]: 0x00000000
+  2f 00 ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/ab] 2: [/]: 0x00000000
+  2f 00 ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [ab] 1: []: 0x00000000
+  00 ee ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [ab] 2: [a]: 0x00000000
+  61 00 ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [abcdef] 3: [ab]: 0x00000000
+  61 62 00 ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/] 1: [/]: 0x00000000
+  2f 00 ee ee ee ee ee ee ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 13: [/a/c]: 0x00000000
+  2f 61 2f 63 00 2f 78 00 ee ee ee ee: 0x00000000
+sweep [/a/b/../c] 18: [/a/c]: 0x00000000
+  2f 61 2f 63 00 2f 78 2f 2e 2e 2f 79: 0x00000000
+sweep [ab] 8: [ab]: 0x00000000
+  61 62 00 63 64 2f 2e 00 ee ee ee ee: 0x00000000
+DONE
