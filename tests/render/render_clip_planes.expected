@@ -1,0 +1,14 @@
+set up rendering: 0x00000000
+begin a frame: 0x00000000
+draw the flat triangles: 0x00000000
+capture flat: 0x00000000
+begin a frame: 0x00000000
+draw the perspective triangles: 0x00000000
+capture perspective: 0x00000000
+begin a frame: 0x00000000
+draw the behind triangles: 0x00000000
+capture behind: 0x00000000
+begin a frame: 0x00000000
+draw the offset triangles: 0x00000000
+capture offset: 0x00000000
+DONE
