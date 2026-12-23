@@ -1,0 +1,17 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+copy: scenes and transfers: 0x00000000
+copy: pixels of the second surface: 0x00007800
+copy: pixels of the first surface: 0x00007800
+fill: scenes and transfers: 0x00000000
+fill: pixels of the second surface: 0x00007800
+fill: pixels of the first surface: 0x00007800
+read before: scenes and transfers: 0x00000000
+read before: right words in the first read: 0x00000008
+read before: pixels of the second surface: 0x00007800
+read before: pixels of the first surface: 0x00007800
+read before, other order: scenes and transfers: 0x00000000
+read before, other order: right words in the first read: 0x00000008
+read before, other order: pixels of the second surface: 0x00007800
+read before, other order: pixels of the first surface: 0x00007800
+DONE
