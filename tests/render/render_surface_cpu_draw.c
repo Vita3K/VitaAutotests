@@ -28,6 +28,14 @@
 // - smaller scene: the CPU writes to all of the surface, a scene draws the
 // rectangle to a 64x32 surface in the same memory, and then one draws it to the
 // 64x64 surface
+// The last cases read all of the memory before their last scene, which draws the
+// rectangle, and count the words that change and add up their indices:
+// - swizzled, fewer rows: after a scene cleared a swizzled 64x64 surface the CPU
+// writes to all of the memory, and the last scene uses a swizzled 64x32 surface
+// - more rows: the CPU writes to all of the memory, a scene draws the rectangle to
+// a 64x32 surface, and the last scene uses a 64x64 one
+// - other format, stored: a scene clears an R5G6B5 surface that takes the first
+// half of the memory, and the last scene uses the 64x64 A8B8G8R8 one
 #include <stdbool.h>
 
 #include <psp2/gxm.h>
@@ -255,6 +263,56 @@ static void run_smaller_scene(void) {
     report("smaller scene", test, memory, SIZE, 1, 0, cleared);
 }
 
+static unsigned int before[PIXELS];
+
+static void read_memory(volatile void *memory) {
+    for (unsigned int i = 0; i < PIXELS; i++)
+        before[i] = ((volatile unsigned int *)memory)[i];
+}
+
+static void report_changes(const char *name, volatile void *memory) {
+    unsigned int changed = 0, indices = 0;
+    for (unsigned int i = 0; i < PIXELS; i++) {
+        if (((volatile unsigned int *)memory)[i] != before[i]) {
+            changed++;
+            indices += i;
+        }
+    }
+    PRINTF(changed, "%s: words that change", name);
+    PRINTF(indices, "%s: the sum of their indices", name);
+}
+
+static void run_swizzled_fewer_rows(void) {
+    const surface_case *test = &format_cases[2];
+    volatile void *memory = surface_memory();
+    clear_and_read(test, memory);
+    write_rows(&format_cases[0], memory, SIZE, 1);
+    read_memory(memory);
+    draw_rows(test, memory, SIZE / 2, false);
+    report_changes("swizzled, fewer rows", memory);
+}
+
+static void run_more_rows(void) {
+    const surface_case *test = &format_cases[0];
+    volatile void *memory = surface_memory();
+    write_rows(test, memory, SIZE, 1);
+    draw_rows(test, memory, SIZE / 2, false);
+    read_memory(memory);
+    // The first scene drew the upper half of the rectangle in the same color
+    draw(test, memory, false);
+    report_changes("more rows", memory);
+}
+
+static void run_other_format_stored(void) {
+    const surface_case other = { "", SCE_GXM_COLOR_FORMAT_R5G6B5, SCE_GXM_COLOR_SURFACE_LINEAR, 2 };
+    volatile void *memory = surface_memory();
+    write_rows(&format_cases[0], memory, SIZE, 1);
+    draw(&other, memory, true);
+    read_memory(memory);
+    draw(&format_cases[0], memory, false);
+    report_changes("other format, stored", memory);
+}
+
 int main(void) {
     const int setup = render_init();
     PRINT("set up rendering", setup);
@@ -274,6 +332,9 @@ int main(void) {
     run_transfer("copy", false);
     run_after_fill();
     run_smaller_scene();
+    run_swizzled_fewer_rows();
+    run_more_rows();
+    run_other_format_stored();
     test_exit();
     return 0;
 }
