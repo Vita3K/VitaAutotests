@@ -53,4 +53,10 @@ more rows: words that change: 0x00000200
 more rows: the sum of their indices: 0x0013FF00
 other format, stored: words that change: 0x00000400
 other format, stored: the sum of their indices: 0x001FFE00
+more columns: words that change: 0x00000200
+more columns: the sum of their indices: 0x00100F00
+other format, same size: words that change: 0x00000200
+other format, same size: the sum of their indices: 0x0007FF00
+inside another surface: words that change: 0x00000200
+inside another surface: the sum of their indices: 0x0007FF00
 DONE

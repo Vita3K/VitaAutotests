@@ -36,6 +36,14 @@
 // a 64x32 surface, and the last scene uses a 64x64 one
 // - other format, stored: a scene clears an R5G6B5 surface that takes the first
 // half of the memory, and the last scene uses the 64x64 A8B8G8R8 one
+// - more columns: the CPU writes to all of the memory, a scene draws the
+// rectangle to a surface 32 pixels wide with a stride of 64, and the last scene
+// uses the 64x64 one
+// - other format, same size: a scene clears an F16 surface, and the last scene
+// uses a U8U8 one
+// - inside another surface: a scene clears 16 rows in the middle of the memory
+// as a surface of their own, one clears all of the memory as an A8B8G8R8
+// surface, and the last scene uses an R5G6B5 one
 #include <stdbool.h>
 
 #include <psp2/gxm.h>
@@ -72,7 +80,7 @@ static const surface_case format_cases[] = {
     { "A1R5G5B5 linear", SCE_GXM_COLOR_FORMAT_A1R5G5B5, SCE_GXM_COLOR_SURFACE_LINEAR, 2 },
 };
 
-static SceGxmRenderTarget *target, *half_target;
+static SceGxmRenderTarget *target, *half_target, *narrow_target, *strip_target;
 static SceGxmFragmentProgram *flat;
 // Keeps the reads whose values don't matter
 static volatile unsigned int sink;
@@ -132,21 +140,34 @@ static void write_rows(const surface_case *test, volatile void *memory, unsigned
     }
 }
 
-// A scene on the first rows of the surface that clears them, or draws the
-// rectangle without a clear
-static void draw_rows(const surface_case *test, volatile void *memory, unsigned int rows, bool clear) {
+static SceGxmRenderTarget *find_target(unsigned int width, unsigned int rows) {
+    if (width != SIZE)
+        return narrow_target;
+    if (rows == SIZE)
+        return target;
+    return rows == SIZE / 2 ? half_target : strip_target;
+}
+
+// A scene on the first rows and columns of the surface that clears them, or draws
+// the rectangle without a clear
+static void draw_part(const surface_case *test, volatile void *memory, unsigned int width, unsigned int rows,
+                      bool clear) {
     SceGxmColorSurface surface;
     check("init the surface",
           sceGxmColorSurfaceInit(&surface, test->format, test->type, SCE_GXM_COLOR_SURFACE_SCALE_NONE,
-                                 SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT, SIZE, rows, SIZE, (void *)memory));
+                                 SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT, width, rows, SIZE, (void *)memory));
     check("begin the scene",
-          render_begin_surface(rows == SIZE ? target : half_target, NULL, &surface, NULL, SIZE, rows));
+          render_begin_surface(find_target(width, rows), NULL, &surface, NULL, width, rows));
     if (clear)
         render_clear(CLEAR_COLOR);
     else
         render_rect(flat, RECT_BEGIN, RECT_BEGIN, RECT_END, RECT_END, 0.5f, DRAW_COLOR);
     check("end the scene", render_end_surface());
     sceGxmFinish(render_context);
+}
+
+static void draw_rows(const surface_case *test, volatile void *memory, unsigned int rows, bool clear) {
+    draw_part(test, memory, SIZE, rows, clear);
 }
 
 static void draw(const surface_case *test, volatile void *memory, bool clear) {
@@ -313,6 +334,38 @@ static void run_other_format_stored(void) {
     report_changes("other format, stored", memory);
 }
 
+static void run_more_columns(void) {
+    const surface_case *test = &format_cases[0];
+    volatile void *memory = surface_memory();
+    write_rows(test, memory, SIZE, 1);
+    draw_part(test, memory, SIZE / 2, SIZE, false);
+    read_memory(memory);
+    draw(test, memory, false);
+    report_changes("more columns", memory);
+}
+
+static void run_same_size(void) {
+    const surface_case first = { "", SCE_GXM_COLOR_FORMAT_F16_R, SCE_GXM_COLOR_SURFACE_LINEAR, 2 };
+    const surface_case last = { "", SCE_GXM_COLOR_FORMAT_U8U8_GR, SCE_GXM_COLOR_SURFACE_LINEAR, 2 };
+    volatile void *memory = surface_memory();
+    write_rows(&format_cases[0], memory, SIZE, 1);
+    draw(&first, memory, true);
+    read_memory(memory);
+    draw(&last, memory, false);
+    report_changes("other format, same size", memory);
+}
+
+static void run_inside(void) {
+    const surface_case last = { "", SCE_GXM_COLOR_FORMAT_R5G6B5, SCE_GXM_COLOR_SURFACE_LINEAR, 2 };
+    volatile void *memory = surface_memory();
+    write_rows(&format_cases[0], memory, SIZE, 1);
+    draw_rows(&format_cases[0], (volatile unsigned int *)memory + 16 * SIZE, 16, true);
+    draw(&format_cases[0], memory, true);
+    read_memory(memory);
+    draw(&last, memory, false);
+    report_changes("inside another surface", memory);
+}
+
 int main(void) {
     const int setup = render_init();
     PRINT("set up rendering", setup);
@@ -320,6 +373,8 @@ int main(void) {
         test_exit();
     check("create the render target", render_create_target(SIZE, SIZE, &target));
     check("create the smaller render target", render_create_target(SIZE, SIZE / 2, &half_target));
+    check("create the narrow render target", render_create_target(SIZE / 2, SIZE, &narrow_target));
+    check("create the render target of 16 rows", render_create_target(SIZE, 16, &strip_target));
     flat = render_color_program(NULL);
     check("create the program", flat == NULL ? -1 : 0);
 
@@ -335,6 +390,9 @@ int main(void) {
     run_swizzled_fewer_rows();
     run_more_rows();
     run_other_format_stored();
+    run_more_columns();
+    run_same_size();
+    run_inside();
     test_exit();
     return 0;
 }
