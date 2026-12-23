@@ -47,4 +47,10 @@ after a fill: pixels of the rectangle: 0x00000400
 smaller scene: pixels that keep what was written: 0x00000C00
 smaller scene: pixels that keep the clear: 0x00000000
 smaller scene: pixels of the rectangle: 0x00000400
+swizzled, fewer rows: words that change: 0x00000200
+swizzled, fewer rows: the sum of their indices: 0x0008FF00
+more rows: words that change: 0x00000200
+more rows: the sum of their indices: 0x0013FF00
+other format, stored: words that change: 0x00000400
+other format, stored: the sum of their indices: 0x001FFE00
 DONE
