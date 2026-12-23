@@ -14,4 +14,8 @@ read before, other order: scenes and transfers: 0x00000000
 read before, other order: right words in the first read: 0x00000008
 read before, other order: pixels of the second surface: 0x00007800
 read before, other order: pixels of the first surface: 0x00007800
+create the smaller render target: 0x00000000
+in a texture: scenes and transfers: 0x00000000
+in a texture: pixels of the second surface: 0x00002000
+in a texture: pixels of the first surface: 0x00002000
 DONE

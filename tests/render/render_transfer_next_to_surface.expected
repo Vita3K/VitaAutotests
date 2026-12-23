@@ -1,0 +1,8 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the program: 0x00000000
+scenes and transfers: 0x00000000
+the other surface was black at least once: 0x00000001
+pixels with the color of the surface: 0x00001000
+the pixel the transfer filled: 0x5A5A5A5A
+DONE
