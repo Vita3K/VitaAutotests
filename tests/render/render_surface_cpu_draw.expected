@@ -1,0 +1,50 @@
+set up rendering: 0x00000000
+A8B8G8R8 linear: pixels that keep what was written: 0x00000600
+A8B8G8R8 linear: pixels that keep the clear: 0x00000600
+A8B8G8R8 linear: pixels of the rectangle: 0x00000400
+A8B8G8R8 tiled: pixels that keep what was written: 0x00000600
+A8B8G8R8 tiled: pixels that keep the clear: 0x00000600
+A8B8G8R8 tiled: pixels of the rectangle: 0x00000400
+A8B8G8R8 swizzled: pixels that keep what was written: 0x00000600
+A8B8G8R8 swizzled: pixels that keep the clear: 0x00000600
+A8B8G8R8 swizzled: pixels of the rectangle: 0x00000400
+A8R8G8B8 linear: pixels that keep what was written: 0x00000600
+A8R8G8B8 linear: pixels that keep the clear: 0x00000600
+A8R8G8B8 linear: pixels of the rectangle: 0x00000400
+R8G8B8A8 swizzled: pixels that keep what was written: 0x00000600
+R8G8B8A8 swizzled: pixels that keep the clear: 0x00000600
+R8G8B8A8 swizzled: pixels of the rectangle: 0x00000400
+R5G6B5 linear: pixels that keep what was written: 0x00000600
+R5G6B5 linear: pixels that keep the clear: 0x00000600
+R5G6B5 linear: pixels of the rectangle: 0x00000400
+B5G6R5 tiled: pixels that keep what was written: 0x00000600
+B5G6R5 tiled: pixels that keep the clear: 0x00000600
+B5G6R5 tiled: pixels of the rectangle: 0x00000400
+A4R4G4B4 linear: pixels that keep what was written: 0x00000600
+A4R4G4B4 linear: pixels that keep the clear: 0x00000600
+A4R4G4B4 linear: pixels of the rectangle: 0x00000400
+A1R5G5B5 linear: pixels that keep what was written: 0x00000600
+A1R5G5B5 linear: pixels that keep the clear: 0x00000600
+A1R5G5B5 linear: pixels of the rectangle: 0x00000400
+twice: pixels that keep what was written: 0x00000600
+twice: pixels that keep the clear: 0x00000600
+twice: pixels of the rectangle: 0x00000400
+new memory: pixels that keep what was written: 0x00000C00
+new memory: pixels that keep the clear: 0x00000000
+new memory: pixels of the rectangle: 0x00000400
+another format: pixels that keep what was written: 0x00000C00
+another format: pixels that keep the clear: 0x00000000
+another format: pixels of the rectangle: 0x00000400
+fill: pixels that keep what was written: 0x00000600
+fill: pixels that keep the clear: 0x00000600
+fill: pixels of the rectangle: 0x00000400
+copy: pixels that keep what was written: 0x00000600
+copy: pixels that keep the clear: 0x00000600
+copy: pixels of the rectangle: 0x00000400
+after a fill: pixels that keep what was written: 0x00000600
+after a fill: pixels that keep the clear: 0x00000600
+after a fill: pixels of the rectangle: 0x00000400
+smaller scene: pixels that keep what was written: 0x00000C00
+smaller scene: pixels that keep the clear: 0x00000000
+smaller scene: pixels of the rectangle: 0x00000400
+DONE
