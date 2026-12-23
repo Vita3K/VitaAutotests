@@ -1,0 +1,10 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the program: 0x00000000
+columns: scenes: 0x00000000
+columns: pixels with the color of their line: 0x00004000
+columns: pixels of the first surface next to them: 0x00000624
+rows: scenes: 0x00000000
+rows: pixels with the color of their line: 0x00004000
+rows: pixels of the first surface next to them: 0x00000624
+DONE
