@@ -43,6 +43,9 @@
 // uses a U8U8 one
 // - other format, more columns: a scene clears an F16 surface, and the last scene
 // uses a U8 one that is 128 pixels wide, so its rows take the same memory
+// - the cases with an arrow: the CPU writes to all of the memory, a scene draws
+// the rectangle to the first surface, and the last scene uses the second one,
+// which takes the same memory. The A4R4G4B4 one is 128 pixels wide.
 // - inside another surface: a scene clears 16 rows in the middle of the memory
 // as a surface of their own, one clears all of the memory as an A8B8G8R8
 // surface, and the last scene uses an R5G6B5 one
@@ -369,6 +372,15 @@ static void run_wider_format(void) {
     report_changes("other format, more columns", memory);
 }
 
+static void run_other_surface(const char *name, const surface_case *first, const surface_case *last) {
+    volatile void *memory = surface_memory();
+    write_rows(&format_cases[0], memory, SIZE, 1);
+    draw(first, memory, false);
+    read_memory(memory);
+    draw_part(last, memory, last->bytes == 4 ? SIZE : SIZE * 2, SIZE, false);
+    report_changes(name, memory);
+}
+
 static void run_inside(void) {
     const surface_case last = { "", SCE_GXM_COLOR_FORMAT_R5G6B5, SCE_GXM_COLOR_SURFACE_LINEAR, 2 };
     volatile void *memory = surface_memory();
@@ -408,6 +420,11 @@ int main(void) {
     run_more_columns();
     run_same_size();
     run_wider_format();
+    run_other_surface("A8B8G8R8 -> A4R4G4B4", &format_cases[0], &format_cases[7]);
+    run_other_surface("tiled -> linear", &format_cases[1], &format_cases[0]);
+    run_other_surface("linear -> tiled", &format_cases[0], &format_cases[1]);
+    run_other_surface("linear -> swizzled", &format_cases[0], &format_cases[2]);
+    run_other_surface("A8B8G8R8 -> A8R8G8B8", &format_cases[0], &format_cases[3]);
     run_inside();
     test_exit();
     return 0;

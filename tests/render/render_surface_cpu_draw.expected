@@ -59,6 +59,16 @@ other format, same size: words that change: 0x00000200
 other format, same size: the sum of their indices: 0x0007FF00
 other format, more columns: words that change: 0x00000100
 other format, more columns: the sum of their indices: 0x0003F780
+A8B8G8R8 -> A4R4G4B4: words that change: 0x00000200
+A8B8G8R8 -> A4R4G4B4: the sum of their indices: 0x000FDF00
+tiled -> linear: words that change: 0x00000300
+tiled -> linear: the sum of their indices: 0x0017FE80
+linear -> tiled: words that change: 0x00000300
+linear -> tiled: the sum of their indices: 0x0017FE80
+linear -> swizzled: words that change: 0x00000300
+linear -> swizzled: the sum of their indices: 0x0017FE80
+A8B8G8R8 -> A8R8G8B8: words that change: 0x00000400
+A8B8G8R8 -> A8R8G8B8: the sum of their indices: 0x001FFE00
 inside another surface: words that change: 0x00000200
 inside another surface: the sum of their indices: 0x0007FF00
 DONE
