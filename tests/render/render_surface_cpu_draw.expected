@@ -57,6 +57,8 @@ more columns: words that change: 0x00000200
 more columns: the sum of their indices: 0x00100F00
 other format, same size: words that change: 0x00000200
 other format, same size: the sum of their indices: 0x0007FF00
+other format, more columns: words that change: 0x00000100
+other format, more columns: the sum of their indices: 0x0003F780
 inside another surface: words that change: 0x00000200
 inside another surface: the sum of their indices: 0x0007FF00
 DONE
