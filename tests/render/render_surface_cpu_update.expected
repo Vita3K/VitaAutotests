@@ -13,4 +13,10 @@ small, write: scenes: 0x00000000
 small, write: pixels with the color the CPU wrote: 0x00001000
 small, read and write: scenes: 0x00000000
 small, read and write: pixels with the color the CPU wrote: 0x00001000
+in a texture, write next to it: scenes and transfers: 0x00000000
+in a texture, write next to it: pixels with the color of the scene: 0x00001000
+in a texture, write next to it: pixels with the color the CPU wrote: 0x00000000
+in a texture, fill next to it: scenes and transfers: 0x00000000
+in a texture, fill next to it: pixels with the color of the scene: 0x00000000
+in a texture, fill next to it: pixels with the color the CPU wrote: 0x00001000
 DONE
