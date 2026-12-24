@@ -1,0 +1,33 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the texture program: 0x00000000
+quarters, first sample: top left: 0x00001000
+quarters, first sample: top right: 0x00001000
+quarters, first sample: bottom left: 0x00001000
+quarters, first sample: bottom right: 0x00001000
+quarters, second sample: top left: 0x00001000
+quarters, second sample: top right: 0x00001000
+quarters, second sample: bottom left: 0x00001000
+quarters, second sample: bottom right: 0x00001000
+quarters, in memory: top left: 0x00001000
+quarters, in memory: top right: 0x00001000
+quarters, in memory: bottom left: 0x00001000
+quarters, in memory: bottom right: 0x00001000
+quarters: scenes: 0x00000000
+halves, first sample: top: 0x00002000
+halves, first sample: bottom: 0x00002000
+halves, second sample: top: 0x00002000
+halves, second sample: bottom: 0x00002000
+halves, in memory: top: 0x00002000
+halves, in memory: bottom: 0x00002000
+halves: scenes: 0x00000000
+tall, sample: top left: 0x00000800
+tall, sample: top right: 0x00000800
+tall, sample: bottom left: 0x00000800
+tall, sample: bottom right: 0x00000800
+tall, in memory: top left: 0x00001000
+tall, in memory: top right: 0x00001000
+tall, in memory: bottom left: 0x00001000
+tall, in memory: bottom right: 0x00001000
+tall: scenes: 0x00000000
+DONE

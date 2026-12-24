@@ -1,0 +1,10 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the texture program: 0x00000000
+first sample: scenes: 0x00000000
+first sample: right pixels: 0x00018000
+first sample: surfaces all right: 0x00000060
+second sample: scenes: 0x00000000
+second sample: right pixels: 0x00018000
+second sample: surfaces all right: 0x00000060
+DONE

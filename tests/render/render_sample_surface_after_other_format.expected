@@ -1,0 +1,16 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the texture program: 0x00000000
+allocate memory: 0x00000000
+A8B8G8R8 then U5U6U5 white: scenes: 0x00000000
+A8B8G8R8 then U5U6U5 white: A8B8G8R8 sample, rows 0 to 31 hold the texel: 0x00000800
+A8B8G8R8 then U5U6U5 white: A8B8G8R8 sample, rows 32 to 63 hold the first color: 0x00000800
+A8B8G8R8 then U5U6U5 white: U5U6U5 sample, pixels hold the color: 0x00001000
+A8B8G8R8 then U5U6U5 black: scenes: 0x00000000
+A8B8G8R8 then U5U6U5 black: A8B8G8R8 sample, rows 0 to 31 hold the texel: 0x00000800
+A8B8G8R8 then U5U6U5 black: A8B8G8R8 sample, rows 32 to 63 hold the first color: 0x00000800
+A8B8G8R8 then U5U6U5 black: U5U6U5 sample, pixels hold the color: 0x00001000
+U5U6U5 then A8B8G8R8: scenes: 0x00000000
+U5U6U5 then A8B8G8R8: U5U6U5 sample, black pixels in even columns: 0x00000800
+U5U6U5 then A8B8G8R8: U5U6U5 sample, white pixels in odd columns: 0x00000800
+DONE

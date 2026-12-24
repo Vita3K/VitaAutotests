@@ -1,0 +1,22 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the texture program: 0x00000000
+scenes that clear the surfaces: 0x00000000
+scene of the 96 rows: 0x00000000
+96 rows, red in rows 0 to 31: 0x00000800
+96 rows, green in rows 32 to 95: 0x00001000
+scene of the first surface: 0x00000000
+first surface, red in rows 0 to 31: 0x00000800
+first surface, green in rows 32 to 63: 0x00000800
+scene of the second surface: 0x00000000
+second surface, green in rows 0 to 63: 0x00001000
+scene that clears the first surface again: 0x00000000
+scene of the 96 rows again: 0x00000000
+96 rows, blue in rows 0 to 63: 0x00001000
+96 rows, green in rows 64 to 95: 0x00000800
+scene of the first surface again: 0x00000000
+first surface, blue in rows 0 to 63: 0x00001000
+scene of the second surface again: 0x00000000
+second surface, blue in rows 0 to 31: 0x00000800
+second surface, green in rows 32 to 63: 0x00000800
+DONE

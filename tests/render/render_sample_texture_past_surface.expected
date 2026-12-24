@@ -1,0 +1,16 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the texture program: 0x00000000
+64x64 at the top: clear scene: 0x00000000
+64x64 at the top: sample scene: 0x00000000
+64x64 at the top: pixels of the surface with the scene color: 0x00001000
+64x64 at the top: pixels outside it with the CPU color: 0x00001000
+32x128 on the left: clear scene: 0x00000000
+32x128 on the left: sample scene: 0x00000000
+32x128 on the left: pixels of the surface with the scene color: 0x00001000
+32x128 on the left: pixels outside it with the CPU color: 0x00001000
+64x64 at the bottom: clear scene: 0x00000000
+64x64 at the bottom: sample scene: 0x00000000
+64x64 at the bottom: pixels of the surface with the scene color: 0x00001000
+64x64 at the bottom: pixels outside it with the CPU color: 0x00001000
+DONE
