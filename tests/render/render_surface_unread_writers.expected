@@ -1,0 +1,40 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+color, one word: scenes: 0x00000000
+color, one word: pixels of the first scene: 0x00000BFF
+color, one word: pixels of the writer: 0x00000001
+color, one word: pixels of the second scene: 0x00000400
+color, memset: scenes: 0x00000000
+color, memset: pixels of the first scene: 0x00000A00
+color, memset: pixels of the writer: 0x00000200
+color, memset: pixels of the second scene: 0x00000400
+color, file: scenes: 0x00000000
+color, file: pixels of the first scene: 0x00000A00
+color, file: pixels of the writer: 0x00000200
+color, file: pixels of the second scene: 0x00000400
+color, thread: scenes: 0x00000000
+color, thread: pixels of the first scene: 0x00000A00
+color, thread: pixels of the writer: 0x00000200
+color, thread: pixels of the second scene: 0x00000400
+color, two parts: scenes: 0x00000000
+color, two parts: pixels of the first scene: 0x00000B80
+color, two parts: pixels of the writer: 0x00000080
+color, two parts: pixels of the second scene: 0x00000400
+depth, one word: scenes: 0x00000000
+depth, one word: depths of the first scene: 0x00000FFF
+depth, one word: depths of the writer: 0x00000001
+depth, memset: scenes: 0x00000000
+depth, memset: depths of the first scene: 0x00000D80
+depth, memset: depths of the writer: 0x00000280
+depth, file: scenes: 0x00000000
+depth, file: depths of the first scene: 0x00000D80
+depth, file: depths of the writer: 0x00000280
+depth, thread: scenes: 0x00000000
+depth, thread: depths of the first scene: 0x00000D80
+depth, thread: depths of the writer: 0x00000280
+depth, two parts: scenes: 0x00000000
+depth, two parts: depths of the first scene: 0x00000F80
+depth, two parts: depths of the writer: 0x00000080
+DONE
