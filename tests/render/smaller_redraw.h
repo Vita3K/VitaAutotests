@@ -46,7 +46,8 @@ typedef struct redraw_case {
     unsigned int values[VALUE_COUNT];
 } redraw_case;
 
-static const int target_sizes[][2] = { { 64, 64 }, { 64, 40 }, { 64, 32 }, { 64, 16 }, { 32, 32 } };
+static const int target_sizes[][2] = { { 64, 64 }, { 64, 40 }, { 64, 32 }, { 64, 16 }, { 32, 32 },
+                                         { 63, 64 }, { 16, 64 } };
 #define TARGET_COUNT (int)(sizeof(target_sizes) / sizeof(target_sizes[0]))
 static SceGxmRenderTarget *targets[TARGET_COUNT];
 static SceGxmFragmentProgram *color_program, *texture_program, *red_program;

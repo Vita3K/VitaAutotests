@@ -4,10 +4,13 @@
 // Each case uses new USER_RW_UNCACHE memory, which nothing reads before the texture does. A scene draws red over all of
 // a linear A8B8G8R8 surface of 64 by 64 pixels. Another scene draws at depth 0.5 over all of a linear DF32 depth
 // surface of the same size in the same memory, with force store on and a color surface in other memory. Then a transfer
-// writes green to all of that memory, either a fill or a copy of a linear image. Each is waited for before the next one
-// starts. The memory is drawn as an A8B8G8R8 texture 1:1 with point filtering, over a linear A8B8G8R8 output that
-// starts with other values. The case "no transfer" ends with red in a scene on the color surface instead. The test
-// prints how many output pixels are red and how many are green.
+// writes green to all of that memory. Each is waited for before the next one starts. The memory is drawn as an A8B8G8R8
+// texture 1:1 with point filtering, over a linear A8B8G8R8 output that starts with other values. The cases:
+// - "no transfer": the last scene draws red to the color surface instead of the transfer
+// - "fill", "copy": a fill, or a copy of a linear image, both with 4 byte pixels
+// - "copy of 16 byte pixels": the same copy with a quarter of the columns
+// - "fill without color", "copy without color": without the scene that draws red
+// The test prints how many output pixels are red and how many are green.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -22,9 +25,20 @@
 #define GREEN 0xFF00FF00u
 #define BLACK 0xFF000000u
 
-typedef enum { NO_TRANSFER, FILL, COPY } transfer_kind;
-static const char *const names[] = { "no transfer", "fill", "copy" };
-#define CASE_COUNT (int)(sizeof(names) / sizeof(names[0]))
+typedef enum { NO_TRANSFER, FILL, COPY, COPY_RAW128 } transfer_kind;
+static const struct {
+    const char *name;
+    transfer_kind kind;
+    int without_color;
+} cases[] = {
+    { "no transfer", NO_TRANSFER, 0 },
+    { "fill", FILL, 0 },
+    { "copy", COPY, 0 },
+    { "copy of 16 byte pixels", COPY_RAW128, 0 },
+    { "fill without color", FILL, 1 },
+    { "copy without color", COPY, 1 },
+};
+#define CASE_COUNT (int)(sizeof(cases) / sizeof(cases[0]))
 
 static SceGxmRenderTarget *target;
 static SceGxmFragmentProgram *color_program, *texture_program;
@@ -60,15 +74,16 @@ static int depth_scene(volatile unsigned int *shared, volatile unsigned int *col
 }
 
 static int transfer(transfer_kind kind, volatile unsigned int *shared, volatile unsigned int *source) {
+    const SceGxmTransferFormat format
+        = kind == COPY_RAW128 ? SCE_GXM_TRANSFER_FORMAT_RAW128 : SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR;
     int error;
     if (kind == FILL)
         error = sceGxmTransferFill(GREEN, SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR, (void *)shared, 0, 0, SIZE, SIZE,
                                    SIZE * 4, NULL, 0, NULL);
     else
-        error = sceGxmTransferCopy(SIZE, SIZE, 0, 0, SCE_GXM_TRANSFER_COLORKEY_NONE,
-                                   SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR, SCE_GXM_TRANSFER_LINEAR, (const void *)source,
-                                   0, 0, SIZE * 4, SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR, SCE_GXM_TRANSFER_LINEAR,
-                                   (void *)shared, 0, 0, SIZE * 4, NULL, 0, NULL);
+        error = sceGxmTransferCopy(kind == COPY_RAW128 ? SIZE / 4 : SIZE, SIZE, 0, 0, SCE_GXM_TRANSFER_COLORKEY_NONE,
+                                   format, SCE_GXM_TRANSFER_LINEAR, (const void *)source, 0, 0, SIZE * 4, format,
+                                   SCE_GXM_TRANSFER_LINEAR, (void *)shared, 0, 0, SIZE * 4, NULL, 0, NULL);
     return error == 0 ? sceGxmTransferFinish() : error;
 }
 
@@ -90,21 +105,23 @@ static int sample_scene(volatile unsigned int *shared, volatile unsigned int *ou
     return render_end_surface();
 }
 
-static void run_case(transfer_kind kind, volatile unsigned int *shared) {
+static void run_case(int index, volatile unsigned int *shared) {
+    const char *name = cases[index].name;
+    const transfer_kind kind = cases[index].kind;
     volatile unsigned int *color = shared + PIXELS, *source = color + PIXELS, *output = source + PIXELS;
     for (int i = 0; i < PIXELS; i++) {
         source[i] = GREEN;
         output[i] = 0x11;
     }
 
-    int error = color_scene(shared, NULL, RED);
+    int error = cases[index].without_color ? 0 : color_scene(shared, NULL, RED);
     if (error == 0)
         error = depth_scene(shared, color);
     if (error == 0)
         error = kind == NO_TRANSFER ? color_scene(shared, NULL, RED) : transfer(kind, shared, source);
     if (error == 0)
         error = sample_scene(shared, output);
-    PRINTF(error, "%s: scenes", names[kind]);
+    PRINTF(error, "%s: scenes", name);
     if (error < 0)
         return;
 
@@ -113,8 +130,8 @@ static void run_case(transfer_kind kind, volatile unsigned int *shared) {
         red += output[i] == RED;
         green += output[i] == GREEN;
     }
-    PRINTF(red, "%s: red pixels", names[kind]);
-    PRINTF(green, "%s: green pixels", names[kind]);
+    PRINTF(red, "%s: red pixels", name);
+    PRINTF(green, "%s: green pixels", name);
 }
 
 int main(void) {
