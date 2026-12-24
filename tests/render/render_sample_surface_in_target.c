@@ -6,6 +6,7 @@
 // - "color": black over a 64x64 A8B8G8R8 surface in the last 64 rows of a 64x128 one, red over the larger one, green
 //   over the smaller one, then a scene on the larger one draws the last 32 rows as a texture to its first 32 rows. The
 //   test prints how many pixels of the first 32 rows are red and green in memory.
+// - "color, whole texture": the same, but the texture has all of the larger surface and only its last 32 rows are drawn
 // - "stencil": 0xC0 in a 64x128 S8 stencil surface, 0x40 in a U8_R surface in the same memory, then a scene with that
 //   stencil surface and an A8B8G8R8 surface in other memory draws the last 32 rows as a U8 texture to its first 32
 //   rows, and replaces the stencil there with 0x80. Both stencil scenes have force store on. The test prints how many
@@ -38,8 +39,8 @@ static int init_color(SceGxmColorSurface *surface, SceGxmColorFormat format, int
                                   SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT, WIDTH, rows, WIDTH, (void *)memory);
 }
 
-static int init_texture(SceGxmTexture *texture, SceGxmTextureFormat format, volatile unsigned char *memory) {
-    int error = sceGxmTextureInitLinear(texture, (const void *)memory, format, WIDTH, PART_ROWS, 0);
+static int init_texture(SceGxmTexture *texture, SceGxmTextureFormat format, int rows, volatile unsigned char *memory) {
+    int error = sceGxmTextureInitLinear(texture, (const void *)memory, format, WIDTH, rows, 0);
     if (error == 0)
         error = sceGxmTextureSetMinFilter(texture, SCE_GXM_TEXTURE_FILTER_POINT);
     if (error == 0)
@@ -69,14 +70,15 @@ static int count_words(volatile unsigned int *words, unsigned int value) {
     return count;
 }
 
-static void color_case(volatile unsigned char *memory) {
+static void color_case(const char *name, int whole_texture, volatile unsigned char *memory) {
     SceGxmColorSurface whole, half;
     SceGxmTexture texture;
     int error = init_color(&whole, SCE_GXM_COLOR_FORMAT_A8B8G8R8, ROWS, memory);
     if (error == 0)
         error = init_color(&half, SCE_GXM_COLOR_FORMAT_A8B8G8R8, HALF_ROWS, memory + SURFACE_BYTES / 2);
     if (error == 0)
-        error = init_texture(&texture, SCE_GXM_TEXTURE_FORMAT_A8B8G8R8, memory + LAST_PIXELS * 4);
+        error = init_texture(&texture, SCE_GXM_TEXTURE_FORMAT_A8B8G8R8, whole_texture ? ROWS : PART_ROWS,
+                             whole_texture ? memory : memory + LAST_PIXELS * 4);
     // The smaller surface is used first too, so the renderer knows both before the last scenes
     if (error == 0)
         error = color_scene(&half, HALF_ROWS, BLACK);
@@ -87,15 +89,16 @@ static void color_case(volatile unsigned char *memory) {
     if (error == 0)
         error = render_begin_surface(target, NULL, &whole, NULL, WIDTH, ROWS);
     if (error == 0) {
-        render_textured_rect(texture_program, &texture, 0, 0, WIDTH, PART_ROWS, 0, 0, 1, 1);
+        render_textured_rect(texture_program, &texture, 0, 0, WIDTH, PART_ROWS, 0,
+                             whole_texture ? (float)(ROWS - PART_ROWS) / ROWS : 0, 1, 1);
         error = render_end_surface();
     }
-    PRINT("color: scenes", error);
+    PRINTF(error, "%s: scenes", name);
     if (error < 0)
         return;
     volatile unsigned int *words = (volatile unsigned int *)memory;
-    PRINT("color: red pixels in the first rows", count_words(words, RED));
-    PRINT("color: green pixels in the first rows", count_words(words, GREEN));
+    PRINTF(count_words(words, RED), "%s: red pixels in the first rows", name);
+    PRINTF(count_words(words, GREEN), "%s: green pixels in the first rows", name);
 }
 
 static void stencil_case(volatile unsigned char *memory) {
@@ -112,7 +115,7 @@ static void stencil_case(volatile unsigned char *memory) {
         error = sceGxmDepthStencilSurfaceInit(&stencil, SCE_GXM_DEPTH_STENCIL_FORMAT_S8,
                                               SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH, NULL, (void *)memory);
     if (error == 0)
-        error = init_texture(&texture, SCE_GXM_TEXTURE_FORMAT_U8_R, memory + LAST_PIXELS);
+        error = init_texture(&texture, SCE_GXM_TEXTURE_FORMAT_U8_R, PART_ROWS, memory + LAST_PIXELS);
     if (error == 0) {
         sceGxmDepthStencilSurfaceSetForceStoreMode(&stencil, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
         error = render_begin_surface(target, NULL, &unused, &stencil, WIDTH, ROWS);
@@ -148,7 +151,7 @@ int main(void) {
         test_exit();
     int error = 0;
     volatile unsigned char *memory
-        = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, 4 * SURFACE_BYTES, &error);
+        = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, 5 * SURFACE_BYTES, &error);
     PRINT("allocate the memory", error);
     int created = render_create_target(WIDTH, ROWS, &target);
     if (created == 0)
@@ -165,8 +168,9 @@ int main(void) {
     if (memory == NULL || created < 0 || color_program == NULL || texture_program == NULL || red_program == NULL)
         test_exit();
 
-    color_case(memory);
-    stencil_case(memory + SURFACE_BYTES);
+    color_case("color", 0, memory);
+    color_case("color, whole texture", 1, memory + SURFACE_BYTES);
+    stencil_case(memory + 2 * SURFACE_BYTES);
     test_exit();
     return 0;
 }
