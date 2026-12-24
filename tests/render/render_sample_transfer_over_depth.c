@@ -11,6 +11,8 @@
 // - "copy of 16 byte pixels": the same copy with a quarter of the columns
 // - "fill without color", "copy without color": without the scene that draws red
 // - "fill of the first half", "copy of the first half": the transfer and the texture only have the first 32 rows
+// - "two fills", "two copies": a transfer to the first 32 rows, then one to the other 32
+// - "two fills, texture of the first half": the same fills, but the texture only has the first 32 rows
 // The test prints how many output pixels are red and how many are green.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
@@ -31,17 +33,21 @@ static const struct {
     const char *name;
     transfer_kind kind;
     int without_color;
-    // Of the transfer and the texture
-    int rows;
+    // They write one part of this many rows after the other
+    int transfers, transfer_rows;
+    int texture_rows;
 } cases[] = {
-    { "no transfer", NO_TRANSFER, 0, SIZE },
-    { "fill", FILL, 0, SIZE },
-    { "copy", COPY, 0, SIZE },
-    { "copy of 16 byte pixels", COPY_RAW128, 0, SIZE },
-    { "fill without color", FILL, 1, SIZE },
-    { "copy without color", COPY, 1, SIZE },
-    { "fill of the first half", FILL, 0, SIZE / 2 },
-    { "copy of the first half", COPY, 0, SIZE / 2 },
+    { "no transfer", NO_TRANSFER, 0, 1, SIZE, SIZE },
+    { "fill", FILL, 0, 1, SIZE, SIZE },
+    { "copy", COPY, 0, 1, SIZE, SIZE },
+    { "copy of 16 byte pixels", COPY_RAW128, 0, 1, SIZE, SIZE },
+    { "fill without color", FILL, 1, 1, SIZE, SIZE },
+    { "copy without color", COPY, 1, 1, SIZE, SIZE },
+    { "fill of the first half", FILL, 0, 1, SIZE / 2, SIZE / 2 },
+    { "copy of the first half", COPY, 0, 1, SIZE / 2, SIZE / 2 },
+    { "two fills", FILL, 0, 2, SIZE / 2, SIZE },
+    { "two copies", COPY, 0, 2, SIZE / 2, SIZE },
+    { "two fills, texture of the first half", FILL, 0, 2, SIZE / 2, SIZE / 2 },
 };
 #define CASE_COUNT (int)(sizeof(cases) / sizeof(cases[0]))
 
@@ -78,17 +84,18 @@ static int depth_scene(volatile unsigned int *shared, volatile unsigned int *col
     return color_scene(color, &depth, BLACK);
 }
 
-static int transfer(transfer_kind kind, int rows, volatile unsigned int *shared, volatile unsigned int *source) {
+static int transfer(transfer_kind kind, int first_row, int rows, volatile unsigned int *shared,
+                    volatile unsigned int *source) {
     const SceGxmTransferFormat format
         = kind == COPY_RAW128 ? SCE_GXM_TRANSFER_FORMAT_RAW128 : SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR;
     int error;
     if (kind == FILL)
-        error = sceGxmTransferFill(GREEN, SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR, (void *)shared, 0, 0, SIZE, rows,
-                                   SIZE * 4, NULL, 0, NULL);
+        error = sceGxmTransferFill(GREEN, SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR, (void *)shared, 0, first_row, SIZE,
+                                   rows, SIZE * 4, NULL, 0, NULL);
     else
         error = sceGxmTransferCopy(kind == COPY_RAW128 ? SIZE / 4 : SIZE, rows, 0, 0, SCE_GXM_TRANSFER_COLORKEY_NONE,
                                    format, SCE_GXM_TRANSFER_LINEAR, (const void *)source, 0, 0, SIZE * 4, format,
-                                   SCE_GXM_TRANSFER_LINEAR, (void *)shared, 0, 0, SIZE * 4, NULL, 0, NULL);
+                                   SCE_GXM_TRANSFER_LINEAR, (void *)shared, 0, first_row, SIZE * 4, NULL, 0, NULL);
     return error == 0 ? sceGxmTransferFinish() : error;
 }
 
@@ -122,11 +129,12 @@ static void run_case(int index, volatile unsigned int *shared) {
     int error = cases[index].without_color ? 0 : color_scene(shared, NULL, RED);
     if (error == 0)
         error = depth_scene(shared, color);
+    if (error == 0 && kind == NO_TRANSFER)
+        error = color_scene(shared, NULL, RED);
+    for (int i = 0; error == 0 && kind != NO_TRANSFER && i < cases[index].transfers; i++)
+        error = transfer(kind, i * cases[index].transfer_rows, cases[index].transfer_rows, shared, source);
     if (error == 0)
-        error = kind == NO_TRANSFER ? color_scene(shared, NULL, RED)
-                                    : transfer(kind, cases[index].rows, shared, source);
-    if (error == 0)
-        error = sample_scene(cases[index].rows, shared, output);
+        error = sample_scene(cases[index].texture_rows, shared, output);
     PRINTF(error, "%s: scenes", name);
     if (error < 0)
         return;
