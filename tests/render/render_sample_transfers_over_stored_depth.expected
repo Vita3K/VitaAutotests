@@ -1,0 +1,23 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+half of the rows: scenes: 0x00000000
+half of the rows: green pixels: 0x00000800
+half of the rows: depth pixels: 0x00000800
+half of the columns: scenes: 0x00000000
+half of the columns: green pixels: 0x00000800
+half of the columns: depth pixels: 0x00000800
+both halves of the columns: scenes: 0x00000000
+both halves of the columns: green pixels: 0x00001000
+both halves of the columns: depth pixels: 0x00000000
+smaller scene between: scenes: 0x00000000
+smaller scene between: green pixels: 0x00001000
+smaller scene between: depth pixels: 0x00000000
+smaller scene last: scenes: 0x00000000
+smaller scene last: green pixels: 0x00000800
+smaller scene last: depth pixels: 0x00000800
+copy from the last row: scenes: 0x00000000
+copy from the last row: green pixels: 0x00001000
+copy from the last row: depth pixels: 0x00000000
+DONE
