@@ -1,0 +1,26 @@
+set up rendering: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+create the render target: 0x00000000
+make the color program: 0x00000000
+slope 1 right, 1 down, factor -8: ############....: 0x00000000
+slope 1 right, 1 down, factor -4: ##########......: 0x00000000
+slope 1 right, 1 down, factor 0: ########........: 0x00000000
+slope 1 right, 1 down, factor 4: ######..........: 0x00000000
+slope 1 right, -1 down, factor -8: ############....: 0x00000000
+slope 1 right, -1 down, factor -4: ##########......: 0x00000000
+slope 1 right, -1 down, factor 0: ########........: 0x00000000
+slope 1 right, -1 down, factor 4: ######..........: 0x00000000
+slope -1 right, 1 down, factor -8: ....############: 0x00000000
+slope -1 right, 1 down, factor -4: ......##########: 0x00000000
+slope -1 right, 1 down, factor 0: ........########: 0x00000000
+slope -1 right, 1 down, factor 4: ..........######: 0x00000000
+slope 1 right, 3 down, factor -8: ################: 0x00000000
+slope 1 right, 3 down, factor -4: ############....: 0x00000000
+slope 1 right, 3 down, factor 0: ########........: 0x00000000
+slope 1 right, 3 down, factor 4: ####............: 0x00000000
+slope 2 right, 2 down, factor -8: ############....: 0x00000000
+slope 2 right, 2 down, factor -4: ##########......: 0x00000000
+slope 2 right, 2 down, factor 0: ########........: 0x00000000
+slope 2 right, 2 down, factor 4: ######..........: 0x00000000
+DONE

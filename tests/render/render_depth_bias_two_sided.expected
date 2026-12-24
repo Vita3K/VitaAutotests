@@ -1,0 +1,10 @@
+set up rendering: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+create the render target: 0x00000000
+make the color program: 0x00000000
+one sided, clockwise: ######..........: 0x00000000
+one sided, counterclockwise: ######..........: 0x00000000
+two sided, clockwise: ######..........: 0x00000000
+two sided, counterclockwise: ##########......: 0x00000000
+DONE
