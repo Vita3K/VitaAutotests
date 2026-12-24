@@ -1,0 +1,9 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+swizzled, stencil: scenes: 0x00000000
+swizzled, stencil: pixels with 0x00000000: 0x00000000
+swizzled, stencil: pixels with 0x000000C0: 0x00001000
+swizzled, stencil: pixels with 0x000000FF: 0x00000000
+DONE
