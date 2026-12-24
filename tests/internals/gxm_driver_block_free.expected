@@ -1,0 +1,14 @@
+initialize: 0x00000000
+the notification region's block has a UID: 0x00000001
+free the block: 0x80024703
+find after the free, or whether it gives the same UID: 0x80024501
+the block's info by address after the free: 0x00000000
+the block's base by its UID after the free: 0x80024501
+the notification region stays the same: 0x00000001
+terminate: 0x00000000
+find after the terminate: 0x80024501
+the block's info by address after the terminate: 0x00000000
+initialize again: 0x00000000
+the notification region is at the same address again: 0x00000000
+terminate again: 0x00000000
+DONE

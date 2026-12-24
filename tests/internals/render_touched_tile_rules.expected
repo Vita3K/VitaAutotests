@@ -1,0 +1,257 @@
+set up rendering: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+create the masked program: 0x00000000
+control: set up the surfaces: 0x00000000
+control: begin scene: 0x00000000
+control: render: 0x00000000
+control: color tile (0, 0) changed words: 0x00000400
+control: color tile (0, 0) changed from (0, 0) to (31, 31)
+control: color tile (1, 0) changed words: 0x00000000
+control: color tile (0, 1) changed words: 0x00000000
+control: color tile (1, 1) changed words: 0x00000000
+control: depth tile (0, 0) changed words: 0x00000400
+control: depth tile (0, 0) changed from (0, 0) to (31, 31)
+control: depth tile (1, 0) changed words: 0x00000000
+control: depth tile (0, 1) changed words: 0x00000000
+control: depth tile (1, 1) changed words: 0x00000000
+control: depth value 1: 0x00FFFFFF
+control: words with depth value 1: 0x00000300
+control: depth value 2: 0x42400000
+control: words with depth value 2: 0x00000100
+control: changed depth words past the surface: 0x00000000
+fragment program disabled: set up the surfaces: 0x00000000
+fragment program disabled: begin scene: 0x00000000
+fragment program disabled: render: 0x00000000
+fragment program disabled: color tile (0, 0) changed words: 0x00000400
+fragment program disabled: color tile (0, 0) changed from (0, 0) to (31, 31)
+fragment program disabled: color tile (1, 0) changed words: 0x00000000
+fragment program disabled: color tile (0, 1) changed words: 0x00000000
+fragment program disabled: color tile (1, 1) changed words: 0x00000000
+fragment program disabled: depth tile (0, 0) changed words: 0x00000400
+fragment program disabled: depth tile (0, 0) changed from (0, 0) to (31, 31)
+fragment program disabled: depth tile (1, 0) changed words: 0x00000000
+fragment program disabled: depth tile (0, 1) changed words: 0x00000000
+fragment program disabled: depth tile (1, 1) changed words: 0x00000000
+fragment program disabled: depth value 1: 0x00FFFFFF
+fragment program disabled: words with depth value 1: 0x00000300
+fragment program disabled: depth value 2: 0x42400000
+fragment program disabled: words with depth value 2: 0x00000100
+fragment program disabled: changed depth words past the surface: 0x00000000
+fragment program disabled, no depth or stencil writes: set up the surfaces: 0x00000000
+fragment program disabled, no depth or stencil writes: begin scene: 0x00000000
+fragment program disabled, no depth or stencil writes: render: 0x00000000
+fragment program disabled, no depth or stencil writes: color tile (0, 0) changed words: 0x00000400
+fragment program disabled, no depth or stencil writes: color tile (0, 0) changed from (0, 0) to (31, 31)
+fragment program disabled, no depth or stencil writes: color tile (1, 0) changed words: 0x00000000
+fragment program disabled, no depth or stencil writes: color tile (0, 1) changed words: 0x00000000
+fragment program disabled, no depth or stencil writes: color tile (1, 1) changed words: 0x00000000
+fragment program disabled, no depth or stencil writes: depth tile (0, 0) changed words: 0x00000400
+fragment program disabled, no depth or stencil writes: depth tile (0, 0) changed from (0, 0) to (31, 31)
+fragment program disabled, no depth or stencil writes: depth tile (1, 0) changed words: 0x00000000
+fragment program disabled, no depth or stencil writes: depth tile (0, 1) changed words: 0x00000000
+fragment program disabled, no depth or stencil writes: depth tile (1, 1) changed words: 0x00000000
+fragment program disabled, no depth or stencil writes: depth value 1: 0x00FFFFFF
+fragment program disabled, no depth or stencil writes: words with depth value 1: 0x00000400
+fragment program disabled, no depth or stencil writes: changed depth words past the surface: 0x00000000
+depth test never: set up the surfaces: 0x00000000
+depth test never: begin scene: 0x00000000
+depth test never: render: 0x00000000
+depth test never: color tile (0, 0) changed words: 0x00000400
+depth test never: color tile (0, 0) changed from (0, 0) to (31, 31)
+depth test never: color tile (1, 0) changed words: 0x00000000
+depth test never: color tile (0, 1) changed words: 0x00000000
+depth test never: color tile (1, 1) changed words: 0x00000000
+depth test never: depth tile (0, 0) changed words: 0x00000400
+depth test never: depth tile (0, 0) changed from (0, 0) to (31, 31)
+depth test never: depth tile (1, 0) changed words: 0x00000000
+depth test never: depth tile (0, 1) changed words: 0x00000000
+depth test never: depth tile (1, 1) changed words: 0x00000000
+depth test never: depth value 1: 0x00FFFFFF
+depth test never: words with depth value 1: 0x00000400
+depth test never: changed depth words past the surface: 0x00000000
+no depth or stencil writes: set up the surfaces: 0x00000000
+no depth or stencil writes: begin scene: 0x00000000
+no depth or stencil writes: render: 0x00000000
+no depth or stencil writes: color tile (0, 0) changed words: 0x00000400
+no depth or stencil writes: color tile (0, 0) changed from (0, 0) to (31, 31)
+no depth or stencil writes: color tile (1, 0) changed words: 0x00000000
+no depth or stencil writes: color tile (0, 1) changed words: 0x00000000
+no depth or stencil writes: color tile (1, 1) changed words: 0x00000000
+no depth or stencil writes: depth tile (0, 0) changed words: 0x00000400
+no depth or stencil writes: depth tile (0, 0) changed from (0, 0) to (31, 31)
+no depth or stencil writes: depth tile (1, 0) changed words: 0x00000000
+no depth or stencil writes: depth tile (0, 1) changed words: 0x00000000
+no depth or stencil writes: depth tile (1, 1) changed words: 0x00000000
+no depth or stencil writes: depth value 1: 0x00FFFFFF
+no depth or stencil writes: words with depth value 1: 0x00000400
+no depth or stencil writes: changed depth words past the surface: 0x00000000
+color masked: set up the surfaces: 0x00000000
+color masked: begin scene: 0x00000000
+color masked: render: 0x00000000
+color masked: color tile (0, 0) changed words: 0x00000400
+color masked: color tile (0, 0) changed from (0, 0) to (31, 31)
+color masked: color tile (1, 0) changed words: 0x00000000
+color masked: color tile (0, 1) changed words: 0x00000000
+color masked: color tile (1, 1) changed words: 0x00000000
+color masked: depth tile (0, 0) changed words: 0x00000400
+color masked: depth tile (0, 0) changed from (0, 0) to (31, 31)
+color masked: depth tile (1, 0) changed words: 0x00000000
+color masked: depth tile (0, 1) changed words: 0x00000000
+color masked: depth tile (1, 1) changed words: 0x00000000
+color masked: depth value 1: 0x00FFFFFF
+color masked: words with depth value 1: 0x00000300
+color masked: depth value 2: 0x42400000
+color masked: words with depth value 2: 0x00000100
+color masked: changed depth words past the surface: 0x00000000
+triangle to x + y = 56: set up the surfaces: 0x00000000
+triangle to x + y = 56: begin scene: 0x00000000
+triangle to x + y = 56: render: 0x00000000
+triangle to x + y = 56: color tile (0, 0) changed words: 0x00000400
+triangle to x + y = 56: color tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 56: color tile (1, 0) changed words: 0x00000400
+triangle to x + y = 56: color tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 56: color tile (0, 1) changed words: 0x00000400
+triangle to x + y = 56: color tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 56: color tile (1, 1) changed words: 0x00000000
+triangle to x + y = 56: depth tile (0, 0) changed words: 0x00000400
+triangle to x + y = 56: depth tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 56: depth tile (1, 0) changed words: 0x00000400
+triangle to x + y = 56: depth tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 56: depth tile (0, 1) changed words: 0x00000400
+triangle to x + y = 56: depth tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 56: depth tile (1, 1) changed words: 0x00000000
+triangle to x + y = 56: depth value 1: 0x00FFFFFF
+triangle to x + y = 56: words with depth value 1: 0x00000798
+triangle to x + y = 56: depth value 2: 0x42400000
+triangle to x + y = 56: words with depth value 2: 0x00000468
+triangle to x + y = 56: changed depth words past the surface: 0x00000000
+triangle to x + y = 62: set up the surfaces: 0x00000000
+triangle to x + y = 62: begin scene: 0x00000000
+triangle to x + y = 62: render: 0x00000000
+triangle to x + y = 62: color tile (0, 0) changed words: 0x00000400
+triangle to x + y = 62: color tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 62: color tile (1, 0) changed words: 0x00000400
+triangle to x + y = 62: color tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 62: color tile (0, 1) changed words: 0x00000400
+triangle to x + y = 62: color tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 62: color tile (1, 1) changed words: 0x00000000
+triangle to x + y = 62: depth tile (0, 0) changed words: 0x00000400
+triangle to x + y = 62: depth tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 62: depth tile (1, 0) changed words: 0x00000400
+triangle to x + y = 62: depth tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 62: depth tile (0, 1) changed words: 0x00000400
+triangle to x + y = 62: depth tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 62: depth tile (1, 1) changed words: 0x00000000
+triangle to x + y = 62: depth value 1: 0x00FFFFFF
+triangle to x + y = 62: words with depth value 1: 0x00000669
+triangle to x + y = 62: depth value 2: 0x42400000
+triangle to x + y = 62: words with depth value 2: 0x00000597
+triangle to x + y = 62: changed depth words past the surface: 0x00000000
+triangle to x + y = 63: set up the surfaces: 0x00000000
+triangle to x + y = 63: begin scene: 0x00000000
+triangle to x + y = 63: render: 0x00000000
+triangle to x + y = 63: color tile (0, 0) changed words: 0x00000400
+triangle to x + y = 63: color tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 63: color tile (1, 0) changed words: 0x00000400
+triangle to x + y = 63: color tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 63: color tile (0, 1) changed words: 0x00000400
+triangle to x + y = 63: color tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 63: color tile (1, 1) changed words: 0x00000000
+triangle to x + y = 63: depth tile (0, 0) changed words: 0x00000400
+triangle to x + y = 63: depth tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 63: depth tile (1, 0) changed words: 0x00000400
+triangle to x + y = 63: depth tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 63: depth tile (0, 1) changed words: 0x00000400
+triangle to x + y = 63: depth tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 63: depth tile (1, 1) changed words: 0x00000000
+triangle to x + y = 63: depth value 1: 0x00FFFFFF
+triangle to x + y = 63: words with depth value 1: 0x00000633
+triangle to x + y = 63: depth value 2: 0x42400000
+triangle to x + y = 63: words with depth value 2: 0x000005CD
+triangle to x + y = 63: changed depth words past the surface: 0x00000000
+triangle to x + y = 63.75: set up the surfaces: 0x00000000
+triangle to x + y = 63.75: begin scene: 0x00000000
+triangle to x + y = 63.75: render: 0x00000000
+triangle to x + y = 63.75: color tile (0, 0) changed words: 0x00000400
+triangle to x + y = 63.75: color tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 63.75: color tile (1, 0) changed words: 0x00000400
+triangle to x + y = 63.75: color tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 63.75: color tile (0, 1) changed words: 0x00000400
+triangle to x + y = 63.75: color tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 63.75: color tile (1, 1) changed words: 0x00000000
+triangle to x + y = 63.75: depth tile (0, 0) changed words: 0x00000400
+triangle to x + y = 63.75: depth tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 63.75: depth tile (1, 0) changed words: 0x00000400
+triangle to x + y = 63.75: depth tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 63.75: depth tile (0, 1) changed words: 0x00000400
+triangle to x + y = 63.75: depth tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 63.75: depth tile (1, 1) changed words: 0x00000000
+triangle to x + y = 63.75: depth value 1: 0x00FFFFFF
+triangle to x + y = 63.75: words with depth value 1: 0x000005FC
+triangle to x + y = 63.75: depth value 2: 0x42400000
+triangle to x + y = 63.75: words with depth value 2: 0x00000604
+triangle to x + y = 63.75: changed depth words past the surface: 0x00000000
+triangle to x + y = 64: set up the surfaces: 0x00000000
+triangle to x + y = 64: begin scene: 0x00000000
+triangle to x + y = 64: render: 0x00000000
+triangle to x + y = 64: color tile (0, 0) changed words: 0x00000400
+triangle to x + y = 64: color tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 64: color tile (1, 0) changed words: 0x00000400
+triangle to x + y = 64: color tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 64: color tile (0, 1) changed words: 0x00000400
+triangle to x + y = 64: color tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 64: color tile (1, 1) changed words: 0x00000400
+triangle to x + y = 64: color tile (1, 1) changed from (32, 32) to (63, 63)
+triangle to x + y = 64: depth tile (0, 0) changed words: 0x00000400
+triangle to x + y = 64: depth tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 64: depth tile (1, 0) changed words: 0x00000400
+triangle to x + y = 64: depth tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 64: depth tile (0, 1) changed words: 0x00000400
+triangle to x + y = 64: depth tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 64: depth tile (1, 1) changed words: 0x00000400
+triangle to x + y = 64: depth tile (1, 1) changed from (32, 32) to (63, 63)
+triangle to x + y = 64: depth value 1: 0x00FFFFFF
+triangle to x + y = 64: words with depth value 1: 0x000009FC
+triangle to x + y = 64: depth value 2: 0x42400000
+triangle to x + y = 64: words with depth value 2: 0x00000604
+triangle to x + y = 64: changed depth words past the surface: 0x00000000
+triangle to x + y = 64.5: set up the surfaces: 0x00000000
+triangle to x + y = 64.5: begin scene: 0x00000000
+triangle to x + y = 64.5: render: 0x00000000
+triangle to x + y = 64.5: color tile (0, 0) changed words: 0x00000400
+triangle to x + y = 64.5: color tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 64.5: color tile (1, 0) changed words: 0x00000400
+triangle to x + y = 64.5: color tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 64.5: color tile (0, 1) changed words: 0x00000400
+triangle to x + y = 64.5: color tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 64.5: color tile (1, 1) changed words: 0x00000400
+triangle to x + y = 64.5: color tile (1, 1) changed from (32, 32) to (63, 63)
+triangle to x + y = 64.5: depth tile (0, 0) changed words: 0x00000400
+triangle to x + y = 64.5: depth tile (0, 0) changed from (0, 0) to (31, 31)
+triangle to x + y = 64.5: depth tile (1, 0) changed words: 0x00000400
+triangle to x + y = 64.5: depth tile (1, 0) changed from (32, 0) to (63, 31)
+triangle to x + y = 64.5: depth tile (0, 1) changed words: 0x00000400
+triangle to x + y = 64.5: depth tile (0, 1) changed from (0, 32) to (31, 63)
+triangle to x + y = 64.5: depth tile (1, 1) changed words: 0x00000400
+triangle to x + y = 64.5: depth tile (1, 1) changed from (32, 32) to (63, 63)
+triangle to x + y = 64.5: depth value 1: 0x00FFFFFF
+triangle to x + y = 64.5: words with depth value 1: 0x000009C4
+triangle to x + y = 64.5: depth value 2: 0x42400000
+triangle to x + y = 64.5: words with depth value 2: 0x0000063C
+triangle to x + y = 64.5: changed depth words past the surface: 0x00000000
+rectangle with no pixel centre: set up the surfaces: 0x00000000
+rectangle with no pixel centre: begin scene: 0x00000000
+rectangle with no pixel centre: render: 0x00000000
+rectangle with no pixel centre: color tile (0, 0) changed words: 0x00000000
+rectangle with no pixel centre: color tile (1, 0) changed words: 0x00000000
+rectangle with no pixel centre: color tile (0, 1) changed words: 0x00000000
+rectangle with no pixel centre: color tile (1, 1) changed words: 0x00000000
+rectangle with no pixel centre: depth tile (0, 0) changed words: 0x00000000
+rectangle with no pixel centre: depth tile (1, 0) changed words: 0x00000000
+rectangle with no pixel centre: depth tile (0, 1) changed words: 0x00000000
+rectangle with no pixel centre: depth tile (1, 1) changed words: 0x00000000
+rectangle with no pixel centre: changed depth words past the surface: 0x00000000
+DONE
