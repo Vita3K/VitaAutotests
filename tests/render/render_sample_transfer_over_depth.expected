@@ -20,4 +20,10 @@ fill without color: green pixels: 0x00001000
 copy without color: scenes: 0x00000000
 copy without color: red pixels: 0x00000000
 copy without color: green pixels: 0x00001000
+fill of the first half: scenes: 0x00000000
+fill of the first half: red pixels: 0x00000000
+fill of the first half: green pixels: 0x00000800
+copy of the first half: scenes: 0x00000000
+copy of the first half: red pixels: 0x00000000
+copy of the first half: green pixels: 0x00000800
 DONE
