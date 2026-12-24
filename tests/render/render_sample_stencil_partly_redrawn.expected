@@ -1,0 +1,21 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+color, stencil, texture of rows 0 to 127: scenes: 0x00000000
+color, stencil, texture of rows 0 to 127: pixels of the last scene in rows 0 to 31: 0x00000800
+color, stencil, texture of rows 0 to 127: pixels of the last scene in rows 32 to 63: 0x00000800
+color, stencil, texture of rows 0 to 127: pixels of the last scene in rows 64 to 127: 0x00001000
+color, stencil, texture of rows 32 to 63: scenes: 0x00000000
+color, stencil, texture of rows 32 to 63: pixels of the last scene in rows 32 to 63: 0x00000800
+color, stencil, texture of rows 64 to 127: scenes: 0x00000000
+color, stencil, texture of rows 64 to 127: pixels of the last scene in rows 64 to 127: 0x00001000
+stencil, texture of rows 0 to 127: scenes: 0x00000000
+stencil, texture of rows 0 to 127: pixels of the last scene in rows 0 to 31: 0x00000800
+stencil, texture of rows 0 to 127: pixels of the last scene in rows 32 to 63: 0x00000800
+stencil, texture of rows 0 to 127: pixels of the last scene in rows 64 to 127: 0x00001000
+stencil, texture of rows 32 to 63: scenes: 0x00000000
+stencil, texture of rows 32 to 63: pixels of the last scene in rows 32 to 63: 0x00000800
+stencil, texture of rows 64 to 127: scenes: 0x00000000
+stencil, texture of rows 64 to 127: pixels of the last scene in rows 64 to 127: 0x00001000
+DONE
