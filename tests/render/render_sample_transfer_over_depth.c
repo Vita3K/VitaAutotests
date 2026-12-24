@@ -13,6 +13,7 @@
 // - "fill of the first half", "copy of the first half": the transfer and the texture only have the first 32 rows
 // - "two fills", "two copies": a transfer to the first 32 rows, then one to the other 32
 // - "two fills, texture of the first half": the same fills, but the texture only has the first 32 rows
+// - "two fills, scene between": the same fills, with a scene on the other color surface between them
 // The test prints how many output pixels are red and how many are green.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
@@ -36,18 +37,20 @@ static const struct {
     // They write one part of this many rows after the other
     int transfers, transfer_rows;
     int texture_rows;
+    int scene_between;
 } cases[] = {
-    { "no transfer", NO_TRANSFER, 0, 1, SIZE, SIZE },
-    { "fill", FILL, 0, 1, SIZE, SIZE },
-    { "copy", COPY, 0, 1, SIZE, SIZE },
-    { "copy of 16 byte pixels", COPY_RAW128, 0, 1, SIZE, SIZE },
-    { "fill without color", FILL, 1, 1, SIZE, SIZE },
-    { "copy without color", COPY, 1, 1, SIZE, SIZE },
-    { "fill of the first half", FILL, 0, 1, SIZE / 2, SIZE / 2 },
-    { "copy of the first half", COPY, 0, 1, SIZE / 2, SIZE / 2 },
-    { "two fills", FILL, 0, 2, SIZE / 2, SIZE },
-    { "two copies", COPY, 0, 2, SIZE / 2, SIZE },
-    { "two fills, texture of the first half", FILL, 0, 2, SIZE / 2, SIZE / 2 },
+    { "no transfer", NO_TRANSFER, 0, 1, SIZE, SIZE, 0 },
+    { "fill", FILL, 0, 1, SIZE, SIZE, 0 },
+    { "copy", COPY, 0, 1, SIZE, SIZE, 0 },
+    { "copy of 16 byte pixels", COPY_RAW128, 0, 1, SIZE, SIZE, 0 },
+    { "fill without color", FILL, 1, 1, SIZE, SIZE, 0 },
+    { "copy without color", COPY, 1, 1, SIZE, SIZE, 0 },
+    { "fill of the first half", FILL, 0, 1, SIZE / 2, SIZE / 2, 0 },
+    { "copy of the first half", COPY, 0, 1, SIZE / 2, SIZE / 2, 0 },
+    { "two fills", FILL, 0, 2, SIZE / 2, SIZE, 0 },
+    { "two copies", COPY, 0, 2, SIZE / 2, SIZE, 0 },
+    { "two fills, texture of the first half", FILL, 0, 2, SIZE / 2, SIZE / 2, 0 },
+    { "two fills, scene between", FILL, 0, 2, SIZE / 2, SIZE, 1 },
 };
 #define CASE_COUNT (int)(sizeof(cases) / sizeof(cases[0]))
 
@@ -131,8 +134,12 @@ static void run_case(int index, volatile unsigned int *shared) {
         error = depth_scene(shared, color);
     if (error == 0 && kind == NO_TRANSFER)
         error = color_scene(shared, NULL, RED);
-    for (int i = 0; error == 0 && kind != NO_TRANSFER && i < cases[index].transfers; i++)
-        error = transfer(kind, i * cases[index].transfer_rows, cases[index].transfer_rows, shared, source);
+    for (int i = 0; error == 0 && kind != NO_TRANSFER && i < cases[index].transfers; i++) {
+        if (i > 0 && cases[index].scene_between)
+            error = color_scene(color, NULL, BLACK);
+        if (error == 0)
+            error = transfer(kind, i * cases[index].transfer_rows, cases[index].transfer_rows, shared, source);
+    }
     if (error == 0)
         error = sample_scene(cases[index].texture_rows, shared, output);
     PRINTF(error, "%s: scenes", name);
