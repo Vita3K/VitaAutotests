@@ -14,6 +14,10 @@ swizzled: scenes: 0x00000000
 swizzled: pixels with 0xFF0000FF: 0x00000800
 swizzled: pixels with 0xFF00FF00: 0x00000400
 swizzled: pixels with 0xFFFF0000: 0x00000400
+swizzled, stencil: scenes: 0x00000000
+swizzled, stencil: pixels with 0x00000000: 0x00000000
+swizzled, stencil: pixels with 0x000000C0: 0x00001000
+swizzled, stencil: pixels with 0x000000FF: 0x00000000
 other format: scenes: 0x00000000
 other format: pixels with 0x00000000: 0x00000000
 other format: pixels with 0x00000040: 0x00000800
