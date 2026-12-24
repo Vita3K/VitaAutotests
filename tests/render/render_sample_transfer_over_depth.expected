@@ -26,4 +26,13 @@ fill of the first half: green pixels: 0x00000800
 copy of the first half: scenes: 0x00000000
 copy of the first half: red pixels: 0x00000000
 copy of the first half: green pixels: 0x00000800
+two fills: scenes: 0x00000000
+two fills: red pixels: 0x00000000
+two fills: green pixels: 0x00001000
+two copies: scenes: 0x00000000
+two copies: red pixels: 0x00000000
+two copies: green pixels: 0x00001000
+two fills, texture of the first half: scenes: 0x00000000
+two fills, texture of the first half: red pixels: 0x00000000
+two fills, texture of the first half: green pixels: 0x00000800
 DONE
