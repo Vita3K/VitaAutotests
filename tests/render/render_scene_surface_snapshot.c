@@ -15,9 +15,6 @@
 // - "clip before begin": sceGxmColorSurfaceSetClip(&S, 0, 0, 15, 15) before the scene begins, which
 //   keeps 64 pixels of the rectangle
 // - "clip after begin": the same call after the scene begins, before the draw
-// - "clip (0, 0, 4096, 4096) before begin": sceGxmColorSurfaceSetClip(&S, 0, 0, 4096, 4096) before
-//   the scene begins. The clip reads back as (0, 0, 0, 0), which keeps none of the rectangle, while
-//   the values as given keep all of it.
 // - "copy of a B surface after begin": after the scene begins, the whole struct of a second surface,
 //   made the same way on data B, is copied over S
 // - "disabled after begin": sceGxmColorSurfaceInitDisabled(&S) after the scene begins
@@ -27,21 +24,12 @@
 //
 // The depth stencil surface is DF32, linear, with a stride of 64, at the base of a second 64 KiB
 // USER_RW_UNCACHE block, which holds 0x5A5A5A5A in every word before each case. Each depth case makes
-// it again with force load disabled, then sets its force store mode and background depth, begins a
-// scene on S with data A and this surface, and draws the same rectangle at depth 0.25 with the depth
-// test ALWAYS and depth writes on. A force stored scene writes the 32 by 32 pixels of tile (0, 0),
-// the 256 rectangle pixels at 0.25 and the other 768 at the background depth. The depth cases:
-// - "depth control": force store on and a background depth of 1 before begin
-// - "force store on after begin": force store off before begin, set on after begin
-// - "force store off after begin": force store on before begin, set off after begin
-// - "background 0.5 before begin": force store on and a background depth of 0.5 before begin
-// - "background 0.5 after begin": force store on and a background depth of 1 before begin, set to 0.5
-//   after begin
-// - "force load on after begin": force store on and a background depth of 1 before begin, force load
-//   set on after begin. Loaded elements would keep the fill instead of the background depth.
-// - "depth data moved after begin": force store on and a background depth of 1 before begin, then
-//   after begin sceGxmDepthStencilSurfaceInit makes the struct again on the depth block 32 KiB in,
-//   with force store on and a background depth of 1. Stores to the moved data would show up as
+// it again with force load disabled and force store on, begins a scene on S with data A and this
+// surface, and draws the same rectangle at depth 0.25 with the depth test ALWAYS and depth writes on.
+// The depth cases:
+// - "depth control": nothing changes after begin
+// - "depth data moved after begin": after begin sceGxmDepthStencilSurfaceInit makes the struct again
+//   on the depth block 32 KiB in, with force store on. Stores to the moved data would show up as
 //   changed words past the 4096 elements.
 //
 // The test first prints the result of each setup call, and stops after setup when one failed. Each
@@ -51,10 +39,10 @@
 // 0xFFFF0000, how many still hold the fill and how many hold anything else, the indexes of the first
 // and the last red word when there are any, the index and value of the first other word when there
 // are any, and last the number of changed words of the block outside A and B. A depth case prints the
-// red, fill and other counts of data A only, then for the first 4096 depth elements how many hold the
-// fill, 0.25, 1, 0.5 and anything else, how many changed elements are outside tile (0, 0), the index
-// and value of the first other element when there are any, and the number of changed words of the
-// depth block past the 4096 elements.
+// red, fill and other counts of data A only, then for the 256 depth elements under the rectangle how
+// many hold the fill, 0.25 and anything else, the index and value of the first other element when
+// there are any, and the number of changed words of the depth block past the 4096 elements. Depth
+// elements outside the rectangle are not printed, since the test does not check them.
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
@@ -70,7 +58,6 @@
 #define BLOCK_WORDS (BLOCK_BYTES / 4)
 // Word index of data B in the color block
 #define B_WORD (32 * KIB / 4)
-#define TILE 32
 #define FILL 0x5A5A5A5Au
 #define RED 0xFF0000FFu
 // Red with red and blue swapped in the word
@@ -80,10 +67,11 @@
 #define RECT_X1 24.0f
 #define RECT_Y1 24.0f
 #define RECT_DEPTH 0.25f
-// The float bits of the depth values
+// The pixels of the rectangle are the ones from RECT_PIXEL_MIN up to but not including RECT_PIXEL_MAX
+#define RECT_PIXEL_MIN 8
+#define RECT_PIXEL_MAX 24
+// The float bits of 0.25, the depth of the rectangle
 #define DEPTH_QUARTER 0x3E800000u
-#define DEPTH_ONE 0x3F800000u
-#define DEPTH_HALF 0x3F000000u
 // Byte offset of the moved depth data in the depth block
 #define DEPTH_MOVED (32 * KIB)
 
@@ -185,7 +173,6 @@ enum color_kind {
     COLOR_DATA_AFTER_DRAW,
     COLOR_CLIP_BEFORE,
     COLOR_CLIP_AFTER_BEGIN,
-    COLOR_CLIP_WRAP_BEFORE,
     COLOR_COPY_AFTER_BEGIN,
     COLOR_DISABLED_AFTER_BEGIN,
     COLOR_FORMAT_BEFORE,
@@ -202,7 +189,6 @@ static const struct {
     { "data B after the draw", COLOR_DATA_AFTER_DRAW },
     { "clip before begin", COLOR_CLIP_BEFORE },
     { "clip after begin", COLOR_CLIP_AFTER_BEGIN },
-    { "clip (0, 0, 4096, 4096) before begin", COLOR_CLIP_WRAP_BEFORE },
     { "copy of a B surface after begin", COLOR_COPY_AFTER_BEGIN },
     { "disabled after begin", COLOR_DISABLED_AFTER_BEGIN },
     { "format before begin", COLOR_FORMAT_BEFORE },
@@ -220,9 +206,6 @@ static int color_change(enum color_kind kind) {
     case COLOR_CLIP_BEFORE:
     case COLOR_CLIP_AFTER_BEGIN:
         sceGxmColorSurfaceSetClip(&surface, 0, 0, 15, 15);
-        return 0;
-    case COLOR_CLIP_WRAP_BEFORE:
-        sceGxmColorSurfaceSetClip(&surface, 0, 0, 4096, 4096);
         return 0;
     case COLOR_COPY_AFTER_BEGIN:
         sceClibMemcpy(&surface, &surface_b, sizeof(surface));
@@ -251,8 +234,7 @@ static void run_color_case(const char *name, enum color_kind kind) {
         return;
     }
     fill_block(color_words);
-    const int before = kind == COLOR_DATA_BEFORE || kind == COLOR_CLIP_BEFORE || kind == COLOR_CLIP_WRAP_BEFORE ||
-                       kind == COLOR_FORMAT_BEFORE;
+    const int before = kind == COLOR_DATA_BEFORE || kind == COLOR_CLIP_BEFORE || kind == COLOR_FORMAT_BEFORE;
     const int after_draw = kind == COLOR_DATA_AFTER_DRAW;
     int change = 0;
     if (before)
@@ -281,11 +263,6 @@ static void run_color_case(const char *name, enum color_kind kind) {
 
 enum depth_kind {
     DEPTH_CONTROL,
-    DEPTH_STORE_ON_AFTER_BEGIN,
-    DEPTH_STORE_OFF_AFTER_BEGIN,
-    DEPTH_BACKGROUND_BEFORE,
-    DEPTH_BACKGROUND_AFTER_BEGIN,
-    DEPTH_LOAD_ON_AFTER_BEGIN,
     DEPTH_MOVED_AFTER_BEGIN,
 };
 
@@ -294,55 +271,25 @@ static const struct {
     enum depth_kind kind;
 } depth_cases[] = {
     { "depth control", DEPTH_CONTROL },
-    { "force store on after begin", DEPTH_STORE_ON_AFTER_BEGIN },
-    { "force store off after begin", DEPTH_STORE_OFF_AFTER_BEGIN },
-    { "background 0.5 before begin", DEPTH_BACKGROUND_BEFORE },
-    { "background 0.5 after begin", DEPTH_BACKGROUND_AFTER_BEGIN },
-    { "force load on after begin", DEPTH_LOAD_ON_AFTER_BEGIN },
     { "depth data moved after begin", DEPTH_MOVED_AFTER_BEGIN },
 };
 
-// Makes the depth stencil surface on data with force load off, then the force store mode and the
-// background depth a depth case has before begin
-static int init_depth_at(enum depth_kind kind, unsigned char *data) {
+// Makes the depth stencil surface on data, with force load disabled and force store on
+static int init_depth(unsigned char *data) {
     const int init = sceGxmDepthStencilSurfaceInit(&depth_surface, SCE_GXM_DEPTH_STENCIL_FORMAT_DF32,
                                                    SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH, data, NULL);
     if (init < 0)
         return init;
-    const int store = kind != DEPTH_STORE_ON_AFTER_BEGIN;
     sceGxmDepthStencilSurfaceSetForceLoadMode(&depth_surface, SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_DISABLED);
-    sceGxmDepthStencilSurfaceSetForceStoreMode(&depth_surface, store ? SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED
-                                                                     : SCE_GXM_DEPTH_STENCIL_FORCE_STORE_DISABLED);
-    sceGxmDepthStencilSurfaceSetBackgroundDepth(&depth_surface, kind == DEPTH_BACKGROUND_BEFORE ? 0.5f : 1.0f);
+    sceGxmDepthStencilSurfaceSetForceStoreMode(&depth_surface, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
     return 0;
 }
 
-static int init_depth(enum depth_kind kind) {
-    return init_depth_at(kind, depth_mem);
-}
-
 // Makes the depth surface change of a depth case after the scene began. Returns the result of the
-// call, or 0 for a call with no result.
+// call, or 0 for a case with no call.
 static int depth_change(enum depth_kind kind) {
-    switch (kind) {
-    case DEPTH_STORE_ON_AFTER_BEGIN:
-        sceGxmDepthStencilSurfaceSetForceStoreMode(&depth_surface, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
-        break;
-    case DEPTH_STORE_OFF_AFTER_BEGIN:
-        sceGxmDepthStencilSurfaceSetForceStoreMode(&depth_surface, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_DISABLED);
-        break;
-    case DEPTH_BACKGROUND_AFTER_BEGIN:
-        sceGxmDepthStencilSurfaceSetBackgroundDepth(&depth_surface, 0.5f);
-        break;
-    case DEPTH_LOAD_ON_AFTER_BEGIN:
-        sceGxmDepthStencilSurfaceSetForceLoadMode(&depth_surface, SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_ENABLED);
-        break;
-    case DEPTH_MOVED_AFTER_BEGIN:
-        return init_depth_at(kind, depth_mem + DEPTH_MOVED);
-    case DEPTH_CONTROL:
-    case DEPTH_BACKGROUND_BEFORE:
-        break;
-    }
+    if (kind == DEPTH_MOVED_AFTER_BEGIN)
+        return init_depth(depth_mem + DEPTH_MOVED);
     return 0;
 }
 
@@ -356,49 +303,41 @@ static void depth_writes_on(void) {
 
 // What a scan of the depth block found
 struct depth_counts {
-    int fill, quarter, one, half, other;
-    int outside_tile;
+    int fill, quarter, other;
     int first_other;
     unsigned int first_other_value;
     int past;
 };
 
+// Scans the depth elements under the rectangle, and the depth block words past the surface
 static void scan_depth(struct depth_counts *d) {
     sceClibMemset(d, 0, sizeof(*d));
     d->first_other = -1;
-    for (int i = 0; i < BLOCK_WORDS; i++) {
-        const unsigned int word = depth_words[i];
-        if (i >= WORDS) {
-            d->past += word != FILL;
-            continue;
-        }
-        if (word != FILL && (i % WIDTH >= TILE || i / WIDTH >= TILE))
-            d->outside_tile++;
-        if (word == FILL) {
-            d->fill++;
-        } else if (word == DEPTH_QUARTER) {
-            d->quarter++;
-        } else if (word == DEPTH_ONE) {
-            d->one++;
-        } else if (word == DEPTH_HALF) {
-            d->half++;
-        } else {
-            if (d->first_other < 0) {
-                d->first_other = i;
-                d->first_other_value = word;
+    for (int y = RECT_PIXEL_MIN; y < RECT_PIXEL_MAX; y++) {
+        for (int x = RECT_PIXEL_MIN; x < RECT_PIXEL_MAX; x++) {
+            const int i = y * WIDTH + x;
+            const unsigned int word = depth_words[i];
+            if (word == FILL) {
+                d->fill++;
+            } else if (word == DEPTH_QUARTER) {
+                d->quarter++;
+            } else {
+                if (d->first_other < 0) {
+                    d->first_other = i;
+                    d->first_other_value = word;
+                }
+                d->other++;
             }
-            d->other++;
         }
     }
+    for (int i = WORDS; i < BLOCK_WORDS; i++)
+        d->past += depth_words[i] != FILL;
 }
 
 static void print_depth(const char *name, const struct depth_counts *d) {
     PRINTF(d->fill, "%s: depth fill elements", name);
     PRINTF(d->quarter, "%s: depth elements of 0.25", name);
-    PRINTF(d->one, "%s: depth elements of 1", name);
-    PRINTF(d->half, "%s: depth elements of 0.5", name);
     PRINTF(d->other, "%s: depth other elements", name);
-    PRINTF(d->outside_tile, "%s: changed depth elements outside tile (0, 0)", name);
     if (d->other > 0) {
         PRINTF(d->first_other, "%s: depth first other index", name);
         PRINTF(d->first_other_value, "%s: depth first other value", name);
@@ -408,7 +347,7 @@ static void print_depth(const char *name, const struct depth_counts *d) {
 
 static void run_depth_case(const char *name, enum depth_kind kind) {
     const int color_init = init_color(&surface, 0);
-    const int depth_init = init_depth(kind);
+    const int depth_init = init_depth(depth_mem);
     if (color_init < 0 || depth_init < 0) {
         PRINTF(color_init, "%s: color surface init", name);
         PRINTF(depth_init, "%s: depth stencil surface init", name);
@@ -465,7 +404,7 @@ static int setup(void) {
     PRINT("color surface init on data A", init_a);
     const int init_b = init_color(&surface_b, B_WORD);
     PRINT("color surface init on data B", init_b);
-    const int depth_init = init_depth(DEPTH_CONTROL);
+    const int depth_init = init_depth(depth_mem);
     PRINT("depth stencil surface init", depth_init);
     const int created = render_create_target(WIDTH, HEIGHT, &target);
     PRINT("create the render target", created);

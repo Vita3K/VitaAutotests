@@ -1,24 +1,20 @@
-// Checks a scene of many overlapping draws with mixed depth and stencil state, as a whole, so another
-// renderer can replay it and compare every word. The draws come from a fixed pseudo random sequence
-// that the comments below spell out, so a replay builds the same scenes.
+// Checks a scene of many overlapping draws with mixed depth and stencil state. The draws come from a
+// fixed pseudo random sequence that the comments below spell out, so every run builds the same scenes.
 //
-// The render targets are 128 by 128 pixels, one with no multisampling and one with 4x. The color
-// surface is linear A8B8G8R8 with a 32 bit output register and SCE_GXM_COLOR_SURFACE_SCALE_NONE, so
-// the 4x surface holds a pixel per sample, 256 by 256. The depth stencil surface is a linear S8D24
-// surface as wide as the color surface in samples, with no stencil data, so the stencil sits in the
-// top byte of each depth word, force store enabled, a background depth of 1 and a background stencil
-// of 0x10. Each surface is at the base of its own 256 KiB USER_RW_UNCACHE block.
+// The render target is 128 by 128 pixels without multisampling. The color surface is linear A8B8G8R8
+// with a 32 bit output register and SCE_GXM_COLOR_SURFACE_SCALE_NONE. The depth stencil surface is a
+// linear S8D24 surface as wide as the color surface, with force load and force store enabled, a
+// background depth of 1 and a background stencil of 0x10. Each surface is at the base of its own
+// 256 KiB USER_RW_UNCACHE block.
 //
 // The sequence: s = s * 1664525 + 1013904223, and each draw of a value takes s >> 8. Word i of a fill
-// is (i * 2654435761) ^ (seed * 0x9E3779B9) ^ (i >> 7). For each mode, 1x then 4x:
-// - Fill the color block with seed 1 and the depth block with seed 2, then scene 1 with force load
-//   disabled.
-// - Scene 2 with force load enabled, over what scene 1 stored.
-// - Fill the color block with seed 3 and the depth block with seed 4, then scene 3 with force load
-//   enabled.
-// Each scene sets s to 16 * mode + scene, mode 0 for 1x and 1 for 4x, and draws 30 draws, each of 2
-// flat triangles at depths of 24 bit fractions, so the stored depth of a triangle is its depth times
-// 2^24 (render_depth_encode). Each draw takes values in this order:
+// is (i * 2654435761) ^ (seed * 0x9E3779B9) ^ (i >> 7). The test does this:
+// - Fill the color block with seed 1 and the depth block with seed 2, then run scene 1 and scene 2.
+// - Fill the color block with seed 3 and the depth block with seed 4, then run scene 3.
+// Scene n sets s to n and draws 30 draws, each of 2 flat triangles at depths of 24 bit fractions, so
+// the stored depth of a triangle is its depth times 2^24. Scene 2 draws over what scene 1 stored, and
+// scene 3 draws over the fill. A pixel that no draw covers keeps the word it had before the scene.
+// Each draw takes values in this order:
 // - repeat: the value % 100 < 15, for a draw after one that isn't discarding. A repeat draws the
 //   triangles of the draw before it again, with the depth test EQUAL and depth writes off.
 // - the depth function: one of NEVER, LESS, EQUAL, LESS_EQUAL, GREATER, NOT_EQUAL, GREATER_EQUAL and
@@ -30,9 +26,8 @@
 // - the stencil reference, the value & 0xFF.
 // - the compare mask: 0xFF when the value is odd, else the next value & 0xFF. Then the write mask
 //   the same way.
-// - the program, by the value % 100: below 8 and not a repeat the discarding program discard_f (see
-//   common/shaders/README.md), below 23 the color program with a color mask of NONE, else the color
-//   program.
+// - the program, by the value % 100: below 8 and not a repeat the discarding program, which discards
+//   every fragment, below 23 the color program with a color mask of NONE, else the color program.
 // - the color, by the value % 16: red 0xFF when bit 0 is set, green for bit 1, blue for bit 2, alpha
 //   for bit 3, each 0 otherwise.
 // - for a draw that isn't a repeat, the triangles: a centre cx = the value % (128 * 16) and
@@ -41,13 +36,10 @@
 //   to 0 to 128 * 16 and in 1/16 of a pixel. Then for each triangle the depth z = the next value /
 //   2^24.
 // The same depth and stencil state is set for both faces. Cull mode and two sided mode are the ones
-// of render_begin_surface().
+// render_begin_surface() sets.
 //
 // After each scene the test prints, for bands of 16 rows of each surface, a hash of the words of the
-// band: h = 0x811C9DC5, then for each word h = (h ^ word) * 16777619. On the 4x color surface the hash
-// leaves out the words of sample 0, at even x and y. Where a draw covers some samples of a pixel but
-// not sample 0, that word sometimes holds another word than the one the scene loaded, often the word
-// of another address of the block, and a different one from run to run.
+// band: h = 0x811C9DC5, then for each word h = (h ^ word) * 16777619.
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
@@ -61,13 +53,7 @@
 #define DRAWS 30
 #define BAND 16
 
-enum { MODE_1X, MODE_4X, MODE_COUNT };
 enum { PROGRAM_COLOR, PROGRAM_NO_COLOR, PROGRAM_DISCARD, PROGRAM_COUNT };
-
-static const SceGxmMultisampleMode modes[MODE_COUNT] = { SCE_GXM_MULTISAMPLE_NONE, SCE_GXM_MULTISAMPLE_4X };
-static const char *const mode_names[MODE_COUNT] = { "1x", "4x" };
-// The surfaces' width and height in samples
-static const unsigned int sizes[MODE_COUNT] = { TARGET, 2 * TARGET };
 
 static const SceGxmDepthFunc depth_funcs[8] = {
     SCE_GXM_DEPTH_FUNC_NEVER,      SCE_GXM_DEPTH_FUNC_LESS,    SCE_GXM_DEPTH_FUNC_EQUAL,
@@ -86,8 +72,8 @@ static const SceGxmStencilOp stencil_ops[8] = {
 
 static unsigned int *color_mem;
 static unsigned int *depth_mem;
-static SceGxmRenderTarget *targets[MODE_COUNT];
-static SceGxmFragmentProgram *programs[MODE_COUNT][PROGRAM_COUNT];
+static SceGxmRenderTarget *target;
+static SceGxmFragmentProgram *programs[PROGRAM_COUNT];
 static unsigned int state;
 
 static unsigned int next(void) {
@@ -115,36 +101,33 @@ static void setup(void) {
                                             F(ZERO) };
 #undef FN
 #undef F
-    for (int m = 0; m < MODE_COUNT; m++) {
-        const int created = render_create_target_multisample(TARGET, TARGET, modes[m], &targets[m]);
-        PRINTF(created, "%s: create the render target", mode_names[m]);
-        int color = 0, no_color = 0, discard = 0;
-        programs[m][PROGRAM_COLOR] = render_color_program_multisample(NULL, modes[m], &color);
-        programs[m][PROGRAM_NO_COLOR] = render_color_program_multisample(&masked, modes[m], &no_color);
-        programs[m][PROGRAM_DISCARD] = render_discard_program_multisample(NULL, modes[m], &discard);
-        PRINTF(color, "%s: create the color program", mode_names[m]);
-        PRINTF(no_color, "%s: create the masked color program", mode_names[m]);
-        PRINTF(discard, "%s: create the discard program", mode_names[m]);
-        if (created < 0 || color < 0 || no_color < 0 || discard < 0)
-            test_exit();
-    }
+    const int created = render_create_target(TARGET, TARGET, &target);
+    PRINT("1x: create the render target", created);
+    const SceGxmOutputRegisterFormat output = SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4;
+    int color = 0, no_color = 0, discard = 0;
+    programs[PROGRAM_COLOR] = render_color_program_output(NULL, output, &color);
+    programs[PROGRAM_NO_COLOR] = render_color_program_output(&masked, output, &no_color);
+    programs[PROGRAM_DISCARD] = render_discard_program_output(NULL, output, &discard);
+    PRINT("1x: create the color program", color);
+    PRINT("1x: create the masked color program", no_color);
+    PRINT("1x: create the discard program", discard);
+    if (created < 0 || color < 0 || no_color < 0 || discard < 0)
+        test_exit();
 }
 
-static int setup_surfaces(int mode, int force_load, SceGxmColorSurface *color, SceGxmDepthStencilSurface *depth) {
-    const unsigned int size = sizes[mode];
+static int setup_surfaces(SceGxmColorSurface *color, SceGxmDepthStencilSurface *depth) {
     const int c = sceGxmColorSurfaceInit(color, SCE_GXM_COLOR_FORMAT_A8B8G8R8, SCE_GXM_COLOR_SURFACE_LINEAR,
-                                         SCE_GXM_COLOR_SURFACE_SCALE_NONE, SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT, size,
-                                         size, size, color_mem);
+                                         SCE_GXM_COLOR_SURFACE_SCALE_NONE, SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT, TARGET,
+                                         TARGET, TARGET, color_mem);
     if (c < 0)
         return c;
     const int d = sceGxmDepthStencilSurfaceInit(depth, SCE_GXM_DEPTH_STENCIL_FORMAT_S8D24,
-                                                SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, size, depth_mem, NULL);
+                                                SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, TARGET, depth_mem, NULL);
     if (d < 0)
         return d;
     sceGxmDepthStencilSurfaceSetBackgroundDepth(depth, 1.0f);
     sceGxmDepthStencilSurfaceSetBackgroundStencil(depth, 0x10);
-    sceGxmDepthStencilSurfaceSetForceLoadMode(depth, force_load ? SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_ENABLED
-                                                                : SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_DISABLED);
+    sceGxmDepthStencilSurfaceSetForceLoadMode(depth, SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_ENABLED);
     sceGxmDepthStencilSurfaceSetForceStoreMode(depth, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
     return 0;
 }
@@ -154,7 +137,7 @@ static int clamp_position(int v) {
 }
 
 // Draws the 30 draws of a scene from the sequence
-static void draw_scene(int mode) {
+static void draw_scene(void) {
     render_color_vertex vertices[6];
     int last_discard = 1;
     for (int i = 0; i < DRAWS; i++) {
@@ -204,56 +187,49 @@ static void draw_scene(int mode) {
         sceGxmSetBackStencilFunc(render_context, stencil_func, fail, depth_fail, pass, compare_mask, write_mask);
         sceGxmSetFrontStencilRef(render_context, ref);
         sceGxmSetBackStencilRef(render_context, ref);
-        render_colored(programs[mode][program], SCE_GXM_PRIMITIVE_TRIANGLES, vertices, 6);
+        render_colored(programs[program], SCE_GXM_PRIMITIVE_TRIANGLES, vertices, 6);
         last_discard = program == PROGRAM_DISCARD;
     }
 }
 
-// The hash of a band of rows, without the words of sample 0 when skip_sample0
-static unsigned int hash_band(const unsigned int *mem, unsigned int size, unsigned int y0, int skip_sample0) {
+// The hash of the words of the band of BAND rows from row y0
+static unsigned int hash_band(const unsigned int *mem, unsigned int y0) {
     const volatile unsigned int *words = mem;
     unsigned int h = 0x811C9DC5u;
-    for (unsigned int y = y0; y < y0 + BAND; y++) {
-        for (unsigned int x = 0; x < size; x++) {
-            if (skip_sample0 && x % 2 == 0 && y % 2 == 0)
-                continue;
-            h = (h ^ words[y * size + x]) * 16777619u;
-        }
-    }
+    for (unsigned int y = y0; y < y0 + BAND; y++)
+        for (unsigned int x = 0; x < TARGET; x++)
+            h = (h ^ words[y * TARGET + x]) * 16777619u;
     return h;
 }
 
-static void report(int mode, int scene) {
-    const unsigned int size = sizes[mode];
-    for (unsigned int y = 0; y < size; y += BAND)
-        PRINTF(hash_band(color_mem, size, y, mode == MODE_4X), "scene %d, %s: color rows %3u to %3u", scene,
-               mode_names[mode], y, y + BAND - 1);
-    for (unsigned int y = 0; y < size; y += BAND)
-        PRINTF(hash_band(depth_mem, size, y, 0), "scene %d, %s: depth rows %3u to %3u", scene, mode_names[mode], y,
-               y + BAND - 1);
+static void report(int scene) {
+    for (unsigned int y = 0; y < TARGET; y += BAND)
+        PRINTF(hash_band(color_mem, y), "scene %d: color rows %3u to %3u", scene, y, y + BAND - 1);
+    for (unsigned int y = 0; y < TARGET; y += BAND)
+        PRINTF(hash_band(depth_mem, y), "scene %d: depth rows %3u to %3u", scene, y, y + BAND - 1);
 }
 
-static int run_scene(int mode, int scene, int force_load) {
+static int run_scene(int scene) {
     SceGxmColorSurface color;
     SceGxmDepthStencilSurface depth;
-    const int init = setup_surfaces(mode, force_load, &color, &depth);
-    PRINTF(init, "scene %d, %s: set up the surfaces", scene, mode_names[mode]);
+    const int init = setup_surfaces(&color, &depth);
+    PRINTF(init, "scene %d: set up the surfaces", scene);
     if (init < 0)
         return init;
-    state = 16u * (unsigned int)mode + (unsigned int)scene;
-    const int begin = render_begin_surface(targets[mode], NULL, &color, &depth, TARGET, TARGET);
-    PRINTF(begin, "scene %d, %s: begin scene", scene, mode_names[mode]);
+    state = (unsigned int)scene;
+    const int begin = render_begin_surface(target, NULL, &color, &depth, TARGET, TARGET);
+    PRINTF(begin, "scene %d: begin scene", scene);
     if (begin < 0) {
         // The end clears the error the failed begin latched, so later scenes report their own
         render_end_surface();
         return begin;
     }
-    draw_scene(mode);
+    draw_scene();
     const int result = render_end_surface();
-    PRINTF(result, "scene %d, %s: render", scene, mode_names[mode]);
+    PRINTF(result, "scene %d: render", scene);
     if (result < 0)
         return result;
-    report(mode, scene);
+    report(scene);
     return 0;
 }
 
@@ -263,15 +239,13 @@ int main(void) {
     if (init < 0)
         test_exit();
     setup();
-    for (int m = 0; m < MODE_COUNT; m++) {
-        fill_words(color_mem, 1);
-        fill_words(depth_mem, 2);
-        if (run_scene(m, 1, 0) < 0 || run_scene(m, 2, 1) < 0)
-            continue;
-        fill_words(color_mem, 3);
-        fill_words(depth_mem, 4);
-        run_scene(m, 3, 1);
-    }
+    fill_words(color_mem, 1);
+    fill_words(depth_mem, 2);
+    if (run_scene(1) < 0 || run_scene(2) < 0)
+        test_exit();
+    fill_words(color_mem, 3);
+    fill_words(depth_mem, 4);
+    run_scene(3);
     test_exit();
     return 0;
 }

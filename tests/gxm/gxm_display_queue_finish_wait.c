@@ -1,19 +1,18 @@
 // What a thread shows while it waits in sceGxmDisplayQueueFinish, and whether a callback notified
 // meanwhile runs. The display queue callback blocks on a semaphore the test owns, so one entry
 // stays queued. Thread F creates a callback, then calls sceGxmDisplayQueueFinish and waits for the
-// queue to empty. Main polls until F waits, prints F's status and wait type, and notifies F's
-// callback. Then it shows whether F still waits and whether the callback ran. Then main releases
-// the display callback. F's finish returns and F stops on a semaphore before it makes any call that
+// queue to empty. Main polls until F waits, prints F's status, and notifies F's callback. Then it
+// shows whether the finish has returned and whether the callback ran. Then main releases the
+// display callback. F's finish returns and F stops on a semaphore before it makes any call that
 // runs callbacks. The test shows whether the callback ran by then. Last, F checks its callbacks,
 // which runs the one that was notified. First, a finish before sceGxmInitialize and one with an
 // empty queue.
 //
 // On a PS Vita TV on firmware 3.65 a finish before sceGxmInitialize fails with 0x805B0000 and a
 // finish with an empty queue gives 0. While the display callback holds the queue, F shows WAITING
-// 0x8 with the wait type for an event flag (0x10) and a wait ID, and its finish hasn't returned.
-// After the notify F still has wait type 0x10 and the callback has not run. After the release the
-// finish returns 0 and the callback has still not run. The display callback ran once. The callback
-// runs once F checks its callbacks.
+// 0x8, and its finish hasn't returned. After the notify the callback has not run. After the release
+// the finish returns 0 and the callback has still not run. The display callback ran once. The
+// callback runs once F checks its callbacks.
 #include <psp2/gxm.h>
 
 #include "test.h"
@@ -86,16 +85,11 @@ int main(void) {
     SceKernelThreadInfo info = { .size = sizeof(info) };
     PRINT("F's info", sceKernelGetThreadInfo(f, &info));
     PRINT("F's status while it finishes", info.status);
-    PRINT("F's wait type while it finishes", info.waitType);
-    PRINT("F's wait ID is set", info.waitId > 0);
     PRINT("finish returned while waiting", finish_returned);
 
     PRINT("notify F's callback", sceKernelNotifyCallback(f_callback, 1));
     // A callback that runs does so as soon as F is awake, so a short delay is enough
     sceKernelDelayThread(100000);
-    info.size = sizeof(info);
-    sceKernelGetThreadInfo(f, &info);
-    PRINT("F's wait type after the notify", info.waitType);
     PRINT("callback ran during finish", callback_runs);
 
     sceKernelSignalSema(release_sema, 1);

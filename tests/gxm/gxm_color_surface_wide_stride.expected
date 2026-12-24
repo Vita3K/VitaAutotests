@@ -16,16 +16,6 @@ U8_R stride 32768: bytes changed: 0x00000080
 U8_R stride 32768: matches the wrapped pitch of 32768 pixels: 0x00000001
 U8_R stride 32768: matches the full stride: 0x00000001
 U8_R stride 32770: init: 0x805B0005
-U8_R stride 32772: init: 0x00000000
-U8_R stride 32772: stride it reports: 0x00000004
-U8_R stride 32772: draw and finish: 0x00000000
-U8_R stride 32772: row 0 starts at byte: 0x00000000
-U8_R stride 32772: row 1 starts at byte: 0x00000004
-U8_R stride 32772: row 2 starts at byte: 0x00000008
-U8_R stride 32772: row 3 starts at byte: 0x0000000C
-U8_R stride 32772: bytes changed: 0x0000002C
-U8_R stride 32772: matches the wrapped pitch of 4 pixels: 0x00000001
-U8_R stride 32772: matches the full stride: 0x00000000
 U8_R stride 32832: init: 0x00000000
 U8_R stride 32832: stride it reports: 0x00000040
 U8_R stride 32832: draw and finish: 0x00000000

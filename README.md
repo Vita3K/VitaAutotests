@@ -127,6 +127,8 @@ A case that a wrong implementation may crash or hang on, like `wait_own_end`, go
 
 A case that needs something a Vita doesn't promise, like two memory blocks next to each other in `memblock_neighbors`, goes in a test of its own too. When that doesn't hold, the test ends with `test_skip()`, and the runner reports it as skipped instead of failed.
 
+A test only checks what an app can see through the API and rely on, whatever the GPU or the scheduler does inside. It reads memory the GPU writes only after it waited for the scene or the transfer, and only the pixels that were drawn and the ones that have to stay as they were. It doesn't check which tiles the GPU loads and stores, depth that no scene stores, the last bits of interpolated or filtered values, the raw words of opaque structs, how much memory libgxm takes for itself, or memory that nothing wrote. A capture with gradients or filtering gets a line in `tests/tolerances.txt`.
+
 The output must not depend on timing, so it is the same however many times the test runs:
 
 - A test never sleeps a fixed time to let another thread get somewhere. It waits for what that thread records, or for its end, with `TEST_WAIT_FOR()` or a join.

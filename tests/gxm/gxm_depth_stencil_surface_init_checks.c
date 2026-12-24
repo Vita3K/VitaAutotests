@@ -8,8 +8,7 @@
 // - each of the 7 formats with depth and stencil data, then its format and whether it is enabled as
 //   the getters read them, then with NULL depth data, NULL stencil data and both NULL
 // - the formats 0, 0x00044001, 0x01244000 and 0x00088000
-// - linear, tiled and the first word of the tiled surface, then the surface types 0x00001000,
-//   0x00010000, 0x00100000 and 0x00000002
+// - linear and tiled, then the surface types 0x00001000, 0x00010000, 0x00100000 and 0x00000002
 // - for linear and for tiled, strides of 0, 16, 31, 32, 33 and 48 samples
 // - strides of 64, 8192 and 8224 samples, each with the stride the getter reads back
 // - depth data 1, 4, 8 and 16 bytes in, and stencil data 8 and 16 bytes in
@@ -17,12 +16,11 @@
 //   in, depth data and stencil data 8 bytes in each with surface type 0x00001000, DF32_S8 with
 //   depth data 8 bytes in and NULL stencil data, DF32 with NULL depth data and stencil data 8 bytes
 //   in, and S8 with depth data 8 bytes in and NULL stencil data
-// - the valid surface, then its first word, format, stride, whether it is enabled, force load and
-//   force store modes, the bits of its background depth, its background stencil, its last word, and
-//   whether its depth and stencil data are the ones passed
-// - the first and the last word of a surface after a call with format 0
-// - sceGxmDepthStencilSurfaceInitDisabled, then the same getters and words as for the valid surface
-//   and whether its depth and stencil data are NULL
+// - the valid surface, then its format, stride, whether it is enabled, force load and force store
+//   modes, the bits of its background depth, its background stencil, and whether its depth and
+//   stencil data are the ones passed
+// - sceGxmDepthStencilSurfaceInitDisabled, then the same getters as for the valid surface, and
+//   whether its depth and stencil data are NULL
 // Then a NULL surface with the valid arguments, with format 0 and with depth data 8 bytes in, and
 // sceGxmDepthStencilSurfaceInitDisabled with a NULL surface last.
 #include <psp2/gxm.h>
@@ -97,9 +95,8 @@ static void check(const char *what, SceGxmDepthStencilFormat format,
     PRINT(what, init(&surface, format, type, stride, depth_data, stencil_data));
 }
 
-// What the getters read back, and the first and last words of the surface
+// What the getters read back from the surface
 static void print_state(const SceGxmDepthStencilSurface *surface) {
-    PRINT("  first word", surface->zlsControl);
     PRINT("  format", sceGxmDepthStencilSurfaceGetFormat(surface));
     PRINT("  stride in samples", sceGxmDepthStencilSurfaceGetStrideInSamples(surface));
     PRINT("  enabled", sceGxmDepthStencilSurfaceIsEnabled(surface));
@@ -108,7 +105,6 @@ static void print_state(const SceGxmDepthStencilSurface *surface) {
     PRINT("  background depth bits",
           float_bits(sceGxmDepthStencilSurfaceGetBackgroundDepth(surface)));
     PRINT("  background stencil", sceGxmDepthStencilSurfaceGetBackgroundStencil(surface));
-    PRINT("  last word", surface->backgroundControl);
 }
 
 static void check_formats(void) {
@@ -137,7 +133,6 @@ static void check_types(void) {
     SceGxmDepthStencilSurface surface;
     check("linear", FORMAT, LINEAR, STRIDE, depth, stencil);
     PRINT("tiled", init(&surface, FORMAT, TILED, STRIDE, depth, stencil));
-    PRINT("  tiled first word", surface.zlsControl);
     for (unsigned int i = 0; i < COUNT(bad_types); i++)
         PRINTF(init(&surface, FORMAT, (SceGxmDepthStencilSurfaceType)bad_types[i], STRIDE, depth,
                     stencil),
@@ -191,10 +186,6 @@ static void check_state(void) {
     print_state(&surface);
     PRINT("  depth data is the one passed", surface.depthData == depth);
     PRINT("  stencil data is the one passed", surface.stencilData == stencil);
-
-    init(&surface, NO_FORMAT, LINEAR, STRIDE, depth, stencil);
-    PRINT("first word after format 0", surface.zlsControl);
-    PRINT("last word after format 0", surface.backgroundControl);
 
     sceClibMemset(&surface, 0xFF, sizeof(surface));
     PRINT("init disabled", sceGxmDepthStencilSurfaceInitDisabled(&surface));

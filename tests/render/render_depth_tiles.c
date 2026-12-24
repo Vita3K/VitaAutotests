@@ -1,6 +1,5 @@
-// Checks which parts of depth and stencil memory a force store writes after a scene, and where the
-// depth and stencil of one pixel go in memory, for each depth stencil format in the tiled and the
-// linear layout.
+// Checks the depth and stencil memory that a scene leaves behind with force store enabled, for each
+// depth stencil format in the tiled and the linear layout.
 //
 // The depth stencil surfaces are 128 by 64 samples with a stride of 128 samples, in the formats
 // S8D24, D16, DF32, DF32M, S8, DF32_S8 and DF32M_S8, each tiled and linear. Each has force load
@@ -12,36 +11,26 @@
 // a third block, with a render target of 128 by 64.
 //
 // Each case fills the depth block and the stencil block with 0x5A bytes, then runs one scene with no
-// clear. A draw that writes depth uses the depth test ALWAYS with depth writes on, and a stencil test
-// that always passes and replaces the stencil with 0x42. The cases, each on every surface:
-// - "rect": a rectangle from (4, 4) to (12, 12) at depth 0.25 that writes depth and stencil, inside
-//   tile (0, 0)
-// - "no draws": a scene with no draws
-// - "rect without writes": the same rectangle with depth writes off and the stencil op KEEP
-// - "probe (37, 5)": a rectangle from (37, 5) to (38, 6) at depth 0.25 that writes depth and
-//   stencil, which covers the one pixel (37, 5)
+// clear. Each draw uses the depth test ALWAYS with depth writes on, and a stencil test that always
+// passes and replaces the stencil with 0x42. The cases, each on every surface:
+// - "rect": a rectangle from (4, 4) to (12, 12) at depth 0.25
+// - "probe (37, 5)": a rectangle from (37, 5) to (38, 6) at depth 0.25, which covers the one pixel
+//   (37, 5)
 // - "probe (5, 37)": the same for the one pixel (5, 37)
 //
 // The test first prints the result of each setup call, and the init result of each depth stencil
 // surface. A surface whose init failed has no cases. Each case prints its begin scene and render
-// results, then reports the depth block and the stencil block the surface uses, all read after the
+// results, then reports the depth block and the stencil block the surface uses, both read after the
 // scene ended. A case whose scene doesn't begin draws nothing and prints no reports.
 //
-// A report counts elements of the block, which are 4 bytes for S8D24 and the DF32 formats, 2 bytes
-// for D16 and 1 byte for stencil. An element is changed when it no longer holds 0x5A in every byte.
-// The first 128 times 64 elements are split into 8 tiles. For the tiled layout tile n is elements
-// n times 1024 to n times 1024 plus 1023. For the linear layout element i is the sample (i % 128,
-// i / 128), and a tile is the 32 by 32 samples of the surface from (32 x, 32 y).
-// A report prints:
-// - the number of changed elements in the block
-// - for the cases other than the probes, the first 4 distinct changed values in order of first
-//   appearance, with how many elements hold each
-// - when any element changed, the changed elements of each tile that has any, or one line with the
-//   count of each tile when all 8 tiles have the same nonzero count, and the changed elements past
-//   the 8 tiles when there are any
-// - for the probes, when any element changed, the probe value, which is the changed value of the
-//   first 4 distinct ones that the fewest elements hold, the first of them on a tie, with how many
-//   elements hold it and the indexes of the first 4 of them
+// The value a draw wrote is 0x42400000 for S8D24, 0x4000 for D16, 0x3E800000 for DF32 and DF32_S8,
+// 0xBE800000 for DF32M and DF32M_S8, and 0x42 for stencil. An element is 4 bytes for S8D24 and the
+// DF32 formats, 2 bytes for D16 and 1 byte for stencil. A report prints:
+// - the number of elements of the whole block that hold the value the draw wrote, which is called the
+//   probe value for a probe
+// - for a probe, the index of the first element that holds the probe value, when any does
+// - the number of bytes past the surface that don't hold 0x5A, where the surface is the first 128 by
+//   64 elements of the block
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
@@ -53,33 +42,29 @@
 #define HEIGHT 64
 #define SURFACE_ELEMENTS (WIDTH * HEIGHT)
 #define BLOCK_BYTES (64 * 1024)
-#define TILE 32
-#define TILE_ELEMENTS (TILE * TILE)
-#define TILES (SURFACE_ELEMENTS / TILE_ELEMENTS)
-#define TILES_X (WIDTH / TILE)
 #define FILL_WORD 0x5A5A5A5Au
 #define GREEN 0xFF00FF00u
 #define STENCIL_REF 0x42
-#define MAX_VALUES 4
-#define MAX_INDEXES 4
 
 struct format_info {
     const char *name;
     SceGxmDepthStencilFormat format;
     // Bytes of a depth element, 0 when the format has no depth data
     unsigned int depth_bytes;
+    // The depth value that a draw writes, as its depth element holds it
+    unsigned int depth_value;
     // Whether the format has separate stencil data
     int stencil;
 };
 
 static const struct format_info formats[] = {
-    { "S8D24", SCE_GXM_DEPTH_STENCIL_FORMAT_S8D24, 4, 0 },
-    { "D16", SCE_GXM_DEPTH_STENCIL_FORMAT_D16, 2, 0 },
-    { "DF32", SCE_GXM_DEPTH_STENCIL_FORMAT_DF32, 4, 0 },
-    { "DF32M", SCE_GXM_DEPTH_STENCIL_FORMAT_DF32M, 4, 0 },
-    { "S8", SCE_GXM_DEPTH_STENCIL_FORMAT_S8, 0, 1 },
-    { "DF32_S8", SCE_GXM_DEPTH_STENCIL_FORMAT_DF32_S8, 4, 1 },
-    { "DF32M_S8", SCE_GXM_DEPTH_STENCIL_FORMAT_DF32M_S8, 4, 1 },
+    { "S8D24", SCE_GXM_DEPTH_STENCIL_FORMAT_S8D24, 4, 0x42400000u, 0 },
+    { "D16", SCE_GXM_DEPTH_STENCIL_FORMAT_D16, 2, 0x4000u, 0 },
+    { "DF32", SCE_GXM_DEPTH_STENCIL_FORMAT_DF32, 4, 0x3E800000u, 0 },
+    { "DF32M", SCE_GXM_DEPTH_STENCIL_FORMAT_DF32M, 4, 0xBE800000u, 0 },
+    { "S8", SCE_GXM_DEPTH_STENCIL_FORMAT_S8, 0, 0, 1 },
+    { "DF32_S8", SCE_GXM_DEPTH_STENCIL_FORMAT_DF32_S8, 4, 0x3E800000u, 1 },
+    { "DF32M_S8", SCE_GXM_DEPTH_STENCIL_FORMAT_DF32M_S8, 4, 0xBE800000u, 1 },
 };
 
 #define FORMAT_COUNT (int)(sizeof(formats) / sizeof(formats[0]))
@@ -94,7 +79,7 @@ static const struct {
 
 #define LAYOUT_COUNT (int)(sizeof(layouts) / sizeof(layouts[0]))
 
-enum case_kind { CASE_RECT, CASE_NO_DRAWS, CASE_NO_WRITES, CASE_PROBE };
+enum case_kind { CASE_RECT, CASE_PROBE };
 
 static const struct depth_case {
     const char *name;
@@ -102,24 +87,15 @@ static const struct depth_case {
     float x0, y0, x1, y1;
 } cases[] = {
     { "rect", CASE_RECT, 4, 4, 12, 12 },
-    { "no draws", CASE_NO_DRAWS, 0, 0, 0, 0 },
-    { "rect without writes", CASE_NO_WRITES, 4, 4, 12, 12 },
     { "probe (37, 5)", CASE_PROBE, 37, 5, 38, 6 },
     { "probe (5, 37)", CASE_PROBE, 5, 37, 6, 38 },
 };
 
 // What a scan of one block found
 struct report {
-    int changed;
-    unsigned int values[MAX_VALUES];
-    int counts[MAX_VALUES];
-    int distinct;
-    int tiles[TILES];
+    int drawn;
+    unsigned int first;
     int past;
-    unsigned int probe_value;
-    int probe_count;
-    unsigned int indexes[MAX_INDEXES];
-    int index_count;
 };
 
 static unsigned char *color_mem, *depth_mem, *stencil_mem;
@@ -147,99 +123,33 @@ static unsigned int read_element(const unsigned char *mem, unsigned int size, un
     return ((const volatile unsigned char *)mem)[i];
 }
 
-// The tile of element i, which is below SURFACE_ELEMENTS
-static unsigned int tile_of(unsigned int i, int linear) {
-    if (!linear)
-        return i / TILE_ELEMENTS;
-    const unsigned int x = i % WIDTH;
-    const unsigned int y = i / WIDTH;
-    return (y / TILE) * TILES_X + x / TILE;
-}
-
-// Remembers a changed value, or adds one to its count. Values after the first 4 are not kept.
-static void note_value(struct report *r, unsigned int value) {
-    for (int i = 0; i < r->distinct; i++) {
-        if (r->values[i] == value) {
-            r->counts[i]++;
-            return;
-        }
-    }
-    if (r->distinct < MAX_VALUES) {
-        r->values[r->distinct] = value;
-        r->counts[r->distinct] = 1;
-        r->distinct++;
-    }
-}
-
-// Reads every element of a block into r. For a probe it reads the block again for the indexes of the
-// probe value.
-static void scan(struct report *r, const unsigned char *mem, unsigned int size, int linear, int probe) {
+// Counts the elements of a block that hold value, and finds the first of them. Counts the bytes past
+// the surface that don't hold 0x5A.
+static void scan(struct report *r, const unsigned char *mem, unsigned int size, unsigned int value) {
     sceClibMemset(r, 0, sizeof(*r));
     const unsigned int count = BLOCK_BYTES / size;
-    const unsigned int fill = size == 4 ? FILL_WORD : size == 2 ? (FILL_WORD & 0xFFFF) : (FILL_WORD & 0xFF);
     for (unsigned int i = 0; i < count; i++) {
-        const unsigned int value = read_element(mem, size, i);
-        if (value == fill)
+        if (read_element(mem, size, i) != value)
             continue;
-        r->changed++;
-        note_value(r, value);
-        if (i >= SURFACE_ELEMENTS)
+        if (r->drawn == 0)
+            r->first = i;
+        r->drawn++;
+    }
+    for (unsigned int i = SURFACE_ELEMENTS * size; i < BLOCK_BYTES; i++) {
+        if (read_element(mem, 1, i) != (FILL_WORD & 0xFF))
             r->past++;
-        else
-            r->tiles[tile_of(i, linear)]++;
-    }
-    if (!probe || r->distinct == 0)
-        return;
-    int fewest = 0;
-    for (int v = 1; v < r->distinct; v++) {
-        if (r->counts[v] < r->counts[fewest])
-            fewest = v;
-    }
-    r->probe_value = r->values[fewest];
-    r->probe_count = r->counts[fewest];
-    for (unsigned int i = 0; i < count && r->index_count < MAX_INDEXES; i++) {
-        if (read_element(mem, size, i) == r->probe_value)
-            r->indexes[r->index_count++] = i;
     }
 }
 
-static void print_report(const char *name, const char *what, const struct report *r, int linear, int probe) {
-    PRINTF(r->changed, "%s: %s changed elements", name, what);
-    if (!probe) {
-        for (int v = 0; v < r->distinct; v++) {
-            PRINTF(r->values[v], "%s: %s value %d", name, what, v + 1);
-            PRINTF(r->counts[v], "%s: %s elements with value %d", name, what, v + 1);
-        }
+static void print_report(const char *name, const char *what, const struct report *r, int probe) {
+    if (probe) {
+        PRINTF(r->drawn, "%s: %s elements with the probe value", name, what);
+        if (r->drawn > 0)
+            PRINTF(r->first, "%s: %s probe value index 1", name, what);
+    } else {
+        PRINTF(r->drawn, "%s: %s elements with the drawn value", name, what);
     }
-    if (r->changed > 0) {
-        int same = 1;
-        for (int t = 1; t < TILES; t++) {
-            if (r->tiles[t] != r->tiles[0])
-                same = 0;
-        }
-        if (same && r->tiles[0] > 0) {
-            PRINTF(r->tiles[0], "%s: %s changed elements in each tile", name, what);
-        } else {
-            for (int t = 0; t < TILES; t++) {
-                if (r->tiles[t] == 0)
-                    continue;
-                if (linear)
-                    PRINTF(r->tiles[t], "%s: %s changed elements in tile (%d, %d)", name, what, t % TILES_X,
-                           t / TILES_X);
-                else
-                    PRINTF(r->tiles[t], "%s: %s changed elements in elements %d to %d", name, what,
-                           t * TILE_ELEMENTS, t * TILE_ELEMENTS + TILE_ELEMENTS - 1);
-            }
-        }
-        if (r->past > 0)
-            PRINTF(r->past, "%s: %s changed elements past the tiles", name, what);
-    }
-    if (probe && r->distinct > 0) {
-        PRINTF(r->probe_value, "%s: %s probe value", name, what);
-        PRINTF(r->probe_count, "%s: %s elements with the probe value", name, what);
-        for (int i = 0; i < r->index_count; i++)
-            PRINTF(r->indexes[i], "%s: %s probe value index %d", name, what, i + 1);
-    }
+    PRINTF(r->past, "%s: %s bytes past the surface changed", name, what);
 }
 
 // Sets the depth writes and the stencil op on pass of a stencil test that always passes, with the
@@ -258,24 +168,12 @@ static void depth_state(SceGxmDepthWriteMode write, SceGxmStencilOp pass) {
 }
 
 static void draw_case(const struct depth_case *c) {
-    switch (c->kind) {
-    case CASE_RECT:
-    case CASE_PROBE:
-        depth_state(SCE_GXM_DEPTH_WRITE_ENABLED, SCE_GXM_STENCIL_OP_REPLACE);
-        render_rect(program, c->x0, c->y0, c->x1, c->y1, 0.25f, GREEN);
-        break;
-    case CASE_NO_WRITES:
-        depth_state(SCE_GXM_DEPTH_WRITE_DISABLED, SCE_GXM_STENCIL_OP_KEEP);
-        render_rect(program, c->x0, c->y0, c->x1, c->y1, 0.25f, GREEN);
-        break;
-    case CASE_NO_DRAWS:
-        break;
-    }
+    depth_state(SCE_GXM_DEPTH_WRITE_ENABLED, SCE_GXM_STENCIL_OP_REPLACE);
+    render_rect(program, c->x0, c->y0, c->x1, c->y1, 0.25f, GREEN);
 }
 
 static void run_case(int f, int l, const struct depth_case *c) {
     const struct format_info *format = &formats[f];
-    const int linear = layouts[l].type == SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR;
     const int probe = c->kind == CASE_PROBE;
     char name[64];
     sceClibSnprintf(name, sizeof(name), "%s %s, %s", format->name, layouts[l].name, c->name);
@@ -287,18 +185,18 @@ static void run_case(int f, int l, const struct depth_case *c) {
     const int result = render_end_surface();
     if (begin >= 0) {
         if (format->depth_bytes > 0)
-            scan(&depth_report, depth_mem, format->depth_bytes, linear, probe);
+            scan(&depth_report, depth_mem, format->depth_bytes, format->depth_value);
         if (format->stencil)
-            scan(&stencil_report, stencil_mem, 1, linear, probe);
+            scan(&stencil_report, stencil_mem, 1, STENCIL_REF);
     }
     PRINTF(begin, "%s: begin scene", name);
     PRINTF(result, "%s: render", name);
     if (begin < 0)
         return;
     if (format->depth_bytes > 0)
-        print_report(name, "depth", &depth_report, linear, probe);
+        print_report(name, "depth", &depth_report, probe);
     if (format->stencil)
-        print_report(name, "stencil", &stencil_report, linear, probe);
+        print_report(name, "stencil", &stencil_report, probe);
 }
 
 // Makes the memory blocks, the color surface and the render target, and prints each step

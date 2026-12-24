@@ -49,7 +49,6 @@ format 0x01244000: 0x805B0003
 format 0x00088000: 0x805B0003
 linear: 0x00000000
 tiled: 0x00000000
-  tiled first word: 0x00177008
 surface type 0x00001000: 0x805B0003
 surface type 0x00010000: 0x805B0003
 surface type 0x00100000: 0x805B0003
@@ -87,7 +86,6 @@ DF32_S8 with depth data 8 bytes in and NULL stencil data: 0x805B0005
 DF32 with NULL depth data and stencil data 8 bytes in: 0x805B0005
 S8 with depth data 8 bytes in and NULL stencil data: 0x805B0005
 the valid surface: 0x00000000
-  first word: 0x00166008
   format: 0x00066000
   stride in samples: 0x00000040
   enabled: 0x00000001
@@ -95,13 +93,9 @@ the valid surface: 0x00000000
   force store mode: 0x00000000
   background depth bits: 0x3F800000
   background stencil: 0x00000000
-  last word: 0x00000300
   depth data is the one passed: 0x00000001
   stencil data is the one passed: 0x00000001
-first word after format 0: 0xFFFFFFFF
-last word after format 0: 0xFFFFFFFF
 init disabled: 0x00000000
-  first word: 0x00000000
   format: 0x00000000
   stride in samples: 0x00000020
   enabled: 0x00000000
@@ -109,7 +103,6 @@ init disabled: 0x00000000
   force store mode: 0x00000000
   background depth bits: 0x3F800000
   background stencil: 0x00000000
-  last word: 0x00000300
   depth data is NULL: 0x00000001
   stencil data is NULL: 0x00000001
 a NULL surface: 0x805B0004

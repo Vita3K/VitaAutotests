@@ -11,23 +11,19 @@
 // - 1x downscale 32x32, half the size of a target without multisampling
 // Each case has two scenes. Before each one the whole block holds a pattern of one unique word per
 // index, 0xA5000000 plus the index. Positions are in pixels of the target.
-// - full: a black 0xFF000000 rectangle over the whole target, then red 0xFF0000FF draws. Nine
-//   rectangles from (16, 2k) to (20 + k/8, 2k + 2) for k from 0 to 8 put a right edge at k eighths
-//   of pixel (20, 2k). Nine rectangles from (32 + 2k, 16) to (34 + 2k, 20 + k/8) put a bottom edge
-//   at k eighths of pixel (32 + 2k, 20). A triangle (24, 40), (48, 40), (24, 64) has its long edge
-//   through the centers of pixels (43, 44) and (44, 43).
-// - partial: a red rectangle from (4, 4) to (12, 12) over the pattern, for the reload
+// - full: a black 0xFF000000 rectangle over the whole target, then a red 0xFF0000FF rectangle from
+//   (16, 16) to (32, 32), whose edges are on whole pixels.
+// - partial: a red 0xFF0000FF rectangle from (4, 4) to (12, 12) over the pattern.
 // For each case it prints the init result of the surface, then for each scene the begin result and,
 // when the scene began, its end result. A case whose init or full scene begin fails stops there.
-// After the full scene: how many pixels of the surface are black, red, still the pattern, and
-// anything else, how many words of the stride padding and past the surface (stride times height
-// words) changed, and the index past the last changed word of the block. Then the value of each
-// probed pixel of the target: the word of the surface pixel holding it when it is one, or the red
-// bytes of the surface pixels it spans, row by row from the low byte, when it spans several.
-// After the partial scene: how many surface pixels under the rectangle are red, how many outside it
-// changed, the changed words of the padding and past the surface, the first 4 changed pixels outside
-// the rectangle with their pattern in the label, and a map of 8 by 8 pixel blocks of the surface: P
-// for a block that kept the pattern, D for all red, X for all changed to something else, + for mixed.
+// After the full scene: how many pixels of the surface are black, how many are red, how many still
+// hold the pattern, how many words of the stride padding and past the surface (stride times height
+// words) changed, and the index past the last changed word of the block.
+// After the partial scene: how many surface pixels under the rectangle are red, how many pixels outside
+// it changed, how many words of the stride padding and past the surface changed, the first 4 changed
+// pixels outside the rectangle with their pattern in the label, and a map of 8 by 8 pixel blocks of the
+// surface: P for a block that kept the pattern, D for all red, X for all changed to something else, +
+// for mixed.
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
@@ -70,10 +66,6 @@ static const surface_case cases[] = {
     { "2x none 64x128", MODE_2X, NONE, 64, 128 },         { "1x downscale 32x32", MODE_1X, DOWNSCALE, 32, 32 },
 };
 
-// The pixels on and next to the long edge of the triangle, and where they are
-static const int diagonal[4][2] = { { 43, 44 }, { 44, 43 }, { 43, 43 }, { 44, 44 } };
-static const char *const diagonal_names[4] = { "on the edge", "on the edge", "inside", "outside" };
-
 static void *block;
 static volatile unsigned int *words;
 static SceGxmRenderTarget *targets[MODE_COUNT];
@@ -92,30 +84,6 @@ static void fill_pattern(void) {
 
 static unsigned int stride_of(const surface_case *c) {
     return 2 * c->width;
-}
-
-static unsigned int surface_word(const surface_case *c, unsigned int x, unsigned int y) {
-    return words[y * stride_of(c) + x];
-}
-
-// The value of target pixel (x, y), as the header says
-static unsigned int probe(const surface_case *c, unsigned int x, unsigned int y) {
-    const unsigned int x0 = x * c->width / TARGET, y0 = y * c->height / TARGET;
-    unsigned int x1 = (x + 1) * c->width / TARGET, y1 = (y + 1) * c->height / TARGET;
-    if (x1 <= x0)
-        x1 = x0 + 1;
-    if (y1 <= y0)
-        y1 = y0 + 1;
-    if (x1 - x0 == 1 && y1 - y0 == 1)
-        return surface_word(c, x0, y0);
-    unsigned int value = 0, shift = 0;
-    for (unsigned int sy = y0; sy < y1; sy++) {
-        for (unsigned int sx = x0; sx < x1 && shift < 32; sx++) {
-            value |= (surface_word(c, sx, sy) & 0xFF) << shift;
-            shift += 8;
-        }
-    }
-    return value;
 }
 
 // Whether surface pixel (x, y) is in the target pixels under the partial rectangle
@@ -158,19 +126,10 @@ static int full_scene(const surface_case *c, const SceGxmColorSurface *surface) 
     if (begin < 0)
         return 0;
     render_rect(program, 0, 0, TARGET, TARGET, 0.5f, BLACK);
-    for (int k = 0; k <= 8; k++) {
-        render_rect(program, 16, 2 * k, 20 + k / 8.0f, 2 * k + 2, 0.5f, RED);
-        render_rect(program, 32 + 2 * k, 16, 34 + 2 * k, 20 + k / 8.0f, 0.5f, RED);
-    }
-    const render_color_vertex triangle[3] = {
-        { 24, 40, 0.5f, RED },
-        { 48, 40, 0.5f, RED },
-        { 24, 64, 0.5f, RED },
-    };
-    render_colored(program, SCE_GXM_PRIMITIVE_TRIANGLES, triangle, 3);
+    render_rect(program, 16, 16, 32, 32, 0.5f, RED);
     const int end = render_end_surface();
 
-    int black = 0, red = 0, kept = 0, other = 0, padding, past;
+    int black = 0, red = 0, kept = 0, padding, past;
     for (unsigned int y = 0; y < c->height; y++) {
         for (unsigned int x = 0; x < c->width; x++) {
             const unsigned int i = y * stride_of(c) + x;
@@ -181,8 +140,6 @@ static int full_scene(const surface_case *c, const SceGxmColorSurface *surface) 
                 red++;
             else if (word == pattern(i))
                 kept++;
-            else
-                other++;
         }
     }
     count_outside(c, &padding, &past);
@@ -191,30 +148,14 @@ static int full_scene(const surface_case *c, const SceGxmColorSurface *surface) 
         if (words[i] != pattern(i))
             last = i + 1;
     }
-    unsigned int right[9], bottom[9], diag[4];
-    for (int k = 0; k <= 8; k++) {
-        right[k] = probe(c, 20, 2 * k);
-        bottom[k] = probe(c, 32 + 2 * k, 20);
-    }
-    for (int d = 0; d < 4; d++)
-        diag[d] = probe(c, diagonal[d][0], diagonal[d][1]);
-
     PRINTF(begin, "%s full: begin", c->name);
     PRINTF(end, "%s full: end", c->name);
     PRINTF(black, "%s full: black pixels", c->name);
     PRINTF(red, "%s full: red pixels", c->name);
     PRINTF(kept, "%s full: pixels with the pattern", c->name);
-    PRINTF(other, "%s full: other pixels", c->name);
     PRINTF(padding, "%s full: changed words in the stride padding", c->name);
     PRINTF(past, "%s full: changed words past the surface", c->name);
     PRINTF(last, "%s full: index past the last changed word", c->name);
-    for (int k = 0; k <= 8; k++)
-        PRINTF(right[k], "%s full: pixel (20, %d), right edge at %d/8", c->name, 2 * k, k);
-    for (int k = 0; k <= 8; k++)
-        PRINTF(bottom[k], "%s full: pixel (%d, 20), bottom edge at %d/8", c->name, 32 + 2 * k, k);
-    for (int d = 0; d < 4; d++)
-        PRINTF(diag[d], "%s full: pixel (%d, %d), %s of the triangle", c->name, diagonal[d][0], diagonal[d][1],
-               diagonal_names[d]);
     return 1;
 }
 

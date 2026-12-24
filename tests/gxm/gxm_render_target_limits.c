@@ -3,18 +3,15 @@
 // takes with a macrotile sync target. Macrotile sync is flag 0x2, with the macrotile count across in
 // bits 8 to 11 and the count down in bits 12 to 15. Every render target has driverMemBlock -1 and
 // no multisampling. render_init sets up libgxm and makes one render target of its own, which stays.
-// Main memory is the size_user of sceKernelGetFreeMemorySize.
 // The steps, in order:
 // - the limit: 32 by 32 render targets with one scene per frame are made until a create fails, at
 //   most 128. The render target of render_init counts toward the limit too. It prints how many were
-//   made, whether the cap stopped it, the failing error, how much less main memory is free than
-//   before the first create with all of them alive, and the error of one more create. With all of
-//   them alive it prints the create of a macrotile sync target of 256 by 256 with 2 by 2
+//   made, whether the cap stopped it, the failing error, and the error of one more create. With all
+//   of them alive it prints the create of a macrotile sync target of 256 by 256 with 2 by 2
 //   macrotiles, then the create of one with 1 by 1 macrotiles at 512 by 512, a macrotile count
 //   the sizes step refuses, and the destroy of each one that is made. Then the first one is
 //   destroyed and two more creates are printed, all are destroyed with the count of failed
-//   destroys printed, a new 32 by 32 render target is made and destroyed, and how much less main
-//   memory is free than before the first create is printed.
+//   destroys printed, and a new 32 by 32 render target is made and destroyed.
 // - the sizes: for each set of flags and size, the size call result or size, the create result
 //   and, for a render target that was made, its destroy. With 1536 by 512: no flags, then 2 by 1,
 //   3 by 1, 2 by 2, 3 by 2, 4 by 2 and 4 by 4 macrotiles. Then 1 by 4 at 1024 by 512, 4 by 1 at 512
@@ -29,9 +26,8 @@
 //   target and each valid region, the CPU writes 0 to the surface, then a scene draws four
 //   rectangles, one per 128 by 128 quarter in the order top left in red 0xFF0000FF, bottom left in
 //   green 0xFF00FF00, top right in blue 0xFFFF0000 and bottom right in white 0xFFFFFFFF. Each case
-//   prints the begin result, the render result, the count of pixels of each quarter that hold its
-//   color, and the counts of pixels that are 0 and that are anything else. When the begin fails,
-//   the draws, the render and the counts are skipped.
+//   prints the begin result, the render result, and the count of pixels of each quarter that hold its
+//   color. When the begin fails, the draws, the render and the counts are skipped.
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
@@ -84,12 +80,6 @@ static int create(unsigned int flags, unsigned int width, unsigned int height, S
     return sceGxmCreateRenderTarget(&params, target);
 }
 
-static unsigned int free_main(void) {
-    SceKernelFreeMemorySizeInfo info = { .size = sizeof(info) };
-    sceKernelGetFreeMemorySize(&info);
-    return info.size_user;
-}
-
 // Makes a render target, prints the result and destroys one that was made
 static void create_once(const char *what, unsigned int flags, unsigned int width, unsigned int height) {
     SceGxmRenderTarget *target = NULL;
@@ -100,7 +90,6 @@ static void create_once(const char *what, unsigned int flags, unsigned int width
 }
 
 static void limit(void) {
-    const unsigned int start = free_main();
     int made = 0;
     int failed = 0;
     while (made < MAX_TARGETS) {
@@ -112,7 +101,6 @@ static void limit(void) {
     PRINT("limit: render targets made", made);
     PRINT("limit: stopped at the cap", made == MAX_TARGETS);
     PRINT("limit: the failing create", failed);
-    PRINT("limit: main memory taken with all of them alive", start - free_main());
     if (made == 0)
         return;
     SceGxmRenderTarget *extra = NULL;
@@ -138,7 +126,6 @@ static void limit(void) {
     }
     PRINT("limit: destroys that failed", destroy_failed);
     create_once("limit: a new one after destroying them all", 0, SMALL, SMALL);
-    PRINT("limit: main memory taken after destroying them all", start - free_main());
 }
 
 // Prints the size call result for the flags and size, then the create
@@ -185,25 +172,6 @@ static int count_quarter(unsigned int x0, unsigned int y0, unsigned int color) {
     return count;
 }
 
-static int count_other(void) {
-    int count = 0;
-    for (unsigned int i = 0; i < PIXELS; i++) {
-        const unsigned int word = pixels[i];
-        if (word != 0 && word != RED && word != GREEN && word != BLUE && word != WHITE)
-            count++;
-    }
-    return count;
-}
-
-static int count_zero(void) {
-    int count = 0;
-    for (unsigned int i = 0; i < PIXELS; i++) {
-        if (pixels[i] == 0)
-            count++;
-    }
-    return count;
-}
-
 // Runs one scene on target with the valid region, or with none for NULL
 static void scene(const char *name, SceGxmRenderTarget *target, const SceGxmValidRegion *region) {
     char what[64];
@@ -232,8 +200,6 @@ static void scene(const char *name, SceGxmRenderTarget *target, const SceGxmVali
     PRINTF(count_quarter(0, HALF, GREEN), "%s: bottom left green pixels", what);
     PRINTF(count_quarter(HALF, 0, BLUE), "%s: top right blue pixels", what);
     PRINTF(count_quarter(HALF, HALF, WHITE), "%s: bottom right white pixels", what);
-    PRINTF(count_zero(), "%s: 0 pixels", what);
-    PRINTF(count_other(), "%s: other pixels", what);
 }
 
 // The valid regions both render targets take, then the ones for each of them

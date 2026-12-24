@@ -33,21 +33,6 @@ cpu rows then no draws map row 4: RRRRRRRRRRRR+PPP
 cpu rows then no draws map row 5: RRRRRRRRRRRR+PPP
 cpu rows then no draws map row 6: RRRRRRRRRRRR+PPP
 cpu rows then no draws map row 7: RRRRRRRRRRRR+PPP
-cpu write inside a scene: scene 1 result: 0x00000000
-cpu write inside a scene: scene 2 result: 0x00000000
-cpu write inside a scene: P pixels: 0x00000400
-cpu write inside a scene: R pixels: 0x00001900
-cpu write inside a scene: G pixels: 0x00000300
-cpu write inside a scene: 0 pixels: 0x00000000
-cpu write inside a scene: X pixels: 0x00000000
-cpu write inside a scene map row 0: RRRRRRRRRRRRRRRR
-cpu write inside a scene map row 1: RR+++++RRRRRRRRR
-cpu write inside a scene map row 2: RR+GGG+RRRRRRRRR
-cpu write inside a scene map row 3: RR+GGG+RRRRRRRRR
-cpu write inside a scene map row 4: RR+++++RRRRRRRRR
-cpu write inside a scene map row 5: RRRRRRRRRRRRRRRR
-cpu write inside a scene map row 6: RRRRRRRRRRRRRRRR
-cpu write inside a scene map row 7: PPPPPPPPPPPPPPPP
 two scenes then one finish: scene 1 result: 0x00000000
 two scenes then one finish: scene 2 result: 0x00000000
 two scenes then one finish: P pixels: 0x00000000

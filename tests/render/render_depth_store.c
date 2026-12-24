@@ -1,21 +1,18 @@
-// Checks when the GPU writes depth and stencil words to memory, and when it loads them back, for each
-// force load and force store mode of a depth stencil surface. The surface is S8D24 and tiled, 64 by 64
-// samples, with its depth data at the base of a 64 KiB block and no stencil data, so the stencil value
-// sits in the top byte of each word. Each case fills the block with 0x5A5A5A5A, runs a first scene
-// that writes depth and stencil, reads the words back, then runs a second scene that tests against the
-// depth the first one left. The first scene clears to red with no depth writes, then draws a green
-// rectangle from (16, 16) to (48, 48) at depth 0.25 that writes depth and stencil 0x42. The second
-// scene draws a blue rectangle over the whole surface at depth 0.5 with the depth test LESS and no
-// depth writes. Where it reads the background depth of 1 it draws blue, where it reads the 0.25 of the
-// rectangle it keeps green, and the 0x5A5A5A5A words read as a depth of about 0.35 keep red. The
-// cases, for force load and force store each disabled or enabled, are:
-// - "load off store off"
+// Checks the depth and stencil words that the GPU stores to memory for a green rectangle, and the colors
+// that a second scene draws over them. The depth stencil surface is S8D24 and linear, 64 by 64 samples
+// with a stride of 64 words, with its depth data at the base of a 64 KiB block and no stencil data, so
+// the stencil value sits in the top byte of each word. Each case fills the block with 0x5A5A5A5A, runs a
+// first scene that writes depth and stencil, reads the words back, then runs a second scene that tests
+// against the depth the first one left. The first scene clears to red with no depth writes, then draws a
+// green rectangle from (16, 16) to (48, 48) at depth 0.25 that writes depth and stencil 0x42. The second
+// scene draws a blue rectangle over the whole surface at depth 0.5 with the depth test LESS and no depth
+// writes. Where it reads the background depth of 1 it draws blue, where it reads the 0.25 of the
+// rectangle it keeps green, and the 0x5A5A5A5A words read as a depth of about 0.35 keep red. The cases
+// are force load off and on, both with force store on:
 // - "load off store on"
-// - "load on store off"
 // - "load on store on"
-// For each case the test prints how many depth words still hold 0x5A5A5A5A and how many changed, the
-// first 4 distinct changed values in order of first appearance with how many words hold each, and how
-// many color pixels after the second scene are green, blue and other.
+// For each case the test prints how many of the 1024 depth words under the rectangle hold the depth and
+// stencil it wrote, and how many color pixels after the second scene are green, blue and other.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -31,7 +28,10 @@
 #define GREEN 0xFF00FF00u
 #define BLUE 0xFFFF0000u
 #define STENCIL_REF 0x42
-#define MAX_VALUES 4
+#define RECT_START 16
+#define RECT_END 48
+// The depth and stencil word that the green rectangle writes
+#define RECT_WORD 0x42400000u
 
 static unsigned int *color_mem;
 static unsigned int *depth_mem;
@@ -40,19 +40,12 @@ static SceGxmDepthStencilSurface depth_surface;
 static SceGxmRenderTarget *target;
 static SceGxmFragmentProgram *program;
 
-// The changed depth word values of the last report, with how many words hold each
-static unsigned int changed_values[MAX_VALUES];
-static int changed_counts[MAX_VALUES];
-static int changed_distinct;
-
 static const struct {
     const char *name;
     SceGxmDepthStencilForceLoadMode load;
     SceGxmDepthStencilForceStoreMode store;
 } cases[] = {
-    { "load off store off", SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_DISABLED, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_DISABLED },
     { "load off store on", SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_DISABLED, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED },
-    { "load on store off", SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_ENABLED, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_DISABLED },
     { "load on store on", SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_ENABLED, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED },
 };
 
@@ -85,7 +78,7 @@ static void setup_surfaces(void) {
 // Makes the depth stencil surface again over the depth memory, with the force modes of a case
 static int setup_depth(SceGxmDepthStencilForceLoadMode load, SceGxmDepthStencilForceStoreMode store) {
     const int result = sceGxmDepthStencilSurfaceInit(&depth_surface, SCE_GXM_DEPTH_STENCIL_FORMAT_S8D24,
-                                                     SCE_GXM_DEPTH_STENCIL_SURFACE_TILED, SIZE, depth_mem, NULL);
+                                                     SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, SIZE, depth_mem, NULL);
     if (result < 0)
         return result;
     sceGxmDepthStencilSurfaceSetBackgroundDepth(&depth_surface, 1.0f);
@@ -117,7 +110,7 @@ static int first_scene(void) {
     // The clear comes before the depth writes, so only the rectangle writes depth and stencil
     render_clear(RED);
     first_scene_state();
-    render_rect(program, 16, 16, 48, 48, 0.25f, GREEN);
+    render_rect(program, RECT_START, RECT_START, RECT_END, RECT_END, 0.25f, GREEN);
     return render_end_surface();
 }
 
@@ -138,41 +131,15 @@ static int second_scene(void) {
     return render_end_surface();
 }
 
-// Remembers a changed depth word value, or adds one to its count. Values after the first 4 are not kept.
-static void note_changed(unsigned int word) {
-    for (int i = 0; i < changed_distinct; i++) {
-        if (changed_values[i] == word) {
-            changed_counts[i]++;
-            return;
-        }
-    }
-    if (changed_distinct < MAX_VALUES) {
-        changed_values[changed_distinct] = word;
-        changed_counts[changed_distinct] = 1;
-        changed_distinct++;
-    }
-}
-
-// Reads the depth words back and prints how many are unchanged and changed, and the changed values
+// Counts the depth words under the rectangle that hold the value it wrote, and prints the count
 static void report_depth(const char *name) {
     volatile unsigned int *words = depth_mem;
-    int unchanged = 0, changed = 0;
-    changed_distinct = 0;
-    for (int i = 0; i < PIXELS; i++) {
-        const unsigned int word = words[i];
-        if (word == FILL_WORD) {
-            unchanged++;
-        } else {
-            changed++;
-            note_changed(word);
-        }
-    }
-    PRINTF(unchanged, "%s: depth words unchanged", name);
-    PRINTF(changed, "%s: depth words changed", name);
-    for (int i = 0; i < changed_distinct; i++) {
-        PRINTF(changed_values[i], "%s: depth value %d", name, i + 1);
-        PRINTF(changed_counts[i], "%s: words with depth value %d", name, i + 1);
-    }
+    int written = 0;
+    for (int y = RECT_START; y < RECT_END; y++)
+        for (int x = RECT_START; x < RECT_END; x++)
+            if (words[y * SIZE + x] == RECT_WORD)
+                written++;
+    PRINTF(written, "%s: rectangle depth words holding its value", name);
 }
 
 // Counts the color pixels by value and prints the green, blue and other counts

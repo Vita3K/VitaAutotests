@@ -6,197 +6,100 @@ allocate the memory of B: 0x00000000
 set up the color surface: 0x00000000
 set up depth stencil surface A: 0x00000000
 set up depth stencil surface B: 0x00000000
-set up depth stencil surface linear B: 0x00000000
 create the render target: 0x00000000
 load A store B: begin scene: 0x00000000
 load A store B: render: 0x00000000
-load A store B: green pixels in tile (0, 0): 0x00000120
-load A store B: green pixels in tile (1, 0): 0x00000000
-load A store B: green pixels in tile (0, 1): 0x00000000
-load A store B: green pixels in tile (1, 1): 0x00000000
-load A store B: pixels neither gray nor green: 0x00000000
-load A store B: A changed words in tile (0, 0): 0x00000000
-load A store B: A changed words in tile (1, 0): 0x00000000
-load A store B: A changed words in tile (0, 1): 0x00000000
-load A store B: A changed words in tile (1, 1): 0x00000000
-load A store B: B changed words in tile (0, 0): 0x00000400
-load A store B: B changed words in tile (1, 0): 0x00000000
-load A store B: B changed words in tile (0, 1): 0x00000000
-load A store B: B changed words in tile (1, 1): 0x00000000
+load A store B: green pixels under the rectangle: 0x00000120
+load A store B: pixels outside the rectangle that changed: 0x00000000
+load A store B: A value 1: 0x10400000
+load A store B: A words with value 1: 0x00000120
+load A store B: A value 2: 0x10C00000
+load A store B: A words with value 2: 0x00000120
 load A store B: B value 1: 0x10400000
-load A store B: B words with value 1: 0x00000200
-load A store B: B value 2: 0x10C00000
-load A store B: B words with value 2: 0x000000E0
-load A store B: B value 3: 0x10800000
-load A store B: B words with value 3: 0x00000120
+load A store B: B words with value 1: 0x00000120
+load A store B: B value 2: 0x10800000
+load A store B: B words with value 2: 0x00000120
 load none store B: begin scene: 0x805B0003
+load none store B: green pixels under the rectangle: 0x00000000
+load none store B: pixels outside the rectangle that changed: 0x00000000
+load none store B: A value 1: 0x10400000
+load none store B: A words with value 1: 0x00000120
+load none store B: A value 2: 0x10C00000
+load none store B: A words with value 2: 0x00000120
+load none store B: B value 1: 0x5A5A5A5A
+load none store B: B words with value 1: 0x00000240
 load A store none: begin scene: 0x805B0003
+load A store none: green pixels under the rectangle: 0x00000000
+load A store none: pixels outside the rectangle that changed: 0x00000000
+load A store none: A value 1: 0x10400000
+load A store none: A words with value 1: 0x00000120
+load A store none: A value 2: 0x10C00000
+load A store none: A words with value 2: 0x00000120
 load A store A: begin scene: 0x00000000
 load A store A: render: 0x00000000
-load A store A: green pixels in tile (0, 0): 0x00000120
-load A store A: green pixels in tile (1, 0): 0x00000000
-load A store A: green pixels in tile (0, 1): 0x00000000
-load A store A: green pixels in tile (1, 1): 0x00000000
-load A store A: pixels neither gray nor green: 0x00000000
-load A store A: A changed words in tile (0, 0): 0x00000120
-load A store A: A changed words in tile (1, 0): 0x00000000
-load A store A: A changed words in tile (0, 1): 0x00000000
-load A store A: A changed words in tile (1, 1): 0x00000000
-load A store A: A value 1: 0x10800000
+load A store A: green pixels under the rectangle: 0x00000120
+load A store A: pixels outside the rectangle that changed: 0x00000000
+load A store A: A value 1: 0x10400000
 load A store A: A words with value 1: 0x00000120
-load A store A: B changed words in tile (0, 0): 0x00000000
-load A store A: B changed words in tile (1, 0): 0x00000000
-load A store A: B changed words in tile (0, 1): 0x00000000
-load A store A: B changed words in tile (1, 1): 0x00000000
+load A store A: A value 2: 0x10800000
+load A store A: A words with value 2: 0x00000120
+load A store A: B value 1: 0x5A5A5A5A
+load A store A: B words with value 1: 0x00000240
 begin scene with A: begin scene: 0x00000000
 begin scene with A: render: 0x00000000
-begin scene with A: green pixels in tile (0, 0): 0x00000120
-begin scene with A: green pixels in tile (1, 0): 0x00000000
-begin scene with A: green pixels in tile (0, 1): 0x00000000
-begin scene with A: green pixels in tile (1, 1): 0x00000000
-begin scene with A: pixels neither gray nor green: 0x00000000
-begin scene with A: A changed words in tile (0, 0): 0x00000120
-begin scene with A: A changed words in tile (1, 0): 0x00000000
-begin scene with A: A changed words in tile (0, 1): 0x00000000
-begin scene with A: A changed words in tile (1, 1): 0x00000000
-begin scene with A: A value 1: 0x10800000
+begin scene with A: green pixels under the rectangle: 0x00000120
+begin scene with A: pixels outside the rectangle that changed: 0x00000000
+begin scene with A: A value 1: 0x10400000
 begin scene with A: A words with value 1: 0x00000120
-begin scene with A: B changed words in tile (0, 0): 0x00000000
-begin scene with A: B changed words in tile (1, 0): 0x00000000
-begin scene with A: B changed words in tile (0, 1): 0x00000000
-begin scene with A: B changed words in tile (1, 1): 0x00000000
+begin scene with A: A value 2: 0x10800000
+begin scene with A: A words with value 2: 0x00000120
+begin scene with A: B value 1: 0x5A5A5A5A
+begin scene with A: B words with value 1: 0x00000240
 load A store B, no force loads: begin scene: 0x00000000
 load A store B, no force loads: render: 0x00000000
-load A store B, no force loads: green pixels in tile (0, 0): 0x00000240
-load A store B, no force loads: green pixels in tile (1, 0): 0x00000000
-load A store B, no force loads: green pixels in tile (0, 1): 0x00000000
-load A store B, no force loads: green pixels in tile (1, 1): 0x00000000
-load A store B, no force loads: pixels neither gray nor green: 0x00000000
-load A store B, no force loads: A changed words in tile (0, 0): 0x00000000
-load A store B, no force loads: A changed words in tile (1, 0): 0x00000000
-load A store B, no force loads: A changed words in tile (0, 1): 0x00000000
-load A store B, no force loads: A changed words in tile (1, 1): 0x00000000
-load A store B, no force loads: B changed words in tile (0, 0): 0x00000400
-load A store B, no force loads: B changed words in tile (1, 0): 0x00000000
-load A store B, no force loads: B changed words in tile (0, 1): 0x00000000
-load A store B, no force loads: B changed words in tile (1, 1): 0x00000000
-load A store B, no force loads: B value 1: 0x00FFFFFF
-load A store B, no force loads: B words with value 1: 0x000001C0
-load A store B, no force loads: B value 2: 0x00800000
-load A store B, no force loads: B words with value 2: 0x00000240
+load A store B, no force loads: green pixels under the rectangle: 0x00000240
+load A store B, no force loads: pixels outside the rectangle that changed: 0x00000000
+load A store B, no force loads: A value 1: 0x10400000
+load A store B, no force loads: A words with value 1: 0x00000120
+load A store B, no force loads: A value 2: 0x10C00000
+load A store B, no force loads: A words with value 2: 0x00000120
+load A store B, no force loads: B value 1: 0x00800000
+load A store B, no force loads: B words with value 1: 0x00000240
 load A store B, load on A only: begin scene: 0x00000000
 load A store B, load on A only: render: 0x00000000
-load A store B, load on A only: green pixels in tile (0, 0): 0x00000120
-load A store B, load on A only: green pixels in tile (1, 0): 0x00000000
-load A store B, load on A only: green pixels in tile (0, 1): 0x00000000
-load A store B, load on A only: green pixels in tile (1, 1): 0x00000000
-load A store B, load on A only: pixels neither gray nor green: 0x00000000
-load A store B, load on A only: A changed words in tile (0, 0): 0x00000000
-load A store B, load on A only: A changed words in tile (1, 0): 0x00000000
-load A store B, load on A only: A changed words in tile (0, 1): 0x00000000
-load A store B, load on A only: A changed words in tile (1, 1): 0x00000000
-load A store B, load on A only: B changed words in tile (0, 0): 0x00000400
-load A store B, load on A only: B changed words in tile (1, 0): 0x00000000
-load A store B, load on A only: B changed words in tile (0, 1): 0x00000000
-load A store B, load on A only: B changed words in tile (1, 1): 0x00000000
+load A store B, load on A only: green pixels under the rectangle: 0x00000120
+load A store B, load on A only: pixels outside the rectangle that changed: 0x00000000
+load A store B, load on A only: A value 1: 0x10400000
+load A store B, load on A only: A words with value 1: 0x00000120
+load A store B, load on A only: A value 2: 0x10C00000
+load A store B, load on A only: A words with value 2: 0x00000120
 load A store B, load on A only: B value 1: 0x10400000
-load A store B, load on A only: B words with value 1: 0x00000200
-load A store B, load on A only: B value 2: 0x10C00000
-load A store B, load on A only: B words with value 2: 0x000000E0
-load A store B, load on A only: B value 3: 0x10800000
-load A store B, load on A only: B words with value 3: 0x00000120
+load A store B, load on A only: B words with value 1: 0x00000120
+load A store B, load on A only: B value 2: 0x10800000
+load A store B, load on A only: B words with value 2: 0x00000120
 load A store B, load on B only: begin scene: 0x00000000
 load A store B, load on B only: render: 0x00000000
-load A store B, load on B only: green pixels in tile (0, 0): 0x00000240
-load A store B, load on B only: green pixels in tile (1, 0): 0x00000000
-load A store B, load on B only: green pixels in tile (0, 1): 0x00000000
-load A store B, load on B only: green pixels in tile (1, 1): 0x00000000
-load A store B, load on B only: pixels neither gray nor green: 0x00000000
-load A store B, load on B only: A changed words in tile (0, 0): 0x00000000
-load A store B, load on B only: A changed words in tile (1, 0): 0x00000000
-load A store B, load on B only: A changed words in tile (0, 1): 0x00000000
-load A store B, load on B only: A changed words in tile (1, 1): 0x00000000
-load A store B, load on B only: B changed words in tile (0, 0): 0x00000400
-load A store B, load on B only: B changed words in tile (1, 0): 0x00000000
-load A store B, load on B only: B changed words in tile (0, 1): 0x00000000
-load A store B, load on B only: B changed words in tile (1, 1): 0x00000000
-load A store B, load on B only: B value 1: 0x00FFFFFF
-load A store B, load on B only: B words with value 1: 0x000001C0
-load A store B, load on B only: B value 2: 0x00800000
-load A store B, load on B only: B words with value 2: 0x00000240
-load A store B, store on A only: begin scene: 0x00000000
-load A store B, store on A only: render: 0x00000000
-load A store B, store on A only: green pixels in tile (0, 0): 0x00000120
-load A store B, store on A only: green pixels in tile (1, 0): 0x00000000
-load A store B, store on A only: green pixels in tile (0, 1): 0x00000000
-load A store B, store on A only: green pixels in tile (1, 1): 0x00000000
-load A store B, store on A only: pixels neither gray nor green: 0x00000000
-load A store B, store on A only: A changed words in tile (0, 0): 0x00000000
-load A store B, store on A only: A changed words in tile (1, 0): 0x00000000
-load A store B, store on A only: A changed words in tile (0, 1): 0x00000000
-load A store B, store on A only: A changed words in tile (1, 1): 0x00000000
-load A store B, store on A only: B changed words in tile (0, 0): 0x00000000
-load A store B, store on A only: B changed words in tile (1, 0): 0x00000000
-load A store B, store on A only: B changed words in tile (0, 1): 0x00000000
-load A store B, store on A only: B changed words in tile (1, 1): 0x00000000
+load A store B, load on B only: green pixels under the rectangle: 0x00000240
+load A store B, load on B only: pixels outside the rectangle that changed: 0x00000000
+load A store B, load on B only: A value 1: 0x10400000
+load A store B, load on B only: A words with value 1: 0x00000120
+load A store B, load on B only: A value 2: 0x10C00000
+load A store B, load on B only: A words with value 2: 0x00000120
+load A store B, load on B only: B value 1: 0x00800000
+load A store B, load on B only: B words with value 1: 0x00000240
 load A store B, store on B only: begin scene: 0x00000000
 load A store B, store on B only: render: 0x00000000
-load A store B, store on B only: green pixels in tile (0, 0): 0x00000120
-load A store B, store on B only: green pixels in tile (1, 0): 0x00000000
-load A store B, store on B only: green pixels in tile (0, 1): 0x00000000
-load A store B, store on B only: green pixels in tile (1, 1): 0x00000000
-load A store B, store on B only: pixels neither gray nor green: 0x00000000
-load A store B, store on B only: A changed words in tile (0, 0): 0x00000000
-load A store B, store on B only: A changed words in tile (1, 0): 0x00000000
-load A store B, store on B only: A changed words in tile (0, 1): 0x00000000
-load A store B, store on B only: A changed words in tile (1, 1): 0x00000000
-load A store B, store on B only: B changed words in tile (0, 0): 0x00000400
-load A store B, store on B only: B changed words in tile (1, 0): 0x00000000
-load A store B, store on B only: B changed words in tile (0, 1): 0x00000000
-load A store B, store on B only: B changed words in tile (1, 1): 0x00000000
+load A store B, store on B only: green pixels under the rectangle: 0x00000120
+load A store B, store on B only: pixels outside the rectangle that changed: 0x00000000
+load A store B, store on B only: A value 1: 0x10400000
+load A store B, store on B only: A words with value 1: 0x00000120
+load A store B, store on B only: A value 2: 0x10C00000
+load A store B, store on B only: A words with value 2: 0x00000120
 load A store B, store on B only: B value 1: 0x10400000
-load A store B, store on B only: B words with value 1: 0x00000200
-load A store B, store on B only: B value 2: 0x10C00000
-load A store B, store on B only: B words with value 2: 0x000000E0
-load A store B, store on B only: B value 3: 0x10800000
-load A store B, store on B only: B words with value 3: 0x00000120
-load none store B, all modes off: begin scene: 0x805B0003
-load A store none, all modes off: begin scene: 0x805B0003
+load A store B, store on B only: B words with value 1: 0x00000120
+load A store B, store on B only: B value 2: 0x10800000
+load A store B, store on B only: B words with value 2: 0x00000120
 load none store none: begin scene: 0x00000000
 load none store none: render: 0x805B001F
-load none store none: green pixels in tile (0, 0): 0x00000000
-load none store none: green pixels in tile (1, 0): 0x00000000
-load none store none: green pixels in tile (0, 1): 0x00000000
-load none store none: green pixels in tile (1, 1): 0x00000000
-load none store none: pixels neither gray nor green: 0x00000000
-load none store none: A changed words in tile (0, 0): 0x00000000
-load none store none: A changed words in tile (1, 0): 0x00000000
-load none store none: A changed words in tile (0, 1): 0x00000000
-load none store none: A changed words in tile (1, 1): 0x00000000
-load none store none: B changed words in tile (0, 0): 0x00000000
-load none store none: B changed words in tile (1, 0): 0x00000000
-load none store none: B changed words in tile (0, 1): 0x00000000
-load none store none: B changed words in tile (1, 1): 0x00000000
-load A store linear B: begin scene: 0x00000000
-load A store linear B: render: 0x00000000
-load A store linear B: green pixels in tile (0, 0): 0x00000120
-load A store linear B: green pixels in tile (1, 0): 0x00000000
-load A store linear B: green pixels in tile (0, 1): 0x00000000
-load A store linear B: green pixels in tile (1, 1): 0x00000000
-load A store linear B: pixels neither gray nor green: 0x00000000
-load A store linear B: A changed words in tile (0, 0): 0x00000000
-load A store linear B: A changed words in tile (1, 0): 0x00000000
-load A store linear B: A changed words in tile (0, 1): 0x00000000
-load A store linear B: A changed words in tile (1, 1): 0x00000000
-load A store linear B: B changed words in tile (0, 0): 0x00000200
-load A store linear B: B changed words in tile (1, 0): 0x00000200
-load A store linear B: B changed words in tile (0, 1): 0x00000000
-load A store linear B: B changed words in tile (1, 1): 0x00000000
-load A store linear B: B value 1: 0x10400000
-load A store linear B: B words with value 1: 0x00000200
-load A store linear B: B value 2: 0x10C00000
-load A store linear B: B words with value 2: 0x000000E0
-load A store linear B: B value 3: 0x10800000
-load A store linear B: B words with value 3: 0x00000120
 destroy the render target: 0x00000000
 DONE

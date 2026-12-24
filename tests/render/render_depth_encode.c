@@ -6,13 +6,9 @@
 // - flat rectangles of 8 by 8 pixels, 8 to a row from (0, 0), one for each depth in the list below.
 //   The depths are float values picked so that the stored values tell apart a scale of 2^24 or
 //   2^24 - 1 and rounding to nearest, half up or down.
-// - 4 strips of 64 by 8 pixels from y 32, each a plane whose depth rises from its base at x 0 by a
-//   number of steps of 2^-24 at x 64: base 0.25 rising 16, base 0.5 rising 16, base 0.75 rising 16,
-//   and base 0.25 rising 64.
-// The test prints the depth word at the centre pixel (4, 4) of each rectangle, and for each strip
-// the depth words of its row 4, as the difference to the word at x 0 and that word.
+// The test prints the depth word at the centre pixel (4, 4) of each rectangle, and the number of
+// changed depth words past the surface.
 #include <psp2/gxm.h>
-#include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
 
 #include "render.h"
@@ -54,13 +50,6 @@ static const depth_case flat_cases[] = {
     { "1.25", 1.25f },
 };
 
-typedef struct strip_case {
-    float base;
-    int rise;
-} strip_case;
-
-static const strip_case strips[] = { { 0.25f, 16 }, { 0.5f, 16 }, { 0.75f, 16 }, { 0.25f, 64 } };
-
 static unsigned int *color_mem;
 static unsigned int *depth_mem;
 static SceGxmColorSurface color_surface;
@@ -72,10 +61,6 @@ static void fill_words(unsigned int *mem, int count, unsigned int value) {
     volatile unsigned int *words = mem;
     for (int i = 0; i < count; i++)
         words[i] = value;
-}
-
-static void print_line(const char *line, int len, int size) {
-    test_output(line, len < size ? len : size - 1);
 }
 
 static void setup(void) {
@@ -124,13 +109,6 @@ static void draw(void) {
         const float x = (float)((i % 8) * CELL), y = (float)((i / 8) * CELL);
         render_rect(program, x, y, x + CELL, y + CELL, flat_cases[i].z, GREEN);
     }
-    for (int s = 0; s < 4; s++) {
-        const float y = (float)(32 + s * CELL), z0 = strips[s].base, z1 = strips[s].base + strips[s].rise * STEP;
-        const render_color_vertex v[4] = {
-            { 0.0f, y, z0, GREEN }, { (float)SIZE, y, z1, GREEN }, { 0.0f, y + CELL, z0, GREEN }, { (float)SIZE, y + CELL, z1, GREEN }
-        };
-        render_colored(program, SCE_GXM_PRIMITIVE_TRIANGLE_STRIP, v, 4);
-    }
 }
 
 static void report(void) {
@@ -139,25 +117,6 @@ static void report(void) {
     for (int i = 0; i < flats; i++) {
         const unsigned int x = (i % 8) * CELL + CELL / 2, y = (i / 8) * CELL + CELL / 2;
         PRINTF(words[y * SIZE + x], "depth %s", flat_cases[i].name);
-    }
-    for (int s = 0; s < 4; s++) {
-        const unsigned int y = 32 + s * CELL + CELL / 2;
-        const unsigned int first = words[y * SIZE];
-        char line[160];
-        int len = sceClibSnprintf(line, sizeof(line), "strip base %s rising %d: word at x 0: 0x%08X\n",
-                                  s == 1 ? "0.5" : s == 2 ? "0.75" : "0.25", strips[s].rise, first);
-        print_line(line, len, sizeof(line));
-        for (int x0 = 0; x0 < SIZE; x0 += 16) {
-            len = sceClibSnprintf(line, sizeof(line), "strip base %s rising %d: x %2d to %2d:",
-                                  s == 1 ? "0.5" : s == 2 ? "0.75" : "0.25", strips[s].rise, x0, x0 + 15);
-            for (int x = x0; x < x0 + 16 && len < (int)sizeof(line) - 8; x++)
-                len += sceClibSnprintf(line + len, sizeof(line) - len, " %d", (int)(words[y * SIZE + x] - first));
-            if (len < (int)sizeof(line) - 1) {
-                line[len++] = '\n';
-                line[len] = '\0';
-            }
-            print_line(line, len, sizeof(line));
-        }
     }
     int past = 0;
     for (int i = SIZE * SIZE; i < BLOCK_WORDS; i++)

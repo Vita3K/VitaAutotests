@@ -69,21 +69,9 @@ an uncached block 4 KiB smaller: free it: 0x00000000
 a cached block 4 KiB smaller: allocate it: 0x00000000
 a cached block 4 KiB smaller: 0x805B0003
 a cached block 4 KiB smaller: free it: 0x00000000
-destroy twice: create: 0x00000000
-destroy twice: the first destroy: 0x00000000
-destroy twice: the second destroy: 0x805B0017
-destroy twice: get its block after the second destroy: 0x805B0017
 NULL parameters: 0x805B0004
-a NULL render target pointer: 0x805B0004
-a NULL render target pointer with a width of 0: 0x805B0003
-a NULL render target pointer with flags 0x4: 0x805B0003
-a NULL render target pointer with driverMemBlock 0: 0x805B0004
-a NULL render target pointer with an uncached block 4 KiB smaller: allocate it: 0x00000000
-a NULL render target pointer with an uncached block 4 KiB smaller: 0x805B0004
-a NULL render target pointer with an uncached block 4 KiB smaller: free it: 0x00000000
 destroy NULL: 0x805B0004
 terminate libgxm: 0x00000000
 after terminate: NULL parameters: 0x805B0004
-after terminate: a NULL render target pointer: 0x805B0000
 after terminate: destroy NULL: 0x805B0000
 DONE

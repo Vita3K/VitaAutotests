@@ -1,23 +1,15 @@
-// What a thread inside sceGxmTerminate waits for, and whether the display queue's worker still runs
-// a callback that was queued when terminate started. The display callback of entry 1 blocks on a
-// semaphore until the test releases it, so the worker holds entry 1 in its callback and entry 2
-// queued behind it. Thread T adds both entries and calls sceGxmTerminate. The test polls T until it
-// waits for a thread's end, prints what T's wait is, and checks that neither callback ran further
-// and terminate didn't return. Then it signals the semaphore and prints what terminate returned
-// after. The cases:
+// Checks that terminate waits for the display queue's callbacks to finish. The display callback of
+// entry 1 blocks on a semaphore until the test releases it, so the worker holds entry 1 in its
+// callback and entry 2 queued behind it. Thread T adds both entries and calls sceGxmTerminate. The
+// test polls T until it waits for the worker's thread end, then checks that the second callback
+// didn't start and terminate didn't return. Then it signals the semaphore and prints what terminate
+// returned after. The cases:
 // - sceGxmInitialize with the display queue and four sync objects, one pair per entry
-// - T's wait while the first callback holds the worker: status, wait type and whether it waits for
-//   the worker
 // - terminate and the second callback while the first one holds: neither is done
 // - once the semaphore is signaled: the result of terminate, the callbacks finished when it
-//   returned, and their order and thread
+//   returned, and their order
 // The sync objects stay undestroyed, since the entries use them until sceGxmTerminate returns and
 // destroying them after it isn't what this tests.
-//
-// On a PS Vita TV on firmware 3.65 T shows WAITING 0x8 with the wait type for a thread's end (0x2),
-// on the worker's thread ID. While the first callback holds the worker, the second callback hasn't
-// started and terminate hasn't returned. After the signal terminate returns 0 after both callbacks
-// have finished. Both callbacks run on the same thread and entry 1 runs first.
 #include <psp2/gxm.h>
 
 #include "test.h"
@@ -29,7 +21,7 @@ static SceGxmSyncObject *syncs[PAIRS];
 static SceUID release;
 static SceUID worker; // The thread that runs the callbacks, set by the first one
 static volatile int started[3], finished;
-static volatile int order[2], same_thread = 1;
+static volatile int order[2];
 
 static volatile int add_result[2], terminate_result = -1, terminate_done, finished_at_return;
 
@@ -37,8 +29,6 @@ static void display_callback(const void *data) {
     const int entry = *(const int *)data;
     if (entry == 1)
         worker = sceKernelGetThreadId();
-    else if (sceKernelGetThreadId() != worker)
-        same_thread = 0;
     order[finished] = entry;
     started[entry] = 1;
     if (entry == 1) {
@@ -80,13 +70,8 @@ int main(void) {
     for (int i = 0; i < 1000 && !test_in_wait(thread, WAIT_TYPE_THREAD_END, worker); i++)
         sceKernelDelayThread(1000);
 
-    SceKernelThreadInfo info = { .size = sizeof(info) };
-    sceKernelGetThreadInfo(thread, &info);
     PRINT("add entry 1", add_result[0]);
     PRINT("add entry 2", add_result[1]);
-    PRINT("T's status", info.status);
-    PRINT("T's wait type", info.waitType);
-    PRINT("T waits for the worker", info.waitId == worker);
     PRINT("terminate returned", terminate_done);
     PRINT("second callback started", started[2]);
 
@@ -96,7 +81,6 @@ int main(void) {
     PRINT("terminate", terminate_result);
     PRINT("terminate returned after both callbacks", finished_at_return == 2);
     PRINT("callbacks ran in queue order", order[0] == 1 && order[1] == 2);
-    PRINT("both callbacks ran on the same thread", same_thread);
 
     test_join_thread(thread);
     sceKernelDeleteSema(release);

@@ -1,11 +1,7 @@
 before initializing: 0x00000000
-before initializing: buffer allocations: 0x00000000
-before initializing: USSE allocations: 0x00000000
 before initializing: destroy it: 0x00000000
 initialize libgxm: 0x00000000
 callbacks for everything: 0x00000000
-callbacks for everything: buffer allocations: 0x00000000
-callbacks for everything: USSE allocations: 0x00000000
 callbacks for everything: destroy it: 0x00000000
 all three static regions: 0x00000000
 all three static regions: destroy it: 0x00000000

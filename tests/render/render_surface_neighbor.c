@@ -34,6 +34,7 @@ static void run_case(const char *name, unsigned int scenes, int write) {
     for (unsigned int round = 0; round < ROUNDS && error == 0; round++) {
         volatile unsigned int *pixel = memory + round * ROUND_WORDS;
         unsigned int last_word = 0;
+        pixel[PIXELS] = 0;
         SceGxmColorSurface surface;
         error = sceGxmColorSurfaceInit(&surface, SCE_GXM_COLOR_FORMAT_A8B8G8R8, SCE_GXM_COLOR_SURFACE_LINEAR,
                                        SCE_GXM_COLOR_SURFACE_SCALE_NONE, SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT, WIDTH,

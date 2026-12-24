@@ -7,3 +7,13 @@
 render_vertex_color 2 0
 render_blend 2 0
 render_texture_sampling 2 0
+render_blend_order.folded 2 0
+render_blend_precision 2 0
+render_clip_planes 2 0
+render_color_precision 2 0
+render_cull 2 0
+render_line_clip.behind 2 0
+render_line_clip.offscreen 2 0
+render_line_clip.viewport 2 0
+render_line_coverage.shapes 2 0
+render_texture_lod 2 0

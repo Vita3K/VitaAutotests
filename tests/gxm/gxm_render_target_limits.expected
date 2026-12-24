@@ -3,7 +3,6 @@ make the color program: 0x00000001
 limit: render targets made: 0x0000002F
 limit: stopped at the cap: 0x00000000
 limit: the failing create: 0x805B0027
-limit: main memory taken with all of them alive: 0x00300000
 limit: one more create: 0x805B0027
 limit: a 2 by 2 macrotile target: create: 0x805B0027
 limit: a 1 by 1 macrotile target: create: 0x805B0003
@@ -13,7 +12,6 @@ limit: create after that: 0x805B0027
 limit: destroys that failed: 0x00000000
 limit: a new one after destroying them all: create: 0x00000000
 limit: a new one after destroying them all: destroy it: 0x00000000
-limit: main memory taken after destroying them all: 0x00000000
 flags 0x0000, 1536 by 512: the size: 0x00043000
 flags 0x0000, 1536 by 512: create: 0x00000000
 flags 0x0000, 1536 by 512: destroy it: 0x00000000
@@ -74,40 +72,30 @@ no flags, no region: top left red pixels: 0x00004000
 no flags, no region: bottom left green pixels: 0x00004000
 no flags, no region: top right blue pixels: 0x00004000
 no flags, no region: bottom right white pixels: 0x00004000
-no flags, no region: 0 pixels: 0x00000000
-no flags, no region: other pixels: 0x00000000
 no flags, region (255, 255): begin scene: 0x00000000
 no flags, region (255, 255): render: 0x00000000
 no flags, region (255, 255): top left red pixels: 0x00004000
 no flags, region (255, 255): bottom left green pixels: 0x00004000
 no flags, region (255, 255): top right blue pixels: 0x00004000
 no flags, region (255, 255): bottom right white pixels: 0x00004000
-no flags, region (255, 255): 0 pixels: 0x00000000
-no flags, region (255, 255): other pixels: 0x00000000
 no flags, region (127, 127): begin scene: 0x00000000
 no flags, region (127, 127): render: 0x00000000
 no flags, region (127, 127): top left red pixels: 0x00004000
 no flags, region (127, 127): bottom left green pixels: 0x00000000
 no flags, region (127, 127): top right blue pixels: 0x00000000
 no flags, region (127, 127): bottom right white pixels: 0x00000000
-no flags, region (127, 127): 0 pixels: 0x0000C000
-no flags, region (127, 127): other pixels: 0x00000000
 no flags, region (127, 255): begin scene: 0x00000000
 no flags, region (127, 255): render: 0x00000000
 no flags, region (127, 255): top left red pixels: 0x00004000
 no flags, region (127, 255): bottom left green pixels: 0x00004000
 no flags, region (127, 255): top right blue pixels: 0x00000000
 no flags, region (127, 255): bottom right white pixels: 0x00000000
-no flags, region (127, 255): 0 pixels: 0x00008000
-no flags, region (127, 255): other pixels: 0x00000000
 no flags, region (255, 127): begin scene: 0x00000000
 no flags, region (255, 127): render: 0x00000000
 no flags, region (255, 127): top left red pixels: 0x00004000
 no flags, region (255, 127): bottom left green pixels: 0x00000000
 no flags, region (255, 127): top right blue pixels: 0x00004000
 no flags, region (255, 127): bottom right white pixels: 0x00000000
-no flags, region (255, 127): 0 pixels: 0x00008000
-no flags, region (255, 127): other pixels: 0x00000000
 no flags, region (256, 255): begin scene: 0x805B0003
 2 by 2 macrotiles, no region: begin scene: 0x00000000
 2 by 2 macrotiles, no region: render: 0x00000000
@@ -115,16 +103,12 @@ no flags, region (256, 255): begin scene: 0x805B0003
 2 by 2 macrotiles, no region: bottom left green pixels: 0x00004000
 2 by 2 macrotiles, no region: top right blue pixels: 0x00004000
 2 by 2 macrotiles, no region: bottom right white pixels: 0x00004000
-2 by 2 macrotiles, no region: 0 pixels: 0x00000000
-2 by 2 macrotiles, no region: other pixels: 0x00000000
 2 by 2 macrotiles, region (255, 255): begin scene: 0x00000000
 2 by 2 macrotiles, region (255, 255): render: 0x00000000
 2 by 2 macrotiles, region (255, 255): top left red pixels: 0x00004000
 2 by 2 macrotiles, region (255, 255): bottom left green pixels: 0x00004000
 2 by 2 macrotiles, region (255, 255): top right blue pixels: 0x00004000
 2 by 2 macrotiles, region (255, 255): bottom right white pixels: 0x00004000
-2 by 2 macrotiles, region (255, 255): 0 pixels: 0x00000000
-2 by 2 macrotiles, region (255, 255): other pixels: 0x00000000
 2 by 2 macrotiles, region (127, 127): begin scene: 0x805B0003
 2 by 2 macrotiles, region (127, 255): begin scene: 0x805B0003
 2 by 2 macrotiles, region (255, 127): begin scene: 0x805B0003

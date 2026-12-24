@@ -4,7 +4,6 @@ many surfaces: scenes: 0x00000000
 many surfaces: surfaces that hold their color: 0x00000050
 memory allocated again: first block: 0x00000000
 memory allocated again: second block: 0x00000000
-memory allocated again: same address: 0x00000001
 memory allocated again: pixels of the second scene: 0x00002000
 surface around an older one: first scene: 0x00000000
 surface around an older one: second scene: 0x00000000

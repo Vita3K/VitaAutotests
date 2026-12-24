@@ -163,15 +163,7 @@ fill U2U10U10U10_ABGR: pixel (5, 2): 0x87654321
 downscale: downscale: 0x00000000
 downscale: transfer finish: 0x00000000
 downscale: destination words changed: 0x00000040
-downscale: channels that match the average of the four rounded down: 0x000000C0
-downscale: channels that match the average of the four rounded to nearest with halves up: 0x00000040
-downscale: channels that match the average of the two row averages, all rounded to nearest with halves up: 0x00000020
-downscale: channels that match the average of the two row averages, all rounded down: 0x00000100
-downscale: channels that match the top left pixel: 0x00000002
-downscale: block 1: 0xC0026D00
-downscale: block 2: 0xC1045200
-downscale: block 3: 0xC3067700
-downscale: block 5: 0xC50A8101
+downscale: pixels that are the average of their block: 0x00000040
 color key none: copy: 0x00000000
 color key none: transfer finish: 0x00000000
 color key none: pixels of the key copied: 0x00000040

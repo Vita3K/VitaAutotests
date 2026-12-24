@@ -1,7 +1,6 @@
 // Checks sceGxmColorSurfaceSetGammaMode on color surfaces: which formats and output register sizes
-// take which gamma mode, what a draw stores with each mode, and what the reload of the pixels no
-// draw covers stores. Every surface is linear, 32 by 8 pixels with a stride of 32, at the base of a
-// 64 KiB USER_RW_UNCACHE block, so the whole surface is in one 32 by 32 tile.
+// take which gamma mode, and what a draw stores with each mode. Every surface is linear, 32 by 8 pixels
+// with a stride of 32, at the base of a 64 KiB USER_RW_UNCACHE block.
 //
 // It prints the values of SCE_GXM_COLOR_SURFACE_GAMMA_NONE, _R, _GR and _BGR first, then the results
 // of the setup and of making the color program with UCHAR4, HALF2 and HALF4 output registers.
@@ -15,17 +14,13 @@
 // U4U4U4U4_ABGR and U1U5U5U5_ABGR. A format whose init fails skips its modes.
 //
 // Draws: each case is a format, an output register size, a program output and a mode, from the list
-// in draws[]. Before it, columns 0 to 23 hold 0x5A in every byte, and the pixel k from 0 to 63 of
-// columns 24 to 31, counted row by row, holds 4 * k + b in its byte b. The case draws six flat
-// rectangles, each 4 pixels wide over all 8 rows, at x = 4 * c for color c of 0xFF404040, 0xFF808080,
-// 0xFFC0C0C0, 0xFFFFFFFF, 0xFF0080FF and 0x80C08040 (colors are 0xAABBGGRR), and nothing over
-// columns 24 to 31, which are in the same tile as the draws. For each case it prints the result of
+// in draws[]. Before it, every byte of the surface holds 0x5A. The case draws six flat rectangles,
+// each 4 pixels wide over all 8 rows, at x = 4 * c for color c of 0xFF404040, 0xFF808080, 0xFFC0C0C0,
+// 0xFFFFFFFF, 0xFF0080FF and 0x80C08040 (colors are 0xAABBGGRR). For each case it prints the result of
 // the init and the set, and a case whose init or set fails, or whose program wasn't made, stops
 // there, and a scene that can't begin gets no draws. Then it prints the result of the render, the
-// stored pixel (4 * c + 1, 4) of each color as its bytes read as a little endian number, how many
-// drawn pixels differ from the printed pixel of their rectangle, how many of the 64 pixels of
-// columns 24 to 31 changed, and the first three of them that changed, with the old value in the
-// label and the new one as the value.
+// stored pixel (4 * c + 1, 4) of each color as its bytes read as a little endian number, and how many
+// drawn pixels differ from the printed pixel of their rectangle.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -38,11 +33,6 @@
 #define FILL_BYTE 0x5A
 #define COLOR_COUNT 6
 #define RECT_W 4
-// The first column no draw covers
-#define RELOAD_X (COLOR_COUNT * RECT_W)
-#define RELOAD_W (WIDTH - RELOAD_X)
-#define RELOAD_COUNT (RELOAD_W * HEIGHT)
-#define MAX_REPORTED 3
 
 #define C(name) SCE_GXM_COLOR_FORMAT_##name
 #define S32 SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT
@@ -147,11 +137,6 @@ static const char *size_name(SceGxmOutputRegisterSize size) {
     return size == S64 ? "64 bit" : "32 bit";
 }
 
-// The byte fill() gives byte b of pixel k of columns 24 to 31
-static unsigned int reload_byte(unsigned int k, unsigned int b) {
-    return (4 * k + b) & 0xFF;
-}
-
 // The bytes of pixel (x, y) as a little endian number
 static unsigned int read_pixel(const struct format_info *fi, int x, int y) {
     const unsigned int offset = (y * WIDTH + x) * fi->bytes_per_pixel;
@@ -161,21 +146,12 @@ static unsigned int read_pixel(const struct format_info *fi, int x, int y) {
     return value;
 }
 
-// What fill() gives pixel k of columns 24 to 31, as read_pixel() reads it
-static unsigned int filled_reload_pixel(const struct format_info *fi, unsigned int k) {
-    unsigned int value = 0;
-    for (unsigned int b = 0; b < fi->bytes_per_pixel; b++)
-        value |= reload_byte(k, b) << (8 * b);
-    return value;
-}
-
 static void fill(const struct format_info *fi) {
     for (int y = 0; y < HEIGHT; y++) {
         for (int x = 0; x < WIDTH; x++) {
             const unsigned int offset = (y * WIDTH + x) * fi->bytes_per_pixel;
-            const unsigned int k = y * RELOAD_W + (x - RELOAD_X);
             for (unsigned int b = 0; b < fi->bytes_per_pixel; b++)
-                mem[offset + b] = x < RELOAD_X ? FILL_BYTE : reload_byte(k, b);
+                mem[offset + b] = FILL_BYTE;
         }
     }
 }
@@ -232,29 +208,11 @@ static void run_draw(const struct draw_case *dc) {
                 differ += read_pixel(fi, x, y) != drawn[c];
         }
     }
-    int changed = 0;
-    int reported = 0;
-    unsigned int was[MAX_REPORTED], now[MAX_REPORTED];
-    for (unsigned int k = 0; k < RELOAD_COUNT; k++) {
-        const unsigned int value = read_pixel(fi, RELOAD_X + k % RELOAD_W, k / RELOAD_W);
-        const unsigned int old = filled_reload_pixel(fi, k);
-        if (value == old)
-            continue;
-        changed++;
-        if (reported < MAX_REPORTED) {
-            was[reported] = old;
-            now[reported] = value;
-            reported++;
-        }
-    }
 
     PRINTF(render, "%s: render", label);
     for (int c = 0; c < COLOR_COUNT; c++)
         PRINTF(drawn[c], "%s: pixel (%d, 4) of %08X", label, c * RECT_W + 1, colors[c]);
     PRINTF(differ, "%s: drawn pixels unlike their rectangle's printed pixel", label);
-    PRINTF(changed, "%s: undrawn pixels changed, of %d", label, RELOAD_COUNT);
-    for (int i = 0; i < reported; i++)
-        PRINTF(now[i], "%s: undrawn pixel was %08X", label, was[i]);
 }
 
 int main(void) {

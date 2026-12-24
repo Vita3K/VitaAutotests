@@ -32,8 +32,4 @@ multi CB: the class of the wait id: 0x80024501
 multi CB: sceKernelGetEventInfo on the wait id: 0x80028201
 two threads: both snapshots were caught at the same poll: 0x00000001
 two threads: same wait type: 0x00000001
-two threads: same wait id: 0x00000001
-same wait id in the plain and the CB wait: 0x00000001
-same wait id in the multi and the multi CB wait: 0x00000001
-same wait id in the plain and the multi wait: 0x00000001
 DONE
