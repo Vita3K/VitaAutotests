@@ -1,0 +1,12 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+color: scenes: 0x00000000
+color: red pixels in the first rows: 0x00000000
+color: green pixels in the first rows: 0x00000800
+stencil: scenes: 0x00000000
+stencil: pixels with the color: 0x00000800
+stencil: pixels with the first stencil: 0x00000000
+stencil: pixels with the last stencil: 0x00000000
+DONE
