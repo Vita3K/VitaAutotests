@@ -1,0 +1,14 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the sample program: 0x00000000
+smaller later: clear the lower surface: 0x00000000
+smaller later: clear the whole surface: 0x00000000
+smaller later: clear the small surface: 0x00000000
+smaller later: sample the lower surface: 0x00000000
+smaller later: pixels equal to the second color: 0x00002000
+larger than target: clear the lower surface: 0x00000000
+larger than target: clear the half of the whole surface: 0x00000000
+larger than target: sample the whole surface: 0x00000000
+larger than target: upper pixels equal to the second color: 0x00002000
+larger than target: lower pixels equal to the first color: 0x00002000
+DONE

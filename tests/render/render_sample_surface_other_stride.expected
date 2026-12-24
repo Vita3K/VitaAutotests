@@ -1,0 +1,11 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the texture program: 0x00000000
+set up the textures: 0x00000000
+clear the surfaces: 0x00000000
+sample, clear and sample again: 0x00000000
+sampled full layout: blue pixels in even rows: 0x00000800
+sampled full layout: red pixels in odd rows: 0x00000800
+sampled strided layout: blue pixels: 0x00000800
+sampled strided layout, after the clear: green pixels: 0x00000800
+DONE

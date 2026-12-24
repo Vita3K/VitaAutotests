@@ -1,0 +1,38 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+make the color program: 0x00000000
+make the texture program: 0x00000000
+allocate the surface memory: 0x00000000
+allocate the output memory: 0x00000000
+linear: draw the blocks: 0x00000000
+linear 32x32 at (48, 80): texture: 0x00000000
+linear 32x32 at (48, 80): output and target: 0x00000000
+linear 32x32 at (48, 80): scene: 0x00000000
+linear 32x32 at (48, 80): right pixels: 0x00000400
+tiled: draw the blocks: 0x00000000
+tiled 128x32 at (0, 64): texture: 0x00000000
+tiled 128x32 at (0, 64): output and target: 0x00000000
+tiled 128x32 at (0, 64): scene: 0x00000000
+tiled 128x32 at (0, 64): right pixels: 0x00001000
+tiled 32x32 at (64, 32): texture: 0x00000000
+tiled 32x32 at (64, 32): output and target: 0x00000000
+tiled 32x32 at (64, 32): scene: 0x00000000
+tiled 32x32 at (64, 32): right pixels: 0x00000400
+swizzled: draw the blocks: 0x00000000
+swizzled 64x64 at (0, 0): texture: 0x00000000
+swizzled 64x64 at (0, 0): output and target: 0x00000000
+swizzled 64x64 at (0, 0): scene: 0x00000000
+swizzled 64x64 at (0, 0): right pixels: 0x00001000
+swizzled 64x64 at (0, 64): texture: 0x00000000
+swizzled 64x64 at (0, 64): output and target: 0x00000000
+swizzled 64x64 at (0, 64): scene: 0x00000000
+swizzled 64x64 at (0, 64): right pixels: 0x00001000
+swizzled 64x64 at (64, 0): texture: 0x00000000
+swizzled 64x64 at (64, 0): output and target: 0x00000000
+swizzled 64x64 at (64, 0): scene: 0x00000000
+swizzled 64x64 at (64, 0): right pixels: 0x00001000
+swizzled 64x64 at (64, 64): texture: 0x00000000
+swizzled 64x64 at (64, 64): output and target: 0x00000000
+swizzled 64x64 at (64, 64): scene: 0x00000000
+swizzled 64x64 at (64, 64): right pixels: 0x00001000
+DONE

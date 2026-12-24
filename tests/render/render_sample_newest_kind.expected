@@ -1,0 +1,22 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+make the color program: 0x00000000
+make the texture program: 0x00000000
+color then stencil, 0xFF then 0: set up the surfaces: 0x00000000
+color then stencil, 0xFF then 0: scenes: 0x00000000
+color then stencil, 0xFF then 0: output pixels of the last value: 0x00001000
+color then stencil, 0xFF then 0: bytes in memory of the last value: 0x00001000
+stencil then color, 0xFF then 0: set up the surfaces: 0x00000000
+stencil then color, 0xFF then 0: scenes: 0x00000000
+stencil then color, 0xFF then 0: output pixels of the last value: 0x00001000
+stencil then color, 0xFF then 0: bytes in memory of the last value: 0x00001000
+color then stencil, 0 then 0xFF: set up the surfaces: 0x00000000
+color then stencil, 0 then 0xFF: scenes: 0x00000000
+color then stencil, 0 then 0xFF: output pixels of the last value: 0x00001000
+color then stencil, 0 then 0xFF: bytes in memory of the last value: 0x00001000
+stencil then color, 0 then 0xFF: set up the surfaces: 0x00000000
+stencil then color, 0 then 0xFF: scenes: 0x00000000
+stencil then color, 0 then 0xFF: output pixels of the last value: 0x00001000
+stencil then color, 0 then 0xFF: bytes in memory of the last value: 0x00001000
+DONE

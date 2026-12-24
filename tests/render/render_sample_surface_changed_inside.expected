@@ -1,0 +1,18 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the sample program: 0x00000000
+big then small: clear the big surface: 0x00000000
+big then small: clear the small surface: 0x00000000
+big then small: sample the big surface: 0x00000000
+big then small: big inside, pixels equal to the second color: 0x00000800
+big then small: big around, pixels equal to the first color: 0x00003800
+big then small: sample the small surface: 0x00000000
+big then small: small, pixels equal to the second color: 0x00000800
+big then small: clear the big surface to the third color: 0x00000000
+big then small: sample the small surface again: 0x00000000
+big then small: small after the third color, pixels equal to the third color: 0x00000800
+small then big: clear the small surface: 0x00000000
+small then big: clear the big surface: 0x00000000
+small then big: sample the small surface: 0x00000000
+small then big: small, pixels equal to the third color: 0x00000800
+DONE
