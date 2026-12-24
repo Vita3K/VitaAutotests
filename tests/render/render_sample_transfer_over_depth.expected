@@ -35,4 +35,7 @@ two copies: green pixels: 0x00001000
 two fills, texture of the first half: scenes: 0x00000000
 two fills, texture of the first half: red pixels: 0x00000000
 two fills, texture of the first half: green pixels: 0x00000800
+two fills, scene between: scenes: 0x00000000
+two fills, scene between: red pixels: 0x00000000
+two fills, scene between: green pixels: 0x00001000
 DONE
