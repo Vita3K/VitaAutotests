@@ -1,0 +1,61 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+S8D24, store: scenes: 0x00000000
+S8D24, store: depths of the large rectangle: 0x00000C00
+S8D24, store: depths of the small rectangle: 0x00000400
+S8D24, store, then no store: scenes: 0x00000000
+S8D24, store, then no store: depths of the large rectangle: 0x00000C00
+S8D24, store, then no store: depths of the small rectangle: 0x00000400
+S8D24, store, then load and no store: scenes: 0x00000000
+S8D24, store, then load and no store: depths of the large rectangle: 0x00000C00
+S8D24, store, then load and no store: depths of the small rectangle: 0x00000400
+S8D24, store, then store another: scenes: 0x00000000
+S8D24, store, then store another: depths of the large rectangle: 0x00000C00
+S8D24, store, then store another: depths of the small rectangle: 0x00000400
+S8D24, no store, then store: scenes: 0x00000000
+S8D24, no store, then store: depths of the large rectangle: 0x00000C00
+S8D24, no store, then store: depths of the small rectangle: 0x00000400
+S8D24, store, then color: scenes: 0x00000000
+S8D24, store, then color: depths of the large rectangle: 0x00000000
+S8D24, store, then color: depths of the small rectangle: 0x00000000
+S8D24, color, then store: scenes: 0x00000000
+S8D24, color, then store: depths of the large rectangle: 0x00000C00
+S8D24, color, then store: depths of the small rectangle: 0x00000400
+DF32_S8, store: scenes: 0x00000000
+DF32_S8, store: depths of the large rectangle: 0x00000C00
+DF32_S8, store: depths of the small rectangle: 0x00000400
+DF32_S8, store: stencils of the large rectangle: 0x00000C00
+DF32_S8, store: stencils of the small rectangle: 0x00000400
+DF32_S8, store, then no store: scenes: 0x00000000
+DF32_S8, store, then no store: depths of the large rectangle: 0x00000C00
+DF32_S8, store, then no store: depths of the small rectangle: 0x00000400
+DF32_S8, store, then no store: stencils of the large rectangle: 0x00000C00
+DF32_S8, store, then no store: stencils of the small rectangle: 0x00000400
+DF32_S8, store, then load and no store: scenes: 0x00000000
+DF32_S8, store, then load and no store: depths of the large rectangle: 0x00000C00
+DF32_S8, store, then load and no store: depths of the small rectangle: 0x00000400
+DF32_S8, store, then load and no store: stencils of the large rectangle: 0x00000C00
+DF32_S8, store, then load and no store: stencils of the small rectangle: 0x00000400
+DF32_S8, store, then store another: scenes: 0x00000000
+DF32_S8, store, then store another: depths of the large rectangle: 0x00000C00
+DF32_S8, store, then store another: depths of the small rectangle: 0x00000400
+DF32_S8, store, then store another: stencils of the large rectangle: 0x00000C00
+DF32_S8, store, then store another: stencils of the small rectangle: 0x00000400
+DF32_S8, no store, then store: scenes: 0x00000000
+DF32_S8, no store, then store: depths of the large rectangle: 0x00000C00
+DF32_S8, no store, then store: depths of the small rectangle: 0x00000400
+DF32_S8, no store, then store: stencils of the large rectangle: 0x00000C00
+DF32_S8, no store, then store: stencils of the small rectangle: 0x00000400
+DF32_S8, store, then color: scenes: 0x00000000
+DF32_S8, store, then color: depths of the large rectangle: 0x00000000
+DF32_S8, store, then color: depths of the small rectangle: 0x00000000
+DF32_S8, store, then color: stencils of the large rectangle: 0x00000C00
+DF32_S8, store, then color: stencils of the small rectangle: 0x00000400
+DF32_S8, color, then store: scenes: 0x00000000
+DF32_S8, color, then store: depths of the large rectangle: 0x00000C00
+DF32_S8, color, then store: depths of the small rectangle: 0x00000400
+DF32_S8, color, then store: stencils of the large rectangle: 0x00000C00
+DF32_S8, color, then store: stencils of the small rectangle: 0x00000400
+DONE
