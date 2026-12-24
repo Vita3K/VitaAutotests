@@ -1,0 +1,545 @@
+set up rendering: 0x00000000
+make the render target: 0x00000000
+make the texture memory: 0x00000000
+make the F16 surface memory: 0x00000000
+make the F10 surface memory: 0x00000000
+init the texture: 0x00000000
+set the texture U wrap: 0x00000000
+make the texture program: 0x00000000
+F16 copy: init: 0x00000000
+F16 copy: render: 0x00000000
+F16 copy: texels changed, of 65536: 0x00000000
+F10: init: 0x00000000
+F10: render: 0x00000000
+F10 R of half 0000: 0x00000000
+F10 R of half 0020: 0x00000001
+F10 R of half 03FF: 0x0000001F
+F10 R hash of halves 0000 to 03FF: 0x5D1F2FC5
+F10 R of half 0400: 0x00000020
+F10 R of half 0420: 0x00000021
+F10 R of half 07FF: 0x0000003F
+F10 R hash of halves 0400 to 07FF: 0x02A7CBC5
+F10 R of half 0800: 0x00000040
+F10 R of half 0820: 0x00000041
+F10 R of half 0BFF: 0x0000005F
+F10 R hash of halves 0800 to 0BFF: 0x447FB9C5
+F10 R of half 0C00: 0x00000060
+F10 R of half 0C20: 0x00000061
+F10 R of half 0FFF: 0x0000007F
+F10 R hash of halves 0C00 to 0FFF: 0xE71EB9C5
+F10 R of half 1000: 0x00000080
+F10 R of half 1020: 0x00000081
+F10 R of half 13FF: 0x0000009F
+F10 R hash of halves 1000 to 13FF: 0x95B8E1C5
+F10 R of half 1400: 0x000000A0
+F10 R of half 1420: 0x000000A1
+F10 R of half 17FF: 0x000000BF
+F10 R hash of halves 1400 to 17FF: 0x35DF55C5
+F10 R of half 1800: 0x000000C0
+F10 R of half 1820: 0x000000C1
+F10 R of half 1BFF: 0x000000DF
+F10 R hash of halves 1800 to 1BFF: 0xFA22F1C5
+F10 R of half 1C00: 0x000000E0
+F10 R of half 1C20: 0x000000E1
+F10 R of half 1FFF: 0x000000FF
+F10 R hash of halves 1C00 to 1FFF: 0xD7984FC5
+F10 R of half 2000: 0x00000100
+F10 R of half 2020: 0x00000101
+F10 R of half 23FF: 0x0000011F
+F10 R hash of halves 2000 to 23FF: 0x59C3E7C5
+F10 R of half 2400: 0x00000120
+F10 R of half 2420: 0x00000121
+F10 R of half 27FF: 0x0000013F
+F10 R hash of halves 2400 to 27FF: 0x27E653C5
+F10 R of half 2800: 0x00000140
+F10 R of half 2820: 0x00000141
+F10 R of half 2BFF: 0x0000015F
+F10 R hash of halves 2800 to 2BFF: 0xD8F87FC5
+F10 R of half 2C00: 0x00000160
+F10 R of half 2C20: 0x00000161
+F10 R of half 2FFF: 0x0000017F
+F10 R hash of halves 2C00 to 2FFF: 0x7E2D0DC5
+F10 R of half 3000: 0x00000180
+F10 R of half 3020: 0x00000181
+F10 R of half 33FF: 0x0000019F
+F10 R hash of halves 3000 to 33FF: 0x7F8819C5
+F10 R of half 3400: 0x000001A0
+F10 R of half 3420: 0x000001A1
+F10 R of half 37FF: 0x000001BF
+F10 R hash of halves 3400 to 37FF: 0x15BB5DC5
+F10 R of half 3800: 0x000001C0
+F10 R of half 3820: 0x000001C1
+F10 R of half 3BFF: 0x000001DF
+F10 R hash of halves 3800 to 3BFF: 0x1659DFC5
+F10 R of half 3C00: 0x000001E0
+F10 R of half 3C20: 0x000001E1
+F10 R of half 3FFF: 0x000001FF
+F10 R hash of halves 3C00 to 3FFF: 0xC1CC27C5
+F10 R of half 4000: 0x00000200
+F10 R of half 4020: 0x00000201
+F10 R of half 43FF: 0x0000021F
+F10 R hash of halves 4000 to 43FF: 0xED6883C5
+F10 R of half 4400: 0x00000220
+F10 R of half 4420: 0x00000221
+F10 R of half 47FF: 0x0000023F
+F10 R hash of halves 4400 to 47FF: 0x2889C3C5
+F10 R of half 4800: 0x00000240
+F10 R of half 4820: 0x00000241
+F10 R of half 4BFF: 0x0000025F
+F10 R hash of halves 4800 to 4BFF: 0x40C045C5
+F10 R of half 4C00: 0x00000260
+F10 R of half 4C20: 0x00000261
+F10 R of half 4FFF: 0x0000027F
+F10 R hash of halves 4C00 to 4FFF: 0x83C13DC5
+F10 R of half 5000: 0x00000280
+F10 R of half 5020: 0x00000281
+F10 R of half 53FF: 0x0000029F
+F10 R hash of halves 5000 to 53FF: 0x5A5E89C5
+F10 R of half 5400: 0x000002A0
+F10 R of half 5420: 0x000002A1
+F10 R of half 57FF: 0x000002BF
+F10 R hash of halves 5400 to 57FF: 0xD97C21C5
+F10 R of half 5800: 0x000002C0
+F10 R of half 5820: 0x000002C1
+F10 R of half 5BFF: 0x000002DF
+F10 R hash of halves 5800 to 5BFF: 0xB6973DC5
+F10 R of half 5C00: 0x000002E0
+F10 R of half 5C20: 0x000002E1
+F10 R of half 5FFF: 0x000002FF
+F10 R hash of halves 5C00 to 5FFF: 0x86460BC5
+F10 R of half 6000: 0x00000300
+F10 R of half 6020: 0x00000301
+F10 R of half 63FF: 0x0000031F
+F10 R hash of halves 6000 to 63FF: 0xEC7023C5
+F10 R of half 6400: 0x00000320
+F10 R of half 6420: 0x00000321
+F10 R of half 67FF: 0x0000033F
+F10 R hash of halves 6400 to 67FF: 0x0043BBC5
+F10 R of half 6800: 0x00000340
+F10 R of half 6820: 0x00000341
+F10 R of half 6BFF: 0x0000035F
+F10 R hash of halves 6800 to 6BFF: 0x6036A7C5
+F10 R of half 6C00: 0x00000360
+F10 R of half 6C20: 0x00000361
+F10 R of half 6FFF: 0x0000037F
+F10 R hash of halves 6C00 to 6FFF: 0x6ADF09C5
+F10 R of half 7000: 0x00000380
+F10 R of half 7020: 0x00000381
+F10 R of half 73FF: 0x0000039F
+F10 R hash of halves 7000 to 73FF: 0x7E9951C5
+F10 R of half 7400: 0x000003A0
+F10 R of half 7420: 0x000003A1
+F10 R of half 77FF: 0x000003BF
+F10 R hash of halves 7400 to 77FF: 0x2119A9C5
+F10 R of half 7800: 0x000003C0
+F10 R of half 7820: 0x000003C1
+F10 R of half 7BFF: 0x000003DF
+F10 R hash of halves 7800 to 7BFF: 0xC88C07C5
+F10 R of half 7C00: 0x000003E0
+F10 R of half 7C20: 0x000003E1
+F10 R of half 7FFF: 0x000003FF
+F10 R hash of halves 7C00 to 7FFF: 0x554019C4
+F10 R of half 8000: 0x00000000
+F10 R of half 8020: 0x00000000
+F10 R of half 83FF: 0x00000000
+F10 R hash of halves 8000 to 83FF: 0x1F116DC5
+F10 R of half 8400: 0x00000000
+F10 R of half 8420: 0x00000000
+F10 R of half 87FF: 0x00000000
+F10 R hash of halves 8400 to 87FF: 0x1F116DC5
+F10 R of half 8800: 0x00000000
+F10 R of half 8820: 0x00000000
+F10 R of half 8BFF: 0x00000000
+F10 R hash of halves 8800 to 8BFF: 0x1F116DC5
+F10 R of half 8C00: 0x00000000
+F10 R of half 8C20: 0x00000000
+F10 R of half 8FFF: 0x00000000
+F10 R hash of halves 8C00 to 8FFF: 0x1F116DC5
+F10 R of half 9000: 0x00000000
+F10 R of half 9020: 0x00000000
+F10 R of half 93FF: 0x00000000
+F10 R hash of halves 9000 to 93FF: 0x1F116DC5
+F10 R of half 9400: 0x00000000
+F10 R of half 9420: 0x00000000
+F10 R of half 97FF: 0x00000000
+F10 R hash of halves 9400 to 97FF: 0x1F116DC5
+F10 R of half 9800: 0x00000000
+F10 R of half 9820: 0x00000000
+F10 R of half 9BFF: 0x00000000
+F10 R hash of halves 9800 to 9BFF: 0x1F116DC5
+F10 R of half 9C00: 0x00000000
+F10 R of half 9C20: 0x00000000
+F10 R of half 9FFF: 0x00000000
+F10 R hash of halves 9C00 to 9FFF: 0x1F116DC5
+F10 R of half A000: 0x00000000
+F10 R of half A020: 0x00000000
+F10 R of half A3FF: 0x00000000
+F10 R hash of halves A000 to A3FF: 0x1F116DC5
+F10 R of half A400: 0x00000000
+F10 R of half A420: 0x00000000
+F10 R of half A7FF: 0x00000000
+F10 R hash of halves A400 to A7FF: 0x1F116DC5
+F10 R of half A800: 0x00000000
+F10 R of half A820: 0x00000000
+F10 R of half ABFF: 0x00000000
+F10 R hash of halves A800 to ABFF: 0x1F116DC5
+F10 R of half AC00: 0x00000000
+F10 R of half AC20: 0x00000000
+F10 R of half AFFF: 0x00000000
+F10 R hash of halves AC00 to AFFF: 0x1F116DC5
+F10 R of half B000: 0x00000000
+F10 R of half B020: 0x00000000
+F10 R of half B3FF: 0x00000000
+F10 R hash of halves B000 to B3FF: 0x1F116DC5
+F10 R of half B400: 0x00000000
+F10 R of half B420: 0x00000000
+F10 R of half B7FF: 0x00000000
+F10 R hash of halves B400 to B7FF: 0x1F116DC5
+F10 R of half B800: 0x00000000
+F10 R of half B820: 0x00000000
+F10 R of half BBFF: 0x00000000
+F10 R hash of halves B800 to BBFF: 0x1F116DC5
+F10 R of half BC00: 0x00000000
+F10 R of half BC20: 0x00000000
+F10 R of half BFFF: 0x00000000
+F10 R hash of halves BC00 to BFFF: 0x1F116DC5
+F10 R of half C000: 0x00000000
+F10 R of half C020: 0x00000000
+F10 R of half C3FF: 0x00000000
+F10 R hash of halves C000 to C3FF: 0x1F116DC5
+F10 R of half C400: 0x00000000
+F10 R of half C420: 0x00000000
+F10 R of half C7FF: 0x00000000
+F10 R hash of halves C400 to C7FF: 0x1F116DC5
+F10 R of half C800: 0x00000000
+F10 R of half C820: 0x00000000
+F10 R of half CBFF: 0x00000000
+F10 R hash of halves C800 to CBFF: 0x1F116DC5
+F10 R of half CC00: 0x00000000
+F10 R of half CC20: 0x00000000
+F10 R of half CFFF: 0x00000000
+F10 R hash of halves CC00 to CFFF: 0x1F116DC5
+F10 R of half D000: 0x00000000
+F10 R of half D020: 0x00000000
+F10 R of half D3FF: 0x00000000
+F10 R hash of halves D000 to D3FF: 0x1F116DC5
+F10 R of half D400: 0x00000000
+F10 R of half D420: 0x00000000
+F10 R of half D7FF: 0x00000000
+F10 R hash of halves D400 to D7FF: 0x1F116DC5
+F10 R of half D800: 0x00000000
+F10 R of half D820: 0x00000000
+F10 R of half DBFF: 0x00000000
+F10 R hash of halves D800 to DBFF: 0x1F116DC5
+F10 R of half DC00: 0x00000000
+F10 R of half DC20: 0x00000000
+F10 R of half DFFF: 0x00000000
+F10 R hash of halves DC00 to DFFF: 0x1F116DC5
+F10 R of half E000: 0x00000000
+F10 R of half E020: 0x00000000
+F10 R of half E3FF: 0x00000000
+F10 R hash of halves E000 to E3FF: 0x1F116DC5
+F10 R of half E400: 0x00000000
+F10 R of half E420: 0x00000000
+F10 R of half E7FF: 0x00000000
+F10 R hash of halves E400 to E7FF: 0x1F116DC5
+F10 R of half E800: 0x00000000
+F10 R of half E820: 0x00000000
+F10 R of half EBFF: 0x00000000
+F10 R hash of halves E800 to EBFF: 0x1F116DC5
+F10 R of half EC00: 0x00000000
+F10 R of half EC20: 0x00000000
+F10 R of half EFFF: 0x00000000
+F10 R hash of halves EC00 to EFFF: 0x1F116DC5
+F10 R of half F000: 0x00000000
+F10 R of half F020: 0x00000000
+F10 R of half F3FF: 0x00000000
+F10 R hash of halves F000 to F3FF: 0x1F116DC5
+F10 R of half F400: 0x00000000
+F10 R of half F420: 0x00000000
+F10 R of half F7FF: 0x00000000
+F10 R hash of halves F400 to F7FF: 0x1F116DC5
+F10 R of half F800: 0x00000000
+F10 R of half F820: 0x00000000
+F10 R of half FBFF: 0x00000000
+F10 R hash of halves F800 to FBFF: 0x1F116DC5
+F10 R of half FC00: 0x00000000
+F10 R of half FC20: 0x00000000
+F10 R of half FFFF: 0x00000000
+F10 R hash of halves FC00 to FFFF: 0x1F116DC5
+F10 R of half 7C01: 0x000003E1
+F10 R of half 7C40: 0x000003E3
+F10 positive NaN halves not stored as their top mantissa bits with bit 0 set, of 1023: 0x00000000
+F10 G values that differ from R of the same half, of 65536: 0x00000000
+F10 B values that differ from R of the same half, of 65536: 0x00000000
+F10 A of half 0000: 0x00000000
+F10 A changes at half 3400: 0x00000001
+F10 A changes at half 3800: 0x00000002
+F10 A changes at half 3A00: 0x00000003
+F10 A changes at half 7C01: 0x00000000
+F10 A of half 8000: 0x00000000
+make the clearing program: 0x00000000
+make the adding program: 0x00000000
+F10 added twice in one scene: init: 0x00000000
+F10 added twice in one scene: render: 0x00000000
+F10 added twice in one scene: R of half 03FF: 0x00000038
+F10 added twice in one scene: R hash of halves 0000 to 03FF: 0x450B92C5
+F10 added twice in one scene: R of half 07FF: 0x0000005C
+F10 added twice in one scene: R hash of halves 0400 to 07FF: 0x6DAFE445
+F10 added twice in one scene: R of half 0BFF: 0x0000007C
+F10 added twice in one scene: R hash of halves 0800 to 0BFF: 0xF006E9C5
+F10 added twice in one scene: R of half 0FFF: 0x0000009C
+F10 added twice in one scene: R hash of halves 0C00 to 0FFF: 0x8AEB91C5
+F10 added twice in one scene: R of half 13FF: 0x000000BC
+F10 added twice in one scene: R hash of halves 1000 to 13FF: 0x69FE7E45
+F10 added twice in one scene: R of half 17FF: 0x000000DC
+F10 added twice in one scene: R hash of halves 1400 to 17FF: 0x048CDA45
+F10 added twice in one scene: R of half 1BFF: 0x000000FC
+F10 added twice in one scene: R hash of halves 1800 to 1BFF: 0xE09F09C5
+F10 added twice in one scene: R of half 1FFF: 0x0000011C
+F10 added twice in one scene: R hash of halves 1C00 to 1FFF: 0x9854BCC5
+F10 added twice in one scene: R of half 23FF: 0x0000013C
+F10 added twice in one scene: R hash of halves 2000 to 23FF: 0x5A9DB745
+F10 added twice in one scene: R of half 27FF: 0x0000015C
+F10 added twice in one scene: R hash of halves 2400 to 27FF: 0xB0560245
+F10 added twice in one scene: R of half 2BFF: 0x0000017C
+F10 added twice in one scene: R hash of halves 2800 to 2BFF: 0x50060DC5
+F10 added twice in one scene: R of half 2FFF: 0x0000019C
+F10 added twice in one scene: R hash of halves 2C00 to 2FFF: 0xFA2221C5
+F10 added twice in one scene: R of half 33FF: 0x000001BC
+F10 added twice in one scene: R hash of halves 3000 to 33FF: 0xDCC7CA45
+F10 added twice in one scene: R of half 37FF: 0x000001DC
+F10 added twice in one scene: R hash of halves 3400 to 37FF: 0xB9D47445
+F10 added twice in one scene: R of half 3BFF: 0x000001FC
+F10 added twice in one scene: R hash of halves 3800 to 3BFF: 0x866031C5
+F10 added twice in one scene: R of half 3FFF: 0x0000021C
+F10 added twice in one scene: R hash of halves 3C00 to 3FFF: 0x4BCFB6C5
+F10 added twice in one scene: R of half 43FF: 0x0000023C
+F10 added twice in one scene: R hash of halves 4000 to 43FF: 0x9D213145
+F10 added twice in one scene: R of half 47FF: 0x0000025C
+F10 added twice in one scene: R hash of halves 4400 to 47FF: 0x9E158045
+F10 added twice in one scene: R of half 4BFF: 0x0000027C
+F10 added twice in one scene: R hash of halves 4800 to 4BFF: 0xEA5205C5
+F10 added twice in one scene: R of half 4FFF: 0x0000029C
+F10 added twice in one scene: R hash of halves 4C00 to 4FFF: 0xAEA2DDC5
+F10 added twice in one scene: R of half 53FF: 0x000002BC
+F10 added twice in one scene: R hash of halves 5000 to 53FF: 0xD02FF245
+F10 added twice in one scene: R of half 57FF: 0x000002DC
+F10 added twice in one scene: R hash of halves 5400 to 57FF: 0x5102CE45
+F10 added twice in one scene: R of half 5BFF: 0x000002FC
+F10 added twice in one scene: R hash of halves 5800 to 5BFF: 0x610379C5
+F10 added twice in one scene: R of half 5FFF: 0x0000031C
+F10 added twice in one scene: R hash of halves 5C00 to 5FFF: 0x364464C5
+F10 added twice in one scene: R of half 63FF: 0x0000033C
+F10 added twice in one scene: R hash of halves 6000 to 63FF: 0xF34F2745
+F10 added twice in one scene: R of half 67FF: 0x0000035C
+F10 added twice in one scene: R hash of halves 6400 to 67FF: 0x025A6A45
+F10 added twice in one scene: R of half 6BFF: 0x0000037C
+F10 added twice in one scene: R hash of halves 6800 to 6BFF: 0xB76111C5
+F10 added twice in one scene: R of half 6FFF: 0x0000039C
+F10 added twice in one scene: R hash of halves 6C00 to 6FFF: 0x8DBAFDC5
+F10 added twice in one scene: R of half 73FF: 0x000003BC
+F10 added twice in one scene: R hash of halves 7000 to 73FF: 0x423BC645
+F10 added twice in one scene: R of half 77FF: 0x000003DC
+F10 added twice in one scene: R hash of halves 7400 to 77FF: 0x98712445
+F10 added twice in one scene: R of half 7BFF: 0x000003DF
+F10 added twice in one scene: R hash of halves 7800 to 7BFF: 0x99E151C5
+F10 added twice in one scene: R of half 7FFF: 0x000003FF
+F10 added twice in one scene: R hash of halves 7C00 to 7FFF: 0xB5BF51C5
+F10 added twice in one scene: R of half 83FF: 0x00000000
+F10 added twice in one scene: R hash of halves 8000 to 83FF: 0x1F116DC5
+F10 added twice in one scene: R of half 87FF: 0x00000000
+F10 added twice in one scene: R hash of halves 8400 to 87FF: 0x1F116DC5
+F10 added twice in one scene: R of half 8BFF: 0x00000000
+F10 added twice in one scene: R hash of halves 8800 to 8BFF: 0x1F116DC5
+F10 added twice in one scene: R of half 8FFF: 0x00000000
+F10 added twice in one scene: R hash of halves 8C00 to 8FFF: 0x1F116DC5
+F10 added twice in one scene: R of half 93FF: 0x00000000
+F10 added twice in one scene: R hash of halves 9000 to 93FF: 0x1F116DC5
+F10 added twice in one scene: R of half 97FF: 0x00000000
+F10 added twice in one scene: R hash of halves 9400 to 97FF: 0x1F116DC5
+F10 added twice in one scene: R of half 9BFF: 0x00000000
+F10 added twice in one scene: R hash of halves 9800 to 9BFF: 0x1F116DC5
+F10 added twice in one scene: R of half 9FFF: 0x00000000
+F10 added twice in one scene: R hash of halves 9C00 to 9FFF: 0x1F116DC5
+F10 added twice in one scene: R of half A3FF: 0x00000000
+F10 added twice in one scene: R hash of halves A000 to A3FF: 0x1F116DC5
+F10 added twice in one scene: R of half A7FF: 0x00000000
+F10 added twice in one scene: R hash of halves A400 to A7FF: 0x1F116DC5
+F10 added twice in one scene: R of half ABFF: 0x00000000
+F10 added twice in one scene: R hash of halves A800 to ABFF: 0x1F116DC5
+F10 added twice in one scene: R of half AFFF: 0x00000000
+F10 added twice in one scene: R hash of halves AC00 to AFFF: 0x1F116DC5
+F10 added twice in one scene: R of half B3FF: 0x00000000
+F10 added twice in one scene: R hash of halves B000 to B3FF: 0x1F116DC5
+F10 added twice in one scene: R of half B7FF: 0x00000000
+F10 added twice in one scene: R hash of halves B400 to B7FF: 0x1F116DC5
+F10 added twice in one scene: R of half BBFF: 0x00000000
+F10 added twice in one scene: R hash of halves B800 to BBFF: 0x1F116DC5
+F10 added twice in one scene: R of half BFFF: 0x00000000
+F10 added twice in one scene: R hash of halves BC00 to BFFF: 0x1F116DC5
+F10 added twice in one scene: R of half C3FF: 0x00000000
+F10 added twice in one scene: R hash of halves C000 to C3FF: 0x1F116DC5
+F10 added twice in one scene: R of half C7FF: 0x00000000
+F10 added twice in one scene: R hash of halves C400 to C7FF: 0x1F116DC5
+F10 added twice in one scene: R of half CBFF: 0x00000000
+F10 added twice in one scene: R hash of halves C800 to CBFF: 0x1F116DC5
+F10 added twice in one scene: R of half CFFF: 0x00000000
+F10 added twice in one scene: R hash of halves CC00 to CFFF: 0x1F116DC5
+F10 added twice in one scene: R of half D3FF: 0x00000000
+F10 added twice in one scene: R hash of halves D000 to D3FF: 0x1F116DC5
+F10 added twice in one scene: R of half D7FF: 0x00000000
+F10 added twice in one scene: R hash of halves D400 to D7FF: 0x1F116DC5
+F10 added twice in one scene: R of half DBFF: 0x00000000
+F10 added twice in one scene: R hash of halves D800 to DBFF: 0x1F116DC5
+F10 added twice in one scene: R of half DFFF: 0x00000000
+F10 added twice in one scene: R hash of halves DC00 to DFFF: 0x1F116DC5
+F10 added twice in one scene: R of half E3FF: 0x00000000
+F10 added twice in one scene: R hash of halves E000 to E3FF: 0x1F116DC5
+F10 added twice in one scene: R of half E7FF: 0x00000000
+F10 added twice in one scene: R hash of halves E400 to E7FF: 0x1F116DC5
+F10 added twice in one scene: R of half EBFF: 0x00000000
+F10 added twice in one scene: R hash of halves E800 to EBFF: 0x1F116DC5
+F10 added twice in one scene: R of half EFFF: 0x00000000
+F10 added twice in one scene: R hash of halves EC00 to EFFF: 0x1F116DC5
+F10 added twice in one scene: R of half F3FF: 0x00000000
+F10 added twice in one scene: R hash of halves F000 to F3FF: 0x1F116DC5
+F10 added twice in one scene: R of half F7FF: 0x00000000
+F10 added twice in one scene: R hash of halves F400 to F7FF: 0x1F116DC5
+F10 added twice in one scene: R of half FBFF: 0x00000000
+F10 added twice in one scene: R hash of halves F800 to FBFF: 0x1F116DC5
+F10 added twice in one scene: R of half FFFF: 0x000003FF
+F10 added twice in one scene: R hash of halves FC00 to FFFF: 0xB5BF51C5
+F10 added once: init: 0x00000000
+F10 added once: render: 0x00000000
+F10 added moved in a second scene: init: 0x00000000
+F10 added moved in a second scene: render: 0x00000000
+F10 added in two scenes: R of half 03FF: 0x00000037
+F10 added in two scenes: R hash of halves 0000 to 03FF: 0x4B179045
+F10 added in two scenes: R of half 07FF: 0x0000005B
+F10 added in two scenes: R hash of halves 0400 to 07FF: 0x878B9245
+F10 added in two scenes: R of half 0BFF: 0x0000007B
+F10 added in two scenes: R hash of halves 0800 to 0BFF: 0xC5D42445
+F10 added in two scenes: R of half 0FFF: 0x0000009B
+F10 added in two scenes: R hash of halves 0C00 to 0FFF: 0xD4F6B845
+F10 added in two scenes: R of half 13FF: 0x000000BB
+F10 added in two scenes: R hash of halves 1000 to 13FF: 0xB5E01045
+F10 added in two scenes: R of half 17FF: 0x000000DB
+F10 added in two scenes: R hash of halves 1400 to 17FF: 0xD0671045
+F10 added in two scenes: R of half 1BFF: 0x000000FB
+F10 added in two scenes: R hash of halves 1800 to 1BFF: 0xF65B7645
+F10 added in two scenes: R of half 1FFF: 0x0000011B
+F10 added in two scenes: R hash of halves 1C00 to 1FFF: 0x21A99A45
+F10 added in two scenes: R of half 23FF: 0x0000013B
+F10 added in two scenes: R hash of halves 2000 to 23FF: 0xEC39BE45
+F10 added in two scenes: R of half 27FF: 0x0000015B
+F10 added in two scenes: R hash of halves 2400 to 27FF: 0xCBFB5E45
+F10 added in two scenes: R of half 2BFF: 0x0000017B
+F10 added in two scenes: R hash of halves 2800 to 2BFF: 0x4E3B0445
+F10 added in two scenes: R of half 2FFF: 0x0000019B
+F10 added in two scenes: R hash of halves 2C00 to 2FFF: 0x642E7045
+F10 added in two scenes: R of half 33FF: 0x000001BB
+F10 added in two scenes: R hash of halves 3000 to 33FF: 0x6F54F645
+F10 added in two scenes: R of half 37FF: 0x000001DB
+F10 added in two scenes: R hash of halves 3400 to 37FF: 0x24579845
+F10 added in two scenes: R of half 3BFF: 0x000001FB
+F10 added in two scenes: R hash of halves 3800 to 3BFF: 0x31658E45
+F10 added in two scenes: R of half 3FFF: 0x0000021B
+F10 added in two scenes: R hash of halves 3C00 to 3FFF: 0x36FBD645
+F10 added in two scenes: R of half 43FF: 0x0000023B
+F10 added in two scenes: R hash of halves 4000 to 43FF: 0xB4A6F445
+F10 added in two scenes: R of half 47FF: 0x0000025B
+F10 added in two scenes: R hash of halves 4400 to 47FF: 0x439BFE45
+F10 added in two scenes: R of half 4BFF: 0x0000027B
+F10 added in two scenes: R hash of halves 4800 to 4BFF: 0x2035CC45
+F10 added in two scenes: R of half 4FFF: 0x0000029B
+F10 added in two scenes: R hash of halves 4C00 to 4FFF: 0xAB47E845
+F10 added in two scenes: R of half 53FF: 0x000002BB
+F10 added in two scenes: R hash of halves 5000 to 53FF: 0xC5F84C45
+F10 added in two scenes: R of half 57FF: 0x000002DB
+F10 added in two scenes: R hash of halves 5400 to 57FF: 0x77FD7445
+F10 added in two scenes: R of half 5BFF: 0x000002FB
+F10 added in two scenes: R hash of halves 5800 to 5BFF: 0x5B40CA45
+F10 added in two scenes: R of half 5FFF: 0x0000031B
+F10 added in two scenes: R hash of halves 5C00 to 5FFF: 0x67B40245
+F10 added in two scenes: R of half 63FF: 0x0000033B
+F10 added in two scenes: R hash of halves 6000 to 63FF: 0xC7BBD645
+F10 added in two scenes: R of half 67FF: 0x0000035B
+F10 added in two scenes: R hash of halves 6400 to 67FF: 0x450D9A45
+F10 added in two scenes: R of half 6BFF: 0x0000037B
+F10 added in two scenes: R hash of halves 6800 to 6BFF: 0x3B463445
+F10 added in two scenes: R of half 6FFF: 0x0000039B
+F10 added in two scenes: R hash of halves 6C00 to 6FFF: 0xE7FCF045
+F10 added in two scenes: R of half 73FF: 0x000003BB
+F10 added in two scenes: R hash of halves 7000 to 73FF: 0x23719645
+F10 added in two scenes: R of half 77FF: 0x000003DB
+F10 added in two scenes: R hash of halves 7400 to 77FF: 0xC6F18445
+F10 added in two scenes: R of half 7BFF: 0x000003DF
+F10 added in two scenes: R hash of halves 7800 to 7BFF: 0x99E151C5
+F10 added in two scenes: R of half 7FFF: 0x000003FF
+F10 added in two scenes: R hash of halves 7C00 to 7FFF: 0xB5BF51C5
+F10 added in two scenes: R of half 83FF: 0x00000000
+F10 added in two scenes: R hash of halves 8000 to 83FF: 0x1F116DC5
+F10 added in two scenes: R of half 87FF: 0x00000000
+F10 added in two scenes: R hash of halves 8400 to 87FF: 0x1F116DC5
+F10 added in two scenes: R of half 8BFF: 0x00000000
+F10 added in two scenes: R hash of halves 8800 to 8BFF: 0x1F116DC5
+F10 added in two scenes: R of half 8FFF: 0x00000000
+F10 added in two scenes: R hash of halves 8C00 to 8FFF: 0x1F116DC5
+F10 added in two scenes: R of half 93FF: 0x00000000
+F10 added in two scenes: R hash of halves 9000 to 93FF: 0x1F116DC5
+F10 added in two scenes: R of half 97FF: 0x00000000
+F10 added in two scenes: R hash of halves 9400 to 97FF: 0x1F116DC5
+F10 added in two scenes: R of half 9BFF: 0x00000000
+F10 added in two scenes: R hash of halves 9800 to 9BFF: 0x1F116DC5
+F10 added in two scenes: R of half 9FFF: 0x00000000
+F10 added in two scenes: R hash of halves 9C00 to 9FFF: 0x1F116DC5
+F10 added in two scenes: R of half A3FF: 0x00000000
+F10 added in two scenes: R hash of halves A000 to A3FF: 0x1F116DC5
+F10 added in two scenes: R of half A7FF: 0x00000000
+F10 added in two scenes: R hash of halves A400 to A7FF: 0x1F116DC5
+F10 added in two scenes: R of half ABFF: 0x00000000
+F10 added in two scenes: R hash of halves A800 to ABFF: 0x1F116DC5
+F10 added in two scenes: R of half AFFF: 0x00000000
+F10 added in two scenes: R hash of halves AC00 to AFFF: 0x1F116DC5
+F10 added in two scenes: R of half B3FF: 0x00000000
+F10 added in two scenes: R hash of halves B000 to B3FF: 0x1F116DC5
+F10 added in two scenes: R of half B7FF: 0x00000000
+F10 added in two scenes: R hash of halves B400 to B7FF: 0x1F116DC5
+F10 added in two scenes: R of half BBFF: 0x00000000
+F10 added in two scenes: R hash of halves B800 to BBFF: 0x1F116DC5
+F10 added in two scenes: R of half BFFF: 0x00000000
+F10 added in two scenes: R hash of halves BC00 to BFFF: 0x1F116DC5
+F10 added in two scenes: R of half C3FF: 0x00000000
+F10 added in two scenes: R hash of halves C000 to C3FF: 0x1F116DC5
+F10 added in two scenes: R of half C7FF: 0x00000000
+F10 added in two scenes: R hash of halves C400 to C7FF: 0x1F116DC5
+F10 added in two scenes: R of half CBFF: 0x00000000
+F10 added in two scenes: R hash of halves C800 to CBFF: 0x1F116DC5
+F10 added in two scenes: R of half CFFF: 0x00000000
+F10 added in two scenes: R hash of halves CC00 to CFFF: 0x1F116DC5
+F10 added in two scenes: R of half D3FF: 0x00000000
+F10 added in two scenes: R hash of halves D000 to D3FF: 0x1F116DC5
+F10 added in two scenes: R of half D7FF: 0x00000000
+F10 added in two scenes: R hash of halves D400 to D7FF: 0x1F116DC5
+F10 added in two scenes: R of half DBFF: 0x00000000
+F10 added in two scenes: R hash of halves D800 to DBFF: 0x1F116DC5
+F10 added in two scenes: R of half DFFF: 0x00000000
+F10 added in two scenes: R hash of halves DC00 to DFFF: 0x1F116DC5
+F10 added in two scenes: R of half E3FF: 0x00000000
+F10 added in two scenes: R hash of halves E000 to E3FF: 0x1F116DC5
+F10 added in two scenes: R of half E7FF: 0x00000000
+F10 added in two scenes: R hash of halves E400 to E7FF: 0x1F116DC5
+F10 added in two scenes: R of half EBFF: 0x00000000
+F10 added in two scenes: R hash of halves E800 to EBFF: 0x1F116DC5
+F10 added in two scenes: R of half EFFF: 0x00000000
+F10 added in two scenes: R hash of halves EC00 to EFFF: 0x1F116DC5
+F10 added in two scenes: R of half F3FF: 0x00000000
+F10 added in two scenes: R hash of halves F000 to F3FF: 0x1F116DC5
+F10 added in two scenes: R of half F7FF: 0x00000000
+F10 added in two scenes: R hash of halves F400 to F7FF: 0x1F116DC5
+F10 added in two scenes: R of half FBFF: 0x00000000
+F10 added in two scenes: R hash of halves F800 to FBFF: 0x1F116DC5
+F10 added in two scenes: R of half FFFF: 0x000003FF
+F10 added in two scenes: R hash of halves FC00 to FFFF: 0xB5BF51C5
+DONE

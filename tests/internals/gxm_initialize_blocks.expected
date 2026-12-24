@@ -1,0 +1,18 @@
+the walks fit their block limit: 0x00000001
+initialize: 0x00000000
+added block 0: its type: 0x0C208060
+added block 0: its KiB: 0x00000400
+added block 0: the find gives a UID: 0x00000001
+added block 0: map it: 0x00000000
+the notification region's offset in added block 0: 0x00026420
+blocks the initialize adds: 0x00000001
+MiB the main free size drops by: 0x00000002
+MiB the CDRAM free size drops by: 0x00000010
+MiB the physically contiguous free size drops by: 0x00000000
+terminate: 0x00000000
+added blocks still there after it: 0x00000000
+the free sizes are back after it: 0x00000001
+initialize again: 0x00000000
+blocks it adds again at the same place: 0x00000001
+terminate again: 0x00000000
+DONE

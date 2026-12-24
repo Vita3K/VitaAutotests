@@ -1,0 +1,97 @@
+set up rendering: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+set up the color surface: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+store off, 0 fillers: set up the depth surface: 0x00000000
+store off, 0 fillers, count scene: begin scene: 0x00000000
+store off, 0 fillers, count scene: end scene: 0x00000000
+store off, 0 fillers, count scene: notification wait: 0x00000000
+store off, 0 fillers: blue pixels at the notification: 0x00000C00
+store off, 0 fillers: white pixels at the notification: 0x00000000
+store off, 0 fillers: green pixels at the notification: 0x00000400
+store off, 0 fillers: other pixels at the notification: 0x00000000
+store off, 0 fillers: changed depth words at the notification: 0x00000000
+store off, 0 fillers: notification value: 0x00000001
+store off, 0 fillers, pattern scene: begin scene: 0x00000000
+store off, 0 fillers, pattern scene: end scene: 0x00000000
+store off, 0 fillers, pattern scene: notification wait: 0x00000000
+store off, 0 fillers: color words with the pattern after the finish: 0x00001000
+store off, 0 fillers: depth words with the pattern after the finish: 0x00001000
+store off, 16000 fillers: set up the depth surface: 0x00000000
+store off, 16000 fillers, count scene: begin scene: 0x00000000
+store off, 16000 fillers, count scene: end scene: 0x00000000
+store off, 16000 fillers, count scene: notification wait: 0x00000000
+store off, 16000 fillers: blue pixels at the notification: 0x00000C00
+store off, 16000 fillers: white pixels at the notification: 0x00000400
+store off, 16000 fillers: green pixels at the notification: 0x00000000
+store off, 16000 fillers: other pixels at the notification: 0x00000000
+store off, 16000 fillers: changed depth words at the notification: 0x00001000
+store off, 16000 fillers: notification value: 0x00000003
+store off, 16000 fillers, pattern scene: begin scene: 0x00000000
+store off, 16000 fillers, pattern scene: end scene: 0x00000000
+store off, 16000 fillers, pattern scene: notification wait: 0x00000000
+store off, 16000 fillers: color words with the pattern after the finish: 0x00001000
+store off, 16000 fillers: depth words with the pattern after the finish: 0x00001000
+store off, 32000 fillers: set up the depth surface: 0x00000000
+store off, 32000 fillers, count scene: begin scene: 0x00000000
+store off, 32000 fillers, count scene: end scene: 0x00000000
+store off, 32000 fillers, count scene: notification wait: 0x00000000
+store off, 32000 fillers: blue pixels at the notification: 0x00000C00
+store off, 32000 fillers: white pixels at the notification: 0x00000400
+store off, 32000 fillers: green pixels at the notification: 0x00000000
+store off, 32000 fillers: other pixels at the notification: 0x00000000
+store off, 32000 fillers: changed depth words at the notification: 0x00001000
+store off, 32000 fillers: notification value: 0x00000005
+store off, 32000 fillers, pattern scene: begin scene: 0x00000000
+store off, 32000 fillers, pattern scene: end scene: 0x00000000
+store off, 32000 fillers, pattern scene: notification wait: 0x00000000
+store off, 32000 fillers: color words with the pattern after the finish: 0x00001000
+store off, 32000 fillers: depth words with the pattern after the finish: 0x00001000
+store on, 0 fillers: set up the depth surface: 0x00000000
+store on, 0 fillers, count scene: begin scene: 0x00000000
+store on, 0 fillers, count scene: end scene: 0x00000000
+store on, 0 fillers, count scene: notification wait: 0x00000000
+store on, 0 fillers: blue pixels at the notification: 0x00000C00
+store on, 0 fillers: white pixels at the notification: 0x00000000
+store on, 0 fillers: green pixels at the notification: 0x00000400
+store on, 0 fillers: other pixels at the notification: 0x00000000
+store on, 0 fillers: changed depth words at the notification: 0x00001000
+store on, 0 fillers: notification value: 0x00000007
+store on, 0 fillers, pattern scene: begin scene: 0x00000000
+store on, 0 fillers, pattern scene: end scene: 0x00000000
+store on, 0 fillers, pattern scene: notification wait: 0x00000000
+store on, 0 fillers: color words with the pattern after the finish: 0x00001000
+store on, 0 fillers: depth words with the pattern after the finish: 0x00001000
+store on, 16000 fillers: set up the depth surface: 0x00000000
+store on, 16000 fillers, count scene: begin scene: 0x00000000
+store on, 16000 fillers, count scene: end scene: 0x00000000
+store on, 16000 fillers, count scene: notification wait: 0x00000000
+store on, 16000 fillers: blue pixels at the notification: 0x00000C00
+store on, 16000 fillers: white pixels at the notification: 0x00000400
+store on, 16000 fillers: green pixels at the notification: 0x00000000
+store on, 16000 fillers: other pixels at the notification: 0x00000000
+store on, 16000 fillers: changed depth words at the notification: 0x00001000
+store on, 16000 fillers: notification value: 0x00000009
+store on, 16000 fillers, pattern scene: begin scene: 0x00000000
+store on, 16000 fillers, pattern scene: end scene: 0x00000000
+store on, 16000 fillers, pattern scene: notification wait: 0x00000000
+store on, 16000 fillers: color words with the pattern after the finish: 0x00001000
+store on, 16000 fillers: depth words with the pattern after the finish: 0x00001000
+store on, 32000 fillers: set up the depth surface: 0x00000000
+store on, 32000 fillers, count scene: begin scene: 0x00000000
+store on, 32000 fillers, count scene: end scene: 0x00000000
+store on, 32000 fillers, count scene: notification wait: 0x00000000
+store on, 32000 fillers: blue pixels at the notification: 0x00000C00
+store on, 32000 fillers: white pixels at the notification: 0x00000400
+store on, 32000 fillers: green pixels at the notification: 0x00000000
+store on, 32000 fillers: other pixels at the notification: 0x00000000
+store on, 32000 fillers: changed depth words at the notification: 0x00001000
+store on, 32000 fillers: notification value: 0x0000000B
+store on, 32000 fillers, pattern scene: begin scene: 0x00000000
+store on, 32000 fillers, pattern scene: end scene: 0x00000000
+store on, 32000 fillers, pattern scene: notification wait: 0x00000000
+store on, 32000 fillers: color words with the pattern after the finish: 0x00001000
+store on, 32000 fillers: depth words with the pattern after the finish: 0x00001000
+DONE

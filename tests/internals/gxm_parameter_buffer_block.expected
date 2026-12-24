@@ -1,0 +1,13 @@
+before the initialize: allocate a CDRAM block: 0x00000000
+before the initialize: free it: 0x00000000
+initialize with a 16 MiB parameter buffer: 0x00000000
+after the initialize: allocate a CDRAM block: 0x00000000
+after the initialize: free it: 0x00000000
+after the initialize: its base above the first: 0x01000000
+after the initialize: the find at the first base: 0x80022007
+terminate: 0x00000000
+after the terminate: allocate a CDRAM block: 0x00000000
+after the terminate: free it: 0x00000000
+after the terminate: its base above the first: 0x00000000
+initialize with a parameter buffer of 0 bytes: 0x805B0002
+DONE
