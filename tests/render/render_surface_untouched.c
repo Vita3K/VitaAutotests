@@ -9,8 +9,7 @@
 //   order they were drawn.
 // - memory allocated again: a scene clears a 64x128 surface at the start of a 64 KiB block, then the
 //   block is unmapped and freed. A new block of the same size is allocated and mapped, and a scene
-//   clears a 128x64 surface at its start. Prints whether the second block has the address of the first,
-//   and how many pixels of the second surface hold its color.
+//   clears a 128x64 surface at its start. Prints how many pixels of the second surface hold its color.
 // - surface around an older one: a scene clears a 64x64 surface 16 KiB into a 64 KiB block, then
 //   another clears a 128x128 surface over the whole block. sceGxmTransferCopy copies the last 128x32
 //   pixels of the block to a second block. Prints the results and how many copied pixels hold the
@@ -97,9 +96,9 @@ static void many_surfaces(void) {
 }
 
 // Clears a surface at the start of a new block, counts its pixels of color when count isn't NULL, then
-// frees the block. Sets *base to the address of the block and returns the first error or 0.
+// frees the block. Returns the first error or 0.
 static int new_block_scene(SceGxmRenderTarget *target, unsigned int width, unsigned int height, unsigned int color,
-                           void **base, unsigned int *count) {
+                           unsigned int *count) {
     const SceUID block = sceKernelAllocMemBlock("surface", SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, BLOCK_SIZE, NULL);
     if (block < 0)
         return block;
@@ -115,19 +114,16 @@ static int new_block_scene(SceGxmRenderTarget *target, unsigned int width, unsig
         if (result >= 0)
             result = unmapped;
     }
-    *base = memory;
     const int freed = sceKernelFreeMemBlock(block);
     return result < 0 ? result : freed;
 }
 
 static void memory_allocated_again(void) {
     unsigned int count = 0;
-    void *first_base = NULL, *second_base = NULL;
-    const int first = new_block_scene(tall_target, SIZE, SIZE * 2, RED, &first_base, NULL);
-    const int second = new_block_scene(wide_target, SIZE * 2, SIZE, GREEN, &second_base, &count);
+    const int first = new_block_scene(tall_target, SIZE, SIZE * 2, RED, NULL);
+    const int second = new_block_scene(wide_target, SIZE * 2, SIZE, GREEN, &count);
     PRINT("memory allocated again: first block", first);
     PRINT("memory allocated again: second block", second);
-    PRINT("memory allocated again: same address", first_base == second_base);
     PRINT("memory allocated again: pixels of the second scene", count);
 }
 

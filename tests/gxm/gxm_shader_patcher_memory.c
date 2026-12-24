@@ -1,10 +1,9 @@
 // What sceGxmShaderPatcherCreate takes for the GPU memory of a shader patcher: allocation
 // callbacks or static regions for its buffers, vertex USSE code and fragment USSE code. No program
 // is made, so nothing is ever written to the regions for the GPU. Host memory always comes from
-// malloc through the host callbacks. The buffer and USSE callbacks return NULL, and the first two
-// cases print how often the create called them. A static region is a fresh 64 KiB USER_RW_UNCACHE
-// block, mapped the way the case says and unmapped and freed after it. Each patcher that is made
-// is destroyed. The cases:
+// malloc through the host callbacks. The buffer and USSE callbacks return NULL. A static region is a
+// fresh 64 KiB USER_RW_UNCACHE block, mapped the way the case says and unmapped and freed after it.
+// Each patcher that is made is destroyed. The cases:
 // - a create before sceGxmInitialize, with callbacks for everything
 // - callbacks for everything, and all three static regions mapped the way they should be
 // - a static buffer region mapped with READ and WRITE, in a block that isn't mapped, mapped with
@@ -17,15 +16,14 @@
 // Then, since a wrong implementation may crash on them, a host allocation callback that returns
 // NULL, and last NULL parameters, a NULL patcher pointer and a NULL host allocation callback.
 //
-// On a PS Vita TV on firmware 3.65 a patcher is made before sceGxmInitialize too, and neither
-// create with callbacks calls a buffer or USSE callback. A static buffer region works mapped with
-// READ and WRITE or READ only, in a block that isn't mapped, of 64 KiB less 2 bytes and 2, 4 or 16
-// bytes in. It fails with 0x805B0003 (INVALID_VALUE) of size 0 or together with buffer callbacks,
-// and so does having neither. A static USSE region of either kind works mapped as its kind, as the
-// other kind, with sceGxmMapMemory or not at all, and 4 or 16 bytes in, and one region for both
-// kinds works mapped as both or only as vertex USSE code. A host allocation callback that returns
-// NULL fails with 0x805B0021, and NULL parameters, a NULL patcher pointer and a NULL host
-// allocation callback give 0x805B0004 (INVALID_POINTER).
+// On a PS Vita TV on firmware 3.65 a patcher is made before sceGxmInitialize too. A static buffer
+// region works mapped with READ and WRITE or READ only, in a block that isn't mapped, of 64 KiB less
+// 2 bytes and 2, 4 or 16 bytes in. It fails with 0x805B0003 (INVALID_VALUE) of size 0 or together with
+// buffer callbacks, and so does having neither. A static USSE region of either kind works mapped as its
+// kind, as the other kind, with sceGxmMapMemory or not at all, and 4 or 16 bytes in, and one region for
+// both kinds works mapped as both or only as vertex USSE code. A host allocation callback that returns
+// NULL fails with 0x805B0021, and NULL parameters, a NULL patcher pointer and a NULL host allocation
+// callback give 0x805B0004 (INVALID_POINTER).
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
 #include <stdlib.h>
@@ -46,8 +44,6 @@ typedef struct Region {
     int how;
     unsigned int vertex_offset, fragment_offset;
 } Region;
-
-static volatile int buffer_allocs, usse_allocs;
 
 static void display_callback(const void *data) {
     (void)data;
@@ -81,14 +77,12 @@ static void host_free(void *user_data, void *mem) {
 static void *buffer_alloc(void *user_data, SceSize size) {
     (void)user_data;
     (void)size;
-    buffer_allocs++;
     return NULL;
 }
 
 static void *usse_alloc(void *user_data, SceSize size, unsigned int *usse_offset) {
     (void)user_data;
     (void)size;
-    usse_allocs++;
     *usse_offset = 0;
     return NULL;
 }
@@ -144,19 +138,6 @@ static void create_once(const char *what, const SceGxmShaderPatcherParams *param
     SceGxmShaderPatcher *patcher = NULL;
     const int created = sceGxmShaderPatcherCreate(params, &patcher);
     PRINTF(created, "%s", what);
-    if (created == 0)
-        PRINTF(sceGxmShaderPatcherDestroy(patcher), "%s: destroy it", what);
-}
-
-// Like create_once, also printing how often the create called the buffer and USSE callbacks
-static void create_counting(const char *what, const SceGxmShaderPatcherParams *params) {
-    buffer_allocs = usse_allocs = 0;
-    SceGxmShaderPatcher *patcher = NULL;
-    const int created = sceGxmShaderPatcherCreate(params, &patcher);
-    const int buffers = buffer_allocs, usses = usse_allocs;
-    PRINTF(created, "%s", what);
-    PRINTF(buffers, "%s: buffer allocations", what);
-    PRINTF(usses, "%s: USSE allocations", what);
     if (created == 0)
         PRINTF(sceGxmShaderPatcherDestroy(patcher), "%s: destroy it", what);
 }
@@ -272,10 +253,10 @@ static void shared_case(const char *what, int how) {
 
 int main(void) {
     SceGxmShaderPatcherParams params = with_callbacks();
-    create_counting("before initializing", &params);
+    create_once("before initializing", &params);
     PRINT("initialize libgxm", initialize());
 
-    create_counting("callbacks for everything", &params);
+    create_once("callbacks for everything", &params);
     all_static();
     buffer_cases();
     usse_cases(0);

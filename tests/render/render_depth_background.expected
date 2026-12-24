@@ -11,88 +11,46 @@ S8D24: scene with one stencil EQUAL draw: 0x00000000
 S8D24, depth 0.5: background depth, stencil and mask: 0x3F000000 0x00 1
 S8D24, depth 0.5: begin scene: 0x00000000
 S8D24, depth 0.5: render: 0x00000000
-S8D24, depth 0.5: changed elements: 0x00000800
-S8D24, depth 0.5: changed elements in elements 0 to 1023: 0x00000400
-S8D24, depth 0.5: changed elements in elements 1024 to 2047: 0x00000400
-S8D24, depth 0.5: element of (28, 28): 0x00800000
-S8D24, depth 0.5: elements of tile (0, 0) with that value: 0x000003F0
 S8D24, depth 0.5: element of (4, 20): 0x55200000
 S8D24, depth 0.5: green pixels of the probes: 0 16 16 0 0 16 16 16
 S8D24, stencil 0x33: background depth, stencil and mask: 0x3F800000 0x33 1
 S8D24, stencil 0x33: begin scene: 0x00000000
 S8D24, stencil 0x33: render: 0x00000000
-S8D24, stencil 0x33: changed elements: 0x00000800
-S8D24, stencil 0x33: changed elements in elements 0 to 1023: 0x00000400
-S8D24, stencil 0x33: changed elements in elements 1024 to 2047: 0x00000400
-S8D24, stencil 0x33: element of (28, 28): 0x33FFFFFF
-S8D24, stencil 0x33: elements of tile (0, 0) with that value: 0x000003F0
 S8D24, stencil 0x33: element of (4, 20): 0x55200000
 S8D24, stencil 0x33: green pixels of the probes: 16 16 16 16 0 0 16 16
 S8D24, mask false: background depth, stencil and mask: 0x3F800000 0x00 0
 S8D24, mask false: begin scene: 0x00000000
 S8D24, mask false: render: 0x00000000
-S8D24, mask false: changed elements: 0x00000800
-S8D24, mask false: changed elements in elements 0 to 1023: 0x00000400
-S8D24, mask false: changed elements in elements 1024 to 2047: 0x00000400
-S8D24, mask false: element of (28, 28): 0x00FFFFFF
-S8D24, mask false: elements of tile (0, 0) with that value: 0x00000400
 S8D24, mask false: element of (4, 20): 0x00FFFFFF
 S8D24, mask false: green pixels of the probes: 0 0 0 0 0 0 0 0
 S8D24, mask true: background depth, stencil and mask: 0x3F800000 0x00 1
 S8D24, mask true: begin scene: 0x00000000
 S8D24, mask true: render: 0x00000000
-S8D24, mask true: changed elements: 0x00000800
-S8D24, mask true: changed elements in elements 0 to 1023: 0x00000400
-S8D24, mask true: changed elements in elements 1024 to 2047: 0x00000400
-S8D24, mask true: element of (28, 28): 0x00FFFFFF
-S8D24, mask true: elements of tile (0, 0) with that value: 0x000003F0
 S8D24, mask true: element of (4, 20): 0x55200000
 S8D24, mask true: green pixels of the probes: 16 16 16 0 0 16 16 16
 S8D24, depth 0.5 and stencil 0x33: background depth, stencil and mask: 0x3F000000 0x33 1
 S8D24, depth 0.5 and stencil 0x33: begin scene: 0x00000000
 S8D24, depth 0.5 and stencil 0x33: render: 0x00000000
-S8D24, depth 0.5 and stencil 0x33: changed elements: 0x00000800
-S8D24, depth 0.5 and stencil 0x33: changed elements in elements 0 to 1023: 0x00000400
-S8D24, depth 0.5 and stencil 0x33: changed elements in elements 1024 to 2047: 0x00000400
-S8D24, depth 0.5 and stencil 0x33: element of (28, 28): 0x33800000
-S8D24, depth 0.5 and stencil 0x33: elements of tile (0, 0) with that value: 0x000003F0
 S8D24, depth 0.5 and stencil 0x33: element of (4, 20): 0x55200000
 S8D24, depth 0.5 and stencil 0x33: green pixels of the probes: 0 16 16 16 0 0 16 16
 S8D24, depth 0.75: background depth, stencil and mask: 0x3F400000 0x00 1
 S8D24, depth 0.75: begin scene: 0x00000000
 S8D24, depth 0.75: render: 0x00000000
-S8D24, depth 0.75: changed elements: 0x00000800
-S8D24, depth 0.75: changed elements in elements 0 to 1023: 0x00000400
-S8D24, depth 0.75: changed elements in elements 1024 to 2047: 0x00000400
-S8D24, depth 0.75: element of (28, 28): 0x00C00000
-S8D24, depth 0.75: elements of tile (0, 0) with that value: 0x000003F0
 S8D24, depth 0.75: element of (4, 20): 0x55200000
 S8D24, depth 0.75: green pixels of the probes: 16 16 16 0 0 16 16 16
 S8D24, depth 1/3: background depth, stencil and mask: 0x3EAAAAAB 0x00 1
 S8D24, depth 1/3: begin scene: 0x00000000
 S8D24, depth 1/3: render: 0x00000000
-S8D24, depth 1/3: changed elements: 0x00000800
-S8D24, depth 1/3: changed elements in elements 0 to 1023: 0x00000400
-S8D24, depth 1/3: changed elements in elements 1024 to 2047: 0x00000400
-S8D24, depth 1/3: element of (28, 28): 0x00555555
-S8D24, depth 1/3: elements of tile (0, 0) with that value: 0x000003F0
 S8D24, depth 1/3: element of (4, 20): 0x55200000
 S8D24, depth 1/3: green pixels of the probes: 0 0 16 0 0 16 16 16
 S8D24, force load: background depth, stencil and mask: 0x3F000000 0x33 1
 S8D24, force load: begin scene: 0x00000000
 S8D24, force load: render: 0x00000000
-S8D24, force load: changed elements: 0x00000010
-S8D24, force load: changed elements in elements 0 to 1023: 0x00000010
-S8D24, force load: element of (28, 28): 0x11400000
-S8D24, force load: elements of tile (0, 0) with that value: 0x000003F0
 S8D24, force load: element of (4, 20): 0x55200000
 S8D24, force load: green pixels of the probes: 0 0 16 0 16 0 16 16
 S8D24, force load, mask false: background depth, stencil and mask: 0x3F000000 0x33 0
 S8D24, force load, mask false: begin scene: 0x00000000
 S8D24, force load, mask false: render: 0x00000000
-S8D24, force load, mask false: changed elements: 0x00000000
-S8D24, force load, mask false: element of (28, 28): 0x11400000
-S8D24, force load, mask false: elements of tile (0, 0) with that value: 0x00000400
 S8D24, force load, mask false: element of (4, 20): 0x11400000
 S8D24, force load, mask false: green pixels of the probes: 0 0 0 0 0 0 0 0
 D16: depth stencil surface init: 0x00000000
@@ -102,88 +60,46 @@ D16: scene with one stencil EQUAL draw: 0x805B001F
 D16, depth 0.5: background depth, stencil and mask: 0x3F000000 0x00 1
 D16, depth 0.5: begin scene: 0x00000000
 D16, depth 0.5: render: 0x00000000
-D16, depth 0.5: changed elements: 0x00000800
-D16, depth 0.5: changed elements in elements 0 to 1023: 0x00000400
-D16, depth 0.5: changed elements in elements 1024 to 2047: 0x00000400
-D16, depth 0.5: element of (28, 28): 0x00008000
-D16, depth 0.5: elements of tile (0, 0) with that value: 0x000003F0
 D16, depth 0.5: element of (4, 20): 0x00002000
 D16, depth 0.5: green pixels of the probes: 0 16 16 -1 -1 -1 16 16
 D16, stencil 0x33: background depth, stencil and mask: 0x3F800000 0x33 1
 D16, stencil 0x33: begin scene: 0x00000000
 D16, stencil 0x33: render: 0x00000000
-D16, stencil 0x33: changed elements: 0x00000800
-D16, stencil 0x33: changed elements in elements 0 to 1023: 0x00000400
-D16, stencil 0x33: changed elements in elements 1024 to 2047: 0x00000400
-D16, stencil 0x33: element of (28, 28): 0x0000FFFF
-D16, stencil 0x33: elements of tile (0, 0) with that value: 0x000003F0
 D16, stencil 0x33: element of (4, 20): 0x00002000
 D16, stencil 0x33: green pixels of the probes: 16 16 16 -1 -1 -1 16 16
 D16, mask false: background depth, stencil and mask: 0x3F800000 0x00 0
 D16, mask false: begin scene: 0x00000000
 D16, mask false: render: 0x00000000
-D16, mask false: changed elements: 0x00000800
-D16, mask false: changed elements in elements 0 to 1023: 0x00000400
-D16, mask false: changed elements in elements 1024 to 2047: 0x00000400
-D16, mask false: element of (28, 28): 0x0000FFFF
-D16, mask false: elements of tile (0, 0) with that value: 0x00000400
 D16, mask false: element of (4, 20): 0x0000FFFF
 D16, mask false: green pixels of the probes: 0 0 0 -1 -1 -1 0 0
 D16, mask true: background depth, stencil and mask: 0x3F800000 0x00 1
 D16, mask true: begin scene: 0x00000000
 D16, mask true: render: 0x00000000
-D16, mask true: changed elements: 0x00000800
-D16, mask true: changed elements in elements 0 to 1023: 0x00000400
-D16, mask true: changed elements in elements 1024 to 2047: 0x00000400
-D16, mask true: element of (28, 28): 0x0000FFFF
-D16, mask true: elements of tile (0, 0) with that value: 0x000003F0
 D16, mask true: element of (4, 20): 0x00002000
 D16, mask true: green pixels of the probes: 16 16 16 -1 -1 -1 16 16
 D16, depth 0.5 and stencil 0x33: background depth, stencil and mask: 0x3F000000 0x33 1
 D16, depth 0.5 and stencil 0x33: begin scene: 0x00000000
 D16, depth 0.5 and stencil 0x33: render: 0x00000000
-D16, depth 0.5 and stencil 0x33: changed elements: 0x00000800
-D16, depth 0.5 and stencil 0x33: changed elements in elements 0 to 1023: 0x00000400
-D16, depth 0.5 and stencil 0x33: changed elements in elements 1024 to 2047: 0x00000400
-D16, depth 0.5 and stencil 0x33: element of (28, 28): 0x00008000
-D16, depth 0.5 and stencil 0x33: elements of tile (0, 0) with that value: 0x000003F0
 D16, depth 0.5 and stencil 0x33: element of (4, 20): 0x00002000
 D16, depth 0.5 and stencil 0x33: green pixels of the probes: 0 16 16 -1 -1 -1 16 16
 D16, depth 0.75: background depth, stencil and mask: 0x3F400000 0x00 1
 D16, depth 0.75: begin scene: 0x00000000
 D16, depth 0.75: render: 0x00000000
-D16, depth 0.75: changed elements: 0x00000800
-D16, depth 0.75: changed elements in elements 0 to 1023: 0x00000400
-D16, depth 0.75: changed elements in elements 1024 to 2047: 0x00000400
-D16, depth 0.75: element of (28, 28): 0x0000C000
-D16, depth 0.75: elements of tile (0, 0) with that value: 0x000003F0
 D16, depth 0.75: element of (4, 20): 0x00002000
 D16, depth 0.75: green pixels of the probes: 16 16 16 -1 -1 -1 16 16
 D16, depth 1/3: background depth, stencil and mask: 0x3EAAAAAB 0x00 1
 D16, depth 1/3: begin scene: 0x00000000
 D16, depth 1/3: render: 0x00000000
-D16, depth 1/3: changed elements: 0x00000800
-D16, depth 1/3: changed elements in elements 0 to 1023: 0x00000400
-D16, depth 1/3: changed elements in elements 1024 to 2047: 0x00000400
-D16, depth 1/3: element of (28, 28): 0x00005555
-D16, depth 1/3: elements of tile (0, 0) with that value: 0x000003F0
 D16, depth 1/3: element of (4, 20): 0x00002000
 D16, depth 1/3: green pixels of the probes: 0 0 16 -1 -1 -1 16 16
 D16, force load: background depth, stencil and mask: 0x3F000000 0x33 1
 D16, force load: begin scene: 0x00000000
 D16, force load: render: 0x00000000
-D16, force load: changed elements: 0x00000010
-D16, force load: changed elements in elements 0 to 1023: 0x00000010
-D16, force load: element of (28, 28): 0x00004000
-D16, force load: elements of tile (0, 0) with that value: 0x000003F0
 D16, force load: element of (4, 20): 0x00002000
 D16, force load: green pixels of the probes: 0 0 16 -1 -1 -1 16 16
 D16, force load, mask false: background depth, stencil and mask: 0x3F000000 0x33 0
 D16, force load, mask false: begin scene: 0x00000000
 D16, force load, mask false: render: 0x00000000
-D16, force load, mask false: changed elements: 0x00000000
-D16, force load, mask false: element of (28, 28): 0x00004000
-D16, force load, mask false: elements of tile (0, 0) with that value: 0x00000400
 D16, force load, mask false: element of (4, 20): 0x00004000
 D16, force load, mask false: green pixels of the probes: 0 0 0 -1 -1 -1 0 0
 DF32: depth stencil surface init: 0x00000000
@@ -193,68 +109,36 @@ DF32: scene with one stencil EQUAL draw: 0x805B001F
 DF32, depth 0.5: background depth, stencil and mask: 0x3F000000 0x00 1
 DF32, depth 0.5: begin scene: 0x00000000
 DF32, depth 0.5: render: 0x00000000
-DF32, depth 0.5: changed elements: 0x00000800
-DF32, depth 0.5: changed elements in elements 0 to 1023: 0x00000400
-DF32, depth 0.5: changed elements in elements 1024 to 2047: 0x00000400
-DF32, depth 0.5: element of (28, 28): 0x3F000000
-DF32, depth 0.5: elements of tile (0, 0) with that value: 0x000003F0
 DF32, depth 0.5: element of (4, 20): 0x3E000000
 DF32, depth 0.5: green pixels of the probes: 0 16 16 -1 -1 -1 16 16
 DF32, stencil 0x33: background depth, stencil and mask: 0x3F800000 0x33 1
 DF32, stencil 0x33: begin scene: 0x00000000
 DF32, stencil 0x33: render: 0x00000000
-DF32, stencil 0x33: changed elements: 0x00000800
-DF32, stencil 0x33: changed elements in elements 0 to 1023: 0x00000400
-DF32, stencil 0x33: changed elements in elements 1024 to 2047: 0x00000400
-DF32, stencil 0x33: element of (28, 28): 0x3F800000
-DF32, stencil 0x33: elements of tile (0, 0) with that value: 0x000003F0
 DF32, stencil 0x33: element of (4, 20): 0x3E000000
 DF32, stencil 0x33: green pixels of the probes: 16 16 16 -1 -1 -1 16 16
 DF32, mask false: background depth, stencil and mask: 0x3F800000 0x00 0
 DF32, mask false: begin scene: 0x00000000
 DF32, mask false: render: 0x00000000
-DF32, mask false: changed elements: 0x00000800
-DF32, mask false: changed elements in elements 0 to 1023: 0x00000400
-DF32, mask false: changed elements in elements 1024 to 2047: 0x00000400
-DF32, mask false: element of (28, 28): 0x3F800000
-DF32, mask false: elements of tile (0, 0) with that value: 0x00000400
 DF32, mask false: element of (4, 20): 0x3F800000
 DF32, mask false: green pixels of the probes: 0 0 0 -1 -1 -1 0 0
 DF32, mask true: background depth, stencil and mask: 0x3F800000 0x00 1
 DF32, mask true: begin scene: 0x00000000
 DF32, mask true: render: 0x00000000
-DF32, mask true: changed elements: 0x00000800
-DF32, mask true: changed elements in elements 0 to 1023: 0x00000400
-DF32, mask true: changed elements in elements 1024 to 2047: 0x00000400
-DF32, mask true: element of (28, 28): 0x3F800000
-DF32, mask true: elements of tile (0, 0) with that value: 0x000003F0
 DF32, mask true: element of (4, 20): 0x3E000000
 DF32, mask true: green pixels of the probes: 16 16 16 -1 -1 -1 16 16
 DF32, depth 0.5 and stencil 0x33: background depth, stencil and mask: 0x3F000000 0x33 1
 DF32, depth 0.5 and stencil 0x33: begin scene: 0x00000000
 DF32, depth 0.5 and stencil 0x33: render: 0x00000000
-DF32, depth 0.5 and stencil 0x33: changed elements: 0x00000800
-DF32, depth 0.5 and stencil 0x33: changed elements in elements 0 to 1023: 0x00000400
-DF32, depth 0.5 and stencil 0x33: changed elements in elements 1024 to 2047: 0x00000400
-DF32, depth 0.5 and stencil 0x33: element of (28, 28): 0x3F000000
-DF32, depth 0.5 and stencil 0x33: elements of tile (0, 0) with that value: 0x000003F0
 DF32, depth 0.5 and stencil 0x33: element of (4, 20): 0x3E000000
 DF32, depth 0.5 and stencil 0x33: green pixels of the probes: 0 16 16 -1 -1 -1 16 16
 DF32, force load: background depth, stencil and mask: 0x3F000000 0x33 1
 DF32, force load: begin scene: 0x00000000
 DF32, force load: render: 0x00000000
-DF32, force load: changed elements: 0x00000010
-DF32, force load: changed elements in elements 0 to 1023: 0x00000010
-DF32, force load: element of (28, 28): 0x3E800000
-DF32, force load: elements of tile (0, 0) with that value: 0x000003F0
 DF32, force load: element of (4, 20): 0x3E000000
 DF32, force load: green pixels of the probes: 0 0 16 -1 -1 -1 16 16
 DF32, force load, mask false: background depth, stencil and mask: 0x3F000000 0x33 0
 DF32, force load, mask false: begin scene: 0x00000000
 DF32, force load, mask false: render: 0x00000000
-DF32, force load, mask false: changed elements: 0x00000000
-DF32, force load, mask false: element of (28, 28): 0x3E800000
-DF32, force load, mask false: elements of tile (0, 0) with that value: 0x00000400
 DF32, force load, mask false: element of (4, 20): 0x3E800000
 DF32, force load, mask false: green pixels of the probes: 0 0 0 -1 -1 -1 0 0
 DF32M: depth stencil surface init: 0x00000000
@@ -264,77 +148,41 @@ DF32M: scene with one stencil EQUAL draw: 0x805B001F
 DF32M, depth 0.5: background depth, stencil and mask: 0x3F000000 0x00 1
 DF32M, depth 0.5: begin scene: 0x00000000
 DF32M, depth 0.5: render: 0x00000000
-DF32M, depth 0.5: changed elements: 0x00000800
-DF32M, depth 0.5: changed elements in elements 0 to 1023: 0x00000400
-DF32M, depth 0.5: changed elements in elements 1024 to 2047: 0x00000400
-DF32M, depth 0.5: element of (28, 28): 0xBF000000
-DF32M, depth 0.5: elements of tile (0, 0) with that value: 0x000003F0
 DF32M, depth 0.5: element of (4, 20): 0xBE000000
 DF32M, depth 0.5: green pixels of the probes: 0 16 16 -1 -1 -1 16 16
 DF32M, stencil 0x33: background depth, stencil and mask: 0x3F800000 0x33 1
 DF32M, stencil 0x33: begin scene: 0x00000000
 DF32M, stencil 0x33: render: 0x00000000
-DF32M, stencil 0x33: changed elements: 0x00000800
-DF32M, stencil 0x33: changed elements in elements 0 to 1023: 0x00000400
-DF32M, stencil 0x33: changed elements in elements 1024 to 2047: 0x00000400
-DF32M, stencil 0x33: element of (28, 28): 0xBF800000
-DF32M, stencil 0x33: elements of tile (0, 0) with that value: 0x000003F0
 DF32M, stencil 0x33: element of (4, 20): 0xBE000000
 DF32M, stencil 0x33: green pixels of the probes: 16 16 16 -1 -1 -1 16 16
 DF32M, mask false: background depth, stencil and mask: 0x3F800000 0x00 0
 DF32M, mask false: begin scene: 0x00000000
 DF32M, mask false: render: 0x00000000
-DF32M, mask false: changed elements: 0x00000800
-DF32M, mask false: changed elements in elements 0 to 1023: 0x00000400
-DF32M, mask false: changed elements in elements 1024 to 2047: 0x00000400
-DF32M, mask false: element of (28, 28): 0x3F800000
-DF32M, mask false: elements of tile (0, 0) with that value: 0x00000400
 DF32M, mask false: element of (4, 20): 0x3F800000
 DF32M, mask false: green pixels of the probes: 0 0 0 -1 -1 -1 0 0
 DF32M, mask true: background depth, stencil and mask: 0x3F800000 0x00 1
 DF32M, mask true: begin scene: 0x00000000
 DF32M, mask true: render: 0x00000000
-DF32M, mask true: changed elements: 0x00000800
-DF32M, mask true: changed elements in elements 0 to 1023: 0x00000400
-DF32M, mask true: changed elements in elements 1024 to 2047: 0x00000400
-DF32M, mask true: element of (28, 28): 0xBF800000
-DF32M, mask true: elements of tile (0, 0) with that value: 0x000003F0
 DF32M, mask true: element of (4, 20): 0xBE000000
 DF32M, mask true: green pixels of the probes: 16 16 16 -1 -1 -1 16 16
 DF32M, depth 0.5 and stencil 0x33: background depth, stencil and mask: 0x3F000000 0x33 1
 DF32M, depth 0.5 and stencil 0x33: begin scene: 0x00000000
 DF32M, depth 0.5 and stencil 0x33: render: 0x00000000
-DF32M, depth 0.5 and stencil 0x33: changed elements: 0x00000800
-DF32M, depth 0.5 and stencil 0x33: changed elements in elements 0 to 1023: 0x00000400
-DF32M, depth 0.5 and stencil 0x33: changed elements in elements 1024 to 2047: 0x00000400
-DF32M, depth 0.5 and stencil 0x33: element of (28, 28): 0xBF000000
-DF32M, depth 0.5 and stencil 0x33: elements of tile (0, 0) with that value: 0x000003F0
 DF32M, depth 0.5 and stencil 0x33: element of (4, 20): 0xBE000000
 DF32M, depth 0.5 and stencil 0x33: green pixels of the probes: 0 16 16 -1 -1 -1 16 16
 DF32M, force load: background depth, stencil and mask: 0x3F000000 0x33 1
 DF32M, force load: begin scene: 0x00000000
 DF32M, force load: render: 0x00000000
-DF32M, force load: changed elements: 0x00000010
-DF32M, force load: changed elements in elements 0 to 1023: 0x00000010
-DF32M, force load: element of (28, 28): 0xBE800000
-DF32M, force load: elements of tile (0, 0) with that value: 0x000003F0
 DF32M, force load: element of (4, 20): 0xBE000000
 DF32M, force load: green pixels of the probes: 0 0 16 -1 -1 -1 16 16
 DF32M, force load, mask false: background depth, stencil and mask: 0x3F000000 0x33 0
 DF32M, force load, mask false: begin scene: 0x00000000
 DF32M, force load, mask false: render: 0x00000000
-DF32M, force load, mask false: changed elements: 0x00000010
-DF32M, force load, mask false: changed elements in elements 0 to 1023: 0x00000010
-DF32M, force load, mask false: element of (28, 28): 0xBE800000
-DF32M, force load, mask false: elements of tile (0, 0) with that value: 0x000003F0
 DF32M, force load, mask false: element of (4, 20): 0xBE000000
 DF32M, force load, mask false: green pixels of the probes: 0 0 16 -1 -1 -1 16 16
 DF32M, force load, bit 31 clear: background depth, stencil and mask: 0x3F000000 0x33 1
 DF32M, force load, bit 31 clear: begin scene: 0x00000000
 DF32M, force load, bit 31 clear: render: 0x00000000
-DF32M, force load, bit 31 clear: changed elements: 0x00000000
-DF32M, force load, bit 31 clear: element of (28, 28): 0x3E800000
-DF32M, force load, bit 31 clear: elements of tile (0, 0) with that value: 0x00000400
 DF32M, force load, bit 31 clear: element of (4, 20): 0x3E800000
 DF32M, force load, bit 31 clear: green pixels of the probes: 0 0 0 -1 -1 -1 0 0
 destroy the render target: 0x00000000

@@ -1,75 +1,142 @@
 initialize libgxm: 0x00000000
-extension bit 0, base format 0: data mask: 0x0000003F
-extension bit 0, base format 1: data mask: 0x0000003F
-extension bit 0, base format 2: data mask: 0x0000003F
-extension bit 0, base format 3: data mask: 0x0000003F
-extension bit 0, base format 4: data mask: 0x0000003F
-extension bit 0, base format 5: data mask: 0x0000003F
-extension bit 0, base format 6: data mask: 0x0000003F
-extension bit 0, base format 7: data mask: 0x0000003F
-extension bit 0, base format 8: data mask: 0x0000003F
-extension bit 0, base format 9: data mask: 0x0000003F
-extension bit 0, base format 10: data mask: 0x0000003F
-extension bit 0, base format 11: data mask: 0x0000003F
-extension bit 0, base format 12: data mask: 0x0000003F
-extension bit 0, base format 13: data mask: 0x0000003F
-extension bit 0, base format 14: data mask: 0x0000003F
-extension bit 0, base format 15: data mask: 0x0000003F
-extension bit 0, base format 16: data mask: 0x0000003F
-extension bit 0, base format 17: data mask: 0x0000003F
-extension bit 0, base format 18: data mask: 0x0000003F
-extension bit 0, base format 19: data mask: 0x0000003F
-extension bit 0, base format 20: data mask: 0x0000003F
-extension bit 0, base format 21: data mask: 0x0000003F
-extension bit 0, base format 22: data mask: 0x00000010
-extension bit 0, base format 23: data mask: 0x0000003F
-extension bit 0, base format 24: data mask: 0x0000003F
-extension bit 0, base format 25: data mask: 0x0000003F
-extension bit 0, base format 26: data mask: 0x0000003F
-extension bit 0, base format 27: data mask: 0x0000003A
-extension bit 0, base format 28: data mask: 0x0000003A
-extension bit 0, base format 29: data mask: 0x0000003A
-extension bit 0, base format 30: data mask: 0x0000003A
-extension bit 0, base format 31: data mask: 0x0000003A
-extension bit 1, base format 0: data mask: 0x0000003A
-extension bit 1, base format 1: data mask: 0x0000003A
-extension bit 1, base format 2: data mask: 0x0000003A
-extension bit 1, base format 3: data mask: 0x0000003A
-extension bit 1, base format 4: data mask: 0x0000003A
-extension bit 1, base format 5: data mask: 0x0000003A
-extension bit 1, base format 6: data mask: 0x00000038
-extension bit 1, base format 7: data mask: 0x00000038
-extension bit 1, base format 8: data mask: 0x0000003A
-extension bit 1, base format 9: data mask: 0x0000003A
-extension bit 1, base format 10: data mask: 0x00000038
-extension bit 1, base format 11: data mask: 0x00000038
-extension bit 1, base format 12: data mask: 0x00000010
-extension bit 1, base format 13: data mask: 0x00000010
-extension bit 1, base format 14: data mask: 0x00000010
-extension bit 1, base format 15: data mask: 0x00000010
-extension bit 1, base format 16: data mask: 0x0000003F
-extension bit 1, base format 17: data mask: 0x0000003F
-extension bit 1, base format 18: data mask: 0x0000003F
-extension bit 1, base format 19: data mask: 0x00000010
-extension bit 1, base format 20: data mask: 0x0000003F
-extension bit 1, base format 21: data mask: 0x0000003F
-extension bit 1, base format 22: data mask: 0x00000010
-extension bit 1, base format 23: data mask: 0x00000010
-extension bit 1, base format 24: data mask: 0x0000003F
-extension bit 1, base format 25: data mask: 0x0000003F
-extension bit 1, base format 26: data mask: 0x0000003F
-extension bit 1, base format 27: data mask: 0x00000010
-extension bit 1, base format 28: data mask: 0x00000010
-extension bit 1, base format 29: data mask: 0x00000010
-extension bit 1, base format 30: data mask: 0x00000010
-extension bit 1, base format 31: data mask: 0x00000010
-extension bit 0, base format 0, swizzle: data mask: 0x0000003F
-extension bit 1, base format 0, swizzle: data mask: 0x0000003A
-extension bit 1, base format 6, swizzle: data mask: 0x00000038
-extension bit 0, base format 22, swizzle: data mask: 0x00000010
-base format 0, data 1 byte in: 0x805B0005
-base format 22, data 1 byte in: 0x805B0005
-those calls changed nothing: 0x00000001
+U8_R: init: 0x00000000
+U8_R: data mask: 0x0000003C
+U8_R: data after each call: 0x00000001
+S8_R: init: 0x00000000
+S8_R: data mask: 0x0000003C
+S8_R: data after each call: 0x00000001
+U4U4U4U4_ARGB: init: 0x00000000
+U4U4U4U4_ARGB: data mask: 0x0000003C
+U4U4U4U4_ARGB: data after each call: 0x00000001
+U8U3U3U2_ARGB: init: 0x00000000
+U8U3U3U2_ARGB: data mask: 0x0000003C
+U8U3U3U2_ARGB: data after each call: 0x00000001
+U1U5U5U5_ARGB: init: 0x00000000
+U1U5U5U5_ARGB: data mask: 0x0000003C
+U1U5U5U5_ARGB: data after each call: 0x00000001
+U5U6U5_RGB: init: 0x00000000
+U5U6U5_RGB: data mask: 0x0000003C
+U5U6U5_RGB: data after each call: 0x00000001
+S5S5U6_RGB: init: 0x00000000
+S5S5U6_RGB: data mask: 0x0000003C
+S5S5U6_RGB: data after each call: 0x00000001
+U8U8_GR: init: 0x00000000
+U8U8_GR: data mask: 0x0000003C
+U8U8_GR: data after each call: 0x00000001
+S8S8_GR: init: 0x00000000
+S8S8_GR: data mask: 0x0000003C
+S8S8_GR: data after each call: 0x00000001
+U16_R: init: 0x00000000
+U16_R: data mask: 0x0000003C
+U16_R: data after each call: 0x00000001
+S16_R: init: 0x00000000
+S16_R: data mask: 0x0000003C
+S16_R: data after each call: 0x00000001
+F16_R: init: 0x00000000
+F16_R: data mask: 0x0000003C
+F16_R: data after each call: 0x00000001
+U8U8U8U8_ARGB: init: 0x00000000
+U8U8U8U8_ARGB: data mask: 0x0000003C
+U8U8U8U8_ARGB: data after each call: 0x00000001
+S8S8S8S8_ARGB: init: 0x00000000
+S8S8S8S8_ARGB: data mask: 0x0000003C
+S8S8S8S8_ARGB: data after each call: 0x00000001
+U2U10U10U10_ARGB: init: 0x00000000
+U2U10U10U10_ARGB: data mask: 0x0000003C
+U2U10U10U10_ARGB: data after each call: 0x00000001
+U16U16_GR: init: 0x00000000
+U16U16_GR: data mask: 0x0000003C
+U16U16_GR: data after each call: 0x00000001
+S16S16_GR: init: 0x00000000
+S16S16_GR: data mask: 0x0000003C
+S16S16_GR: data after each call: 0x00000001
+F16F16_GR: init: 0x00000000
+F16F16_GR: data mask: 0x0000003C
+F16F16_GR: data after each call: 0x00000001
+F32_R: init: 0x00000000
+F32_R: data mask: 0x0000003C
+F32_R: data after each call: 0x00000001
+F32M_R: init: 0x00000000
+F32M_R: data mask: 0x0000003C
+F32M_R: data after each call: 0x00000001
+X8S8S8U8_1BGR: init: 0x00000000
+X8S8S8U8_1BGR: data mask: 0x0000003C
+X8S8S8U8_1BGR: data after each call: 0x00000001
+X8U24_SD: init: 0x00000000
+X8U24_SD: data mask: 0x0000003C
+X8U24_SD: data after each call: 0x00000001
+U32_R: init: 0x00000000
+U32_R: data mask: 0x0000003C
+U32_R: data after each call: 0x00000001
+S32_R: init: 0x00000000
+S32_R: data mask: 0x0000003C
+S32_R: data after each call: 0x00000001
+SE5M9M9M9_RGB: init: 0x00000000
+SE5M9M9M9_RGB: data mask: 0x0000003C
+SE5M9M9M9_RGB: data after each call: 0x00000001
+F11F11F10_RGB: init: 0x00000000
+F11F11F10_RGB: data mask: 0x0000003C
+F11F11F10_RGB: data after each call: 0x00000001
+F16F16F16F16_ARGB: init: 0x00000000
+F16F16F16F16_ARGB: data mask: 0x00000028
+F16F16F16F16_ARGB: data after each call: 0x00000001
+U16U16U16U16_ARGB: init: 0x00000000
+U16U16U16U16_ARGB: data mask: 0x00000028
+U16U16U16U16_ARGB: data after each call: 0x00000001
+S16S16S16S16_ARGB: init: 0x00000000
+S16S16S16S16_ARGB: data mask: 0x00000028
+S16S16S16S16_ARGB: data after each call: 0x00000001
+F32F32_GR: init: 0x00000000
+F32F32_GR: data mask: 0x00000028
+F32F32_GR: data after each call: 0x00000001
+U32U32_GR: init: 0x00000000
+U32U32_GR: data mask: 0x00000028
+U32U32_GR: data after each call: 0x00000001
+YUYV422_CSC0: init: 0x00000000
+YUYV422_CSC0: data mask: 0x0000003C
+YUYV422_CSC0: data after each call: 0x00000001
+U8U8U8_RGB: init: 0x00000000
+U8U8U8_RGB: data mask: 0x0000003C
+U8U8U8_RGB: data after each call: 0x00000001
+S8S8S8_RGB: init: 0x00000000
+S8S8S8_RGB: data mask: 0x0000003C
+S8S8S8_RGB: data after each call: 0x00000001
+U2F10F10F10_ARGB: init: 0x00000000
+U2F10F10F10_ARGB: data mask: 0x0000003C
+U2F10F10F10_ARGB: data after each call: 0x00000001
+PVRT2BPP_ABGR: init: 0x00000000
+PVRT2BPP_ABGR: data mask: 0x00000028
+PVRT2BPP_ABGR: data after each call: 0x00000001
+PVRT4BPP_ABGR: init: 0x00000000
+PVRT4BPP_ABGR: data mask: 0x00000028
+PVRT4BPP_ABGR: data after each call: 0x00000001
+PVRTII2BPP_ABGR: init: 0x00000000
+PVRTII2BPP_ABGR: data mask: 0x00000028
+PVRTII2BPP_ABGR: data after each call: 0x00000001
+PVRTII4BPP_ABGR: init: 0x00000000
+PVRTII4BPP_ABGR: data mask: 0x00000028
+PVRTII4BPP_ABGR: data after each call: 0x00000001
+UBC1_ABGR: init: 0x00000000
+UBC1_ABGR: data mask: 0x00000028
+UBC1_ABGR: data after each call: 0x00000001
+UBC2_ABGR: init: 0x00000000
+UBC2_ABGR: data mask: 0x00000020
+UBC2_ABGR: data after each call: 0x00000001
+UBC3_ABGR: init: 0x00000000
+UBC3_ABGR: data mask: 0x00000020
+UBC3_ABGR: data after each call: 0x00000001
+UBC4_R: init: 0x00000000
+UBC4_R: data mask: 0x00000028
+UBC4_R: data after each call: 0x00000001
+SBC4_R: init: 0x00000000
+SBC4_R: data mask: 0x00000028
+SBC4_R: data after each call: 0x00000001
+UBC5_GR: init: 0x00000000
+UBC5_GR: data mask: 0x00000020
+UBC5_GR: data after each call: 0x00000001
+SBC5_GR: init: 0x00000000
+SBC5_GR: data mask: 0x00000020
+SBC5_GR: data after each call: 0x00000001
 a NULL texture: 0x805B0004
 initialize a disabled surface: 0x00000000
 a disabled surface: data at the base: 0x805B0009

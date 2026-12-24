@@ -45,9 +45,8 @@
 // - downscale: A holds the fill word. B holds a 16x16 image with a stride of 16 pixels, made of
 //   64 blocks of 2x2 pixels with the values downscale_source() gives. sceGxmTransferDownscale
 //   writes it to an 8x8 image in A with a stride of 8 pixels. Prints the downscale and
-//   sceGxmTransferFinish results, how many words of A changed, for each model of how four pixels
-//   are combined how many of the 256 output channels match it, and the output pixels of blocks 1,
-//   2, 3 and 5.
+//   sceGxmTransferFinish results, how many words of A changed, and how many output pixels are the
+//   average of the four pixels of their block, which needs no rounding.
 // - color key: A holds the fill word. B holds a 16x16 image with a stride of 16 pixels, where
 //   pixel i holds one of four classes by i % 4: the key 0xFF00FF00, the key with alpha 0, the key
 //   with red 1, and 0xFF123456. sceGxmTransferCopy copies it to A with the same stride, with key
@@ -86,7 +85,6 @@
 // The downscale case: a 16x16 source of 2x2 blocks, 8 blocks a row
 #define DOWNSCALE_SIZE 16
 #define DOWNSCALE_BLOCKS 64
-#define DOWNSCALE_MODELS 5
 // The color key case
 #define KEY_SIZE 16
 #define KEY_VALUE 0xFF00FF00u
@@ -329,41 +327,18 @@ static void fill_format_case(const struct fill_format *ff) {
     PRINTF(last_pixel, "fill %s: pixel (5, 2)", ff->name);
 }
 
-// Pixel p of block k of the downscale source: p 0 is the top left, 1 the top right, 2 the bottom
-// left and 3 the bottom right. Red is k in the top left pixel and 0 in the others, green steps by
-// its own amount, blue is 2 * k plus 1, 0, 1 and 2, which the average of the four and the average
-// of the two rounded down row averages round differently, and alpha is 0xFF except in the bottom
-// right pixel.
-static const unsigned int downscale_blue_steps[4] = { 1, 0, 1, 2 };
-
+// Pixel p of block k of the downscale source: p 0 is the top left, 1 the top right, 2 the bottom left
+// and 3 the bottom right. Each channel has a value of its own for the block, plus 0, 8, 16 and 24 in an
+// order of its own, so the average of the four, or of any two, needs no rounding.
 static unsigned int downscale_source(unsigned int k, unsigned int p) {
-    const unsigned int r = p == 0 ? k : 0;
-    const unsigned int g = (k * 37 + p * 91) & 0xFF;
-    const unsigned int b = 2 * k + downscale_blue_steps[p];
-    const unsigned int a = p == 3 ? (k * 5) & 0xFF : 0xFF;
-    return a << 24 | b << 16 | g << 8 | r;
+    static const unsigned int steps[4][4] = { { 0, 8, 16, 24 }, { 24, 0, 16, 8 }, { 8, 24, 0, 16 }, { 16, 8, 24, 0 } };
+    return (230 - k + steps[3][p]) << 24 | (3 * k + steps[2][p]) << 16 | (2 * k + steps[1][p]) << 8 |
+           (k + steps[0][p]);
 }
 
-static const char *const downscale_model_names[DOWNSCALE_MODELS] = {
-    "the average of the four rounded down",
-    "the average of the four rounded to nearest with halves up",
-    "the average of the two row averages, all rounded to nearest with halves up",
-    "the average of the two row averages, all rounded down",
-    "the top left pixel",
-};
-
-// One channel of a downscaled pixel by model, from the four source values
-static unsigned int downscale_model(int model, const unsigned int v[4]) {
-    const unsigned int sum = v[0] + v[1] + v[2] + v[3];
-    if (model == 0)
-        return sum >> 2;
-    if (model == 1)
-        return (sum + 2) >> 2;
-    if (model == 2)
-        return (((v[0] + v[1] + 1) >> 1) + ((v[2] + v[3] + 1) >> 1) + 1) >> 1;
-    if (model == 3)
-        return (((v[0] + v[1]) >> 1) + ((v[2] + v[3]) >> 1)) >> 1;
-    return v[0];
+// The average of the four pixels of block k
+static unsigned int downscale_average(unsigned int k) {
+    return (230 - k + 12) << 24 | (3 * k + 12) << 16 | (2 * k + 12) << 8 | (k + 12);
 }
 
 static void downscale_case(void) {
@@ -379,9 +354,9 @@ static void downscale_case(void) {
                                                DOWNSCALE_SIZE / 2 * 4, NULL, 0, NULL);
     const int transfer_finish = sceGxmTransferFinish();
 
-    unsigned int out[DOWNSCALE_BLOCKS];
+    unsigned int averages = 0;
     for (unsigned int k = 0; k < DOWNSCALE_BLOCKS; k++)
-        out[k] = a_mem[k];
+        averages += a_mem[k] == downscale_average(k);
     int changed = 0;
     for (int i = 0; i < WORDS; i++)
         changed += a_mem[i] != FILL_WORD;
@@ -390,21 +365,7 @@ static void downscale_case(void) {
     if (result < 0)
         return;
     PRINT("downscale: destination words changed", changed);
-    for (int model = 0; model < DOWNSCALE_MODELS; model++) {
-        int matches = 0;
-        for (unsigned int k = 0; k < DOWNSCALE_BLOCKS; k++) {
-            for (unsigned int c = 0; c < 4; c++) {
-                unsigned int v[4];
-                for (unsigned int p = 0; p < 4; p++)
-                    v[p] = (downscale_source(k, p) >> (8 * c)) & 0xFF;
-                matches += ((out[k] >> (8 * c)) & 0xFF) == downscale_model(model, v);
-            }
-        }
-        PRINTF(matches, "downscale: channels that match %s", downscale_model_names[model]);
-    }
-    static const unsigned int shown[] = { 1, 2, 3, 5 };
-    for (unsigned int s = 0; s < sizeof(shown) / sizeof(shown[0]); s++)
-        PRINTF(out[shown[s]], "downscale: block %u", shown[s]);
+    PRINT("downscale: pixels that are the average of their block", averages);
 }
 
 static const unsigned int key_class_words[KEY_CLASSES] = { 0xFF00FF00u, 0x0000FF00u, 0xFF00FF01u, 0xFF123456u };

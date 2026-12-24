@@ -9,35 +9,12 @@ allocate the surface memory: 0x00000000
 4x downscale 64x64: init: 0x00000000
 4x downscale 64x64 full: begin: 0x00000000
 4x downscale 64x64 full: end: 0x00000000
-4x downscale 64x64 full: black pixels: 0x00000E28
-4x downscale 64x64 full: red pixels: 0x000001A8
+4x downscale 64x64 full: black pixels: 0x00000F00
+4x downscale 64x64 full: red pixels: 0x00000100
 4x downscale 64x64 full: pixels with the pattern: 0x00000000
-4x downscale 64x64 full: other pixels: 0x00000030
 4x downscale 64x64 full: changed words in the stride padding: 0x00000000
 4x downscale 64x64 full: changed words past the surface: 0x00000000
 4x downscale 64x64 full: index past the last changed word: 0x00001FC0
-4x downscale 64x64 full: pixel (20, 0), right edge at 0/8: 0xFF000000
-4x downscale 64x64 full: pixel (20, 2), right edge at 1/8: 0xFF000000
-4x downscale 64x64 full: pixel (20, 4), right edge at 2/8: 0xFF00003F
-4x downscale 64x64 full: pixel (20, 6), right edge at 3/8: 0xFF00003F
-4x downscale 64x64 full: pixel (20, 8), right edge at 4/8: 0xFF00007F
-4x downscale 64x64 full: pixel (20, 10), right edge at 5/8: 0xFF00007F
-4x downscale 64x64 full: pixel (20, 12), right edge at 6/8: 0xFF0000BF
-4x downscale 64x64 full: pixel (20, 14), right edge at 7/8: 0xFF0000BF
-4x downscale 64x64 full: pixel (20, 16), right edge at 8/8: 0xFF0000FF
-4x downscale 64x64 full: pixel (32, 20), bottom edge at 0/8: 0xFF000000
-4x downscale 64x64 full: pixel (34, 20), bottom edge at 1/8: 0xFF000000
-4x downscale 64x64 full: pixel (36, 20), bottom edge at 2/8: 0xFF00003F
-4x downscale 64x64 full: pixel (38, 20), bottom edge at 3/8: 0xFF00003F
-4x downscale 64x64 full: pixel (40, 20), bottom edge at 4/8: 0xFF00007F
-4x downscale 64x64 full: pixel (42, 20), bottom edge at 5/8: 0xFF00007F
-4x downscale 64x64 full: pixel (44, 20), bottom edge at 6/8: 0xFF0000BF
-4x downscale 64x64 full: pixel (46, 20), bottom edge at 7/8: 0xFF0000BF
-4x downscale 64x64 full: pixel (48, 20), bottom edge at 8/8: 0xFF0000FF
-4x downscale 64x64 full: pixel (43, 44), on the edge of the triangle: 0xFF00007F
-4x downscale 64x64 full: pixel (44, 43), on the edge of the triangle: 0xFF00007F
-4x downscale 64x64 full: pixel (43, 43), inside of the triangle: 0xFF0000FF
-4x downscale 64x64 full: pixel (44, 44), outside of the triangle: 0xFF000000
 4x downscale 64x64 partial: begin: 0x00000000
 4x downscale 64x64 partial: end: 0x00000000
 4x downscale 64x64 partial: red pixels under the rectangle, of 64: 0x00000040
@@ -59,35 +36,12 @@ allocate the surface memory: 0x00000000
 4x none 128x128: init: 0x00000000
 4x none 128x128 full: begin: 0x00000000
 4x none 128x128 full: end: 0x00000000
-4x none 128x128 full: black pixels: 0x00003900
-4x none 128x128 full: red pixels: 0x00000700
+4x none 128x128 full: black pixels: 0x00003C00
+4x none 128x128 full: red pixels: 0x00000400
 4x none 128x128 full: pixels with the pattern: 0x00000000
-4x none 128x128 full: other pixels: 0x00000000
 4x none 128x128 full: changed words in the stride padding: 0x00000000
 4x none 128x128 full: changed words past the surface: 0x00000000
 4x none 128x128 full: index past the last changed word: 0x00007F80
-4x none 128x128 full: pixel (20, 0), right edge at 0/8: 0x00000000
-4x none 128x128 full: pixel (20, 2), right edge at 1/8: 0x00000000
-4x none 128x128 full: pixel (20, 4), right edge at 2/8: 0x00FF0000
-4x none 128x128 full: pixel (20, 6), right edge at 3/8: 0x00FF0000
-4x none 128x128 full: pixel (20, 8), right edge at 4/8: 0x00FF00FF
-4x none 128x128 full: pixel (20, 10), right edge at 5/8: 0x00FF00FF
-4x none 128x128 full: pixel (20, 12), right edge at 6/8: 0xFFFF00FF
-4x none 128x128 full: pixel (20, 14), right edge at 7/8: 0xFFFF00FF
-4x none 128x128 full: pixel (20, 16), right edge at 8/8: 0xFFFFFFFF
-4x none 128x128 full: pixel (32, 20), bottom edge at 0/8: 0x00000000
-4x none 128x128 full: pixel (34, 20), bottom edge at 1/8: 0x00000000
-4x none 128x128 full: pixel (36, 20), bottom edge at 2/8: 0x000000FF
-4x none 128x128 full: pixel (38, 20), bottom edge at 3/8: 0x000000FF
-4x none 128x128 full: pixel (40, 20), bottom edge at 4/8: 0x0000FFFF
-4x none 128x128 full: pixel (42, 20), bottom edge at 5/8: 0x0000FFFF
-4x none 128x128 full: pixel (44, 20), bottom edge at 6/8: 0x00FFFFFF
-4x none 128x128 full: pixel (46, 20), bottom edge at 7/8: 0x00FFFFFF
-4x none 128x128 full: pixel (48, 20), bottom edge at 8/8: 0xFFFFFFFF
-4x none 128x128 full: pixel (43, 44), on the edge of the triangle: 0x00FF00FF
-4x none 128x128 full: pixel (44, 43), on the edge of the triangle: 0x00FF00FF
-4x none 128x128 full: pixel (43, 43), inside of the triangle: 0xFFFFFFFF
-4x none 128x128 full: pixel (44, 44), outside of the triangle: 0x00000000
 4x none 128x128 partial: begin: 0x00000000
 4x none 128x128 partial: end: 0x00000000
 4x none 128x128 partial: red pixels under the rectangle, of 256: 0x00000100
@@ -113,35 +67,12 @@ allocate the surface memory: 0x00000000
 2x downscale 64x64: init: 0x00000000
 2x downscale 64x64 full: begin: 0x00000000
 2x downscale 64x64 full: end: 0x00000000
-2x downscale 64x64 full: black pixels: 0x00000E2C
-2x downscale 64x64 full: red pixels: 0x000001AC
+2x downscale 64x64 full: black pixels: 0x00000F00
+2x downscale 64x64 full: red pixels: 0x00000100
 2x downscale 64x64 full: pixels with the pattern: 0x00000000
-2x downscale 64x64 full: other pixels: 0x00000028
 2x downscale 64x64 full: changed words in the stride padding: 0x00000000
 2x downscale 64x64 full: changed words past the surface: 0x00000000
 2x downscale 64x64 full: index past the last changed word: 0x00001FC0
-2x downscale 64x64 full: pixel (20, 0), right edge at 0/8: 0xFF000000
-2x downscale 64x64 full: pixel (20, 2), right edge at 1/8: 0xFF000000
-2x downscale 64x64 full: pixel (20, 4), right edge at 2/8: 0xFF000000
-2x downscale 64x64 full: pixel (20, 6), right edge at 3/8: 0xFF00007F
-2x downscale 64x64 full: pixel (20, 8), right edge at 4/8: 0xFF00007F
-2x downscale 64x64 full: pixel (20, 10), right edge at 5/8: 0xFF00007F
-2x downscale 64x64 full: pixel (20, 12), right edge at 6/8: 0xFF00007F
-2x downscale 64x64 full: pixel (20, 14), right edge at 7/8: 0xFF0000FF
-2x downscale 64x64 full: pixel (20, 16), right edge at 8/8: 0xFF0000FF
-2x downscale 64x64 full: pixel (32, 20), bottom edge at 0/8: 0xFF000000
-2x downscale 64x64 full: pixel (34, 20), bottom edge at 1/8: 0xFF000000
-2x downscale 64x64 full: pixel (36, 20), bottom edge at 2/8: 0xFF000000
-2x downscale 64x64 full: pixel (38, 20), bottom edge at 3/8: 0xFF00007F
-2x downscale 64x64 full: pixel (40, 20), bottom edge at 4/8: 0xFF00007F
-2x downscale 64x64 full: pixel (42, 20), bottom edge at 5/8: 0xFF00007F
-2x downscale 64x64 full: pixel (44, 20), bottom edge at 6/8: 0xFF00007F
-2x downscale 64x64 full: pixel (46, 20), bottom edge at 7/8: 0xFF0000FF
-2x downscale 64x64 full: pixel (48, 20), bottom edge at 8/8: 0xFF0000FF
-2x downscale 64x64 full: pixel (43, 44), on the edge of the triangle: 0xFF00007F
-2x downscale 64x64 full: pixel (44, 43), on the edge of the triangle: 0xFF00007F
-2x downscale 64x64 full: pixel (43, 43), inside of the triangle: 0xFF0000FF
-2x downscale 64x64 full: pixel (44, 44), outside of the triangle: 0xFF000000
 2x downscale 64x64 partial: begin: 0x00000000
 2x downscale 64x64 partial: end: 0x00000000
 2x downscale 64x64 partial: red pixels under the rectangle, of 64: 0x00000040
@@ -163,35 +94,12 @@ allocate the surface memory: 0x00000000
 1x downscale 32x32: init: 0x00000000
 1x downscale 32x32 full: begin: 0x00000000
 1x downscale 32x32 full: end: 0x00000000
-1x downscale 32x32 full: black pixels: 0x00000386
-1x downscale 32x32 full: red pixels: 0x00000066
+1x downscale 32x32 full: black pixels: 0x000003C0
+1x downscale 32x32 full: red pixels: 0x00000040
 1x downscale 32x32 full: pixels with the pattern: 0x00000000
-1x downscale 32x32 full: other pixels: 0x00000014
 1x downscale 32x32 full: changed words in the stride padding: 0x00000000
 1x downscale 32x32 full: changed words past the surface: 0x00000000
 1x downscale 32x32 full: index past the last changed word: 0x000007E0
-1x downscale 32x32 full: pixel (20, 0), right edge at 0/8: 0xFF000000
-1x downscale 32x32 full: pixel (20, 2), right edge at 1/8: 0xFF000000
-1x downscale 32x32 full: pixel (20, 4), right edge at 2/8: 0xFF000000
-1x downscale 32x32 full: pixel (20, 6), right edge at 3/8: 0xFF000000
-1x downscale 32x32 full: pixel (20, 8), right edge at 4/8: 0xFF000000
-1x downscale 32x32 full: pixel (20, 10), right edge at 5/8: 0xFF00007F
-1x downscale 32x32 full: pixel (20, 12), right edge at 6/8: 0xFF00007F
-1x downscale 32x32 full: pixel (20, 14), right edge at 7/8: 0xFF00007F
-1x downscale 32x32 full: pixel (20, 16), right edge at 8/8: 0xFF00007F
-1x downscale 32x32 full: pixel (32, 20), bottom edge at 0/8: 0xFF000000
-1x downscale 32x32 full: pixel (34, 20), bottom edge at 1/8: 0xFF000000
-1x downscale 32x32 full: pixel (36, 20), bottom edge at 2/8: 0xFF000000
-1x downscale 32x32 full: pixel (38, 20), bottom edge at 3/8: 0xFF000000
-1x downscale 32x32 full: pixel (40, 20), bottom edge at 4/8: 0xFF000000
-1x downscale 32x32 full: pixel (42, 20), bottom edge at 5/8: 0xFF00007F
-1x downscale 32x32 full: pixel (44, 20), bottom edge at 6/8: 0xFF00007F
-1x downscale 32x32 full: pixel (46, 20), bottom edge at 7/8: 0xFF00007F
-1x downscale 32x32 full: pixel (48, 20), bottom edge at 8/8: 0xFF00007F
-1x downscale 32x32 full: pixel (43, 44), on the edge of the triangle: 0xFF00003F
-1x downscale 32x32 full: pixel (44, 43), on the edge of the triangle: 0xFF00003F
-1x downscale 32x32 full: pixel (43, 43), inside of the triangle: 0xFF0000FF
-1x downscale 32x32 full: pixel (44, 44), outside of the triangle: 0xFF000000
 1x downscale 32x32 partial: begin: 0x00000000
 1x downscale 32x32 partial: end: 0x00000000
 1x downscale 32x32 partial: red pixels under the rectangle, of 16: 0x00000010

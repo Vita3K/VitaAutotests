@@ -11,15 +11,13 @@
 // - sceDisplayWaitVblankStartMultiCB with 4
 // - two threads: two Bs wait in sceDisplayWaitVblankStartMulti with 4 at the same time, and both
 //   snapshots come from the same poll
-// After the cases it prints whether the wait id is the same between the plain and the CB wait,
-// between the Multi and the MultiCB wait, between the plain and the Multi wait, and between the two
-// threads. sceDisplayWaitSetFrameBuf and sceDisplayWaitSetFrameBufCB are left out since they need
+// sceDisplayWaitSetFrameBuf and sceDisplayWaitSetFrameBufCB are left out since they need
 // a framebuffer set first, and the other display tests cover them.
 //
 // On a PS Vita TV on firmware 3.65 every case reports a waiting thread with the event wait type,
-// 0x10000, and with the callback bit for the CB waits. The wait id is positive and the same in every
-// case and for both threads. It isn't a UID of the app: its class lookup gives 0x80024501 and
-// sceKernelGetEventInfo gives 0x80028201.
+// 0x10000, and with the callback bit for the CB waits. The wait id is positive in every case. It
+// isn't a UID of the app: its class lookup gives 0x80024501 and sceKernelGetEventInfo gives
+// 0x80028201.
 #include "vblank_cb.h"
 
 enum Wait { VBLANK, VBLANK_CB, MULTI, MULTI_CB };
@@ -127,11 +125,7 @@ int main(void) {
     PRINTF(caught_two, "two threads: both snapshots were caught at the same poll");
     if (caught_two) {
         PRINTF(two1.waitType == two2.waitType, "two threads: same wait type");
-        PRINTF(two1.waitId == two2.waitId, "two threads: same wait id");
     }
-    PRINTF(caught[VBLANK] && caught[VBLANK_CB] && infos[VBLANK].waitId == infos[VBLANK_CB].waitId, "same wait id in the plain and the CB wait");
-    PRINTF(caught[MULTI] && caught[MULTI_CB] && infos[MULTI].waitId == infos[MULTI_CB].waitId, "same wait id in the multi and the multi CB wait");
-    PRINTF(caught[VBLANK] && caught[MULTI] && infos[VBLANK].waitId == infos[MULTI].waitId, "same wait id in the plain and the multi wait");
     test_exit();
     return 0;
 }

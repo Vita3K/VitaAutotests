@@ -65,7 +65,7 @@ int main(void) {
     PRINT("mount again", sceAppUtilCacheMount());
 
     // Mounted
-    SceIoStat stat;
+    SceIoStat stat = { 0 };
     PRINT("stat cache0:", sceIoGetstat("cache0:", &stat));
     PRINT("cache0: is a directory", SCE_S_ISDIR(stat.st_mode));
     PRINT("entries in the emptied cache0:", count_entries("cache0:"));
@@ -73,7 +73,7 @@ int main(void) {
     PRINT("create a file", test_created(fd));
     PRINT("write 10 bytes", sceIoWrite(fd, "0123456789", 10));
     sceIoClose(fd);
-    char buf[16];
+    char buf[16] = { 0 };
     fd = sceIoOpen(FILE_A, SCE_O_RDONLY, 0);
     PRINT("open it to read", test_created(fd));
     PRINT("read it", sceIoRead(fd, buf, sizeof(buf)));

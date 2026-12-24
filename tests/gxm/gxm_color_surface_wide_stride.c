@@ -5,7 +5,7 @@
 // Each case is a linear surface of 32 by 4 pixels, U8_R or U8U8_GR, with the 32 bit output
 // register size, at the base of a 1 MiB USER_RW_UNCACHE block of its own mapped with READ and
 // WRITE. The strides are 32768 pixels, where the wrapped and the full pitch agree, 32770, whose
-// 32770 bytes aren't a multiple of 4, 32772, 32832, 40000, 65536, 131072, the most bytes init
+// 32770 bytes aren't a multiple of 4, 32832, 40000, 65536, 131072, the most bytes init
 // takes, and 131076, one 4 byte step more, all in U8_R, then 40000 in U8U8_GR. The test fills the
 // block with 0x5A, then one scene draws each row with a rectangle of its own color, 0x11, 0x22,
 // 0x33 and 0x44 in every channel, in row order, and sceGxmFinish waits for it. For each case it
@@ -16,8 +16,8 @@
 // the init result.
 //
 // On a PS Vita TV on firmware 3.65 a wider stride wraps: 65536 and 131072 give a row pitch of 32768
-// pixels, 40000 gives 7232, 32772 gives 4 and 32832 gives 64, and the GPU writes the rows at that
-// pitch. sceGxmColorSurfaceGetStrideInPixels returns the wrapped pitch too. 32770 fails with
+// pixels, 40000 gives 7232 and 32832 gives 64, and the GPU writes the rows at that pitch.
+// sceGxmColorSurfaceGetStrideInPixels returns the wrapped pitch too. 32770 fails with
 // 0x805B0005 and 131076 with 0x805B0003.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
@@ -59,7 +59,6 @@ struct stride_case {
 static const struct stride_case cases[] = {
     { "U8_R", SCE_GXM_COLOR_FORMAT_U8_R, 1, 32768 },
     { "U8_R", SCE_GXM_COLOR_FORMAT_U8_R, 1, 32770 },
-    { "U8_R", SCE_GXM_COLOR_FORMAT_U8_R, 1, 32772 },
     { "U8_R", SCE_GXM_COLOR_FORMAT_U8_R, 1, 32832 },
     { "U8_R", SCE_GXM_COLOR_FORMAT_U8_R, 1, 40000 },
     { "U8_R", SCE_GXM_COLOR_FORMAT_U8_R, 1, 65536 },

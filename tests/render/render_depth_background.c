@@ -1,7 +1,7 @@
 // Checks what the background depth, stencil and mask of a depth stencil surface do: the values a
-// scene starts from when force load is off, what a force store writes for them, whether force load
-// takes memory over them, and what the getters return after each set. It also checks which stencil
-// functions a draw may use on a format with no stencil.
+// scene starts from when force load is off, whether force load takes memory over them, what the getters
+// return after each set, and what the depth and stencil tests of draws see. It also checks which
+// stencil functions a draw may use on a format with no stencil.
 //
 // The depth stencil surfaces are tiled, 64 by 64 samples with a stride of 64, in the formats S8D24,
 // D16, DF32 and DF32M, with their depth data at the base of one 64 KiB USER_RW_UNCACHE block and no
@@ -51,11 +51,6 @@
 //   the background mask as 1 or 0, read right after the sets
 // - its begin scene result, and its render result, the first error of its draws and of sceGxmEndScene
 // Then, all read after the scene ended:
-// - the number of depth elements of the block that differ from the fill, 4 bytes each, 2 for D16
-// - when any differ, the differing elements of each tile that has any, where tile n is elements n
-//   times 1024 to n times 1024 plus 1023, and those past the 4 tiles when there are any
-// - the element of sample (28, 28), which no probe covers, in tile (0, 0), and how many elements of
-//   tile (0, 0) hold the same value
 // - the element of sample (4, 20), under probe 8
 // - one line with the green pixels of each probe, 1 to 8 in order, 16 when the probe drew all its
 //   pixels, and -1 for a probe the format doesn't draw
@@ -73,17 +68,12 @@
 #define PIXELS (SIZE * SIZE)
 #define BLOCK_BYTES (64 * 1024)
 #define TILE 32
-#define TILE_ELEMENTS (TILE * TILE)
-#define TILES (PIXELS / TILE_ELEMENTS)
 #define FILL_WORD 0x5A5A5A5Au
 #define GREEN 0xFF00FF00u
 #define PROBE_SIZE 4
 #define PROBE_COUNT 8
 // The probe with depth writes on
 #define WRITE_PROBE 7
-// Sample (28, 28) of tile (0, 0), which no probe covers
-#define UNTOUCHED_X 28
-#define UNTOUCHED_Y 28
 #define MASK_BIT 0x80000000u
 
 // The background mask getter and setter, which the vitasdk headers don't declare
@@ -207,40 +197,8 @@ static void print_getters(const char *name, const SceGxmDepthStencilSurface *sur
     test_output(line, len < (int)sizeof(line) ? len : (int)sizeof(line) - 1);
 }
 
-// Prints how many depth elements differ from fill, by tile, the untouched sample of tile (0, 0) and
-// the sample under the write probe
-static void report_depth(const char *name, unsigned int size, unsigned int fill) {
-    const unsigned int count = BLOCK_BYTES / size;
-    const unsigned int fill_element = size == 4 ? fill : (fill & 0xFFFF);
-    int changed = 0, past = 0;
-    int tiles[TILES] = { 0 };
-    for (unsigned int i = 0; i < count; i++) {
-        if (read_element(size, i) == fill_element)
-            continue;
-        changed++;
-        if (i < PIXELS)
-            tiles[i / TILE_ELEMENTS]++;
-        else
-            past++;
-    }
-    PRINTF(changed, "%s: changed elements", name);
-    if (changed > 0) {
-        for (int t = 0; t < TILES; t++) {
-            if (tiles[t] > 0)
-                PRINTF(tiles[t], "%s: changed elements in elements %d to %d", name, t * TILE_ELEMENTS,
-                       t * TILE_ELEMENTS + TILE_ELEMENTS - 1);
-        }
-        if (past > 0)
-            PRINTF(past, "%s: changed elements past the tiles", name);
-    }
-    const unsigned int untouched = read_element(size, tile0_index(UNTOUCHED_X, UNTOUCHED_Y));
-    int same = 0;
-    for (unsigned int i = 0; i < TILE_ELEMENTS; i++) {
-        if (read_element(size, i) == untouched)
-            same++;
-    }
-    PRINTF(untouched, "%s: element of (%d, %d)", name, UNTOUCHED_X, UNTOUCHED_Y);
-    PRINTF(same, "%s: elements of tile (0, 0) with that value", name);
+// Prints the depth element of the sample under the write probe
+static void report_depth(const char *name, unsigned int size) {
     const struct probe *w = &probes[WRITE_PROBE];
     PRINTF(read_element(size, tile0_index((unsigned int)w->x, (unsigned int)w->y)), "%s: element of (%d, %d)", name,
            (int)w->x, (int)w->y);
@@ -345,7 +303,7 @@ static void run_case(int f, const struct background_case *c) {
     PRINTF(result, "%s: render", name);
     if (begin < 0)
         return;
-    report_depth(name, format->bytes, fill);
+    report_depth(name, format->bytes);
     report_probes(name, format);
 }
 

@@ -10,8 +10,9 @@
 // waits for one vblank and then makes the set and the wait right after it, so the wait has to
 // wait for the vblank. The count is read after the 3 vblanks in the passed cases and before the
 // set in the not passed cases, and again after the notify. An attempt where a vblank came in
-// between is dropped. An attempt is tried up to 50 times and only the accepted
-// one is printed, with caught 0 if there was none. The cases:
+// between those two counts is dropped. In the passed cases an attempt is also dropped when a vblank
+// came in between the count after the notify and the count after the wait. An attempt is tried up to
+// 50 times and only the accepted one is printed, with caught 0 if there was none. The cases:
 // - passed, CB: sceDisplayWaitSetFrameBufCB
 // - not passed, CB: sceDisplayWaitSetFrameBufCB
 // - passed, multi CB 1: sceDisplayWaitSetFrameBufMultiCB with 1
@@ -92,7 +93,7 @@ static void attempt(SceUID callback, int wait, int passed, struct result *r) {
         const int v_c = sceDisplayGetVcount();
         const int check = sceKernelCheckCallback();
         const int ran_after_check = runs;
-        if (v_a != v_b)
+        if (v_a != v_b || (passed && v_c != v_b))
             continue;
         const int d = (v_c - v_b) & 0xFFFF;
         r->caught = 1;

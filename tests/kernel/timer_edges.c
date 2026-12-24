@@ -7,7 +7,7 @@
 #include "threadmgr_extra.h"
 
 int main(void) {
-    SceUInt32 result;
+    SceUInt32 result = 0;
     SceUInt64 user_data;
     SceUInt64 interval;
     SceUInt32 timeout;

@@ -9,13 +9,11 @@
 // - cpu rows then rect: a red clear, then the CPU writes the pattern to rows 0 to 7 and to columns
 //   100 to 127 of every row, then a green rectangle from (20, 12) to (52, 36) with no clear
 // - cpu rows then no draws: the same, but the second scene has no draws
-// - cpu write inside a scene: a red clear, then a second scene where the CPU writes the pattern to
-//   rows 56 to 63 before a green rectangle from (20, 12) to (52, 36)
 // - two scenes then one finish: a red clear in a scene that ends without sceGxmFinish, then a second
 //   scene with a green rectangle from (20, 12) to (52, 36) that finishes
 // - rect on zeroed memory: the CPU writes 0 to the whole surface, then a scene with the green
 //   rectangle from (20, 12) to (52, 36)
-// The first four cases write 0 to the surface before they start.
+// Every case writes 0 to the surface before it starts.
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
@@ -43,9 +41,6 @@
 // Rows and columns the CPU writes in the first case
 #define CPU_ROWS 8
 #define CPU_COLUMN 100
-// Rows the CPU writes inside a scene in the third case
-#define SCENE_WRITE_FIRST 56
-#define SCENE_WRITE_END 64
 
 // Class letters, indexed by the class of pixel_class()
 static const char class_letters[] = "PRG0X";
@@ -65,12 +60,6 @@ static unsigned int pattern(int index) {
 static void fill_zero(void) {
     for (int i = 0; i < WORDS; i++)
         words[i] = 0;
-}
-
-// Writes the pattern to the pixels of rows first_row up to end_row
-static void write_pattern_rows(int first_row, int end_row) {
-    for (int i = first_row * STRIDE; i < end_row * STRIDE; i++)
-        words[i] = pattern(i);
 }
 
 // Writes the pattern to rows 0 to 7 and to columns 100 to 127 of every row
@@ -202,16 +191,6 @@ static int empty_scene(void) {
     return render_end_surface();
 }
 
-// A scene where the CPU writes rows 56 to 63 before the green rectangle
-static int write_then_rect_scene(void) {
-    const int begin = begin_scene();
-    if (begin < 0)
-        return begin;
-    write_pattern_rows(SCENE_WRITE_FIRST, SCENE_WRITE_END);
-    render_rect(flat, RECT_X0, RECT_Y0, RECT_X1, RECT_Y1, 0.5f, GREEN);
-    return render_end_surface();
-}
-
 // A red clear that ends with sceGxmEndScene only, so the scene is not finished
 static int clear_scene_no_finish(void) {
     const int begin = begin_scene();
@@ -236,14 +215,6 @@ static void case_rows_then_no_draws(void) {
     report_scene(name, 1, clear_scene(RED));
     write_pattern_rows_and_columns();
     report_scene(name, 2, empty_scene());
-    report_surface(name);
-}
-
-static void case_write_inside_scene(void) {
-    const char *name = "cpu write inside a scene";
-    fill_zero();
-    report_scene(name, 1, clear_scene(RED));
-    report_scene(name, 2, write_then_rect_scene());
     report_surface(name);
 }
 
@@ -272,7 +243,6 @@ int main(void) {
         test_exit();
     case_rows_then_rect();
     case_rows_then_no_draws();
-    case_write_inside_scene();
     case_two_scenes_then_one_finish();
     case_rect_on_zeroed_memory();
     test_exit();

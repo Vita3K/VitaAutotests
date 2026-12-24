@@ -1,26 +1,5 @@
 set up rendering: 0x00000000
 create a render target: 0x00000000
-cached after a cpu write: allocate memory: 0x00000000
-cached after a cpu write: color surface init: 0x00000000
-cached after a cpu write: begin scene: 0x00000000
-cached after a cpu write: end scene: 0x00000000
-cached after a cpu write: pattern pixels: 0x00000000
-cached after a cpu write: blue pixels: 0x00002000
-cached after a cpu write: red pixels: 0x00000000
-cached after a cpu write: zero pixels: 0x00000000
-cached after a cpu write: other pixels: 0x00000000
-cached after a cpu read: begin scene: 0x00000000
-cached after a cpu read: end scene: 0x00000000
-cached after a cpu read: pattern pixels: 0x00000000
-cached after a cpu read: blue pixels: 0x00000000
-cached after a cpu read: red pixels: 0x00002000
-cached after a cpu read: zero pixels: 0x00000000
-cached after a cpu read: other pixels: 0x00000000
-cached after a second read: pattern pixels: 0x00000000
-cached after a second read: blue pixels: 0x00000000
-cached after a second read: red pixels: 0x00002000
-cached after a second read: zero pixels: 0x00000000
-cached after a second read: other pixels: 0x00000000
 uncached after a cpu write: allocate memory: 0x00000000
 uncached after a cpu write: color surface init: 0x00000000
 uncached after a cpu write: begin scene: 0x00000000

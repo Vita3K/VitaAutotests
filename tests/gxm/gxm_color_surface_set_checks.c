@@ -34,8 +34,7 @@
 //   size, a size with which U8U8U8U8_ABGR takes R, with the result, the mode read back and whether it
 //   is enabled. Then R and GR, each on a new valid surface with the 64 bit output size, with the result
 //   and the mode read back.
-// Then the NULL surface last, for set data, set format and set gamma mode. Set clip on a NULL surface
-// is in gxm_color_surface_set_clip_null, since it returns nothing and faults.
+// Then the NULL surface last, for set data, set format and set gamma mode.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
 

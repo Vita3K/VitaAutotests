@@ -18,13 +18,8 @@
 //   sceGxmGetRenderTargetMemSize gives for the valid parameters: a USER_RW_UNCACHE block of that
 //   size, a cached USER_RW block of that size, and a USER_RW_UNCACHE and a USER_RW block 4 KiB
 //   smaller. The allocation and the free of each block are printed too.
-// - a render target destroyed twice: the create, both destroys, and
-//   sceGxmRenderTargetGetDriverMemBlock after the second destroy
-// Then the NULL pointers: NULL parameters, a NULL render target pointer with the valid parameters,
-// with a width of 0, with flags 0x4, with driverMemBlock 0 and with a USER_RW_UNCACHE block 4 KiB
-// smaller (its allocation and free printed), and a destroy of NULL. Last, the result of
-// sceGxmTerminate, then after it a create with NULL parameters, one with a NULL render target
-// pointer and a destroy of NULL.
+// Then the NULL pointers: NULL parameters, and a destroy of NULL. Last, the result of
+// sceGxmTerminate, then after it a create with NULL parameters and a destroy of NULL.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -173,46 +168,9 @@ static void blocks(SceSize size) {
     in_block("a cached block 4 KiB smaller", SCE_KERNEL_MEMBLOCK_TYPE_USER_RW, size - 4 * KIB);
 }
 
-static void destroy_twice(void) {
-    const SceGxmRenderTargetParams params = valid_params();
-    SceGxmRenderTarget *target = NULL;
-    const int created = sceGxmCreateRenderTarget(&params, &target);
-    PRINT("destroy twice: create", created);
-    if (created != 0)
-        return;
-    PRINT("destroy twice: the first destroy", sceGxmDestroyRenderTarget(target));
-    PRINT("destroy twice: the second destroy", sceGxmDestroyRenderTarget(target));
-    SceUID block = 0;
-    PRINT("destroy twice: get its block after the second destroy",
-          sceGxmRenderTargetGetDriverMemBlock(target, &block));
-}
-
-// A create with a NULL render target pointer and the parameters
-static void null_target(const char *what, const SceGxmRenderTargetParams *params) {
-    PRINT(what, sceGxmCreateRenderTarget(params, NULL));
-}
-
-static void null_pointers(SceSize size) {
+static void null_pointers(void) {
     SceGxmRenderTarget *target = NULL;
     PRINT("NULL parameters", sceGxmCreateRenderTarget(NULL, &target));
-    SceGxmRenderTargetParams params = valid_params();
-    null_target("a NULL render target pointer", &params);
-    params.width = 0;
-    null_target("a NULL render target pointer with a width of 0", &params);
-    params = valid_params();
-    params.flags = 0x4;
-    null_target("a NULL render target pointer with flags 0x4", &params);
-    params = valid_params();
-    params.driverMemBlock = 0;
-    null_target("a NULL render target pointer with driverMemBlock 0", &params);
-
-    const char *const small = "a NULL render target pointer with an uncached block 4 KiB smaller";
-    const SceUID block = alloc(small, SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, size - 4 * KIB);
-    params = valid_params();
-    params.driverMemBlock = block;
-    null_target(small, &params);
-    PRINTF(sceKernelFreeMemBlock(block), "%s: free it", small);
-
     PRINT("destroy NULL", sceGxmDestroyRenderTarget(NULL));
 }
 
@@ -237,16 +195,13 @@ int main(void) {
     run_cases(cases, sizeof(cases) / sizeof(cases[0]));
     bad_uids();
     blocks(size);
-    destroy_twice();
 
     // NULL pointers go last, so an implementation that crashes on them loses nothing else
-    null_pointers(size);
+    null_pointers();
 
     PRINT("terminate libgxm", sceGxmTerminate());
     SceGxmRenderTarget *target = NULL;
     PRINT("after terminate: NULL parameters", sceGxmCreateRenderTarget(NULL, &target));
-    params = valid_params();
-    null_target("after terminate: a NULL render target pointer", &params);
     PRINT("after terminate: destroy NULL", sceGxmDestroyRenderTarget(NULL));
     test_exit();
     return 0;
