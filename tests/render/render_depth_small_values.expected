@@ -1,0 +1,57 @@
+set up rendering: 0x00000000
+allocate the color memory: 0x00000000
+allocate the depth memory: 0x00000000
+create the render target: 0x00000000
+make the color program: 0x00000000
+D16: scene: 0x00000000
+D16, 2^-8: pixels of the greater depth: 0x00000100
+D16, 2^-8: pixels the smaller depth left: 0x00000100
+D16, 2^-12: pixels of the greater depth: 0x00000100
+D16, 2^-12: pixels the smaller depth left: 0x00000100
+D16, 2^-16: pixels of the greater depth: 0x00000100
+D16, 2^-16: pixels the smaller depth left: 0x00000100
+D16, 2^-20: pixels of the greater depth: 0x00000100
+D16, 2^-20: pixels the smaller depth left: 0x00000100
+D16, 2^-24: pixels of the greater depth: 0x00000100
+D16, 2^-24: pixels the smaller depth left: 0x00000100
+D16, 2^-28: pixels of the greater depth: 0x00000100
+D16, 2^-28: pixels the smaller depth left: 0x00000100
+D16, 2^-32: pixels of the greater depth: 0x00000100
+D16, 2^-32: pixels the smaller depth left: 0x00000100
+D16, 2^-36: pixels of the greater depth: 0x00000100
+D16, 2^-36: pixels the smaller depth left: 0x00000100
+S8D24: scene: 0x00000000
+S8D24, 2^-8: pixels of the greater depth: 0x00000100
+S8D24, 2^-8: pixels the smaller depth left: 0x00000100
+S8D24, 2^-12: pixels of the greater depth: 0x00000100
+S8D24, 2^-12: pixels the smaller depth left: 0x00000100
+S8D24, 2^-16: pixels of the greater depth: 0x00000100
+S8D24, 2^-16: pixels the smaller depth left: 0x00000100
+S8D24, 2^-20: pixels of the greater depth: 0x00000100
+S8D24, 2^-20: pixels the smaller depth left: 0x00000100
+S8D24, 2^-24: pixels of the greater depth: 0x00000100
+S8D24, 2^-24: pixels the smaller depth left: 0x00000100
+S8D24, 2^-28: pixels of the greater depth: 0x00000100
+S8D24, 2^-28: pixels the smaller depth left: 0x00000100
+S8D24, 2^-32: pixels of the greater depth: 0x00000100
+S8D24, 2^-32: pixels the smaller depth left: 0x00000100
+S8D24, 2^-36: pixels of the greater depth: 0x00000100
+S8D24, 2^-36: pixels the smaller depth left: 0x00000100
+DF32: scene: 0x00000000
+DF32, 2^-8: pixels of the greater depth: 0x00000100
+DF32, 2^-8: pixels the smaller depth left: 0x00000100
+DF32, 2^-12: pixels of the greater depth: 0x00000100
+DF32, 2^-12: pixels the smaller depth left: 0x00000100
+DF32, 2^-16: pixels of the greater depth: 0x00000100
+DF32, 2^-16: pixels the smaller depth left: 0x00000100
+DF32, 2^-20: pixels of the greater depth: 0x00000100
+DF32, 2^-20: pixels the smaller depth left: 0x00000100
+DF32, 2^-24: pixels of the greater depth: 0x00000100
+DF32, 2^-24: pixels the smaller depth left: 0x00000100
+DF32, 2^-28: pixels of the greater depth: 0x00000100
+DF32, 2^-28: pixels the smaller depth left: 0x00000100
+DF32, 2^-32: pixels of the greater depth: 0x00000100
+DF32, 2^-32: pixels the smaller depth left: 0x00000100
+DF32, 2^-36: pixels of the greater depth: 0x00000100
+DF32, 2^-36: pixels the smaller depth left: 0x00000100
+DONE
