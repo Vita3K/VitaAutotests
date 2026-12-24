@@ -1,0 +1,13 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+all: scenes: 0x00000000
+all: red pixels: 0x00000C00
+all: green pixels: 0x00000000
+all: blue pixels: 0x00000400
+top half: scenes: 0x00000000
+top half: red pixels: 0x00000600
+top half: green pixels: 0x00000600
+top half: blue pixels: 0x00000400
+DONE

@@ -1,0 +1,72 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+S8D24, nothing: scenes: 0x00000000
+S8D24, nothing: depths and stencils of 0.75 or 0x21: 0x0C000C00
+S8D24, nothing: depths and stencils of 0.25 or 0x42: 0x04000400
+S8D24, CPU read: scenes: 0x00000000
+S8D24, CPU read: depths and stencils of 0.75 or 0x21: 0x0C000C00
+S8D24, CPU read: depths and stencils of 0.25 or 0x42: 0x04000400
+S8D24, CPU fill: scenes: 0x00000000
+S8D24, CPU fill: depths and stencils of 0.625 or 0x63: 0x10001000
+S8D24, CPU read and half fill: scenes: 0x00000000
+S8D24, CPU read and half fill: depths and stencils of 0.75 or 0x21: 0x06000600
+S8D24, CPU read and half fill: depths and stencils of 0.25 or 0x42: 0x02000200
+S8D24, CPU read and half fill: depths and stencils of 0.625 or 0x63: 0x08000800
+S8D24, CPU fill only: scenes: 0x00000000
+S8D24, CPU fill only: depths and stencils of 0.625 or 0x63: 0x10001000
+S8D24, transfer: scenes: 0x00000000
+S8D24, transfer: depths and stencils of 0.625 or 0x63: 0x10001000
+S8D24, color: scenes: 0x00000000
+S8D24, color: depths and stencils of 0.625 or 0x63: 0x10001000
+S8D24, no store: scenes: 0x00000000
+S8D24, no store: depths and stencils of 0.75 or 0x21: 0x0C000C00
+S8D24, no store: depths and stencils of 0.25 or 0x42: 0x04000400
+S8D24, load and no store: scenes: 0x00000000
+S8D24, load and no store: depths and stencils of 0.75 or 0x21: 0x0C000C00
+S8D24, load and no store: depths and stencils of 0.25 or 0x42: 0x04000400
+S8D24, load and store: scenes: 0x00000000
+S8D24, load and store: depths and stencils of 0.75 or 0x21: 0x0B000B00
+S8D24, load and store: depths and stencils of 0.25 or 0x42: 0x04000400
+S8D24, load and store: depths and stencils of 0.5 or 0x11: 0x01000100
+S8D24, other depth: scenes: 0x00000000
+S8D24, other depth: depths and stencils of 0.75 or 0x21: 0x0C000C00
+S8D24, other depth: depths and stencils of 0.25 or 0x42: 0x04000400
+DF32_S8, nothing: scenes: 0x00000000
+DF32_S8, nothing: depths and stencils of 0.75 or 0x21: 0x0C000C00
+DF32_S8, nothing: depths and stencils of 0.25 or 0x42: 0x04000400
+DF32_S8, CPU read: scenes: 0x00000000
+DF32_S8, CPU read: depths and stencils of 0.75 or 0x21: 0x0C000C00
+DF32_S8, CPU read: depths and stencils of 0.25 or 0x42: 0x04000400
+DF32_S8, CPU fill: scenes: 0x00000000
+DF32_S8, CPU fill: depths and stencils of 0.625 or 0x63: 0x10001000
+DF32_S8, CPU read and half fill: scenes: 0x00000000
+DF32_S8, CPU read and half fill: depths and stencils of 0.75 or 0x21: 0x06000600
+DF32_S8, CPU read and half fill: depths and stencils of 0.25 or 0x42: 0x02000200
+DF32_S8, CPU read and half fill: depths and stencils of 0.625 or 0x63: 0x08000800
+DF32_S8, CPU fill only: scenes: 0x00000000
+DF32_S8, CPU fill only: depths and stencils of 0.625 or 0x63: 0x10001000
+DF32_S8, transfer: scenes: 0x00000000
+DF32_S8, transfer: depths and stencils of 0.75 or 0x21: 0x00000C00
+DF32_S8, transfer: depths and stencils of 0.25 or 0x42: 0x00000400
+DF32_S8, transfer: depths and stencils of 0.625 or 0x63: 0x10000000
+DF32_S8, color: scenes: 0x00000000
+DF32_S8, color: depths and stencils of 0.75 or 0x21: 0x00000C00
+DF32_S8, color: depths and stencils of 0.25 or 0x42: 0x00000400
+DF32_S8, color: depths and stencils of 0.625 or 0x63: 0x10000000
+DF32_S8, no store: scenes: 0x00000000
+DF32_S8, no store: depths and stencils of 0.75 or 0x21: 0x0C000C00
+DF32_S8, no store: depths and stencils of 0.25 or 0x42: 0x04000400
+DF32_S8, load and no store: scenes: 0x00000000
+DF32_S8, load and no store: depths and stencils of 0.75 or 0x21: 0x0C000C00
+DF32_S8, load and no store: depths and stencils of 0.25 or 0x42: 0x04000400
+DF32_S8, load and store: scenes: 0x00000000
+DF32_S8, load and store: depths and stencils of 0.75 or 0x21: 0x0B000B00
+DF32_S8, load and store: depths and stencils of 0.25 or 0x42: 0x04000400
+DF32_S8, load and store: depths and stencils of 0.5 or 0x11: 0x01000100
+DF32_S8, other depth: scenes: 0x00000000
+DF32_S8, other depth: depths and stencils of 0.75 or 0x21: 0x0C000000
+DF32_S8, other depth: depths and stencils of 0.25 or 0x42: 0x04000000
+DF32_S8, other depth: depths and stencils of 0.5 or 0x11: 0x00001000
+DONE

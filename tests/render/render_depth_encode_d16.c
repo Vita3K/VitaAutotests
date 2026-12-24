@@ -1,7 +1,7 @@
 // Checks which 16 bit value a depth is stored as in a D16 surface, and which depth a load gives for one. The color
 // surface is a linear A8B8G8R8 surface of 64 by 64 pixels and the depth stencil surface a linear D16 surface of 64 by
-// 64 samples with no stencil data, each in a USER_RW_UNCACHE block of its own, with force store on and a background
-// depth of 1.
+// 64 samples with no stencil data, in USER_RW_UNCACHE blocks. Each scene has color memory of its own. Force store is on
+// and the background depth is 1.
 // The first scene has force load off. With the depth test ALWAYS and depth writes on it draws a flat rectangle of 8 by
 // 8 pixels, 8 to a row from (0, 0), for each depth of a list. The depths tell apart a scale of 2^16 or 2^16 - 1, and
 // rounding to nearest, half up or down. The test prints the depth in memory at the centre pixel (4, 4) of each.
@@ -153,7 +153,7 @@ int main(void) {
     if (setup < 0)
         test_exit();
     int error = 0;
-    pixels = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, PIXELS * 4, &error);
+    pixels = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, 2 * PIXELS * 4, &error);
     PRINT("allocate the color memory", error);
     depths = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, PIXELS * 2, &error);
     PRINT("allocate the depth memory", error);
@@ -164,6 +164,7 @@ int main(void) {
     if (pixels == NULL || depths == NULL || created < 0 || program == NULL)
         test_exit();
     check_store();
+    pixels += PIXELS;
     check_load();
     test_exit();
     return 0;
