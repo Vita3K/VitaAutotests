@@ -10,6 +10,10 @@ linear: scenes: 0x00000000
 linear: pixels with 0xFF0000FF: 0x00000000
 linear: pixels with 0xFF00FF00: 0x00000800
 linear: pixels with 0xFFFF0000: 0x00000800
+linear, larger later: scenes: 0x00000000
+linear, larger later: pixels with 0xFF0000FF: 0x00000000
+linear, larger later: pixels with 0xFF00FF00: 0x00000800
+linear, larger later: pixels with 0xFFFF0000: 0x00000800
 swizzled: scenes: 0x00000000
 swizzled: pixels with 0xFF0000FF: 0x00000800
 swizzled: pixels with 0xFF00FF00: 0x00000400

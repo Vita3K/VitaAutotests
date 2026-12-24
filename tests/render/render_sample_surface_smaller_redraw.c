@@ -6,6 +6,9 @@
 //   green in the smaller one, then blue in the first 40 rows of the larger one. A 64x64 texture is sampled.
 // - "linear": the same with linear surfaces, except that the last scene is on all of the larger surface with a render
 //   target of 64x32
+// - "linear, larger later": green in a linear 64x32 surface in the second half of the memory of a 64x64 surface, red in
+//   a 64x32 surface in the first half, then blue in all of the 64x64 surface with a render target of 64x32. A 64x64
+//   texture is sampled.
 // - "swizzled": white in a 32x32 surface in the third quarter of the memory of a 64x64 surface, red in all of the
 //   larger one, green in the smaller one, then blue in the larger one with a render target of 32x32. A 64x64 texture is
 //   sampled.
@@ -28,6 +31,13 @@ static const redraw_case cases[] = {
       { { RGBA, SURFACE_BYTES / 2, 64, 32, 64, 32, WHITE },
         { RGBA, 0, 64, 64, 64, 64, RED },
         { RGBA, SURFACE_BYTES / 2, 64, 32, 64, 32, GREEN },
+        { RGBA, 0, 64, 64, 64, 32, BLUE } },
+      { RGBA, 0, 64, 64, 64, 64, 0 },
+      { RED, GREEN, BLUE } },
+    { "linear, larger later",
+      SCE_GXM_COLOR_SURFACE_LINEAR,
+      { { RGBA, SURFACE_BYTES / 2, 64, 32, 64, 32, GREEN },
+        { RGBA, 0, 64, 32, 64, 32, RED },
         { RGBA, 0, 64, 64, 64, 32, BLUE } },
       { RGBA, 0, 64, 64, 64, 64, 0 },
       { RED, GREEN, BLUE } },
