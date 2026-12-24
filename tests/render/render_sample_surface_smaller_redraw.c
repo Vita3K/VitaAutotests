@@ -10,6 +10,9 @@
 // - "swizzled": white in a 32x32 surface in the third quarter of the memory of a 64x64 surface, red in all of the
 //   larger one, green in the smaller one, then blue in the larger one with a render target of 32x32. A 64x64 texture is
 //   sampled.
+// - "swizzled, stencil": red in a swizzled 64x64 surface, 0xC0 in a linear S8 stencil surface of 64x64 in the second
+//   quarter of its memory with force store on, then blue in the color surface with a render target of 32x32, which only
+//   has the first quarter. The memory of the stencil is sampled as a U8 texture.
 // - "other format": 0xC0 in a linear S8 stencil surface of 64x64 with force store off, 0x40 in a linear 64x64 U8_R
 //   surface, then 0 in a linear 64x16 U5U6U5_RGB surface, which has the memory of 32 of those rows. The last 32 rows
 //   are sampled as a U8 texture.
@@ -33,7 +36,7 @@
 #define WHITE 0xFFFFFFFFu
 #define BLACK 0xFF000000u
 
-typedef enum { RGBA, U8, U5U6U5, STENCIL } step_format;
+typedef enum { RGBA, U8, U5U6U5, STENCIL, STENCIL_STORED } step_format;
 
 typedef struct step {
     step_format format;
@@ -77,6 +80,13 @@ static const struct {
         { RGBA, 0, 64, 64, 32, 32, BLUE } },
       { RGBA, 0, 64, 64, 64, 64, 0 },
       { RED, GREEN, BLUE } },
+    { "swizzled, stencil",
+      SCE_GXM_COLOR_SURFACE_SWIZZLED,
+      { { RGBA, 0, 64, 64, 64, 64, RED },
+        { STENCIL_STORED, SURFACE_BYTES / 4, 64, 64, 64, 64, 0xC0 },
+        { RGBA, 0, 64, 64, 32, 32, BLUE } },
+      { U8, SURFACE_BYTES / 4, 64, 64, 64, 64, 0 },
+      { 0, 0xC0, 0xFF } },
     { "other format",
       SCE_GXM_COLOR_SURFACE_LINEAR,
       { { STENCIL, 0, 64, 64, 64, 64, 0xC0 },
@@ -108,16 +118,19 @@ static int init_color(SceGxmColorSurface *surface, SceGxmColorFormat format, Sce
 // Draws over all of the render target and waits for the GPU. Returns the first error or 0.
 static int run_step(const step *step, SceGxmColorSurfaceType layout, volatile unsigned char *memory) {
     static const SceGxmColorFormat formats[] = { SCE_GXM_COLOR_FORMAT_A8B8G8R8, SCE_GXM_COLOR_FORMAT_U8_R,
-                                                 SCE_GXM_COLOR_FORMAT_U5U6U5_RGB, SCE_GXM_COLOR_FORMAT_A8B8G8R8 };
-    const int is_stencil = step->format == STENCIL;
+                                                 SCE_GXM_COLOR_FORMAT_U5U6U5_RGB, SCE_GXM_COLOR_FORMAT_A8B8G8R8,
+                                                 SCE_GXM_COLOR_FORMAT_A8B8G8R8 };
+    const int is_stencil = step->format == STENCIL || step->format == STENCIL_STORED;
     SceGxmColorSurface color;
     SceGxmDepthStencilSurface stencil;
-    int error = init_color(&color, formats[step->format], layout, step->width, step->height,
-                           is_stencil ? memory + SURFACE_BYTES : memory + step->offset);
+    int error = init_color(&color, formats[step->format], is_stencil ? SCE_GXM_COLOR_SURFACE_LINEAR : layout,
+                           step->width, step->height, is_stencil ? memory + SURFACE_BYTES : memory + step->offset);
     if (error == 0 && is_stencil)
         error = sceGxmDepthStencilSurfaceInit(&stencil, SCE_GXM_DEPTH_STENCIL_FORMAT_S8,
                                               SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, step->width, NULL,
                                               (void *)(memory + step->offset));
+    if (error == 0 && step->format == STENCIL_STORED)
+        sceGxmDepthStencilSurfaceSetForceStoreMode(&stencil, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
     if (error == 0)
         error = render_begin_surface(find_target(step->target_width, step->target_height), NULL, &color,
                                      is_stencil ? &stencil : NULL, step->target_width, step->target_height);
@@ -141,7 +154,7 @@ static int init_texture(SceGxmTexture *texture, const step *sampled, SceGxmColor
     int error;
     if (layout == SCE_GXM_COLOR_SURFACE_TILED)
         error = sceGxmTextureInitTiled(texture, data, format, sampled->width, sampled->height, 0);
-    else if (layout == SCE_GXM_COLOR_SURFACE_SWIZZLED)
+    else if (layout == SCE_GXM_COLOR_SURFACE_SWIZZLED && sampled->format == RGBA)
         error = sceGxmTextureInitSwizzled(texture, data, format, sampled->width, sampled->height, 0);
     else
         error = sceGxmTextureInitLinear(texture, data, format, sampled->width, sampled->height, 0);
