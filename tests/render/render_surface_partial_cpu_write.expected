@@ -1,0 +1,67 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render targets: 0x00000000
+create the program: 0x00000000
+one scene: first pixel before the CPU write: 0xFF0000FF
+one scene: scenes: 0x00000000
+one scene: gray pixels in rows 0 to 31: 0x00000000
+one scene: blue pixels in rows 0 to 31: 0x00000000
+one scene: red pixels in rows 0 to 31: 0x00000300
+one scene: white pixels in rows 0 to 31: 0x00000100
+one scene: green pixels in rows 0 to 31: 0x00000400
+one scene: gray pixels in rows 32 to 63: 0x00000800
+one scene: blue pixels in rows 32 to 63: 0x00000000
+one scene: red pixels in rows 32 to 63: 0x00000000
+one scene: white pixels in rows 32 to 63: 0x00000000
+one scene: green pixels in rows 32 to 63: 0x00000000
+two scenes: first pixel before the CPU write: 0xFF0000FF
+two scenes: scenes: 0x00000000
+two scenes: gray pixels in rows 0 to 31: 0x00000000
+two scenes: blue pixels in rows 0 to 31: 0x00000000
+two scenes: red pixels in rows 0 to 31: 0x00000300
+two scenes: white pixels in rows 0 to 31: 0x00000100
+two scenes: green pixels in rows 0 to 31: 0x00000400
+two scenes: gray pixels in rows 32 to 63: 0x00000800
+two scenes: blue pixels in rows 32 to 63: 0x00000000
+two scenes: red pixels in rows 32 to 63: 0x00000000
+two scenes: white pixels in rows 32 to 63: 0x00000000
+two scenes: green pixels in rows 32 to 63: 0x00000000
+read between two scenes: first pixel after the first scene: 0xFFFF0000
+read between two scenes: first pixel before the CPU write: 0xFF0000FF
+read between two scenes: scenes: 0x00000000
+read between two scenes: gray pixels in rows 0 to 31: 0x00000000
+read between two scenes: blue pixels in rows 0 to 31: 0x00000000
+read between two scenes: red pixels in rows 0 to 31: 0x00000300
+read between two scenes: white pixels in rows 0 to 31: 0x00000100
+read between two scenes: green pixels in rows 0 to 31: 0x00000400
+read between two scenes: gray pixels in rows 32 to 63: 0x00000800
+read between two scenes: blue pixels in rows 32 to 63: 0x00000000
+read between two scenes: red pixels in rows 32 to 63: 0x00000000
+read between two scenes: white pixels in rows 32 to 63: 0x00000000
+read between two scenes: green pixels in rows 32 to 63: 0x00000000
+whole surface first: first pixel before the CPU write: 0xFF0000FF
+whole surface first: scenes: 0x00000000
+whole surface first: gray pixels in rows 0 to 31: 0x00000000
+whole surface first: blue pixels in rows 0 to 31: 0x00000000
+whole surface first: red pixels in rows 0 to 31: 0x00000300
+whole surface first: white pixels in rows 0 to 31: 0x00000100
+whole surface first: green pixels in rows 0 to 31: 0x00000400
+whole surface first: gray pixels in rows 32 to 63: 0x00000000
+whole surface first: blue pixels in rows 32 to 63: 0x00000800
+whole surface first: red pixels in rows 32 to 63: 0x00000000
+whole surface first: white pixels in rows 32 to 63: 0x00000000
+whole surface first: green pixels in rows 32 to 63: 0x00000000
+read after the whole surface: first pixel after the first scene: 0xFFFF0000
+read after the whole surface: first pixel before the CPU write: 0xFF0000FF
+read after the whole surface: scenes: 0x00000000
+read after the whole surface: gray pixels in rows 0 to 31: 0x00000000
+read after the whole surface: blue pixels in rows 0 to 31: 0x00000000
+read after the whole surface: red pixels in rows 0 to 31: 0x00000300
+read after the whole surface: white pixels in rows 0 to 31: 0x00000100
+read after the whole surface: green pixels in rows 0 to 31: 0x00000400
+read after the whole surface: gray pixels in rows 32 to 63: 0x00000000
+read after the whole surface: blue pixels in rows 32 to 63: 0x00000800
+read after the whole surface: red pixels in rows 32 to 63: 0x00000000
+read after the whole surface: white pixels in rows 32 to 63: 0x00000000
+read after the whole surface: green pixels in rows 32 to 63: 0x00000000
+DONE
