@@ -10,4 +10,8 @@ by the same scene: surfaces and texture: 0x00000000
 by the same scene: scenes: 0x00000000
 by the same scene: pixels with the stencil of the CPU: 0x00001000
 by the same scene: pixels with the depth: 0x00001000
+by the first draw: surfaces and texture: 0x00000000
+by the first draw: scenes: 0x00000000
+by the first draw: pixels with the stencil of the CPU: 0x00001000
+by the first draw: pixels with the depth: 0x00001000
 DONE
