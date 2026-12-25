@@ -1,0 +1,23 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the programs: 0x00000000
+stencil of two depths: scenes: 0x00000000
+stencil of two depths: stencils of the second scene: 0x00000400
+stencil of two depths: depths of the first scene: 0x00000400
+stencil of two depths: depths of the second scene: 0x00000400
+other stencil: scenes: 0x00000000
+other stencil: stencils of the first scene: 0x00000400
+other stencil: stencils of the second scene: 0x00000400
+other stencil: depths of the second scene: 0x00000400
+then no stencil: scenes: 0x00000000
+then no stencil: stencils of the first scene: 0x00000400
+then no stencil: depths of the second scene: 0x00000400
+same page: scenes: 0x00000000
+same page: depths of the first scene: 0x00000400
+same page: depths of the second scene: 0x00000400
+no draws: scenes: 0x00000000
+no draws: depths of the first scene: 0x00000400
+many surfaces: scenes: 0x00000000
+many surfaces: surfaces with all the depths of their scene: 0x00000050
+DONE
