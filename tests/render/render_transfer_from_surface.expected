@@ -1,0 +1,33 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the programs: 0x00000000
+part: scenes and transfers: 0x00000000
+part: right pixels in the drawing: 0x00001000
+part: right pixels in memory: 0x00001000
+tiled surface: scenes and transfers: 0x00000000
+tiled surface: right pixels in the drawing: 0x00001000
+tiled surface: right pixels in memory: 0x00001000
+downscale: scenes and transfers: 0x00000000
+downscale: right pixels in the drawing: 0x00001000
+downscale: right pixels in memory: 0x00001000
+two copies: scenes and transfers: 0x00000000
+two copies: right pixels in the drawing: 0x00001000
+two copies: right pixels in memory: 0x00001000
+inside the surface: scenes and transfers: 0x00000000
+inside the surface: right pixels in the drawing: 0x00001000
+inside the surface: right pixels in memory: 0x00001000
+inside, then a scene: scenes and transfers: 0x00000000
+inside, then a scene: right pixels in the drawing: 0x00001000
+inside, then a scene: right pixels in memory: 0x00001000
+over a surface: scenes and transfers: 0x00000000
+over a surface: right pixels in the drawing: 0x00001000
+over a surface: right pixels in memory: 0x00001000
+over a surface, then a scene: scenes and transfers: 0x00000000
+over a surface, then a scene: right pixels in the drawing: 0x00001000
+over a surface, then a scene: right pixels in memory: 0x00001000
+depth: scenes and transfers: 0x00000000
+depth: right pixels in memory: 0x00001000
+part of depth: scenes and transfers: 0x00000000
+part of depth: right pixels in memory: 0x00001000
+DONE
