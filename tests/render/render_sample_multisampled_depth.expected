@@ -1,0 +1,15 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+multisampled: scenes: 0x00000000
+multisampled: right pixels: 0x00002000
+CPU, multisampled: scenes: 0x00000000
+CPU, multisampled: right pixels: 0x00002000
+single, CPU, multisampled: scenes: 0x00000000
+single, CPU, multisampled: right pixels: 0x00002000
+single, CPU, multisampled, CPU: scenes: 0x00000000
+single, CPU, multisampled, CPU: right pixels: 0x00002000
+multisampled, stencil: scenes: 0x00000000
+multisampled, stencil: right pixels: 0x00002000
+DONE
