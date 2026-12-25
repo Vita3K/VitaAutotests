@@ -37,4 +37,14 @@ stencil first and last, texture from row 0: last depths in rows from 0: 0x000008
 stencil first and last, texture from row 0: last depths in rows from 64: 0x00000800
 stencil first and last, texture from row 64: scenes: 0x00000000
 stencil first and last, texture from row 64: last depths in rows from 64: 0x00000800
+second half stencil last, texture from row 0: scenes: 0x00000000
+second half stencil last, texture from row 0: last depths in rows from 0: 0x00000800
+second half stencil last, texture from row 0: last depths in rows from 64: 0x00000800
+second half stencil last, texture from row 64: scenes: 0x00000000
+second half stencil last, texture from row 64: last depths in rows from 64: 0x00000800
+second half stencil twice, texture from row 0: scenes: 0x00000000
+second half stencil twice, texture from row 0: last depths in rows from 0: 0x00000800
+second half stencil twice, texture from row 0: last depths in rows from 64: 0x00000800
+second half stencil twice, texture from row 64: scenes: 0x00000000
+second half stencil twice, texture from row 64: last depths in rows from 64: 0x00000800
 DONE

@@ -7,6 +7,9 @@
 // - "larger without draws": the same, then a scene that draws nothing on a surface with rows 64 to 191
 // - "stencil first": stencil 0xC0 to the memory of rows 0 to 63, then 0.25 to rows 0 to 127
 // - "stencil first and last": the same, then the stencil scene again
+// - "second half stencil last": 0.25 to rows 0 to 127, then stencil 0xC0 to the memory of rows 64 to 127
+// - "second half stencil twice": 0.25 to rows 0 to 63 and to rows 64 to 127, then two scenes that write stencil 0xC0 to
+//   the memory of rows 64 to 127
 #include "written_depth.h"
 
 static const depth_case cases[] = {
@@ -35,6 +38,15 @@ static const depth_case cases[] = {
         { 0, ROWS, SCENE, NEAR_DEPTH },
         { 0, HALF_ROWS, STENCIL_SCENE, FAR_DEPTH } },
       { FAR_DEPTH, NEAR_DEPTH } },
+    { "second half stencil last",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, STENCIL_SCENE, FAR_DEPTH } },
+      { NEAR_DEPTH, FAR_DEPTH } },
+    { "second half stencil twice",
+      { { 0, HALF_ROWS, SCENE, NEAR_DEPTH },
+        { HALF_ROWS, HALF_ROWS, SCENE, NEAR_DEPTH },
+        { HALF_ROWS, HALF_ROWS, STENCIL_SCENE, FAR_DEPTH },
+        { HALF_ROWS, HALF_ROWS, STENCIL_SCENE, FAR_DEPTH } },
+      { NEAR_DEPTH, FAR_DEPTH } },
 };
 
 int main(void) {
