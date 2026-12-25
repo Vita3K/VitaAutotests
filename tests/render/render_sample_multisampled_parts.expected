@@ -1,0 +1,23 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+2x: draw the quarters: 0x00000000
+2x, depth, all: right pixels of 8192: 0x00002000
+2x, depth, lower half: right pixels of 4096: 0x00001000
+2x, depth, right half: right pixels of 4096: 0x00001000
+2x, depth, from (16, 48): right pixels of 1024: 0x00000400
+2x, stencil, all: right pixels of 8192: 0x00002000
+2x, stencil, lower half: right pixels of 4096: 0x00001000
+2x, stencil, right half: right pixels of 4096: 0x00001000
+2x, stencil, from (16, 48): right pixels of 1024: 0x00000400
+4x: draw the quarters: 0x00000000
+4x, depth, all: right pixels of 16384: 0x00004000
+4x, depth, lower half: right pixels of 8192: 0x00002000
+4x, depth, right half: right pixels of 8192: 0x00002000
+4x, depth, from (16, 48): right pixels of 1024: 0x00000400
+4x, stencil, all: right pixels of 16384: 0x00004000
+4x, stencil, lower half: right pixels of 8192: 0x00002000
+4x, stencil, right half: right pixels of 8192: 0x00002000
+4x, stencil, from (16, 48): right pixels of 1024: 0x00000400
+DONE
