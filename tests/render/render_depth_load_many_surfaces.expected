@@ -1,0 +1,11 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+pass 0: scenes: 0x00000000
+pass 0: white pixels: 0x00018000
+pass 0: outputs all white: 0x00000060
+pass 1: scenes: 0x00000000
+pass 1: white pixels: 0x00018000
+pass 1: outputs all white: 0x00000060
+DONE
