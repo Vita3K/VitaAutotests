@@ -1,0 +1,53 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+A8B8G8R8, then A8B8G8R8: scenes: 0x00000000
+A8B8G8R8, then A8B8G8R8: right words: 0x00001000
+A8B8G8R8, then A8B8G8R8: right words of the first scene: 0x00000F00
+A8B8G8R8, then R5G6B5: scenes: 0x00000000
+A8B8G8R8, then R5G6B5: right words: 0x00001000
+A8B8G8R8, then R5G6B5: right words of the first scene: 0x00000F00
+A8B8G8R8, then D16: scenes: 0x00000000
+A8B8G8R8, then D16: right words: 0x00001000
+A8B8G8R8, then D16: right words of the first scene: 0x00000F00
+A8B8G8R8, then DF32: scenes: 0x00000000
+A8B8G8R8, then DF32: right words: 0x00001000
+A8B8G8R8, then DF32: right words of the first scene: 0x00000F00
+A8B8G8R8, then S8D24: scenes: 0x00000000
+A8B8G8R8, then S8D24: right words: 0x00001000
+A8B8G8R8, then S8D24: right words of the first scene: 0x00000F00
+R5G6B5, then A8B8G8R8: scenes: 0x00000000
+R5G6B5, then A8B8G8R8: right words: 0x00001000
+R5G6B5, then A8B8G8R8: right words of the first scene: 0x00000F00
+R5G6B5, then R5G6B5: scenes: 0x00000000
+R5G6B5, then R5G6B5: right words: 0x00001000
+R5G6B5, then R5G6B5: right words of the first scene: 0x00000F00
+R5G6B5, then D16: scenes: 0x00000000
+R5G6B5, then D16: right words: 0x00001000
+R5G6B5, then D16: right words of the first scene: 0x00000F00
+R5G6B5, then DF32: scenes: 0x00000000
+R5G6B5, then DF32: right words: 0x00001000
+R5G6B5, then DF32: right words of the first scene: 0x00000F00
+R5G6B5, then S8D24: scenes: 0x00000000
+R5G6B5, then S8D24: right words: 0x00001000
+R5G6B5, then S8D24: right words of the first scene: 0x00000F00
+D16, then A8B8G8R8: scenes: 0x00000000
+D16, then A8B8G8R8: right words: 0x00001000
+D16, then A8B8G8R8: right words of the first scene: 0x00000F00
+D16, then R5G6B5: scenes: 0x00000000
+D16, then R5G6B5: right words: 0x00001000
+D16, then R5G6B5: right words of the first scene: 0x00000F00
+DF32, then A8B8G8R8: scenes: 0x00000000
+DF32, then A8B8G8R8: right words: 0x00001000
+DF32, then A8B8G8R8: right words of the first scene: 0x00000F00
+DF32, then R5G6B5: scenes: 0x00000000
+DF32, then R5G6B5: right words: 0x00001000
+DF32, then R5G6B5: right words of the first scene: 0x00000F00
+S8D24, then A8B8G8R8: scenes: 0x00000000
+S8D24, then A8B8G8R8: right words: 0x00001000
+S8D24, then A8B8G8R8: right words of the first scene: 0x00000F00
+S8D24, then R5G6B5: scenes: 0x00000000
+S8D24, then R5G6B5: right words: 0x00001000
+S8D24, then R5G6B5: right words of the first scene: 0x00000F00
+DONE
