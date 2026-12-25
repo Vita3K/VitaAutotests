@@ -4,18 +4,26 @@
 // - "first half last": 0.25 to rows 0 to 127, then 0.75 to rows 0 to 63
 // - "all rows last": 0.75 to rows 64 to 127, then 0.25 to rows 0 to 127
 // - "one half each": 0.25 to rows 0 to 63, then 0.75 to rows 64 to 127
+// - "larger without draws": the same, then a scene that draws nothing on a surface with rows 64 to 191
 #include "written_depth.h"
 
 static const depth_case cases[] = {
     { "second half last",
-      { { 0, ROWS, 0, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, 0, FAR_DEPTH } },
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, SCENE, FAR_DEPTH } },
       { NEAR_DEPTH, FAR_DEPTH } },
-    { "first half last", { { 0, ROWS, 0, NEAR_DEPTH }, { 0, HALF_ROWS, 0, FAR_DEPTH } }, { FAR_DEPTH, NEAR_DEPTH } },
+    { "first half last",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, HALF_ROWS, SCENE, FAR_DEPTH } },
+      { FAR_DEPTH, NEAR_DEPTH } },
     { "all rows last",
-      { { HALF_ROWS, HALF_ROWS, 0, FAR_DEPTH }, { 0, ROWS, 0, NEAR_DEPTH } },
+      { { HALF_ROWS, HALF_ROWS, SCENE, FAR_DEPTH }, { 0, ROWS, SCENE, NEAR_DEPTH } },
       { NEAR_DEPTH, NEAR_DEPTH } },
     { "one half each",
-      { { 0, HALF_ROWS, 0, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, 0, FAR_DEPTH } },
+      { { 0, HALF_ROWS, SCENE, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, SCENE, FAR_DEPTH } },
+      { NEAR_DEPTH, FAR_DEPTH } },
+    { "larger without draws",
+      { { 0, HALF_ROWS, SCENE, NEAR_DEPTH },
+        { HALF_ROWS, HALF_ROWS, SCENE, FAR_DEPTH },
+        { HALF_ROWS, ROWS, EMPTY_SCENE, 0 } },
       { NEAR_DEPTH, FAR_DEPTH } },
 };
 
