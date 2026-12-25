@@ -12,4 +12,8 @@ single, CPU, multisampled, CPU: scenes: 0x00000000
 single, CPU, multisampled, CPU: right pixels: 0x00002000
 multisampled, stencil: scenes: 0x00000000
 multisampled, stencil: right pixels: 0x00002000
+multisampled, no draws: scenes: 0x00000000
+multisampled, no draws: right pixels: 0x00002000
+CPU, multisampled, no draws, stencil: scenes: 0x00000000
+CPU, multisampled, no draws, stencil: right pixels: 0x00002000
 DONE
