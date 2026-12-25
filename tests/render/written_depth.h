@@ -8,7 +8,8 @@
 // color surface in the memory of the rows, with both bytes the high one of the depth and without a depth surface. A
 // scene that doesn't store has force store off, so what it draws never gets to the memory of the rows. A scene that
 // loads another surface begins with sceGxmBeginSceneEx, loads depth 0 from the output memory, stores to the rows,
-// and draws nothing.
+// and draws nothing. A transfer scene doesn't store either. Before its draw it calls sceGxmMidSceneFlush with a
+// notification, then a transfer fills the output memory with zeros, and the CPU waits for the transfer.
 //
 // The textures have the format U16_R, and start at row 0 with 128 rows and at row 64 with 64 rows. Each is drawn
 // 1:1 with point filtering over an A8B8G8R8 output of its size. It only writes red there, over zeros. The test
@@ -39,7 +40,8 @@
 #define FAR_DEPTH 0xC0C0
 #define RED(depth) ((depth) >> 8)
 
-typedef enum { SCENE, CPU, EMPTY_SCENE, STENCIL_SCENE, COLOR_SCENE, UNSTORED_SCENE, EMPTY_LOAD_SCENE } writer;
+typedef enum { SCENE, CPU, EMPTY_SCENE, STENCIL_SCENE, COLOR_SCENE, UNSTORED_SCENE, EMPTY_LOAD_SCENE,
+               UNSTORED_TRANSFER_SCENE } writer;
 
 typedef enum { LOAD_NOTHING, LOAD_ROWS, LOAD_OTHER } loader;
 
@@ -101,7 +103,7 @@ static int run_write(const write *write, volatile unsigned char *memory) {
                                             SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH, (void *)start, NULL);
     if (error < 0)
         return error;
-    if (write->by != UNSTORED_SCENE)
+    if (write->by != UNSTORED_SCENE && write->by != UNSTORED_TRANSFER_SCENE)
         sceGxmDepthStencilSurfaceSetForceStoreMode(&depth, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
     if (write->by == EMPTY_LOAD_SCENE) {
         SceGxmDepthStencilSurface other;
@@ -117,6 +119,19 @@ static int run_write(const write *write, volatile unsigned char *memory) {
     error = render_begin_surface(find_target(rows), NULL, &color, &depth, WIDTH, rows);
     if (error < 0)
         return error;
+    if (write->by == UNSTORED_TRANSFER_SCENE) {
+        SceGxmNotification flushed = { sceGxmGetNotificationRegion(), 1 };
+        error = sceGxmMidSceneFlush(render_context, 0, NULL, &flushed);
+        if (error == 0)
+            error = sceGxmTransferFill(0, SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR, (void *)(memory + 2 * SURFACE_BYTES),
+                                       0, 0, WIDTH, ROWS, WIDTH * 4, NULL, 0, NULL);
+        if (error == 0)
+            error = sceGxmTransferFinish();
+        if (error < 0) {
+            render_end_surface();
+            return error;
+        }
+    }
     if (write->by != EMPTY_SCENE) {
         sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_ENABLED);
         sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);

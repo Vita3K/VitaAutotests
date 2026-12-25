@@ -20,6 +20,8 @@
 //   0.75 to rows 0 to 63
 // - "load of another without draws": 0.25 to rows 0 to 127, then a scene that loads another surface, stores to rows 0
 //   to 127 and draws nothing
+// - "not stored after a transfer": 0.25 to rows 0 to 127, then a scene that draws 0.75 there after a transfer to other
+//   memory and doesn't store it
 #include "written_depth.h"
 
 static const depth_case cases[] = {
@@ -81,6 +83,9 @@ static const depth_case cases[] = {
       { FAR_DEPTH, NEAR_DEPTH }, LOAD_NOTHING },
     { "load of another without draws",
       { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, EMPTY_LOAD_SCENE, 0 } },
+      { NEAR_DEPTH, NEAR_DEPTH }, LOAD_NOTHING },
+    { "not stored after a transfer",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, UNSTORED_TRANSFER_SCENE, FAR_DEPTH } },
       { NEAR_DEPTH, NEAR_DEPTH }, LOAD_NOTHING },
 };
 
