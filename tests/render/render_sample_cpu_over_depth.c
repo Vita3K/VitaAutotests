@@ -9,16 +9,16 @@
 static const depth_case cases[] = {
     { "second half by the CPU",
       { { 0, ROWS, SCENE, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, CPU, FAR_DEPTH } },
-      { NEAR_DEPTH, FAR_DEPTH } },
+      { NEAR_DEPTH, FAR_DEPTH }, LOAD_NOTHING },
     { "all rows by the CPU",
       { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, CPU, FAR_DEPTH } },
-      { FAR_DEPTH, FAR_DEPTH } },
+      { FAR_DEPTH, FAR_DEPTH }, LOAD_NOTHING },
     { "all rows by the CPU, then not stored",
       { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, CPU, FAR_DEPTH }, { 0, ROWS, UNSTORED_SCENE, NEAR_DEPTH } },
-      { FAR_DEPTH, FAR_DEPTH } },
+      { FAR_DEPTH, FAR_DEPTH }, LOAD_NOTHING },
     { "no draws, CPU, then not stored",
       { { 0, ROWS, EMPTY_SCENE, 0 }, { 0, ROWS, CPU, FAR_DEPTH }, { 0, ROWS, UNSTORED_SCENE, NEAR_DEPTH } },
-      { FAR_DEPTH, FAR_DEPTH } },
+      { FAR_DEPTH, FAR_DEPTH }, LOAD_NOTHING },
 };
 
 int main(void) {
