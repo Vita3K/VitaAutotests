@@ -1,0 +1,65 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+offset 0, scale 1, w 1: scenes: 0x00000000
+offset 0, scale 1, w 1, z / w -4: drawn pixels: 0x00000000
+offset 0, scale 1, w 1, z / w -1.1: drawn pixels: 0x00000000
+offset 0, scale 1, w 1, z / w -0.9: drawn pixels: 0x00000200
+offset 0, scale 1, w 1, z / w 0: drawn pixels: 0x00000200
+offset 0, scale 1, w 1, z / w 0.9: drawn pixels: 0x00000200
+offset 0, scale 1, w 1, z / w 1.1: drawn pixels: 0x00000000
+offset 0, scale 1, w 1, z / w 2: drawn pixels: 0x00000000
+offset 0, scale 1, w 1, z / w 4: drawn pixels: 0x00000000
+offset 0, scale 1, w 1, slope: first drawn column / 4: 0x00000008
+offset 0, scale 1, w 1, slope: first column after it that is not drawn / 4: 0x00000010
+offset 0, scale 1, w 1, slope: columns drawn after that: 0x00000000
+offset 0.5, scale 0.5, w 1: scenes: 0x00000000
+offset 0.5, scale 0.5, w 1, z / w -4: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 1, z / w -1.1: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 1, z / w -0.9: drawn pixels: 0x00000200
+offset 0.5, scale 0.5, w 1, z / w 0: drawn pixels: 0x00000200
+offset 0.5, scale 0.5, w 1, z / w 0.9: drawn pixels: 0x00000200
+offset 0.5, scale 0.5, w 1, z / w 1.1: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 1, z / w 2: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 1, z / w 4: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 1, slope: first drawn column / 4: 0x00000008
+offset 0.5, scale 0.5, w 1, slope: first column after it that is not drawn / 4: 0x00000010
+offset 0.5, scale 0.5, w 1, slope: columns drawn after that: 0x00000000
+offset 1, scale -1, w 1: scenes: 0x00000000
+offset 1, scale -1, w 1, z / w -4: drawn pixels: 0x00000000
+offset 1, scale -1, w 1, z / w -1.1: drawn pixels: 0x00000000
+offset 1, scale -1, w 1, z / w -0.9: drawn pixels: 0x00000200
+offset 1, scale -1, w 1, z / w 0: drawn pixels: 0x00000200
+offset 1, scale -1, w 1, z / w 0.9: drawn pixels: 0x00000200
+offset 1, scale -1, w 1, z / w 1.1: drawn pixels: 0x00000000
+offset 1, scale -1, w 1, z / w 2: drawn pixels: 0x00000000
+offset 1, scale -1, w 1, z / w 4: drawn pixels: 0x00000000
+offset 1, scale -1, w 1, slope: first drawn column / 4: 0x00000008
+offset 1, scale -1, w 1, slope: first column after it that is not drawn / 4: 0x00000010
+offset 1, scale -1, w 1, slope: columns drawn after that: 0x00000000
+offset 0, scale 1, w 2: scenes: 0x00000000
+offset 0, scale 1, w 2, z / w -4: drawn pixels: 0x00000000
+offset 0, scale 1, w 2, z / w -1.1: drawn pixels: 0x00000000
+offset 0, scale 1, w 2, z / w -0.9: drawn pixels: 0x00000200
+offset 0, scale 1, w 2, z / w 0: drawn pixels: 0x00000200
+offset 0, scale 1, w 2, z / w 0.9: drawn pixels: 0x00000200
+offset 0, scale 1, w 2, z / w 1.1: drawn pixels: 0x00000000
+offset 0, scale 1, w 2, z / w 2: drawn pixels: 0x00000000
+offset 0, scale 1, w 2, z / w 4: drawn pixels: 0x00000000
+offset 0, scale 1, w 2, slope: first drawn column / 4: 0x00000008
+offset 0, scale 1, w 2, slope: first column after it that is not drawn / 4: 0x00000010
+offset 0, scale 1, w 2, slope: columns drawn after that: 0x00000000
+offset 0.5, scale 0.5, w 2: scenes: 0x00000000
+offset 0.5, scale 0.5, w 2, z / w -4: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 2, z / w -1.1: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 2, z / w -0.9: drawn pixels: 0x00000200
+offset 0.5, scale 0.5, w 2, z / w 0: drawn pixels: 0x00000200
+offset 0.5, scale 0.5, w 2, z / w 0.9: drawn pixels: 0x00000200
+offset 0.5, scale 0.5, w 2, z / w 1.1: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 2, z / w 2: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 2, z / w 4: drawn pixels: 0x00000000
+offset 0.5, scale 0.5, w 2, slope: first drawn column / 4: 0x00000008
+offset 0.5, scale 0.5, w 2, slope: first column after it that is not drawn / 4: 0x00000010
+offset 0.5, scale 0.5, w 2, slope: columns drawn after that: 0x00000000
+DONE

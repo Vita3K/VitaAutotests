@@ -1,0 +1,56 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+D16: scenes: 0x00000000
+D16, depth -3: stored: 0x00000000
+D16, depth -3: green pixels: 0x00000400
+D16, depth -0.5: stored: 0x00000000
+D16, depth -0.5: green pixels: 0x00000400
+D16, depth 0: stored: 0x00000000
+D16, depth 0: green pixels: 0x00000400
+D16, depth 0.25: stored: 0x00000040
+D16, depth 0.25: green pixels: 0x00000400
+D16, depth 0.75: stored: 0x000000C0
+D16, depth 0.75: green pixels: 0x00000400
+D16, depth 1: stored: 0x00000100
+D16, depth 1: green pixels: 0x00000400
+D16, depth 1.5: stored: 0x00000100
+D16, depth 1.5: green pixels: 0x00000000
+D16, depth 3: stored: 0x00000100
+D16, depth 3: green pixels: 0x00000000
+S8D24: scenes: 0x00000000
+S8D24, depth -3: stored: 0x00000000
+S8D24, depth -3: green pixels: 0x00000400
+S8D24, depth -0.5: stored: 0x00000000
+S8D24, depth -0.5: green pixels: 0x00000400
+S8D24, depth 0: stored: 0x00000000
+S8D24, depth 0: green pixels: 0x00000400
+S8D24, depth 0.25: stored: 0x00000040
+S8D24, depth 0.25: green pixels: 0x00000400
+S8D24, depth 0.75: stored: 0x000000C0
+S8D24, depth 0.75: green pixels: 0x00000400
+S8D24, depth 1: stored: 0x00000100
+S8D24, depth 1: green pixels: 0x00000400
+S8D24, depth 1.5: stored: 0x00000100
+S8D24, depth 1.5: green pixels: 0x00000000
+S8D24, depth 3: stored: 0x00000100
+S8D24, depth 3: green pixels: 0x00000000
+DF32: scenes: 0x00000000
+DF32, depth -3: stored: 0x00000000
+DF32, depth -3: green pixels: 0x00000400
+DF32, depth -0.5: stored: 0x00000000
+DF32, depth -0.5: green pixels: 0x00000400
+DF32, depth 0: stored: 0x00000000
+DF32, depth 0: green pixels: 0x00000400
+DF32, depth 0.25: stored: 0x00000040
+DF32, depth 0.25: green pixels: 0x00000400
+DF32, depth 0.75: stored: 0x000000C0
+DF32, depth 0.75: green pixels: 0x00000400
+DF32, depth 1: stored: 0x00000100
+DF32, depth 1: green pixels: 0x00000400
+DF32, depth 1.5: stored: 0x00000180
+DF32, depth 1.5: green pixels: 0x00000400
+DF32, depth 3: stored: 0x00000300
+DF32, depth 3: green pixels: 0x00000400
+DONE
