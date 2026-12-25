@@ -1,0 +1,85 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+linear D16 as U16, round 0: draw the blocks: 0x00000000
+linear D16 as U16, round 0, 32x32 at (48, 80): right pixels: 0x00000400
+linear D16 as U16, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+linear D16 as U16, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+linear D16 as U16, round 1: draw the blocks: 0x00000000
+linear D16 as U16, round 1, 32x32 at (48, 80): right pixels: 0x00000400
+linear D16 as U16, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+linear D16 as U16, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+linear D16 as U8U8, round 0: draw the blocks: 0x00000000
+linear D16 as U8U8, round 0, 32x32 at (48, 80): right pixels: 0x00000400
+linear D16 as U8U8, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+linear D16 as U8U8, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+linear D16 as U8U8, round 1: draw the blocks: 0x00000000
+linear D16 as U8U8, round 1, 32x32 at (48, 80): right pixels: 0x00000400
+linear D16 as U8U8, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+linear D16 as U8U8, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+linear DF32 as F32, round 0: draw the blocks: 0x00000000
+linear DF32 as F32, round 0, 32x32 at (48, 80): right pixels: 0x00000400
+linear DF32 as F32, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+linear DF32 as F32, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+linear DF32 as F32, round 1: draw the blocks: 0x00000000
+linear DF32 as F32, round 1, 32x32 at (48, 80): right pixels: 0x00000400
+linear DF32 as F32, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+linear DF32 as F32, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+linear S8D24 as U8U8U8U8, round 0: draw the blocks: 0x00000000
+linear S8D24 as U8U8U8U8, round 0, 32x32 at (48, 80): right pixels: 0x00000400
+linear S8D24 as U8U8U8U8, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+linear S8D24 as U8U8U8U8, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+linear S8D24 as U8U8U8U8, round 1: draw the blocks: 0x00000000
+linear S8D24 as U8U8U8U8, round 1, 32x32 at (48, 80): right pixels: 0x00000400
+linear S8D24 as U8U8U8U8, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+linear S8D24 as U8U8U8U8, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+linear S8 as U8, round 0: draw the blocks: 0x00000000
+linear S8 as U8, round 0, 32x32 at (48, 80): right pixels: 0x00000400
+linear S8 as U8, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+linear S8 as U8, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+linear S8 as U8, round 1: draw the blocks: 0x00000000
+linear S8 as U8, round 1, 32x32 at (48, 80): right pixels: 0x00000400
+linear S8 as U8, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+linear S8 as U8, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+tiled D16 as U16, round 0: draw the blocks: 0x00000000
+tiled D16 as U16, round 0, 32x32 at (64, 32): right pixels: 0x00000400
+tiled D16 as U16, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+tiled D16 as U16, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+tiled D16 as U16, round 1: draw the blocks: 0x00000000
+tiled D16 as U16, round 1, 32x32 at (64, 32): right pixels: 0x00000400
+tiled D16 as U16, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+tiled D16 as U16, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+tiled D16 as U8U8, round 0: draw the blocks: 0x00000000
+tiled D16 as U8U8, round 0, 32x32 at (64, 32): right pixels: 0x00000400
+tiled D16 as U8U8, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+tiled D16 as U8U8, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+tiled D16 as U8U8, round 1: draw the blocks: 0x00000000
+tiled D16 as U8U8, round 1, 32x32 at (64, 32): right pixels: 0x00000400
+tiled D16 as U8U8, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+tiled D16 as U8U8, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+tiled DF32 as F32, round 0: draw the blocks: 0x00000000
+tiled DF32 as F32, round 0, 32x32 at (64, 32): right pixels: 0x00000400
+tiled DF32 as F32, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+tiled DF32 as F32, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+tiled DF32 as F32, round 1: draw the blocks: 0x00000000
+tiled DF32 as F32, round 1, 32x32 at (64, 32): right pixels: 0x00000400
+tiled DF32 as F32, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+tiled DF32 as F32, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+tiled S8D24 as U8U8U8U8, round 0: draw the blocks: 0x00000000
+tiled S8D24 as U8U8U8U8, round 0, 32x32 at (64, 32): right pixels: 0x00000400
+tiled S8D24 as U8U8U8U8, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+tiled S8D24 as U8U8U8U8, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+tiled S8D24 as U8U8U8U8, round 1: draw the blocks: 0x00000000
+tiled S8D24 as U8U8U8U8, round 1, 32x32 at (64, 32): right pixels: 0x00000400
+tiled S8D24 as U8U8U8U8, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+tiled S8D24 as U8U8U8U8, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+tiled S8 as U8, round 0: draw the blocks: 0x00000000
+tiled S8 as U8, round 0, 32x32 at (64, 32): right pixels: 0x00000400
+tiled S8 as U8, round 0, 128x64 at (0, 64): right pixels: 0x00002000
+tiled S8 as U8, round 0, 128x128 at (0, 0): right pixels: 0x00004000
+tiled S8 as U8, round 1: draw the blocks: 0x00000000
+tiled S8 as U8, round 1, 32x32 at (64, 32): right pixels: 0x00000400
+tiled S8 as U8, round 1, 128x64 at (0, 64): right pixels: 0x00002000
+tiled S8 as U8, round 1, 128x128 at (0, 0): right pixels: 0x00004000
+DONE
