@@ -23,4 +23,7 @@ after a draw with other stencil: pixels with the stored depth: 0x00001000
 in the memory of multisampled stencil: surfaces: 0x00000000
 in the memory of multisampled stencil: scenes: 0x00000000
 in the memory of multisampled stencil: pixels with the stored depth: 0x00001000
+stencil in the memory of older depth: surfaces: 0x00000000
+stencil in the memory of older depth: scenes: 0x00000000
+stencil in the memory of older depth: pixels with the stored stencil: 0x00001000
 DONE
