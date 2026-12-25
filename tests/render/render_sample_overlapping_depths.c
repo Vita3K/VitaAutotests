@@ -13,6 +13,9 @@
 // - "second half color, first half last": 0.25 to rows 0 to 127, then a color scene for 0.75 to rows 64 to 127, then
 //   0.25 to rows 0 to 63
 // - "second half color, all rows last": the same, but with 0.25 to rows 0 to 127 at the end
+// - "not stored last": 0.25 to rows 0 to 127, then a scene that draws 0.75 there and doesn't store it
+// - "second half not stored last": the same, but the last scene has rows 64 to 127
+// - "not stored between": 0.25 to rows 0 to 127, then a scene that draws 0.25 there and doesn't store it, then 0.75
 #include "written_depth.h"
 
 static const depth_case cases[] = {
@@ -60,6 +63,15 @@ static const depth_case cases[] = {
         { HALF_ROWS, HALF_ROWS, COLOR_SCENE, FAR_DEPTH },
         { 0, ROWS, SCENE, NEAR_DEPTH } },
       { NEAR_DEPTH, NEAR_DEPTH } },
+    { "not stored last",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, UNSTORED_SCENE, FAR_DEPTH } },
+      { NEAR_DEPTH, NEAR_DEPTH } },
+    { "second half not stored last",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, UNSTORED_SCENE, FAR_DEPTH } },
+      { NEAR_DEPTH, NEAR_DEPTH } },
+    { "not stored between",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, UNSTORED_SCENE, NEAR_DEPTH }, { 0, ROWS, SCENE, FAR_DEPTH } },
+      { FAR_DEPTH, FAR_DEPTH } },
 };
 
 int main(void) {
