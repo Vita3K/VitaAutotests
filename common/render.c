@@ -500,6 +500,12 @@ static float surface_wvp[16];
 int render_begin_surface(SceGxmRenderTarget *surface_target, const SceGxmValidRegion *region,
                          const SceGxmColorSurface *color, const SceGxmDepthStencilSurface *depth, unsigned int width,
                          unsigned int height) {
+    return render_begin_surface_load(surface_target, region, color, depth, depth, width, height);
+}
+
+int render_begin_surface_load(SceGxmRenderTarget *surface_target, const SceGxmValidRegion *region,
+                              const SceGxmColorSurface *color, const SceGxmDepthStencilSurface *load,
+                              const SceGxmDepthStencilSurface *store, unsigned int width, unsigned int height) {
     vertex_used = 0;
     draw_context = render_context;
     const float matrix[16] = {
@@ -507,7 +513,9 @@ int render_begin_surface(SceGxmRenderTarget *surface_target, const SceGxmValidRe
     };
     sceClibMemcpy(surface_wvp, matrix, sizeof(matrix));
     transform = surface_wvp;
-    const int result = sceGxmBeginScene(render_context, 0, surface_target, region, NULL, NULL, color, depth);
+    const int result = load == store
+        ? sceGxmBeginScene(render_context, 0, surface_target, region, NULL, NULL, color, store)
+        : sceGxmBeginSceneEx(render_context, 0, surface_target, region, NULL, NULL, color, load, store);
     check(result);
     set_state(render_context, width, height);
     return result;

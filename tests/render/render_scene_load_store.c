@@ -61,13 +61,6 @@
 #define RECT_FROM 4
 #define RECT_TO 28
 
-// vitasdk has a stub for it but no prototype
-int sceGxmBeginSceneEx(SceGxmContext *context, unsigned int flags, const SceGxmRenderTarget *renderTarget,
-                       const SceGxmValidRegion *validRegion, SceGxmSyncObject *vertexSyncObject,
-                       SceGxmSyncObject *fragmentSyncObject, const SceGxmColorSurface *colorSurface,
-                       const SceGxmDepthStencilSurface *loadDepthStencil,
-                       const SceGxmDepthStencilSurface *storeDepthStencil);
-
 enum surface_choice { NONE, SURFACE_A, SURFACE_B };
 
 static const struct scene_case {

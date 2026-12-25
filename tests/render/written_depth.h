@@ -14,6 +14,10 @@
 // 1:1 with point filtering over an A8B8G8R8 output of its size. It only writes red there, over zeros. The test
 // prints how many output pixels have the depth that was last written to their row, at most 1 away, for rows 0 to
 // 63 and 64 to 127.
+//
+// The scene with the texture can also have a D16 depth surface at row 0, with force load on and force store off. It
+// then has 128 rows and draws with depth writes off and without a depth test, so depth stays as it is everywhere. It
+// loads the depth of the rows, or the other surface from the color memory, whose depths don't matter.
 #pragma once
 
 #include <psp2/gxm.h>
@@ -37,6 +41,8 @@
 
 typedef enum { SCENE, CPU, EMPTY_SCENE, STENCIL_SCENE, COLOR_SCENE, UNSTORED_SCENE, EMPTY_LOAD_SCENE } writer;
 
+typedef enum { LOAD_NOTHING, LOAD_ROWS, LOAD_OTHER } loader;
+
 typedef struct write {
     // One without rows doesn't happen
     int first_row, rows;
@@ -49,14 +55,9 @@ typedef struct depth_case {
     write writes[4];
     // What was last written to each half of the rows
     unsigned int expected[2];
+    // What the scene with the texture loads
+    loader loads;
 } depth_case;
-
-// vitasdk has a stub for it but no prototype
-int sceGxmBeginSceneEx(SceGxmContext *context, unsigned int flags, const SceGxmRenderTarget *renderTarget,
-                       const SceGxmValidRegion *validRegion, SceGxmSyncObject *vertexSyncObject,
-                       SceGxmSyncObject *fragmentSyncObject, const SceGxmColorSurface *colorSurface,
-                       const SceGxmDepthStencilSurface *loadDepthStencil,
-                       const SceGxmDepthStencilSurface *storeDepthStencil);
 
 static SceGxmRenderTarget *targets[2];
 static SceGxmFragmentProgram *color_program, *red_program;
@@ -127,8 +128,32 @@ static int run_write(const write *write, volatile unsigned char *memory) {
     return render_end_surface();
 }
 
+static int begin_texture_scene(const depth_case *test, int rows, volatile unsigned char *memory,
+                               const SceGxmColorSurface *output) {
+    if (test->loads == LOAD_NOTHING)
+        return render_begin_surface(find_target(rows), NULL, output, NULL, WIDTH, rows);
+    SceGxmDepthStencilSurface depth, other;
+    int error = sceGxmDepthStencilSurfaceInit(&depth, SCE_GXM_DEPTH_STENCIL_FORMAT_D16,
+                                              SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH, (void *)memory, NULL);
+    if (error == 0)
+        error = sceGxmDepthStencilSurfaceInit(&other, SCE_GXM_DEPTH_STENCIL_FORMAT_D16,
+                                              SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH,
+                                              (void *)(memory + SURFACE_BYTES), NULL);
+    if (error < 0)
+        return error;
+    SceGxmDepthStencilSurface *loaded = test->loads == LOAD_OTHER ? &other : &depth;
+    sceGxmDepthStencilSurfaceSetForceLoadMode(loaded, SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_ENABLED);
+    error = render_begin_surface_load(find_target(rows), NULL, output, loaded, &depth, WIDTH, rows);
+    if (error < 0)
+        return error;
+    sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_DISABLED);
+    sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
+    return 0;
+}
+
 static void run_case(const depth_case *test, int first_row, volatile unsigned char *memory) {
     const int rows = ROWS - first_row;
+    const int scene_rows = test->loads == LOAD_NOTHING ? rows : ROWS;
     volatile unsigned int *output_pixels = (volatile unsigned int *)(memory + 2 * SURFACE_BYTES);
     for (int i = 0; i < WIDTH * rows; i++)
         output_pixels[i] = 0;
@@ -144,9 +169,9 @@ static void run_case(const depth_case *test, int first_row, volatile unsigned ch
         error = sceGxmTextureInitLinear(&texture, (const void *)(memory + first_row * WIDTH * 2),
                                         SCE_GXM_TEXTURE_FORMAT_U16_R, WIDTH, rows, 0);
     if (error == 0)
-        error = init_color(&output, SCE_GXM_COLOR_FORMAT_A8B8G8R8, rows, output_pixels);
+        error = init_color(&output, SCE_GXM_COLOR_FORMAT_A8B8G8R8, scene_rows, output_pixels);
     if (error == 0)
-        error = render_begin_surface(find_target(rows), NULL, &output, NULL, WIDTH, rows);
+        error = begin_texture_scene(test, scene_rows, memory, &output);
     if (error == 0) {
         sceGxmTextureSetMinFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);
         sceGxmTextureSetMagFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);

@@ -138,6 +138,18 @@ int render_create_target_multisample(unsigned int width, unsigned int height, Sc
 int render_begin_surface(SceGxmRenderTarget *target, const SceGxmValidRegion *region, const SceGxmColorSurface *color,
                          const SceGxmDepthStencilSurface *depth, unsigned int width, unsigned int height);
 
+// The same with a depth stencil surface to load from and one to store to.
+int render_begin_surface_load(SceGxmRenderTarget *target, const SceGxmValidRegion *region,
+                              const SceGxmColorSurface *color, const SceGxmDepthStencilSurface *load,
+                              const SceGxmDepthStencilSurface *store, unsigned int width, unsigned int height);
+
+// vitasdk has a stub for it but no prototype
+int sceGxmBeginSceneEx(SceGxmContext *context, unsigned int flags, const SceGxmRenderTarget *renderTarget,
+                       const SceGxmValidRegion *validRegion, SceGxmSyncObject *vertexSyncObject,
+                       SceGxmSyncObject *fragmentSyncObject, const SceGxmColorSurface *colorSurface,
+                       const SceGxmDepthStencilSurface *loadDepthStencil,
+                       const SceGxmDepthStencilSurface *storeDepthStencil);
+
 // Ends the scene of render_begin_surface() and waits until the GPU is done with sceGxmFinish().
 // Returns 0, or the first error of a call since the scene began.
 int render_end_surface(void);
