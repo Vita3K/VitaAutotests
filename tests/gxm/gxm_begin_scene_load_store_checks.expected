@@ -1,0 +1,98 @@
+set up rendering: 0x00000000
+allocate block 0: 0x00000000
+allocate block 1: 0x00000000
+allocate block 2: 0x00000000
+create the render target: 0x00000000
+set up the color surface: 0x00000000
+set up the surface S8D24: 0x00000000
+set up the surface linear S8D24: 0x00000000
+set up the surface S8D24 with stride 128: 0x00000000
+set up the surface D16: 0x00000000
+set up the surface DF32: 0x00000000
+set up the surface DF32M: 0x00000000
+set up the surface DF32_S8: 0x00000000
+set up the surface S8: 0x00000000
+set up the surface disabled: 0x00000000
+load S8D24, store S8D24: 0x00000000
+load S8D24, store linear S8D24: 0x00000000
+load S8D24, store S8D24 with stride 128: 0x805B0003
+load S8D24, store D16: 0x805B0003
+load S8D24, store DF32: 0x805B0003
+load S8D24, store DF32M: 0x805B0003
+load S8D24, store DF32_S8: 0x00000000
+load S8D24, store S8: 0x805B0003
+load S8D24, store disabled: 0x805B0003
+load linear S8D24, store S8D24: 0x00000000
+load linear S8D24, store linear S8D24: 0x00000000
+load linear S8D24, store S8D24 with stride 128: 0x805B0003
+load linear S8D24, store D16: 0x805B0003
+load linear S8D24, store DF32: 0x805B0003
+load linear S8D24, store DF32M: 0x805B0003
+load linear S8D24, store DF32_S8: 0x00000000
+load linear S8D24, store S8: 0x805B0003
+load linear S8D24, store disabled: 0x805B0003
+load S8D24 with stride 128, store S8D24: 0x805B0003
+load S8D24 with stride 128, store linear S8D24: 0x805B0003
+load S8D24 with stride 128, store S8D24 with stride 128: 0x00000000
+load S8D24 with stride 128, store D16: 0x805B0003
+load S8D24 with stride 128, store DF32: 0x805B0003
+load S8D24 with stride 128, store DF32M: 0x805B0003
+load S8D24 with stride 128, store DF32_S8: 0x805B0003
+load S8D24 with stride 128, store S8: 0x805B0003
+load S8D24 with stride 128, store disabled: 0x805B0003
+load D16, store S8D24: 0x00000000
+load D16, store linear S8D24: 0x00000000
+load D16, store S8D24 with stride 128: 0x805B0003
+load D16, store D16: 0x00000000
+load D16, store DF32: 0x00000000
+load D16, store DF32M: 0x00000000
+load D16, store DF32_S8: 0x00000000
+load D16, store S8: 0x805B0003
+load D16, store disabled: 0x805B0003
+load DF32, store S8D24: 0x00000000
+load DF32, store linear S8D24: 0x00000000
+load DF32, store S8D24 with stride 128: 0x805B0003
+load DF32, store D16: 0x00000000
+load DF32, store DF32: 0x00000000
+load DF32, store DF32M: 0x00000000
+load DF32, store DF32_S8: 0x00000000
+load DF32, store S8: 0x805B0003
+load DF32, store disabled: 0x805B0003
+load DF32M, store S8D24: 0x805B0003
+load DF32M, store linear S8D24: 0x805B0003
+load DF32M, store S8D24 with stride 128: 0x805B0003
+load DF32M, store D16: 0x805B0003
+load DF32M, store DF32: 0x805B0003
+load DF32M, store DF32M: 0x00000000
+load DF32M, store DF32_S8: 0x805B0003
+load DF32M, store S8: 0x805B0003
+load DF32M, store disabled: 0x805B0003
+load DF32_S8, store S8D24: 0x00000000
+load DF32_S8, store linear S8D24: 0x00000000
+load DF32_S8, store S8D24 with stride 128: 0x805B0003
+load DF32_S8, store D16: 0x805B0003
+load DF32_S8, store DF32: 0x805B0003
+load DF32_S8, store DF32M: 0x805B0003
+load DF32_S8, store DF32_S8: 0x00000000
+load DF32_S8, store S8: 0x805B0003
+load DF32_S8, store disabled: 0x805B0003
+load S8, store S8D24: 0x00000000
+load S8, store linear S8D24: 0x00000000
+load S8, store S8D24 with stride 128: 0x805B0003
+load S8, store D16: 0x805B0003
+load S8, store DF32: 0x805B0003
+load S8, store DF32M: 0x805B0003
+load S8, store DF32_S8: 0x00000000
+load S8, store S8: 0x00000000
+load S8, store disabled: 0x805B0003
+load disabled, store S8D24: 0x805B0003
+load disabled, store linear S8D24: 0x805B0003
+load disabled, store S8D24 with stride 128: 0x805B0003
+load disabled, store D16: 0x805B0003
+load disabled, store DF32: 0x805B0003
+load disabled, store DF32M: 0x805B0003
+load disabled, store DF32_S8: 0x805B0003
+load disabled, store S8: 0x805B0003
+load disabled, store disabled: 0x00000000
+destroy the render target: 0x00000000
+DONE
