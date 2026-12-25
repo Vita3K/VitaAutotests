@@ -47,4 +47,14 @@ second half stencil twice, texture from row 0: last depths in rows from 0: 0x000
 second half stencil twice, texture from row 0: last depths in rows from 64: 0x00000800
 second half stencil twice, texture from row 64: scenes: 0x00000000
 second half stencil twice, texture from row 64: last depths in rows from 64: 0x00000800
+second half color, first half last, texture from row 0: scenes: 0x00000000
+second half color, first half last, texture from row 0: last depths in rows from 0: 0x00000800
+second half color, first half last, texture from row 0: last depths in rows from 64: 0x00000800
+second half color, first half last, texture from row 64: scenes: 0x00000000
+second half color, first half last, texture from row 64: last depths in rows from 64: 0x00000800
+second half color, all rows last, texture from row 0: scenes: 0x00000000
+second half color, all rows last, texture from row 0: last depths in rows from 0: 0x00000800
+second half color, all rows last, texture from row 0: last depths in rows from 64: 0x00000800
+second half color, all rows last, texture from row 64: scenes: 0x00000000
+second half color, all rows last, texture from row 64: last depths in rows from 64: 0x00000800
 DONE
