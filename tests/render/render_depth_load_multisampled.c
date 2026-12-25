@@ -19,6 +19,10 @@
 // on the depth memory. Then no scene has multisampling. One stores depth 0.25 to a DF32 surface on the same memory.
 // The next one loads it, stores to a DF32 surface in other memory, and draws the two rectangles. The last one loads
 // that surface and draws the same two rectangles over a color surface of zeros.
+// "stencil in the memory of older depth" is different too. A scene without multisampling stores a DF32_S8 surface. One
+// with 2x multisampling draws stencil 0x22 and stores it to an S8 surface on the depth memory. A scene without draws
+// has an S8 surface on the first stencil memory. The last scene has 2x multisampling, loads the S8 surface on the
+// depth memory, and draws a green rectangle where the stencil is 0x22.
 // The test prints how many pixels are green. There are none if the last scene starts with its background depth or 0.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
@@ -209,6 +213,69 @@ static void run_stencil_memory_case(const char *name, volatile unsigned char *me
     print_green(name, pixels);
 }
 
+static void run_kept_stencil_case(const char *name, volatile unsigned char *memory) {
+    volatile unsigned int *pixels = (volatile unsigned int *)memory;
+    void *depth_memory = (void *)(memory + BLOCK_BYTES);
+    void *stencil_memory = (void *)(memory + 2 * BLOCK_BYTES);
+    for (int i = 0; i < SIZE * SIZE; i++)
+        pixels[i] = 0;
+    SceGxmColorSurface color;
+    SceGxmDepthStencilSurface both, stored, loaded, empty;
+    int error = sceGxmColorSurfaceInit(&color, SCE_GXM_COLOR_FORMAT_A8B8G8R8, SCE_GXM_COLOR_SURFACE_LINEAR,
+                                       SCE_GXM_COLOR_SURFACE_SCALE_MSAA_DOWNSCALE, SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT,
+                                       SIZE, SIZE, SIZE, (void *)pixels);
+    if (error == 0)
+        error = sceGxmDepthStencilSurfaceInit(&both, SCE_GXM_DEPTH_STENCIL_FORMAT_DF32_S8,
+                                              SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, SIZE, depth_memory, stencil_memory);
+    if (error == 0)
+        error = init_depth(&stored, SCE_GXM_DEPTH_STENCIL_FORMAT_S8, depth_memory, 0);
+    if (error == 0)
+        error = init_depth(&loaded, SCE_GXM_DEPTH_STENCIL_FORMAT_S8, depth_memory, 1);
+    if (error == 0)
+        error = init_depth(&empty, SCE_GXM_DEPTH_STENCIL_FORMAT_S8, stencil_memory, 1);
+    PRINTF(error, "%s: surfaces", name);
+    if (error < 0)
+        return;
+    sceGxmDepthStencilSurfaceSetForceStoreMode(&both, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
+
+    error = render_begin_surface(target, NULL, NULL, &both, SIZE, SIZE);
+    if (error == 0) {
+        sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_ENABLED);
+        sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
+        render_rect(program, 0, 0, SIZE, SIZE, 0.25f, BLACK);
+        error = render_end_surface();
+    }
+    if (error == 0)
+        error = render_begin_surface(multisampled_target, NULL, NULL, &stored, SIZE, SIZE);
+    if (error == 0) {
+        sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
+        sceGxmSetFrontStencilRef(render_context, 0x22);
+        sceGxmSetFrontStencilFunc(render_context, SCE_GXM_STENCIL_FUNC_ALWAYS, SCE_GXM_STENCIL_OP_REPLACE,
+                                  SCE_GXM_STENCIL_OP_REPLACE, SCE_GXM_STENCIL_OP_REPLACE, 0xFF, 0xFF);
+        render_rect(multisampled_program, 0, 0, SIZE, SIZE, 0.5f, BLACK);
+        error = render_end_surface();
+    }
+    if (error == 0)
+        error = render_begin_surface(target, NULL, NULL, &empty, SIZE, SIZE);
+    if (error == 0)
+        error = render_end_surface();
+    if (error == 0)
+        error = render_begin_surface(multisampled_target, NULL, &color, &loaded, SIZE, SIZE);
+    if (error == 0) {
+        sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
+        sceGxmSetFrontStencilRef(render_context, 0x22);
+        sceGxmSetFrontStencilFunc(render_context, SCE_GXM_STENCIL_FUNC_EQUAL, SCE_GXM_STENCIL_OP_KEEP,
+                                  SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
+        render_rect(multisampled_program, 0, 0, SIZE, SIZE, 0.5f, GREEN);
+        error = render_end_surface();
+    }
+    PRINTF(error, "%s: scenes", name);
+    int green = 0;
+    for (int i = 0; i < SIZE * SIZE; i++)
+        green += pixels[i] == GREEN;
+    PRINTF(green, "%s: pixels with the stored stencil", name);
+}
+
 int main(void) {
     const int setup = render_init();
     PRINT("set up rendering", setup);
@@ -216,7 +283,7 @@ int main(void) {
         test_exit();
     int error = 0;
     volatile unsigned char *memory =
-        render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, 7 * CASE_BYTES, &error);
+        render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, 8 * CASE_BYTES, &error);
     PRINT("allocate the memory", error);
     int created = render_create_target(SIZE, SIZE, &target);
     if (created == 0)
@@ -235,6 +302,7 @@ int main(void) {
     run_case("stored to another surface", NO_EMPTY_SCENE, STORE, memory + 4 * CASE_BYTES);
     run_case("after a draw with other stencil", OTHER_STENCIL_DRAWN, NOTHING, memory + 5 * CASE_BYTES);
     run_stencil_memory_case("in the memory of multisampled stencil", memory + 6 * CASE_BYTES);
+    run_kept_stencil_case("stencil in the memory of older depth", memory + 7 * CASE_BYTES);
     test_exit();
     return 0;
 }
