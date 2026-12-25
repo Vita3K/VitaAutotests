@@ -9,6 +9,7 @@
 //   scene that samples the depth of the first one as a texture
 // - "other stencil": two DF32_S8 scenes with depth in the same memory and stencil in different memory
 // - "then no stencil": a DF32_S8 scene, then a DF32 scene with depth in the same memory
+// - "then only stencil": a DF32_S8 scene, then an S8 scene with stencil in the same memory
 // - "same page": two D16 scenes on surfaces next to each other in 4 KiB of memory, then a third one on the second
 //   surface with force store off
 // - "no draws": a DF32 scene, then one on the same surface that draws nothing
@@ -26,7 +27,7 @@
 #define MANY 80
 #define CASE_PAGES 8
 // The other cases, the surfaces of "many surfaces", and the color surface of all scenes
-#define PAGES (5 * CASE_PAGES + MANY + 1)
+#define PAGES (6 * CASE_PAGES + MANY + 1)
 #define WHITE 0xFFFFFFFFu
 #define QUARTER 0x3E800000u
 #define HALF 0x3F000000u
@@ -161,6 +162,15 @@ int main(void) {
     PRINT("then no stencil: scenes", error);
     PRINT("then no stencil: stencils of the first scene", count_bytes(stencil, 0x21));
     PRINT("then no stencil: depths of the second scene", count_words(first, HALF));
+
+    first += CASE_PAGES * PAGE_BYTES;
+    stencil += CASE_PAGES * PAGE_BYTES;
+    error = store_df32(first, stencil, 0.25f, 0x21);
+    if (error == 0)
+        error = run_scene(SCE_GXM_DEPTH_STENCIL_FORMAT_S8, NULL, stencil, 1, 1, 0.5f, 0x42);
+    PRINT("then only stencil: scenes", error);
+    PRINT("then only stencil: depths of the first scene", count_words(first, QUARTER));
+    PRINT("then only stencil: stencils of the second scene", count_bytes(stencil, 0x42));
 
     first += CASE_PAGES * PAGE_BYTES;
     second = first + PIXELS * 2;
