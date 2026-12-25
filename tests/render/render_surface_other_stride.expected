@@ -1,0 +1,32 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+same stride: scenes: 0x00000000
+same stride: right pixels: 0x00001000
+same stride: right pixels of the first scene: 0x00000F00
+twice the stride: scenes: 0x00000000
+twice the stride: right pixels: 0x00001000
+twice the stride: right pixels of the first scene: 0x00000F00
+half the stride: scenes: 0x00000000
+half the stride: right pixels: 0x00001000
+half the stride: right pixels of the first scene: 0x00000F00
+linear, then tiled: scenes: 0x00000000
+linear, then tiled: right pixels: 0x00001000
+linear, then tiled: right pixels of the first scene: 0x00000F00
+tiled, then linear: scenes: 0x00000000
+tiled, then linear: right pixels: 0x00001000
+tiled, then linear: right pixels of the first scene: 0x00000F00
+tiled, half the width: scenes: 0x00000000
+tiled, half the width: right pixels: 0x00001000
+tiled, half the width: right pixels of the first scene: 0x00000F00
+twice the stride and back: scenes: 0x00000000
+twice the stride and back: right pixels: 0x00001000
+twice the stride and back: right pixels of the first scene: 0x00000E40
+half the stride and back: scenes: 0x00000000
+half the stride and back: right pixels: 0x00001000
+half the stride and back: right pixels of the first scene: 0x00000E00
+tiled and back: scenes: 0x00000000
+tiled and back: right pixels: 0x00001000
+tiled and back: right pixels of the first scene: 0x00000E00
+DONE
