@@ -1,0 +1,359 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+U8U8U8U8_ABGR: scenes: 0x00000000
+U8U8U8U8_ABGR surface as ABGR, drawn: RGBA
+U8U8U8U8_ABGR surface as ARGB, drawn: BGRA
+U8U8U8U8_ABGR surface as RGBA, drawn: ABGR
+U8U8U8U8_ABGR surface as BGRA, drawn: GBAR
+U8U8U8U8_ABGR surface as 1BGR, drawn: RGB1
+U8U8U8U8_ABGR surface as 1RGB, drawn: BGR1
+U8U8U8U8_ABGR surface as RGB1, drawn: ABG1
+U8U8U8U8_ABGR surface as BGR1, drawn: GBA1
+U8U8U8U8_ABGR surface as ABGR, copied: RGBA
+U8U8U8U8_ABGR surface as ARGB, copied: BGRA
+U8U8U8U8_ABGR surface as RGBA, copied: ABGR
+U8U8U8U8_ABGR surface as BGRA, copied: GBAR
+U8U8U8U8_ABGR surface as 1BGR, copied: RGB1
+U8U8U8U8_ABGR surface as 1RGB, copied: BGR1
+U8U8U8U8_ABGR surface as RGB1, copied: ABG1
+U8U8U8U8_ABGR surface as BGR1, copied: GBA1
+U8U8U8U8_ABGR: R in memory: 0x000000FF
+U8U8U8U8_ABGR: G in memory: 0x0000FF00
+U8U8U8U8_ABGR: B in memory: 0x00FF0000
+U8U8U8U8_ABGR: A in memory: 0xFF000000
+U8U8U8U8_ARGB: scenes: 0x00000000
+U8U8U8U8_ARGB surface as ABGR, drawn: BGRA
+U8U8U8U8_ARGB surface as ARGB, drawn: RGBA
+U8U8U8U8_ARGB surface as RGBA, drawn: ARGB
+U8U8U8U8_ARGB surface as BGRA, drawn: GRAB
+U8U8U8U8_ARGB surface as 1BGR, drawn: BGR1
+U8U8U8U8_ARGB surface as 1RGB, drawn: RGB1
+U8U8U8U8_ARGB surface as RGB1, drawn: ARG1
+U8U8U8U8_ARGB surface as BGR1, drawn: GRA1
+U8U8U8U8_ARGB surface as ABGR, copied: BGRA
+U8U8U8U8_ARGB surface as ARGB, copied: RGBA
+U8U8U8U8_ARGB surface as RGBA, copied: ARGB
+U8U8U8U8_ARGB surface as BGRA, copied: GRAB
+U8U8U8U8_ARGB surface as 1BGR, copied: BGR1
+U8U8U8U8_ARGB surface as 1RGB, copied: RGB1
+U8U8U8U8_ARGB surface as RGB1, copied: ARG1
+U8U8U8U8_ARGB surface as BGR1, copied: GRA1
+U8U8U8U8_ARGB: R in memory: 0x00FF0000
+U8U8U8U8_ARGB: G in memory: 0x0000FF00
+U8U8U8U8_ARGB: B in memory: 0x000000FF
+U8U8U8U8_ARGB: A in memory: 0xFF000000
+U8U8U8U8_RGBA: scenes: 0x00000000
+U8U8U8U8_RGBA surface as ABGR, drawn: ABGR
+U8U8U8U8_RGBA surface as ARGB, drawn: GBAR
+U8U8U8U8_RGBA surface as RGBA, drawn: RGBA
+U8U8U8U8_RGBA surface as BGRA, drawn: BGRA
+U8U8U8U8_RGBA surface as 1BGR, drawn: ABG1
+U8U8U8U8_RGBA surface as 1RGB, drawn: GBA1
+U8U8U8U8_RGBA surface as RGB1, drawn: RGB1
+U8U8U8U8_RGBA surface as BGR1, drawn: BGR1
+U8U8U8U8_RGBA surface as ABGR, copied: ABGR
+U8U8U8U8_RGBA surface as ARGB, copied: GBAR
+U8U8U8U8_RGBA surface as RGBA, copied: RGBA
+U8U8U8U8_RGBA surface as BGRA, copied: BGRA
+U8U8U8U8_RGBA surface as 1BGR, copied: ABG1
+U8U8U8U8_RGBA surface as 1RGB, copied: GBA1
+U8U8U8U8_RGBA surface as RGB1, copied: RGB1
+U8U8U8U8_RGBA surface as BGR1, copied: BGR1
+U8U8U8U8_RGBA: R in memory: 0xFF000000
+U8U8U8U8_RGBA: G in memory: 0x00FF0000
+U8U8U8U8_RGBA: B in memory: 0x0000FF00
+U8U8U8U8_RGBA: A in memory: 0x000000FF
+U8U8U8U8_BGRA: scenes: 0x00000000
+U8U8U8U8_BGRA surface as ABGR, drawn: ARGB
+U8U8U8U8_BGRA surface as ARGB, drawn: GRAB
+U8U8U8U8_BGRA surface as RGBA, drawn: BGRA
+U8U8U8U8_BGRA surface as BGRA, drawn: RGBA
+U8U8U8U8_BGRA surface as 1BGR, drawn: ARG1
+U8U8U8U8_BGRA surface as 1RGB, drawn: GRA1
+U8U8U8U8_BGRA surface as RGB1, drawn: BGR1
+U8U8U8U8_BGRA surface as BGR1, drawn: RGB1
+U8U8U8U8_BGRA surface as ABGR, copied: ARGB
+U8U8U8U8_BGRA surface as ARGB, copied: GRAB
+U8U8U8U8_BGRA surface as RGBA, copied: BGRA
+U8U8U8U8_BGRA surface as BGRA, copied: RGBA
+U8U8U8U8_BGRA surface as 1BGR, copied: ARG1
+U8U8U8U8_BGRA surface as 1RGB, copied: GRA1
+U8U8U8U8_BGRA surface as RGB1, copied: BGR1
+U8U8U8U8_BGRA surface as BGR1, copied: RGB1
+U8U8U8U8_BGRA: R in memory: 0x0000FF00
+U8U8U8U8_BGRA: G in memory: 0x00FF0000
+U8U8U8U8_BGRA: B in memory: 0xFF000000
+U8U8U8U8_BGRA: A in memory: 0x000000FF
+U4U4U4U4_ABGR: scenes: 0x00000000
+U4U4U4U4_ABGR surface as ABGR, drawn: RGBA
+U4U4U4U4_ABGR surface as ARGB, drawn: BGRA
+U4U4U4U4_ABGR surface as RGBA, drawn: ABGR
+U4U4U4U4_ABGR surface as BGRA, drawn: GBAR
+U4U4U4U4_ABGR surface as 1BGR, drawn: RGB1
+U4U4U4U4_ABGR surface as 1RGB, drawn: BGR1
+U4U4U4U4_ABGR surface as RGB1, drawn: ABG1
+U4U4U4U4_ABGR surface as BGR1, drawn: GBA1
+U4U4U4U4_ABGR surface as ABGR, copied: RGBA
+U4U4U4U4_ABGR surface as ARGB, copied: BGRA
+U4U4U4U4_ABGR surface as RGBA, copied: ABGR
+U4U4U4U4_ABGR surface as BGRA, copied: GBAR
+U4U4U4U4_ABGR surface as 1BGR, copied: RGB1
+U4U4U4U4_ABGR surface as 1RGB, copied: BGR1
+U4U4U4U4_ABGR surface as RGB1, copied: ABG1
+U4U4U4U4_ABGR surface as BGR1, copied: GBA1
+U4U4U4U4_ABGR: R in memory: 0x0000000F
+U4U4U4U4_ABGR: G in memory: 0x000000F0
+U4U4U4U4_ABGR: B in memory: 0x00000F00
+U4U4U4U4_ABGR: A in memory: 0x0000F000
+U4U4U4U4_ARGB: scenes: 0x00000000
+U4U4U4U4_ARGB surface as ABGR, drawn: BGRA
+U4U4U4U4_ARGB surface as ARGB, drawn: RGBA
+U4U4U4U4_ARGB surface as RGBA, drawn: ARGB
+U4U4U4U4_ARGB surface as BGRA, drawn: GRAB
+U4U4U4U4_ARGB surface as 1BGR, drawn: BGR1
+U4U4U4U4_ARGB surface as 1RGB, drawn: RGB1
+U4U4U4U4_ARGB surface as RGB1, drawn: ARG1
+U4U4U4U4_ARGB surface as BGR1, drawn: GRA1
+U4U4U4U4_ARGB surface as ABGR, copied: BGRA
+U4U4U4U4_ARGB surface as ARGB, copied: RGBA
+U4U4U4U4_ARGB surface as RGBA, copied: ARGB
+U4U4U4U4_ARGB surface as BGRA, copied: GRAB
+U4U4U4U4_ARGB surface as 1BGR, copied: BGR1
+U4U4U4U4_ARGB surface as 1RGB, copied: RGB1
+U4U4U4U4_ARGB surface as RGB1, copied: ARG1
+U4U4U4U4_ARGB surface as BGR1, copied: GRA1
+U4U4U4U4_ARGB: R in memory: 0x00000F00
+U4U4U4U4_ARGB: G in memory: 0x000000F0
+U4U4U4U4_ARGB: B in memory: 0x0000000F
+U4U4U4U4_ARGB: A in memory: 0x0000F000
+U4U4U4U4_RGBA: scenes: 0x00000000
+U4U4U4U4_RGBA surface as ABGR, drawn: ABGR
+U4U4U4U4_RGBA surface as ARGB, drawn: GBAR
+U4U4U4U4_RGBA surface as RGBA, drawn: RGBA
+U4U4U4U4_RGBA surface as BGRA, drawn: BGRA
+U4U4U4U4_RGBA surface as 1BGR, drawn: ABG1
+U4U4U4U4_RGBA surface as 1RGB, drawn: GBA1
+U4U4U4U4_RGBA surface as RGB1, drawn: RGB1
+U4U4U4U4_RGBA surface as BGR1, drawn: BGR1
+U4U4U4U4_RGBA surface as ABGR, copied: ABGR
+U4U4U4U4_RGBA surface as ARGB, copied: GBAR
+U4U4U4U4_RGBA surface as RGBA, copied: RGBA
+U4U4U4U4_RGBA surface as BGRA, copied: BGRA
+U4U4U4U4_RGBA surface as 1BGR, copied: ABG1
+U4U4U4U4_RGBA surface as 1RGB, copied: GBA1
+U4U4U4U4_RGBA surface as RGB1, copied: RGB1
+U4U4U4U4_RGBA surface as BGR1, copied: BGR1
+U4U4U4U4_RGBA: R in memory: 0x0000F000
+U4U4U4U4_RGBA: G in memory: 0x00000F00
+U4U4U4U4_RGBA: B in memory: 0x000000F0
+U4U4U4U4_RGBA: A in memory: 0x0000000F
+U4U4U4U4_BGRA: scenes: 0x00000000
+U4U4U4U4_BGRA surface as ABGR, drawn: ARGB
+U4U4U4U4_BGRA surface as ARGB, drawn: GRAB
+U4U4U4U4_BGRA surface as RGBA, drawn: BGRA
+U4U4U4U4_BGRA surface as BGRA, drawn: RGBA
+U4U4U4U4_BGRA surface as 1BGR, drawn: ARG1
+U4U4U4U4_BGRA surface as 1RGB, drawn: GRA1
+U4U4U4U4_BGRA surface as RGB1, drawn: BGR1
+U4U4U4U4_BGRA surface as BGR1, drawn: RGB1
+U4U4U4U4_BGRA surface as ABGR, copied: ARGB
+U4U4U4U4_BGRA surface as ARGB, copied: GRAB
+U4U4U4U4_BGRA surface as RGBA, copied: BGRA
+U4U4U4U4_BGRA surface as BGRA, copied: RGBA
+U4U4U4U4_BGRA surface as 1BGR, copied: ARG1
+U4U4U4U4_BGRA surface as 1RGB, copied: GRA1
+U4U4U4U4_BGRA surface as RGB1, copied: BGR1
+U4U4U4U4_BGRA surface as BGR1, copied: RGB1
+U4U4U4U4_BGRA: R in memory: 0x000000F0
+U4U4U4U4_BGRA: G in memory: 0x00000F00
+U4U4U4U4_BGRA: B in memory: 0x0000F000
+U4U4U4U4_BGRA: A in memory: 0x0000000F
+U1U5U5U5_ABGR: scenes: 0x00000000
+U1U5U5U5_ABGR surface as ABGR, drawn: RGBA
+U1U5U5U5_ABGR surface as ARGB, drawn: BGRA
+U1U5U5U5_ABGR surface as RGBA, drawn: ???R
+U1U5U5U5_ABGR surface as BGRA, drawn: ???R
+U1U5U5U5_ABGR surface as 1BGR, drawn: RGB1
+U1U5U5U5_ABGR surface as 1RGB, drawn: BGR1
+U1U5U5U5_ABGR surface as RGB1, drawn: ???1
+U1U5U5U5_ABGR surface as BGR1, drawn: ???1
+U1U5U5U5_ABGR surface as ABGR, copied: RGBA
+U1U5U5U5_ABGR surface as ARGB, copied: BGRA
+U1U5U5U5_ABGR surface as RGBA, copied: ???R
+U1U5U5U5_ABGR surface as BGRA, copied: ???R
+U1U5U5U5_ABGR surface as 1BGR, copied: RGB1
+U1U5U5U5_ABGR surface as 1RGB, copied: BGR1
+U1U5U5U5_ABGR surface as RGB1, copied: ???1
+U1U5U5U5_ABGR surface as BGR1, copied: ???1
+U1U5U5U5_ABGR: R in memory: 0x0000001F
+U1U5U5U5_ABGR: G in memory: 0x000003E0
+U1U5U5U5_ABGR: B in memory: 0x00007C00
+U1U5U5U5_ABGR: A in memory: 0x00008000
+U1U5U5U5_ARGB: scenes: 0x00000000
+U1U5U5U5_ARGB surface as ABGR, drawn: BGRA
+U1U5U5U5_ARGB surface as ARGB, drawn: RGBA
+U1U5U5U5_ARGB surface as RGBA, drawn: ???B
+U1U5U5U5_ARGB surface as BGRA, drawn: ???B
+U1U5U5U5_ARGB surface as 1BGR, drawn: BGR1
+U1U5U5U5_ARGB surface as 1RGB, drawn: RGB1
+U1U5U5U5_ARGB surface as RGB1, drawn: ???1
+U1U5U5U5_ARGB surface as BGR1, drawn: ???1
+U1U5U5U5_ARGB surface as ABGR, copied: BGRA
+U1U5U5U5_ARGB surface as ARGB, copied: RGBA
+U1U5U5U5_ARGB surface as RGBA, copied: ???B
+U1U5U5U5_ARGB surface as BGRA, copied: ???B
+U1U5U5U5_ARGB surface as 1BGR, copied: BGR1
+U1U5U5U5_ARGB surface as 1RGB, copied: RGB1
+U1U5U5U5_ARGB surface as RGB1, copied: ???1
+U1U5U5U5_ARGB surface as BGR1, copied: ???1
+U1U5U5U5_ARGB: R in memory: 0x00007C00
+U1U5U5U5_ARGB: G in memory: 0x000003E0
+U1U5U5U5_ARGB: B in memory: 0x0000001F
+U1U5U5U5_ARGB: A in memory: 0x00008000
+U1U5U5U5_RGBA: scenes: 0x00000000
+U1U5U5U5_RGBA surface as ABGR, drawn: ???R
+U1U5U5U5_RGBA surface as ARGB, drawn: ???R
+U1U5U5U5_RGBA surface as RGBA, drawn: RGBA
+U1U5U5U5_RGBA surface as BGRA, drawn: BGRA
+U1U5U5U5_RGBA surface as 1BGR, drawn: ???1
+U1U5U5U5_RGBA surface as 1RGB, drawn: ???1
+U1U5U5U5_RGBA surface as RGB1, drawn: RGB1
+U1U5U5U5_RGBA surface as BGR1, drawn: BGR1
+U1U5U5U5_RGBA surface as ABGR, copied: ???R
+U1U5U5U5_RGBA surface as ARGB, copied: ???R
+U1U5U5U5_RGBA surface as RGBA, copied: RGBA
+U1U5U5U5_RGBA surface as BGRA, copied: BGRA
+U1U5U5U5_RGBA surface as 1BGR, copied: ???1
+U1U5U5U5_RGBA surface as 1RGB, copied: ???1
+U1U5U5U5_RGBA surface as RGB1, copied: RGB1
+U1U5U5U5_RGBA surface as BGR1, copied: BGR1
+U1U5U5U5_RGBA: R in memory: 0x0000F800
+U1U5U5U5_RGBA: G in memory: 0x000007C0
+U1U5U5U5_RGBA: B in memory: 0x0000003E
+U1U5U5U5_RGBA: A in memory: 0x00000001
+U1U5U5U5_BGRA: scenes: 0x00000000
+U1U5U5U5_BGRA surface as ABGR, drawn: ???B
+U1U5U5U5_BGRA surface as ARGB, drawn: ???B
+U1U5U5U5_BGRA surface as RGBA, drawn: BGRA
+U1U5U5U5_BGRA surface as BGRA, drawn: RGBA
+U1U5U5U5_BGRA surface as 1BGR, drawn: ???1
+U1U5U5U5_BGRA surface as 1RGB, drawn: ???1
+U1U5U5U5_BGRA surface as RGB1, drawn: BGR1
+U1U5U5U5_BGRA surface as BGR1, drawn: RGB1
+U1U5U5U5_BGRA surface as ABGR, copied: ???B
+U1U5U5U5_BGRA surface as ARGB, copied: ???B
+U1U5U5U5_BGRA surface as RGBA, copied: BGRA
+U1U5U5U5_BGRA surface as BGRA, copied: RGBA
+U1U5U5U5_BGRA surface as 1BGR, copied: ???1
+U1U5U5U5_BGRA surface as 1RGB, copied: ???1
+U1U5U5U5_BGRA surface as RGB1, copied: BGR1
+U1U5U5U5_BGRA surface as BGR1, copied: RGB1
+U1U5U5U5_BGRA: R in memory: 0x0000003E
+U1U5U5U5_BGRA: G in memory: 0x000007C0
+U1U5U5U5_BGRA: B in memory: 0x0000F800
+U1U5U5U5_BGRA: A in memory: 0x00000001
+U2U10U10U10_ABGR: scenes: 0x00000000
+U2U10U10U10_ABGR surface as ABGR, drawn: RGBA
+U2U10U10U10_ABGR surface as ARGB, drawn: BGRA
+U2U10U10U10_ABGR surface as RGBA, drawn: ???R
+U2U10U10U10_ABGR surface as BGRA, drawn: ???R
+U2U10U10U10_ABGR surface as 1BGR, drawn: RGB1
+U2U10U10U10_ABGR surface as 1RGB, drawn: BGR1
+U2U10U10U10_ABGR surface as RGB1, drawn: ???1
+U2U10U10U10_ABGR surface as BGR1, drawn: ???1
+U2U10U10U10_ABGR surface as ABGR, copied: RGBA
+U2U10U10U10_ABGR surface as ARGB, copied: BGRA
+U2U10U10U10_ABGR surface as RGBA, copied: ???R
+U2U10U10U10_ABGR surface as BGRA, copied: ???R
+U2U10U10U10_ABGR surface as 1BGR, copied: RGB1
+U2U10U10U10_ABGR surface as 1RGB, copied: BGR1
+U2U10U10U10_ABGR surface as RGB1, copied: ???1
+U2U10U10U10_ABGR surface as BGR1, copied: ???1
+U2U10U10U10_ABGR: R in memory: 0x000003FF
+U2U10U10U10_ABGR: G in memory: 0x000FFC00
+U2U10U10U10_ABGR: B in memory: 0x3FF00000
+U2U10U10U10_ABGR: A in memory: 0xC0000000
+U2U10U10U10_ARGB: scenes: 0x00000000
+U2U10U10U10_ARGB surface as ABGR, drawn: BGRA
+U2U10U10U10_ARGB surface as ARGB, drawn: RGBA
+U2U10U10U10_ARGB surface as RGBA, drawn: ???B
+U2U10U10U10_ARGB surface as BGRA, drawn: ???B
+U2U10U10U10_ARGB surface as 1BGR, drawn: BGR1
+U2U10U10U10_ARGB surface as 1RGB, drawn: RGB1
+U2U10U10U10_ARGB surface as RGB1, drawn: ???1
+U2U10U10U10_ARGB surface as BGR1, drawn: ???1
+U2U10U10U10_ARGB surface as ABGR, copied: BGRA
+U2U10U10U10_ARGB surface as ARGB, copied: RGBA
+U2U10U10U10_ARGB surface as RGBA, copied: ???B
+U2U10U10U10_ARGB surface as BGRA, copied: ???B
+U2U10U10U10_ARGB surface as 1BGR, copied: BGR1
+U2U10U10U10_ARGB surface as 1RGB, copied: RGB1
+U2U10U10U10_ARGB surface as RGB1, copied: ???1
+U2U10U10U10_ARGB surface as BGR1, copied: ???1
+U2U10U10U10_ARGB: R in memory: 0x3FF00000
+U2U10U10U10_ARGB: G in memory: 0x000FFC00
+U2U10U10U10_ARGB: B in memory: 0x000003FF
+U2U10U10U10_ARGB: A in memory: 0xC0000000
+U2U10U10U10_RGBA: scenes: 0x00000000
+U2U10U10U10_RGBA surface as ABGR, drawn: ???R
+U2U10U10U10_RGBA surface as ARGB, drawn: ???R
+U2U10U10U10_RGBA surface as RGBA, drawn: RGBA
+U2U10U10U10_RGBA surface as BGRA, drawn: BGRA
+U2U10U10U10_RGBA surface as 1BGR, drawn: ???1
+U2U10U10U10_RGBA surface as 1RGB, drawn: ???1
+U2U10U10U10_RGBA surface as RGB1, drawn: RGB1
+U2U10U10U10_RGBA surface as BGR1, drawn: BGR1
+U2U10U10U10_RGBA surface as ABGR, copied: ???R
+U2U10U10U10_RGBA surface as ARGB, copied: ???R
+U2U10U10U10_RGBA surface as RGBA, copied: RGBA
+U2U10U10U10_RGBA surface as BGRA, copied: BGRA
+U2U10U10U10_RGBA surface as 1BGR, copied: ???1
+U2U10U10U10_RGBA surface as 1RGB, copied: ???1
+U2U10U10U10_RGBA surface as RGB1, copied: RGB1
+U2U10U10U10_RGBA surface as BGR1, copied: BGR1
+U2U10U10U10_RGBA: R in memory: 0xFFC00000
+U2U10U10U10_RGBA: G in memory: 0x003FF000
+U2U10U10U10_RGBA: B in memory: 0x00000FFC
+U2U10U10U10_RGBA: A in memory: 0x00000003
+U2U10U10U10_BGRA: scenes: 0x00000000
+U2U10U10U10_BGRA surface as ABGR, drawn: ???B
+U2U10U10U10_BGRA surface as ARGB, drawn: ???B
+U2U10U10U10_BGRA surface as RGBA, drawn: BGRA
+U2U10U10U10_BGRA surface as BGRA, drawn: RGBA
+U2U10U10U10_BGRA surface as 1BGR, drawn: ???1
+U2U10U10U10_BGRA surface as 1RGB, drawn: ???1
+U2U10U10U10_BGRA surface as RGB1, drawn: BGR1
+U2U10U10U10_BGRA surface as BGR1, drawn: RGB1
+U2U10U10U10_BGRA surface as ABGR, copied: ???B
+U2U10U10U10_BGRA surface as ARGB, copied: ???B
+U2U10U10U10_BGRA surface as RGBA, copied: BGRA
+U2U10U10U10_BGRA surface as BGRA, copied: RGBA
+U2U10U10U10_BGRA surface as 1BGR, copied: ???1
+U2U10U10U10_BGRA surface as 1RGB, copied: ???1
+U2U10U10U10_BGRA surface as RGB1, copied: BGR1
+U2U10U10U10_BGRA surface as BGR1, copied: RGB1
+U2U10U10U10_BGRA: R in memory: 0x00000FFC
+U2U10U10U10_BGRA: G in memory: 0x003FF000
+U2U10U10U10_BGRA: B in memory: 0xFFC00000
+U2U10U10U10_BGRA: A in memory: 0x00000003
+U5U6U5_BGR: scenes: 0x00000000
+U5U6U5_BGR surface as BGR, drawn: RGB1
+U5U6U5_BGR surface as RGB, drawn: BGR1
+U5U6U5_BGR surface as BGR, copied: RGB1
+U5U6U5_BGR surface as RGB, copied: BGR1
+U5U6U5_BGR: R in memory: 0x0000001F
+U5U6U5_BGR: G in memory: 0x000007E0
+U5U6U5_BGR: B in memory: 0x0000F800
+U5U6U5_BGR: A in memory: 0x00000000
+U5U6U5_RGB: scenes: 0x00000000
+U5U6U5_RGB surface as BGR, drawn: BGR1
+U5U6U5_RGB surface as RGB, drawn: RGB1
+U5U6U5_RGB surface as BGR, copied: BGR1
+U5U6U5_RGB surface as RGB, copied: RGB1
+U5U6U5_RGB: R in memory: 0x0000F800
+U5U6U5_RGB: G in memory: 0x000007E0
+U5U6U5_RGB: B in memory: 0x0000001F
+U5U6U5_RGB: A in memory: 0x00000000
+DONE
