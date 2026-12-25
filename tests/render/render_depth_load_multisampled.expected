@@ -17,4 +17,10 @@ for another surface: pixels with the stored depth: 0x00001000
 stored to another surface: surfaces: 0x00000000
 stored to another surface: scenes: 0x00000000
 stored to another surface: pixels with the stored depth: 0x00001000
+after a draw with other stencil: surfaces: 0x00000000
+after a draw with other stencil: scenes: 0x00000000
+after a draw with other stencil: pixels with the stored depth: 0x00001000
+in the memory of multisampled stencil: surfaces: 0x00000000
+in the memory of multisampled stencil: scenes: 0x00000000
+in the memory of multisampled stencil: pixels with the stored depth: 0x00001000
 DONE
