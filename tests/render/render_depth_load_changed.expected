@@ -33,6 +33,10 @@ S8D24, load and store: depths and stencils of 0.5 or 0x11: 0x01000100
 S8D24, other depth: scenes: 0x00000000
 S8D24, other depth: depths and stencils of 0.75 or 0x21: 0x0C000C00
 S8D24, other depth: depths and stencils of 0.25 or 0x42: 0x04000400
+S8D24, transfer in the loading scene: scenes: 0x00000000
+S8D24, transfer in the loading scene: depths and stencils of 0.625 or 0x63: 0x10001000
+S8D24, CPU read and fill in the loading scene: scenes: 0x00000000
+S8D24, CPU read and fill in the loading scene: depths and stencils of 0.625 or 0x63: 0x10001000
 DF32_S8, nothing: scenes: 0x00000000
 DF32_S8, nothing: depths and stencils of 0.75 or 0x21: 0x0C000C00
 DF32_S8, nothing: depths and stencils of 0.25 or 0x42: 0x04000400
@@ -69,4 +73,10 @@ DF32_S8, other depth: scenes: 0x00000000
 DF32_S8, other depth: depths and stencils of 0.75 or 0x21: 0x0C000000
 DF32_S8, other depth: depths and stencils of 0.25 or 0x42: 0x04000000
 DF32_S8, other depth: depths and stencils of 0.5 or 0x11: 0x00001000
+DF32_S8, transfer in the loading scene: scenes: 0x00000000
+DF32_S8, transfer in the loading scene: depths and stencils of 0.75 or 0x21: 0x00000C00
+DF32_S8, transfer in the loading scene: depths and stencils of 0.25 or 0x42: 0x00000400
+DF32_S8, transfer in the loading scene: depths and stencils of 0.625 or 0x63: 0x10000000
+DF32_S8, CPU read and fill in the loading scene: scenes: 0x00000000
+DF32_S8, CPU read and fill in the loading scene: depths and stencils of 0.625 or 0x63: 0x10001000
 DONE
