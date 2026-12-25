@@ -1,0 +1,47 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+D16, linear as tiled: scenes: 0x00000000
+D16, linear as tiled: right pixels of 4096: 0x00001000
+D16, linear as swizzled: scenes: 0x00000000
+D16, linear as swizzled: right pixels of 4096: 0x00001000
+D16, tiled as linear: scenes: 0x00000000
+D16, tiled as linear: right pixels of 4096: 0x00001000
+D16, tiled as swizzled: scenes: 0x00000000
+D16, tiled as swizzled: right pixels of 4096: 0x00001000
+D16, linear with half the stride: scenes: 0x00000000
+D16, linear with half the stride: right pixels of 4096: 0x00001000
+D16, linear with twice the stride: scenes: 0x00000000
+D16, linear with twice the stride: right pixels of 2048: 0x00000800
+D16, tiled with half the width: scenes: 0x00000000
+D16, tiled with half the width: right pixels of 4096: 0x00001000
+DF32, linear as tiled: scenes: 0x00000000
+DF32, linear as tiled: right pixels of 4096: 0x00001000
+DF32, linear as swizzled: scenes: 0x00000000
+DF32, linear as swizzled: right pixels of 4096: 0x00001000
+DF32, tiled as linear: scenes: 0x00000000
+DF32, tiled as linear: right pixels of 4096: 0x00001000
+DF32, tiled as swizzled: scenes: 0x00000000
+DF32, tiled as swizzled: right pixels of 4096: 0x00001000
+DF32, linear with half the stride: scenes: 0x00000000
+DF32, linear with half the stride: right pixels of 4096: 0x00001000
+DF32, linear with twice the stride: scenes: 0x00000000
+DF32, linear with twice the stride: right pixels of 2048: 0x00000800
+DF32, tiled with half the width: scenes: 0x00000000
+DF32, tiled with half the width: right pixels of 4096: 0x00001000
+S8, linear as tiled: scenes: 0x00000000
+S8, linear as tiled: right pixels of 4096: 0x00001000
+S8, linear as swizzled: scenes: 0x00000000
+S8, linear as swizzled: right pixels of 4096: 0x00001000
+S8, tiled as linear: scenes: 0x00000000
+S8, tiled as linear: right pixels of 4096: 0x00001000
+S8, tiled as swizzled: scenes: 0x00000000
+S8, tiled as swizzled: right pixels of 4096: 0x00001000
+S8, linear with half the stride: scenes: 0x00000000
+S8, linear with half the stride: right pixels of 4096: 0x00001000
+S8, linear with twice the stride: scenes: 0x00000000
+S8, linear with twice the stride: right pixels of 2048: 0x00000800
+S8, tiled with half the width: scenes: 0x00000000
+S8, tiled with half the width: right pixels of 4096: 0x00001000
+DONE
