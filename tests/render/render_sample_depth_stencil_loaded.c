@@ -9,7 +9,10 @@
 //   rectangle over the color surface where the stencil is 0x22
 // The depth is sampled as an F32_R texture, 1:1 with point filtering, and written as red:
 // - "by the next scene": by a scene without a depth stencil surface, to a second color surface
-// - "by the same scene": by the scene that loads the stencil, over the green rectangle. It keeps the green.
+// - "by the same scene": by the scene that loads the stencil, after the green rectangle. The rectangle doesn't write
+//   red, and the texture writes nothing else.
+// - "by the first draw": the same, but before the green rectangle. The CPU reads the stencil before this scene, and
+//   writes it only once the scene has begun, after sceGxmMidSceneFlush with a notification that it waits for.
 //
 // The depth is 0x3E800040 as a word. Its lowest byte and its value times 255 are both 64, so it doesn't matter how the
 // shader gets a float. The test prints how many pixels are green, and how many have the depth as red, at most 1 away.
@@ -23,6 +26,8 @@
 #define BLOCK_BYTES (SIZE * SIZE * 4)
 // The first color surface, the output, the depth and the stencil of a case
 #define CASE_BYTES (4 * BLOCK_BYTES)
+// Which scene samples the depth
+typedef enum { NEXT_SCENE, SAME_SCENE, FIRST_DRAW, SAMPLER_COUNT } sampler;
 #define OLD_STENCIL 0x11
 #define NEW_STENCIL 0x22
 #define GREEN 0xFF00FF00u
@@ -45,7 +50,24 @@ static void set_stencil(unsigned int ref, SceGxmStencilFunc func, SceGxmStencilO
     sceGxmSetFrontStencilFunc(render_context, func, op, op, op, 0xFF, 0xFF);
 }
 
-static void run_case(const char *name, int same_scene, volatile unsigned char *memory) {
+static void write_stencil(volatile unsigned char *stencil) {
+    for (int i = 0; i < SIZE * SIZE; i++)
+        stencil[i] = NEW_STENCIL;
+}
+
+// Waits until what the scene has so far was processed
+static int flush_scene(void) {
+    SceGxmNotification flushed = { sceGxmGetNotificationRegion(), 1 };
+    const int error = sceGxmMidSceneFlush(render_context, 0, NULL, &flushed);
+    return error < 0 ? error : sceGxmNotificationWait(&flushed);
+}
+
+static void draw_depth(const SceGxmTexture *texture) {
+    set_stencil(0, SCE_GXM_STENCIL_FUNC_ALWAYS, SCE_GXM_STENCIL_OP_KEEP);
+    render_textured_rect(red_program, texture, 0, 0, SIZE, SIZE, 0, 0, 1, 1);
+}
+
+static void run_case(const char *name, sampler sampled_by, volatile unsigned char *memory) {
     volatile unsigned int *pixels = (volatile unsigned int *)memory;
     volatile unsigned int *output_pixels = pixels + SIZE * SIZE;
     volatile unsigned char *depth_memory = memory + 2 * BLOCK_BYTES;
@@ -87,22 +109,30 @@ static void run_case(const char *name, int same_scene, volatile unsigned char *m
         render_rect(color_program, 0, 0, SIZE, SIZE, 0.5f, 0);
         error = render_end_surface();
     }
-    for (int i = 0; i < SIZE * SIZE; i++)
-        stencil_memory[i] = NEW_STENCIL;
+    if (sampled_by == FIRST_DRAW)
+        (void)stencil_memory[0];
+    else
+        write_stencil(stencil_memory);
 
     if (error == 0)
         error = render_begin_surface(target, NULL, &color, &stencil, SIZE, SIZE);
     if (error == 0) {
+        int flushed = 0;
         sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
+        if (sampled_by == FIRST_DRAW) {
+            flushed = flush_scene();
+            write_stencil(stencil_memory);
+            draw_depth(&texture);
+        }
         set_stencil(NEW_STENCIL, SCE_GXM_STENCIL_FUNC_EQUAL, SCE_GXM_STENCIL_OP_KEEP);
         render_rect(color_program, 0, 0, SIZE, SIZE, 0.5f, GREEN);
-        if (same_scene) {
-            set_stencil(0, SCE_GXM_STENCIL_FUNC_ALWAYS, SCE_GXM_STENCIL_OP_KEEP);
-            render_textured_rect(red_program, &texture, 0, 0, SIZE, SIZE, 0, 0, 1, 1);
-        }
+        if (sampled_by == SAME_SCENE)
+            draw_depth(&texture);
         error = render_end_surface();
+        if (flushed < 0)
+            error = flushed;
     }
-    if (!same_scene) {
+    if (sampled_by == NEXT_SCENE) {
         if (error == 0)
             error = render_begin_surface(target, NULL, &output, NULL, SIZE, SIZE);
         if (error == 0) {
@@ -112,7 +142,7 @@ static void run_case(const char *name, int same_scene, volatile unsigned char *m
     }
     PRINTF(error, "%s: scenes", name);
 
-    const volatile unsigned int *red_pixels = same_scene ? pixels : output_pixels;
+    const volatile unsigned int *red_pixels = sampled_by == NEXT_SCENE ? output_pixels : pixels;
     int green = 0, red = 0;
     for (int i = 0; i < SIZE * SIZE; i++) {
         green += (pixels[i] & 0xFFFFFF00) == GREEN;
@@ -129,7 +159,7 @@ int main(void) {
         test_exit();
     int error = 0;
     volatile unsigned char *memory =
-        render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, 2 * CASE_BYTES, &error);
+        render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, SAMPLER_COUNT * CASE_BYTES, &error);
     PRINT("allocate the memory", error);
     const int created = render_create_target(SIZE, SIZE, &target);
     PRINT("create the render target", created);
@@ -137,14 +167,19 @@ int main(void) {
     static const SceGxmBlendInfo red_only
         = { SCE_GXM_COLOR_MASK_R,      SCE_GXM_BLEND_FUNC_NONE, SCE_GXM_BLEND_FUNC_NONE, SCE_GXM_BLEND_FACTOR_ONE,
             SCE_GXM_BLEND_FACTOR_ZERO, SCE_GXM_BLEND_FACTOR_ONE, SCE_GXM_BLEND_FACTOR_ZERO };
-    color_program = render_color_program(NULL);
+    static const SceGxmBlendInfo all_but_red
+        = { SCE_GXM_COLOR_MASK_G | SCE_GXM_COLOR_MASK_B | SCE_GXM_COLOR_MASK_A,
+            SCE_GXM_BLEND_FUNC_NONE, SCE_GXM_BLEND_FUNC_NONE, SCE_GXM_BLEND_FACTOR_ONE,
+            SCE_GXM_BLEND_FACTOR_ZERO, SCE_GXM_BLEND_FACTOR_ONE, SCE_GXM_BLEND_FACTOR_ZERO };
+    color_program = render_color_program(&all_but_red);
     red_program = render_texture_program_output(&red_only, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, &error);
     PRINT("create the programs", color_program == NULL || red_program == NULL ? -1 : 0);
     if (memory == NULL || created < 0 || color_program == NULL || red_program == NULL)
         test_exit();
 
-    run_case("by the next scene", 0, memory);
-    run_case("by the same scene", 1, memory + CASE_BYTES);
+    run_case("by the next scene", NEXT_SCENE, memory);
+    run_case("by the same scene", SAME_SCENE, memory + CASE_BYTES);
+    run_case("by the first draw", FIRST_DRAW, memory + 2 * CASE_BYTES);
     test_exit();
     return 0;
 }
