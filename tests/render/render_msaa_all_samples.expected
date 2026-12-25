@@ -1,0 +1,10 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+no depth surface: scenes: 0x00000000
+no depth surface: right colors: 0x00004000
+depth surface: scenes: 0x00000000
+depth surface: right colors: 0x00004000
+depth surface: right depths in the texture: 0x00004000
+DONE

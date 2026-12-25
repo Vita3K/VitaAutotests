@@ -1,0 +1,28 @@
+set up rendering: 0x00000000
+create the render targets and programs: 0x00000000
+allocate the memory: 0x00000000
+1x, after the CPU: scenes: 0x00000000
+1x, after the CPU: green pixels in the region: 0x00000800
+1x, after the CPU: pixels outside of it as before: 0x00003800
+4x, after the CPU: scenes: 0x00000000
+4x, after the CPU: green pixels in the region: 0x00002000
+4x, after the CPU: pixels outside of it as before: 0x0000E000
+2x downscale, after the CPU: scenes: 0x00000000
+2x downscale, after the CPU: green pixels in the region: 0x00000800
+2x downscale, after the CPU: pixels outside of it as before: 0x00003800
+4x downscale, after the CPU: scenes: 0x00000000
+4x downscale, after the CPU: green pixels in the region: 0x00000800
+4x downscale, after the CPU: pixels outside of it as before: 0x00003800
+1x, after a scene: scenes: 0x00000000
+1x, after a scene: green pixels in the region: 0x00000800
+1x, after a scene: pixels outside of it as before: 0x00003800
+4x, after a scene: scenes: 0x00000000
+4x, after a scene: green pixels in the region: 0x00002000
+4x, after a scene: pixels outside of it as before: 0x0000E000
+2x downscale, after a scene: scenes: 0x00000000
+2x downscale, after a scene: green pixels in the region: 0x00000800
+2x downscale, after a scene: pixels outside of it as before: 0x00003800
+4x downscale, after a scene: scenes: 0x00000000
+4x downscale, after a scene: green pixels in the region: 0x00000800
+4x downscale, after a scene: pixels outside of it as before: 0x00003800
+DONE
