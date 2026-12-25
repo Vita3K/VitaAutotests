@@ -1,0 +1,95 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render targets: 0x00000000
+create the color program: 0x00000000
+128 rows, down, no clip: scenes: 0x00000000
+128 rows, down, no clip: red from row 0: 0x00000400
+128 rows, down, no clip: new depths from row 0: 0x00000400
+128 rows, down, no clip: red from row 32: 0x00000400
+128 rows, down, no clip: new depths from row 32: 0x00000400
+128 rows, down, no clip: red from row 64: 0x00000800
+128 rows, down, no clip: new depths from row 64: 0x00000800
+128 rows, down, clip: scenes: 0x00000000
+128 rows, down, clip: red from row 0: 0x00000000
+128 rows, down, clip: new depths from row 0: 0x00000000
+128 rows, down, clip: red from row 32: 0x00000400
+128 rows, down, clip: new depths from row 32: 0x00000400
+128 rows, down, clip: red from row 64: 0x00000000
+128 rows, down, clip: new depths from row 64: 0x00000000
+128 rows, up, no clip: scenes: 0x00000000
+128 rows, up, no clip: red from row 0: 0x00000400
+128 rows, up, no clip: new depths from row 0: 0x00000400
+128 rows, up, no clip: red from row 32: 0x00000400
+128 rows, up, no clip: new depths from row 32: 0x00000400
+128 rows, up, no clip: red from row 64: 0x00000800
+128 rows, up, no clip: new depths from row 64: 0x00000800
+128 rows, up, clip: scenes: 0x00000000
+128 rows, up, clip: red from row 0: 0x00000000
+128 rows, up, clip: new depths from row 0: 0x00000000
+128 rows, up, clip: red from row 32: 0x00000400
+128 rows, up, clip: new depths from row 32: 0x00000400
+128 rows, up, clip: red from row 64: 0x00000000
+128 rows, up, clip: new depths from row 64: 0x00000000
+128 rows, off, no clip: scenes: 0x00000000
+128 rows, off, no clip: red from row 0: 0x00000400
+128 rows, off, no clip: new depths from row 0: 0x00000400
+128 rows, off, no clip: red from row 32: 0x00000400
+128 rows, off, no clip: new depths from row 32: 0x00000400
+128 rows, off, no clip: red from row 64: 0x00000800
+128 rows, off, no clip: new depths from row 64: 0x00000800
+128 rows, off, clip: scenes: 0x00000000
+128 rows, off, clip: red from row 0: 0x00000000
+128 rows, off, clip: new depths from row 0: 0x00000000
+128 rows, off, clip: red from row 32: 0x00000400
+128 rows, off, clip: new depths from row 32: 0x00000400
+128 rows, off, clip: red from row 64: 0x00000000
+128 rows, off, clip: new depths from row 64: 0x00000000
+64 rows, down, no clip: scenes: 0x00000000
+64 rows, down, no clip: red from row 0: 0x00000400
+64 rows, down, no clip: new depths from row 0: 0x00000400
+64 rows, down, no clip: red from row 32: 0x00000400
+64 rows, down, no clip: new depths from row 32: 0x00000400
+64 rows, down, no clip: red from row 64: 0x00000000
+64 rows, down, no clip: new depths from row 64: 0x00000000
+64 rows, down, no clip: old depths from row 64: 0x00000800
+64 rows, down, clip: scenes: 0x00000000
+64 rows, down, clip: red from row 0: 0x00000000
+64 rows, down, clip: new depths from row 0: 0x00000000
+64 rows, down, clip: red from row 32: 0x00000400
+64 rows, down, clip: new depths from row 32: 0x00000400
+64 rows, down, clip: red from row 64: 0x00000000
+64 rows, down, clip: new depths from row 64: 0x00000000
+64 rows, down, clip: old depths from row 64: 0x00000800
+64 rows, up, no clip: scenes: 0x00000000
+64 rows, up, no clip: red from row 0: 0x00000400
+64 rows, up, no clip: new depths from row 0: 0x00000400
+64 rows, up, no clip: red from row 32: 0x00000400
+64 rows, up, no clip: new depths from row 32: 0x00000400
+64 rows, up, no clip: red from row 64: 0x00000000
+64 rows, up, no clip: new depths from row 64: 0x00000000
+64 rows, up, no clip: old depths from row 64: 0x00000800
+64 rows, up, clip: scenes: 0x00000000
+64 rows, up, clip: red from row 0: 0x00000000
+64 rows, up, clip: new depths from row 0: 0x00000000
+64 rows, up, clip: red from row 32: 0x00000400
+64 rows, up, clip: new depths from row 32: 0x00000400
+64 rows, up, clip: red from row 64: 0x00000000
+64 rows, up, clip: new depths from row 64: 0x00000000
+64 rows, up, clip: old depths from row 64: 0x00000800
+64 rows, off, no clip: scenes: 0x00000000
+64 rows, off, no clip: red from row 0: 0x00000400
+64 rows, off, no clip: new depths from row 0: 0x00000400
+64 rows, off, no clip: red from row 32: 0x00000400
+64 rows, off, no clip: new depths from row 32: 0x00000400
+64 rows, off, no clip: red from row 64: 0x00000000
+64 rows, off, no clip: new depths from row 64: 0x00000000
+64 rows, off, no clip: old depths from row 64: 0x00000800
+64 rows, off, clip: scenes: 0x00000000
+64 rows, off, clip: red from row 0: 0x00000000
+64 rows, off, clip: new depths from row 0: 0x00000000
+64 rows, off, clip: red from row 32: 0x00000400
+64 rows, off, clip: new depths from row 32: 0x00000400
+64 rows, off, clip: red from row 64: 0x00000000
+64 rows, off, clip: new depths from row 64: 0x00000000
+64 rows, off, clip: old depths from row 64: 0x00000800
+DONE
