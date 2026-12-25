@@ -10,6 +10,9 @@
 // - "second half stencil last": 0.25 to rows 0 to 127, then stencil 0xC0 to the memory of rows 64 to 127
 // - "second half stencil twice": 0.25 to rows 0 to 63 and to rows 64 to 127, then two scenes that write stencil 0xC0 to
 //   the memory of rows 64 to 127
+// - "second half color, first half last": 0.25 to rows 0 to 127, then a color scene for 0.75 to rows 64 to 127, then
+//   0.25 to rows 0 to 63
+// - "second half color, all rows last": the same, but with 0.25 to rows 0 to 127 at the end
 #include "written_depth.h"
 
 static const depth_case cases[] = {
@@ -47,6 +50,16 @@ static const depth_case cases[] = {
         { HALF_ROWS, HALF_ROWS, STENCIL_SCENE, FAR_DEPTH },
         { HALF_ROWS, HALF_ROWS, STENCIL_SCENE, FAR_DEPTH } },
       { NEAR_DEPTH, FAR_DEPTH } },
+    { "second half color, first half last",
+      { { 0, ROWS, SCENE, NEAR_DEPTH },
+        { HALF_ROWS, HALF_ROWS, COLOR_SCENE, FAR_DEPTH },
+        { 0, HALF_ROWS, SCENE, NEAR_DEPTH } },
+      { NEAR_DEPTH, FAR_DEPTH } },
+    { "second half color, all rows last",
+      { { 0, ROWS, SCENE, NEAR_DEPTH },
+        { HALF_ROWS, HALF_ROWS, COLOR_SCENE, FAR_DEPTH },
+        { 0, ROWS, SCENE, NEAR_DEPTH } },
+      { NEAR_DEPTH, NEAR_DEPTH } },
 };
 
 int main(void) {
