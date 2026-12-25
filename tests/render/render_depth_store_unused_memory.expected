@@ -1,0 +1,30 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+S8D24: scene: 0x00000000
+S8D24: bytes of the depth memory that changed: 0x00004000
+S8D24: first word of the depth memory: 0x42400000
+S8D24: bytes of the stencil memory that changed: 0x00001000
+S8D24: first word of the stencil memory: 0x42424242
+D16: scene: 0x00000000
+D16: bytes of the depth memory that changed: 0x00002000
+D16: first word of the depth memory: 0x40004000
+D16: bytes of the stencil memory that changed: 0x00000000
+D16: first word of the stencil memory: 0x5A5A5A5A
+DF32: scene: 0x00000000
+DF32: bytes of the depth memory that changed: 0x00004000
+DF32: first word of the depth memory: 0x3E800000
+DF32: bytes of the stencil memory that changed: 0x00000000
+DF32: first word of the stencil memory: 0x5A5A5A5A
+S8: scene: 0x00000000
+S8: bytes of the depth memory that changed: 0x00000000
+S8: first word of the depth memory: 0x5A5A5A5A
+S8: bytes of the stencil memory that changed: 0x00001000
+S8: first word of the stencil memory: 0x42424242
+DF32_S8: scene: 0x00000000
+DF32_S8: bytes of the depth memory that changed: 0x00004000
+DF32_S8: first word of the depth memory: 0x3E800000
+DF32_S8: bytes of the stencil memory that changed: 0x00001000
+DF32_S8: first word of the stencil memory: 0x42424242
+DONE
