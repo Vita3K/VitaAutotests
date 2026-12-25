@@ -1,0 +1,12 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the program: 0x00000000
+depth: scenes: 0x00000000
+depth: green pixels: 0x00000200
+depth: pixels with the depth: 0x00000200
+depth that the CPU reads: pixels with the depth before the last scene: 0x00000400
+depth that the CPU reads: scenes: 0x00000000
+depth that the CPU reads: green pixels: 0x00000200
+depth that the CPU reads: pixels with the depth: 0x00000200
+DONE
