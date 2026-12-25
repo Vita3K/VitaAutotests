@@ -13,6 +13,9 @@ other stencil: depths of the second scene: 0x00000400
 then no stencil: scenes: 0x00000000
 then no stencil: stencils of the first scene: 0x00000400
 then no stencil: depths of the second scene: 0x00000400
+then only stencil: scenes: 0x00000000
+then only stencil: depths of the first scene: 0x00000400
+then only stencil: stencils of the second scene: 0x00000400
 same page: scenes: 0x00000000
 same page: depths of the first scene: 0x00000400
 same page: depths of the second scene: 0x00000400
