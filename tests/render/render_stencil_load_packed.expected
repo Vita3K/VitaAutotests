@@ -1,0 +1,11 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the color program: 0x00000000
+with stencil data: scene: 0x00000000
+with stencil data: pixels with the stencil of the depth memory: 0x00000000
+with stencil data: pixels with the stencil of the stencil memory: 0x00001000
+without stencil data: scene: 0x00000000
+without stencil data: pixels with the stencil of the depth memory: 0x00001000
+without stencil data: pixels with the stencil of the stencil memory: 0x00000000
+DONE
