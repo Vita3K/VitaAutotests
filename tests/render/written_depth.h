@@ -18,7 +18,8 @@
 //
 // The scene with the texture can also have a D16 depth surface at row 0, with force load on and force store off. It
 // then has 128 rows and draws with depth writes off and without a depth test, so depth stays as it is everywhere. It
-// loads the depth of the rows, or the other surface from the color memory, whose depths don't matter.
+// loads the depth of the rows, or the other surface from the color memory, whose depths don't matter. It can also load
+// the rows while its own surface is the other one.
 #pragma once
 
 #include <psp2/gxm.h>
@@ -43,7 +44,7 @@
 typedef enum { SCENE, CPU, EMPTY_SCENE, STENCIL_SCENE, COLOR_SCENE, UNSTORED_SCENE, EMPTY_LOAD_SCENE,
                UNSTORED_TRANSFER_SCENE } writer;
 
-typedef enum { LOAD_NOTHING, LOAD_ROWS, LOAD_OTHER } loader;
+typedef enum { LOAD_NOTHING, LOAD_ROWS, LOAD_OTHER, LOAD_ROWS_TO_OTHER } loader;
 
 typedef struct write {
     // One without rows doesn't happen
@@ -158,7 +159,8 @@ static int begin_texture_scene(const depth_case *test, int rows, volatile unsign
         return error;
     SceGxmDepthStencilSurface *loaded = test->loads == LOAD_OTHER ? &other : &depth;
     sceGxmDepthStencilSurfaceSetForceLoadMode(loaded, SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_ENABLED);
-    error = render_begin_surface_load(find_target(rows), NULL, output, loaded, &depth, WIDTH, rows);
+    const SceGxmDepthStencilSurface *drawn = test->loads == LOAD_ROWS_TO_OTHER ? &other : &depth;
+    error = render_begin_surface_load(find_target(rows), NULL, output, loaded, drawn, WIDTH, rows);
     if (error < 0)
         return error;
     sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_DISABLED);
