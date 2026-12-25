@@ -32,4 +32,29 @@ stored, then written, another surface loaded, texture from row 0: last depths in
 stored, then written, another surface loaded, texture from row 0: last depths in rows from 64: 0x00000800
 stored, then written, another surface loaded, texture from row 64: scenes: 0x00000000
 stored, then written, another surface loaded, texture from row 64: last depths in rows from 64: 0x00000800
+written, then drawn, same rows loaded, texture from row 0: scenes: 0x00000000
+written, then drawn, same rows loaded, texture from row 0: last depths in rows from 0: 0x00000800
+written, then drawn, same rows loaded, texture from row 0: last depths in rows from 64: 0x00000800
+written, then drawn, same rows loaded, texture from row 64: scenes: 0x00000000
+written, then drawn, same rows loaded, texture from row 64: last depths in rows from 64: 0x00000800
+written by the CPU, rows loaded for another surface, texture from row 0: scenes: 0x00000000
+written by the CPU, rows loaded for another surface, texture from row 0: last depths in rows from 0: 0x00000800
+written by the CPU, rows loaded for another surface, texture from row 0: last depths in rows from 64: 0x00000800
+written by the CPU, rows loaded for another surface, texture from row 64: scenes: 0x00000000
+written by the CPU, rows loaded for another surface, texture from row 64: last depths in rows from 64: 0x00000800
+stored by a scene, rows loaded for another surface, texture from row 0: scenes: 0x00000000
+stored by a scene, rows loaded for another surface, texture from row 0: last depths in rows from 0: 0x00000800
+stored by a scene, rows loaded for another surface, texture from row 0: last depths in rows from 64: 0x00000800
+stored by a scene, rows loaded for another surface, texture from row 64: scenes: 0x00000000
+stored by a scene, rows loaded for another surface, texture from row 64: last depths in rows from 64: 0x00000800
+stored, then written, rows loaded for another surface, texture from row 0: scenes: 0x00000000
+stored, then written, rows loaded for another surface, texture from row 0: last depths in rows from 0: 0x00000800
+stored, then written, rows loaded for another surface, texture from row 0: last depths in rows from 64: 0x00000800
+stored, then written, rows loaded for another surface, texture from row 64: scenes: 0x00000000
+stored, then written, rows loaded for another surface, texture from row 64: last depths in rows from 64: 0x00000800
+written, then drawn, rows loaded for another surface, texture from row 0: scenes: 0x00000000
+written, then drawn, rows loaded for another surface, texture from row 0: last depths in rows from 0: 0x00000800
+written, then drawn, rows loaded for another surface, texture from row 0: last depths in rows from 64: 0x00000800
+written, then drawn, rows loaded for another surface, texture from row 64: scenes: 0x00000000
+written, then drawn, rows loaded for another surface, texture from row 64: last depths in rows from 64: 0x00000800
 DONE
