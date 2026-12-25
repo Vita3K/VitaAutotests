@@ -72,4 +72,14 @@ not stored between, texture from row 0: last depths in rows from 0: 0x00000800
 not stored between, texture from row 0: last depths in rows from 64: 0x00000800
 not stored between, texture from row 64: scenes: 0x00000000
 not stored between, texture from row 64: last depths in rows from 64: 0x00000800
+not stored, then first half, texture from row 0: scenes: 0x00000000
+not stored, then first half, texture from row 0: last depths in rows from 0: 0x00000800
+not stored, then first half, texture from row 0: last depths in rows from 64: 0x00000800
+not stored, then first half, texture from row 64: scenes: 0x00000000
+not stored, then first half, texture from row 64: last depths in rows from 64: 0x00000800
+load of another without draws, texture from row 0: scenes: 0x00000000
+load of another without draws, texture from row 0: last depths in rows from 0: 0x00000800
+load of another without draws, texture from row 0: last depths in rows from 64: 0x00000800
+load of another without draws, texture from row 64: scenes: 0x00000000
+load of another without draws, texture from row 64: last depths in rows from 64: 0x00000800
 DONE

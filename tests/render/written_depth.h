@@ -6,7 +6,9 @@
 // stored in tiles of 32 by 32 pixels, so all surfaces have whole tiles. A stencil scene does the same with an S8
 // surface in the memory of the rows, which has two rows for each one of depth. A color scene draws over a U8U8_GR
 // color surface in the memory of the rows, with both bytes the high one of the depth and without a depth surface. A
-// scene that doesn't store has force store off, so what it draws never gets to the memory of the rows.
+// scene that doesn't store has force store off, so what it draws never gets to the memory of the rows. A scene that
+// loads another surface begins with sceGxmBeginSceneEx, loads depth 0 from the output memory, stores to the rows,
+// and draws nothing.
 //
 // The textures have the format U16_R, and start at row 0 with 128 rows and at row 64 with 64 rows. Each is drawn
 // 1:1 with point filtering over an A8B8G8R8 output of its size. It only writes red there, over zeros. The test
@@ -33,7 +35,7 @@
 #define FAR_DEPTH 0xC0C0
 #define RED(depth) ((depth) >> 8)
 
-typedef enum { SCENE, CPU, EMPTY_SCENE, STENCIL_SCENE, COLOR_SCENE, UNSTORED_SCENE } writer;
+typedef enum { SCENE, CPU, EMPTY_SCENE, STENCIL_SCENE, COLOR_SCENE, UNSTORED_SCENE, EMPTY_LOAD_SCENE } writer;
 
 typedef struct write {
     // One without rows doesn't happen
@@ -48,6 +50,13 @@ typedef struct depth_case {
     // What was last written to each half of the rows
     unsigned int expected[2];
 } depth_case;
+
+// vitasdk has a stub for it but no prototype
+int sceGxmBeginSceneEx(SceGxmContext *context, unsigned int flags, const SceGxmRenderTarget *renderTarget,
+                       const SceGxmValidRegion *validRegion, SceGxmSyncObject *vertexSyncObject,
+                       SceGxmSyncObject *fragmentSyncObject, const SceGxmColorSurface *colorSurface,
+                       const SceGxmDepthStencilSurface *loadDepthStencil,
+                       const SceGxmDepthStencilSurface *storeDepthStencil);
 
 static SceGxmRenderTarget *targets[2];
 static SceGxmFragmentProgram *color_program, *red_program;
@@ -93,6 +102,17 @@ static int run_write(const write *write, volatile unsigned char *memory) {
         return error;
     if (write->by != UNSTORED_SCENE)
         sceGxmDepthStencilSurfaceSetForceStoreMode(&depth, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
+    if (write->by == EMPTY_LOAD_SCENE) {
+        SceGxmDepthStencilSurface other;
+        error = sceGxmDepthStencilSurfaceInit(&other, SCE_GXM_DEPTH_STENCIL_FORMAT_D16,
+                                              SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH,
+                                              (void *)(memory + 2 * SURFACE_BYTES), NULL);
+        if (error < 0)
+            return error;
+        sceGxmDepthStencilSurfaceSetForceLoadMode(&other, SCE_GXM_DEPTH_STENCIL_FORCE_LOAD_ENABLED);
+        error = sceGxmBeginSceneEx(render_context, 0, find_target(rows), NULL, NULL, NULL, &color, &other, &depth);
+        return error < 0 ? error : render_end_surface();
+    }
     error = render_begin_surface(find_target(rows), NULL, &color, &depth, WIDTH, rows);
     if (error < 0)
         return error;

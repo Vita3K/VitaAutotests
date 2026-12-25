@@ -16,6 +16,10 @@
 // - "not stored last": 0.25 to rows 0 to 127, then a scene that draws 0.75 there and doesn't store it
 // - "second half not stored last": the same, but the last scene has rows 64 to 127
 // - "not stored between": 0.25 to rows 0 to 127, then a scene that draws 0.25 there and doesn't store it, then 0.75
+// - "not stored, then first half": 0.25 to rows 0 to 127, then a scene that draws 0.75 there and doesn't store it, then
+//   0.75 to rows 0 to 63
+// - "load of another without draws": 0.25 to rows 0 to 127, then a scene that loads another surface, stores to rows 0
+//   to 127 and draws nothing
 #include "written_depth.h"
 
 static const depth_case cases[] = {
@@ -72,6 +76,12 @@ static const depth_case cases[] = {
     { "not stored between",
       { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, UNSTORED_SCENE, NEAR_DEPTH }, { 0, ROWS, SCENE, FAR_DEPTH } },
       { FAR_DEPTH, FAR_DEPTH } },
+    { "not stored, then first half",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, UNSTORED_SCENE, FAR_DEPTH }, { 0, HALF_ROWS, SCENE, FAR_DEPTH } },
+      { FAR_DEPTH, NEAR_DEPTH } },
+    { "load of another without draws",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, EMPTY_LOAD_SCENE, 0 } },
+      { NEAR_DEPTH, NEAR_DEPTH } },
 };
 
 int main(void) {
