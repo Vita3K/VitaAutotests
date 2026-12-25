@@ -3,7 +3,8 @@
 // Everything is linear, 32 pixels wide with a stride of 32, in USER_RW_UNCACHE memory. Each texture uses new
 // memory, which nothing reads before the texture does. A scene draws over all of a D16 depth surface with force
 // store on, over an A8B8G8R8 color surface in other memory, and is waited for. The CPU writes while no scene runs.
-// Depth is stored in tiles of 32 by 32 pixels, so all surfaces have whole tiles.
+// Depth is stored in tiles of 32 by 32 pixels, so all surfaces have whole tiles. A stencil scene does the same with an
+// S8 surface in the memory of the rows, which has two rows for each one of depth.
 //
 // The textures have the format U16_R, and start at row 0 with 128 rows and at row 64 with 64 rows. Each is drawn
 // 1:1 with point filtering over an A8B8G8R8 output of its size. It only writes red there, over zeros. The test
@@ -30,7 +31,7 @@
 #define FAR_DEPTH 0xC0C0
 #define RED(depth) ((depth) >> 8)
 
-typedef enum { SCENE, CPU, EMPTY_SCENE } writer;
+typedef enum { SCENE, CPU, EMPTY_SCENE, STENCIL_SCENE } writer;
 
 typedef struct write {
     // One without rows doesn't happen
@@ -66,22 +67,30 @@ static int run_write(const write *write, volatile unsigned char *memory) {
             start[i] = write->depth;
         return 0;
     }
+    const int stencil = write->by == STENCIL_SCENE;
+    const int rows = stencil ? write->rows * 2 : write->rows;
     SceGxmColorSurface color;
     SceGxmDepthStencilSurface depth;
-    int error = init_color(&color, write->rows, memory + SURFACE_BYTES);
+    int error = init_color(&color, rows, memory + SURFACE_BYTES);
     if (error == 0)
-        error = sceGxmDepthStencilSurfaceInit(&depth, SCE_GXM_DEPTH_STENCIL_FORMAT_D16,
-                                              SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH, (void *)start, NULL);
+        error = stencil
+            ? sceGxmDepthStencilSurfaceInit(&depth, SCE_GXM_DEPTH_STENCIL_FORMAT_S8,
+                                            SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH, NULL, (void *)start)
+            : sceGxmDepthStencilSurfaceInit(&depth, SCE_GXM_DEPTH_STENCIL_FORMAT_D16,
+                                            SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, WIDTH, (void *)start, NULL);
     if (error < 0)
         return error;
     sceGxmDepthStencilSurfaceSetForceStoreMode(&depth, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
-    error = render_begin_surface(find_target(write->rows), NULL, &color, &depth, WIDTH, write->rows);
+    error = render_begin_surface(find_target(rows), NULL, &color, &depth, WIDTH, rows);
     if (error < 0)
         return error;
-    if (write->by == SCENE) {
+    if (write->by != EMPTY_SCENE) {
         sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_ENABLED);
         sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
-        render_rect(color_program, 0, 0, WIDTH, write->rows, write->depth / 65536.0f, 0xFFFFFFFF);
+        sceGxmSetFrontStencilRef(render_context, write->depth & 0xFF);
+        sceGxmSetFrontStencilFunc(render_context, SCE_GXM_STENCIL_FUNC_ALWAYS, SCE_GXM_STENCIL_OP_REPLACE,
+                                  SCE_GXM_STENCIL_OP_REPLACE, SCE_GXM_STENCIL_OP_REPLACE, 0xFF, 0xFF);
+        render_rect(color_program, 0, 0, WIDTH, rows, write->depth / 65536.0f, 0xFFFFFFFF);
     }
     return render_end_surface();
 }
