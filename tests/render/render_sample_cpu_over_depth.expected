@@ -22,4 +22,9 @@ no draws, CPU, then not stored, texture from row 0: last depths in rows from 0: 
 no draws, CPU, then not stored, texture from row 0: last depths in rows from 64: 0x00000800
 no draws, CPU, then not stored, texture from row 64: scenes: 0x00000000
 no draws, CPU, then not stored, texture from row 64: last depths in rows from 64: 0x00000800
+no draws, CPU, no draws, then not stored, texture from row 0: scenes: 0x00000000
+no draws, CPU, no draws, then not stored, texture from row 0: last depths in rows from 0: 0x00000800
+no draws, CPU, no draws, then not stored, texture from row 0: last depths in rows from 64: 0x00000800
+no draws, CPU, no draws, then not stored, texture from row 64: scenes: 0x00000000
+no draws, CPU, no draws, then not stored, texture from row 64: last depths in rows from 64: 0x00000800
 DONE
