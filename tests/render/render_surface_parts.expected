@@ -1,0 +1,29 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+A8B8G8R8, smaller, then all: scenes: 0x00000000
+A8B8G8R8, smaller, then all: right pixels: 0x00004000
+A8B8G8R8, smaller first, then all: scenes: 0x00000000
+A8B8G8R8, smaller first, then all: right pixels: 0x00004000
+A8B8G8R8, lower half, then all: scenes: 0x00000000
+A8B8G8R8, lower half, then all: right pixels: 0x00004000
+A8B8G8R8, lower half first, then all: scenes: 0x00000000
+A8B8G8R8, lower half first, then all: right pixels: 0x00004000
+A8B8G8R8, halves, then all: scenes: 0x00000000
+A8B8G8R8, halves, then all: right pixels: 0x00004000
+A8B8G8R8, all, then halves: scenes: 0x00000000
+A8B8G8R8, all, then halves: right pixels: 0x00004000
+U8, smaller, then all: scenes: 0x00000000
+U8, smaller, then all: right pixels: 0x00004000
+U8, smaller first, then all: scenes: 0x00000000
+U8, smaller first, then all: right pixels: 0x00004000
+U8, lower half, then all: scenes: 0x00000000
+U8, lower half, then all: right pixels: 0x00004000
+U8, lower half first, then all: scenes: 0x00000000
+U8, lower half first, then all: right pixels: 0x00004000
+U8, halves, then all: scenes: 0x00000000
+U8, halves, then all: right pixels: 0x00004000
+U8, all, then halves: scenes: 0x00000000
+U8, all, then halves: right pixels: 0x00004000
+DONE
