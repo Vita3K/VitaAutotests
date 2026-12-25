@@ -1,0 +1,86 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+D16, same stride: scenes: 0x00000000
+D16, same stride: right samples: 0x00001000
+D16, same stride: right samples of the first scene: 0x00000F00
+D16, twice the stride: scenes: 0x00000000
+D16, twice the stride: right samples: 0x00001000
+D16, twice the stride: right samples of the first scene: 0x00000F00
+D16, half the stride: scenes: 0x00000000
+D16, half the stride: right samples: 0x00001000
+D16, half the stride: right samples of the first scene: 0x00000F00
+D16, linear, then tiled: scenes: 0x00000000
+D16, linear, then tiled: right samples: 0x00001000
+D16, linear, then tiled: right samples of the first scene: 0x00000F00
+D16, tiled, then linear: scenes: 0x00000000
+D16, tiled, then linear: right samples: 0x00001000
+D16, tiled, then linear: right samples of the first scene: 0x00000F00
+D16, tiled, half the width: scenes: 0x00000000
+D16, tiled, half the width: right samples: 0x00001000
+D16, tiled, half the width: right samples of the first scene: 0x00000F00
+D16, twice the stride and back: scenes: 0x00000000
+D16, twice the stride and back: right samples: 0x00001000
+D16, twice the stride and back: right samples of the first scene: 0x00000E40
+D16, half the stride and back: scenes: 0x00000000
+D16, half the stride and back: right samples: 0x00001000
+D16, half the stride and back: right samples of the first scene: 0x00000E00
+D16, tiled and back: scenes: 0x00000000
+D16, tiled and back: right samples: 0x00001000
+D16, tiled and back: right samples of the first scene: 0x00000E00
+DF32, same stride: scenes: 0x00000000
+DF32, same stride: right samples: 0x00001000
+DF32, same stride: right samples of the first scene: 0x00000F00
+DF32, twice the stride: scenes: 0x00000000
+DF32, twice the stride: right samples: 0x00001000
+DF32, twice the stride: right samples of the first scene: 0x00000F00
+DF32, half the stride: scenes: 0x00000000
+DF32, half the stride: right samples: 0x00001000
+DF32, half the stride: right samples of the first scene: 0x00000F00
+DF32, linear, then tiled: scenes: 0x00000000
+DF32, linear, then tiled: right samples: 0x00001000
+DF32, linear, then tiled: right samples of the first scene: 0x00000F00
+DF32, tiled, then linear: scenes: 0x00000000
+DF32, tiled, then linear: right samples: 0x00001000
+DF32, tiled, then linear: right samples of the first scene: 0x00000F00
+DF32, tiled, half the width: scenes: 0x00000000
+DF32, tiled, half the width: right samples: 0x00001000
+DF32, tiled, half the width: right samples of the first scene: 0x00000F00
+DF32, twice the stride and back: scenes: 0x00000000
+DF32, twice the stride and back: right samples: 0x00001000
+DF32, twice the stride and back: right samples of the first scene: 0x00000E40
+DF32, half the stride and back: scenes: 0x00000000
+DF32, half the stride and back: right samples: 0x00001000
+DF32, half the stride and back: right samples of the first scene: 0x00000E00
+DF32, tiled and back: scenes: 0x00000000
+DF32, tiled and back: right samples: 0x00001000
+DF32, tiled and back: right samples of the first scene: 0x00000E00
+S8, same stride: scenes: 0x00000000
+S8, same stride: right samples: 0x00001000
+S8, same stride: right samples of the first scene: 0x00000F00
+S8, twice the stride: scenes: 0x00000000
+S8, twice the stride: right samples: 0x00001000
+S8, twice the stride: right samples of the first scene: 0x00000F00
+S8, half the stride: scenes: 0x00000000
+S8, half the stride: right samples: 0x00001000
+S8, half the stride: right samples of the first scene: 0x00000F00
+S8, linear, then tiled: scenes: 0x00000000
+S8, linear, then tiled: right samples: 0x00001000
+S8, linear, then tiled: right samples of the first scene: 0x00000F00
+S8, tiled, then linear: scenes: 0x00000000
+S8, tiled, then linear: right samples: 0x00001000
+S8, tiled, then linear: right samples of the first scene: 0x00000F00
+S8, tiled, half the width: scenes: 0x00000000
+S8, tiled, half the width: right samples: 0x00001000
+S8, tiled, half the width: right samples of the first scene: 0x00000F00
+S8, twice the stride and back: scenes: 0x00000000
+S8, twice the stride and back: right samples: 0x00001000
+S8, twice the stride and back: right samples of the first scene: 0x00000E40
+S8, half the stride and back: scenes: 0x00000000
+S8, half the stride and back: right samples: 0x00001000
+S8, half the stride and back: right samples of the first scene: 0x00000E00
+S8, tiled and back: scenes: 0x00000000
+S8, tiled and back: right samples: 0x00001000
+S8, tiled and back: right samples of the first scene: 0x00000E00
+DONE
