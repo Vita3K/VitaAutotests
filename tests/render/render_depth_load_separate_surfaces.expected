@@ -1,0 +1,19 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+copy: scenes: 0x00000000
+copy, B: scene: 0x00000000
+copy, B: green pixels in the left half: 0x00000800
+copy, B: green pixels in the right half: 0x00000800
+copy, A: scene: 0x00000000
+copy, A: green pixels in the left half: 0x00000800
+copy, A: green pixels in the right half: 0x00000800
+multisampled copy: scenes: 0x00000000
+multisampled copy, B: scene: 0x00000000
+multisampled copy, B: green pixels in the left half: 0x00000800
+multisampled copy, B: green pixels in the right half: 0x00000800
+multisampled copy, A: scene: 0x00000000
+multisampled copy, A: green pixels in the left half: 0x00000800
+multisampled copy, A: green pixels in the right half: 0x00000800
+DONE
