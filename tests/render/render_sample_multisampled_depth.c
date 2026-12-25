@@ -1,7 +1,7 @@
 // Checks that a texture samples the depth of a multisampled scene, also when something else used its memory.
 // The depth stencil surface is linear and DF32_S8 with a stride of 64, in USER_RW_UNCACHE memory that is new for each
 // case. The scenes have 64 by 64 pixels, so one without multisampling has 64 by 64 samples, and one with 2x has 64 by
-// 128. Each scene draws one depth over all of its surface with force store on, and is waited for. The CPU writes to the
+// 128. Each scene has force store on, draws one depth over all of its surface, and is waited for. The CPU writes to the
 // depth of all 64 by 128 samples while no scene runs. The cases are what uses the memory, in order:
 // - "multisampled": a 2x scene
 // - "CPU, multisampled": the CPU, then a 2x scene
@@ -9,6 +9,8 @@
 // - "single, CPU, multisampled, CPU": the same, then the CPU again
 // - "multisampled, stencil": a 2x scene, then one without multisampling that loads and stores an S8 surface on the same
 //   stencil, and draws without writing depth
+// - "multisampled, no draws": a 2x scene, then one without multisampling that draws nothing
+// - "CPU, multisampled, no draws, stencil": the CPU, a 2x scene, the one that draws nothing, then the stencil one
 // Then a scene draws an F32 texture of 64 by 128 pixels of the depth, 1:1 with point filtering over an A8B8G8R8 output,
 // where it writes only red. The test prints how many output pixels have the depth that was written last, at most 1 off.
 #include <psp2/kernel/sysmem.h>
@@ -26,7 +28,7 @@
 #define CASE_BYTES (4 * BLOCK_BYTES)
 #define COUNT(array) (sizeof(array) / sizeof((array)[0]))
 
-typedef enum { NOTHING, SINGLE, MULTISAMPLED, STENCIL, CPU } writer;
+typedef enum { NOTHING, SINGLE, MULTISAMPLED, STENCIL, NO_DRAWS, CPU } writer;
 
 typedef struct depth_case {
     const char *name;
@@ -39,6 +41,8 @@ static const depth_case cases[] = {
     { "single, CPU, multisampled", { SINGLE, CPU, MULTISAMPLED } },
     { "single, CPU, multisampled, CPU", { SINGLE, CPU, MULTISAMPLED, CPU } },
     { "multisampled, stencil", { MULTISAMPLED, STENCIL } },
+    { "multisampled, no draws", { MULTISAMPLED, NO_DRAWS } },
+    { "CPU, multisampled, no draws, stencil", { CPU, MULTISAMPLED, NO_DRAWS, STENCIL } },
 };
 
 // The depth of each write, about 0.25, 0.5, 0.75 and 0.125. The lowest byte is the depth times 255, at most 1 off, so
@@ -75,6 +79,8 @@ static int draw(writer writer, unsigned int word, volatile unsigned char *memory
     error = render_begin_surface(multisampled ? multisampled_target : target, NULL, &color, &depth, WIDTH, ROWS);
     if (error < 0)
         return error;
+    if (writer == NO_DRAWS)
+        return render_end_surface();
     sceGxmSetFrontDepthWriteEnable(render_context, writer == STENCIL ? SCE_GXM_DEPTH_WRITE_DISABLED
                                                                      : SCE_GXM_DEPTH_WRITE_ENABLED);
     sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
@@ -107,7 +113,7 @@ static void run_case(const depth_case *test, volatile unsigned char *memory) {
     int error = 0;
     unsigned int word = 0;
     for (int i = 0; i < MAX_WRITES && error == 0 && test->writers[i] != NOTHING; i++) {
-        if (test->writers[i] != STENCIL)
+        if (test->writers[i] != STENCIL && test->writers[i] != NO_DRAWS)
             word = depths[i];
         if (test->writers[i] == CPU) {
             for (int j = 0; j < WIDTH * ALL_ROWS; j++)
