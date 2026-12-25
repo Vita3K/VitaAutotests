@@ -6,9 +6,11 @@
 
 static const depth_case cases[] = {
     { "second half by the CPU",
-      { { 0, ROWS, 0, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, 1, FAR_DEPTH } },
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { HALF_ROWS, HALF_ROWS, CPU, FAR_DEPTH } },
       { NEAR_DEPTH, FAR_DEPTH } },
-    { "all rows by the CPU", { { 0, ROWS, 0, NEAR_DEPTH }, { 0, ROWS, 1, FAR_DEPTH } }, { FAR_DEPTH, FAR_DEPTH } },
+    { "all rows by the CPU",
+      { { 0, ROWS, SCENE, NEAR_DEPTH }, { 0, ROWS, CPU, FAR_DEPTH } },
+      { FAR_DEPTH, FAR_DEPTH } },
 };
 
 int main(void) {

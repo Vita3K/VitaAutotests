@@ -30,16 +30,18 @@
 #define FAR_DEPTH 0xC0C0
 #define RED(depth) ((depth) >> 8)
 
+typedef enum { SCENE, CPU, EMPTY_SCENE } writer;
+
 typedef struct write {
     // One without rows doesn't happen
     int first_row, rows;
-    int by_cpu;
+    writer by;
     unsigned int depth;
 } write;
 
 typedef struct depth_case {
     const char *name;
-    write writes[2];
+    write writes[3];
     // What was last written to each half of the rows
     unsigned int expected[2];
 } depth_case;
@@ -59,7 +61,7 @@ static int init_color(SceGxmColorSurface *surface, int rows, volatile unsigned c
 
 static int run_write(const write *write, volatile unsigned char *memory) {
     volatile unsigned short *start = (volatile unsigned short *)memory + write->first_row * WIDTH;
-    if (write->by_cpu) {
+    if (write->by == CPU) {
         for (int i = 0; i < write->rows * WIDTH; i++)
             start[i] = write->depth;
         return 0;
@@ -76,9 +78,11 @@ static int run_write(const write *write, volatile unsigned char *memory) {
     error = render_begin_surface(find_target(write->rows), NULL, &color, &depth, WIDTH, write->rows);
     if (error < 0)
         return error;
-    sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_ENABLED);
-    sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
-    render_rect(color_program, 0, 0, WIDTH, write->rows, write->depth / 65536.0f, 0xFFFFFFFF);
+    if (write->by == SCENE) {
+        sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_ENABLED);
+        sceGxmSetFrontDepthFunc(render_context, SCE_GXM_DEPTH_FUNC_ALWAYS);
+        render_rect(color_program, 0, 0, WIDTH, write->rows, write->depth / 65536.0f, 0xFFFFFFFF);
+    }
     return render_end_surface();
 }
 
@@ -89,7 +93,7 @@ static void run_case(const depth_case *test, int first_row, volatile unsigned ch
         output_pixels[i] = 0;
 
     int error = 0;
-    for (int i = 0; i < 2 && error == 0; i++)
+    for (int i = 0; i < 3 && error == 0; i++)
         if (test->writes[i].rows > 0)
             error = run_write(&test->writes[i], memory);
 

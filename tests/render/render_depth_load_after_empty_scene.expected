@@ -1,0 +1,11 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the program: 0x00000000
+store the depth 0.25: 0x00000000
+draw nothing: 0x00000000
+load the depth and draw behind and in front of it: 0x00000000
+white pixels, behind it: 0x00000000
+green pixels, in front of it: 0x00000200
+black pixels, without a draw: 0x00000200
+DONE
