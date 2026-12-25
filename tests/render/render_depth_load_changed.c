@@ -22,6 +22,11 @@
 // - "load and no store": a scene with force load on and force store off
 // - "load and store": a scene with both on, which draws from (0, 0) to (16, 16)
 // - "other depth": a scene with force store on, on another depth surface with the same stencil memory
+// - "transfer in the loading scene": like "transfer", but each of the two scenes below does it, after it began and
+//   before its first draw. It first calls sceGxmMidSceneFlush with a notification and waits for that. The storing
+//   scene runs again before the second one.
+// - "CPU read and fill in the loading scene": the same with "CPU fill", and the CPU reads as above after each storing
+//   scene
 // Then two scenes with force load on and force store off draw over the whole surface, once for each value above and
 // each in another color. In the first the depth test is EQUAL and in the second the stencil test. The test prints how
 // many pixels have the color of each value.
@@ -53,12 +58,15 @@ typedef enum {
     LOAD_NO_STORE,
     LOAD_STORE,
     OTHER_SURFACE,
+    TRANSFER_IN_SCENE,
+    CPU_FILL_IN_SCENE,
     CASE_COUNT
 } change_kind;
 
 static const char *const case_names[CASE_COUNT] = {
     "nothing", "CPU read", "CPU fill",          "CPU read and half fill", "CPU fill only", "transfer",
     "color",   "no store", "load and no store", "load and store",         "other depth",
+    "transfer in the loading scene", "CPU read and fill in the loading scene",
 };
 
 static const struct {
@@ -157,11 +165,37 @@ static void cpu_fill(int rows, unsigned int word) {
         memory[STENCIL * SURFACE_BYTES + i] = 0x63;
 }
 
+static int transfer_fill(unsigned int filled) {
+    const int error = sceGxmTransferFill(filled, SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR, (void *)surface_words(DEPTH), 0,
+                                         0, SIZE, SIZE, SIZE * 4, NULL, 0, NULL);
+    return error < 0 ? error : sceGxmTransferFinish();
+}
+
+static int fills_in_scene(change_kind kind) {
+    return kind == TRANSFER_IN_SCENE || kind == CPU_FILL_IN_SCENE;
+}
+
+// Fills the depth after the scene began, once what it has so far was processed
+static int fill_in_scene(change_kind kind, unsigned int filled) {
+    static unsigned int flushes = 0;
+    SceGxmNotification flushed = { sceGxmGetNotificationRegion(), ++flushes };
+    int error = sceGxmMidSceneFlush(render_context, 0, NULL, &flushed);
+    if (error == 0)
+        error = sceGxmNotificationWait(&flushed);
+    if (error < 0)
+        return error;
+    if (kind == TRANSFER_IN_SCENE)
+        return transfer_fill(filled);
+    cpu_fill(SIZE, filled);
+    return 0;
+}
+
 // Does what the case is about. Returns the first error or 0.
 static int change(change_kind kind, SceGxmDepthStencilFormat format, unsigned int filled) {
     int error = 0;
     switch (kind) {
     case CPU_READ:
+    case CPU_FILL_IN_SCENE:
         cpu_read();
         break;
     case CPU_FILL:
@@ -173,10 +207,7 @@ static int change(change_kind kind, SceGxmDepthStencilFormat format, unsigned in
         cpu_fill(SIZE / 2, filled);
         break;
     case TRANSFER:
-        error = sceGxmTransferFill(filled, SCE_GXM_TRANSFER_FORMAT_U8U8U8U8_ABGR, (void *)surface_words(DEPTH), 0, 0,
-                                   SIZE, SIZE, SIZE * 4, NULL, 0, NULL);
-        if (error == 0)
-            error = sceGxmTransferFinish();
+        error = transfer_fill(filled);
         break;
     case COLOR_OVER:
         error = begin_scene(DEPTH, COLOR, format, 0, 0);
@@ -204,10 +235,16 @@ static int change(change_kind kind, SceGxmDepthStencilFormat format, unsigned in
 }
 
 // Draws each value in its color, where the depth or the stencil a scene loads is equal to it
-static int draw_loaded(int result, SceGxmDepthStencilFormat format) {
-    const int error = begin_scene(result, DEPTH, format, 1, 0);
+static int draw_loaded(int result, change_kind kind, SceGxmDepthStencilFormat format, unsigned int filled) {
+    int error = begin_scene(result, DEPTH, format, 1, 0);
     if (error < 0)
         return error;
+    if (fills_in_scene(kind))
+        error = fill_in_scene(kind, filled);
+    if (error < 0) {
+        render_end_surface();
+        return error;
+    }
     sceGxmSetFrontDepthWriteEnable(render_context, SCE_GXM_DEPTH_WRITE_DISABLED);
     sceGxmSetFrontDepthFunc(render_context,
                             result == DEPTH_RESULT ? SCE_GXM_DEPTH_FUNC_EQUAL : SCE_GXM_DEPTH_FUNC_ALWAYS);
@@ -230,9 +267,14 @@ static void run_case(change_kind kind, int format, volatile unsigned char *case_
     if (error == 0)
         error = change(kind, depth_format, formats[format].filled);
     if (error == 0)
-        error = draw_loaded(DEPTH_RESULT, depth_format);
+        error = draw_loaded(DEPTH_RESULT, kind, depth_format, formats[format].filled);
+    // The first loading scene filled the memory
+    if (error == 0 && fills_in_scene(kind))
+        error = run_scene(1, DEPTH, depth_format, 0, 1, SIZE);
+    if (error == 0 && fills_in_scene(kind))
+        error = change(kind, depth_format, formats[format].filled);
     if (error == 0)
-        error = draw_loaded(STENCIL_RESULT, depth_format);
+        error = draw_loaded(STENCIL_RESULT, kind, depth_format, formats[format].filled);
     PRINTF(error, "%s, %s: scenes", formats[format].name, case_names[kind]);
     if (error < 0)
         return;
