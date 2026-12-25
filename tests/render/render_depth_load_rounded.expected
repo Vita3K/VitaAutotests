@@ -1,0 +1,44 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+D16: scenes: 0x00000000
+D16, 0 quarters of a step: pixels that pass EQUAL: 0x00000040
+D16, 0 quarters of a step: pixels that pass LESS: 0x00000000
+D16, 0 quarters of a step: pixels that pass GREATER: 0x00000000
+D16, 1 quarters of a step: pixels that pass EQUAL: 0x00000000
+D16, 1 quarters of a step: pixels that pass LESS: 0x00000000
+D16, 1 quarters of a step: pixels that pass GREATER: 0x00000040
+D16, 2 quarters of a step: pixels that pass EQUAL: 0x00000000
+D16, 2 quarters of a step: pixels that pass LESS: 0x00000000
+D16, 2 quarters of a step: pixels that pass GREATER: 0x00000040
+D16, 3 quarters of a step: pixels that pass EQUAL: 0x00000000
+D16, 3 quarters of a step: pixels that pass LESS: 0x00000000
+D16, 3 quarters of a step: pixels that pass GREATER: 0x00000040
+S8D24: scenes: 0x00000000
+S8D24, 0 quarters of a step: pixels that pass EQUAL: 0x00000040
+S8D24, 0 quarters of a step: pixels that pass LESS: 0x00000000
+S8D24, 0 quarters of a step: pixels that pass GREATER: 0x00000000
+S8D24, 1 quarters of a step: pixels that pass EQUAL: 0x00000000
+S8D24, 1 quarters of a step: pixels that pass LESS: 0x00000000
+S8D24, 1 quarters of a step: pixels that pass GREATER: 0x00000040
+S8D24, 2 quarters of a step: pixels that pass EQUAL: 0x00000000
+S8D24, 2 quarters of a step: pixels that pass LESS: 0x00000000
+S8D24, 2 quarters of a step: pixels that pass GREATER: 0x00000040
+S8D24, 3 quarters of a step: pixels that pass EQUAL: 0x00000000
+S8D24, 3 quarters of a step: pixels that pass LESS: 0x00000000
+S8D24, 3 quarters of a step: pixels that pass GREATER: 0x00000040
+DF32: scenes: 0x00000000
+DF32, 0 quarters of a step: pixels that pass EQUAL: 0x00000040
+DF32, 0 quarters of a step: pixels that pass LESS: 0x00000000
+DF32, 0 quarters of a step: pixels that pass GREATER: 0x00000000
+DF32, 1 quarters of a step: pixels that pass EQUAL: 0x00000040
+DF32, 1 quarters of a step: pixels that pass LESS: 0x00000000
+DF32, 1 quarters of a step: pixels that pass GREATER: 0x00000000
+DF32, 2 quarters of a step: pixels that pass EQUAL: 0x00000040
+DF32, 2 quarters of a step: pixels that pass LESS: 0x00000000
+DF32, 2 quarters of a step: pixels that pass GREATER: 0x00000000
+DF32, 3 quarters of a step: pixels that pass EQUAL: 0x00000040
+DF32, 3 quarters of a step: pixels that pass LESS: 0x00000000
+DF32, 3 quarters of a step: pixels that pass GREATER: 0x00000000
+DONE
