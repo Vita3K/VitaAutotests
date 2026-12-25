@@ -42,7 +42,7 @@ typedef struct write {
 
 typedef struct depth_case {
     const char *name;
-    write writes[3];
+    write writes[4];
     // What was last written to each half of the rows
     unsigned int expected[2];
 } depth_case;
@@ -102,7 +102,7 @@ static void run_case(const depth_case *test, int first_row, volatile unsigned ch
         output_pixels[i] = 0;
 
     int error = 0;
-    for (int i = 0; i < 3 && error == 0; i++)
+    for (int i = 0; i < 4 && error == 0; i++)
         if (test->writes[i].rows > 0)
             error = run_write(&test->writes[i], memory);
 
