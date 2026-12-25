@@ -1,0 +1,53 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the program: 0x00000000
+allocate the memory: 0x00000000
+D16 loaded as D16: scenes: 0x00000000
+D16 loaded as D16: right words: 0x00001000
+D16 loaded as D16: right words of the first scene: 0x00000F00
+D16 loaded as DF32: scenes: 0x00000000
+D16 loaded as DF32: right words: 0x00001000
+D16 loaded as DF32: right words of the first scene: 0x00000F00
+D16 loaded as S8D24: scenes: 0x00000000
+D16 loaded as S8D24: right words: 0x00001000
+D16 loaded as S8D24: right words of the first scene: 0x00000F00
+D16 loaded as S8: scenes: 0x00000000
+D16 loaded as S8: right words: 0x00001000
+D16 loaded as S8: right words of the first scene: 0x00000F00
+DF32 loaded as D16: scenes: 0x00000000
+DF32 loaded as D16: right words: 0x00001000
+DF32 loaded as D16: right words of the first scene: 0x00000F00
+DF32 loaded as DF32: scenes: 0x00000000
+DF32 loaded as DF32: right words: 0x00001000
+DF32 loaded as DF32: right words of the first scene: 0x00000F00
+DF32 loaded as S8D24: scenes: 0x00000000
+DF32 loaded as S8D24: right words: 0x00001000
+DF32 loaded as S8D24: right words of the first scene: 0x00000F00
+DF32 loaded as S8: scenes: 0x00000000
+DF32 loaded as S8: right words: 0x00001000
+DF32 loaded as S8: right words of the first scene: 0x00000F00
+S8D24 loaded as D16: scenes: 0x00000000
+S8D24 loaded as D16: right words: 0x00001000
+S8D24 loaded as D16: right words of the first scene: 0x00000F00
+S8D24 loaded as DF32: scenes: 0x00000000
+S8D24 loaded as DF32: right words: 0x00001000
+S8D24 loaded as DF32: right words of the first scene: 0x00000F00
+S8D24 loaded as S8D24: scenes: 0x00000000
+S8D24 loaded as S8D24: right words: 0x00001000
+S8D24 loaded as S8D24: right words of the first scene: 0x00000F00
+S8D24 loaded as S8: scenes: 0x00000000
+S8D24 loaded as S8: right words: 0x00001000
+S8D24 loaded as S8: right words of the first scene: 0x00000F00
+S8 loaded as D16: scenes: 0x00000000
+S8 loaded as D16: right words: 0x00001000
+S8 loaded as D16: right words of the first scene: 0x00000F00
+S8 loaded as DF32: scenes: 0x00000000
+S8 loaded as DF32: right words: 0x00001000
+S8 loaded as DF32: right words of the first scene: 0x00000F00
+S8 loaded as S8D24: scenes: 0x00000000
+S8 loaded as S8D24: right words: 0x00001000
+S8 loaded as S8D24: right words of the first scene: 0x00000F00
+S8 loaded as S8: scenes: 0x00000000
+S8 loaded as S8: right words: 0x00001000
+S8 loaded as S8: right words of the first scene: 0x00000F00
+DONE
