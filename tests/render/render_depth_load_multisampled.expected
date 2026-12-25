@@ -14,4 +14,7 @@ after an empty scene with other stencil: pixels with the stored depth: 0x0000100
 for another surface: surfaces: 0x00000000
 for another surface: scenes: 0x00000000
 for another surface: pixels with the stored depth: 0x00001000
+stored to another surface: surfaces: 0x00000000
+stored to another surface: scenes: 0x00000000
+stored to another surface: pixels with the stored depth: 0x00001000
 DONE
