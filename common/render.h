@@ -53,9 +53,10 @@ SceGxmFragmentProgram *render_color_program_output(const SceGxmBlendInfo *blend,
 SceGxmFragmentProgram *render_texture_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
                                                      int *error);
 
-// A program that draws with fragment, a program for the texture vertex program, to UCHAR4 output registers. fragment
-// has to stay in memory. It returns NULL and sets *error when the program can't be made.
-SceGxmFragmentProgram *render_texture_program_from(const SceGxmProgram *fragment, int *error);
+// A program that draws with fragment, a program for the texture vertex program. fragment has to stay in memory. It
+// returns NULL and sets *error when the program can't be made.
+SceGxmFragmentProgram *render_texture_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
+                                                   int *error);
 
 // A program that draws with fragment, a program for the color vertex program, to output registers of format. fragment
 // has to stay in memory. It returns NULL and sets *error when the program can't be made.
