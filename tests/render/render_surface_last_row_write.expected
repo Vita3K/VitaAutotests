@@ -1,0 +1,23 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render targets: 0x00000000
+create the program: 0x00000000
+16 rows, without a read: scenes: 0x00000000
+16 rows, without a read: white pixels in the last row: 0x00000040
+16 rows, without a read: red pixels in the last row: 0x00000000
+16 rows, without a read: first pixel: 0xFF00FF00
+16 rows, after a read: first pixel before the CPU write: 0xFF0000FF
+16 rows, after a read: scenes: 0x00000000
+16 rows, after a read: white pixels in the last row: 0x00000040
+16 rows, after a read: red pixels in the last row: 0x00000000
+16 rows, after a read: first pixel: 0xFF00FF00
+17 rows, without a read: scenes: 0x00000000
+17 rows, without a read: white pixels in the last row: 0x00000040
+17 rows, without a read: red pixels in the last row: 0x00000000
+17 rows, without a read: first pixel: 0xFF00FF00
+17 rows, after a read: first pixel before the CPU write: 0xFF0000FF
+17 rows, after a read: scenes: 0x00000000
+17 rows, after a read: white pixels in the last row: 0x00000040
+17 rows, after a read: red pixels in the last row: 0x00000000
+17 rows, after a read: first pixel: 0xFF00FF00
+DONE
