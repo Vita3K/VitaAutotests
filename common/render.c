@@ -320,6 +320,15 @@ SceGxmFragmentProgram *render_texture_program_from(const SceGxmProgram *fragment
                             error);
 }
 
+SceGxmFragmentProgram *render_color_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
+                                                 int *error) {
+    SceGxmShaderPatcherId id;
+    *error = register_program(fragment, &id);
+    if (*error < 0)
+        return NULL;
+    return fragment_program(id, color_v_gxp, NULL, output, SCE_GXM_MULTISAMPLE_NONE, error);
+}
+
 SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *blend, SceGxmMultisampleMode multisample,
                                                         int *error) {
     return fragment_program(color_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, multisample, error);
