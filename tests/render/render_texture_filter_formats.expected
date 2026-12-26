@@ -140,6 +140,14 @@ X8U24_SD swizzled: set up the texture: 0x00000000
 X8U24_SD swizzled: draw: 0x00000000
 X8U24_SD swizzled: the middle of each column has its value: 0x00000001
 X8U24_SD swizzled: pixels with a value between them: 0x00000000
+U24X8_DS linear: set up the texture: 0x00000000
+U24X8_DS linear: draw: 0x00000000
+U24X8_DS linear: the middle of each column has its value: 0x00000001
+U24X8_DS linear: pixels with a value between them: 0x00000000
+U24X8_DS swizzled: set up the texture: 0x00000000
+U24X8_DS swizzled: draw: 0x00000000
+U24X8_DS swizzled: the middle of each column has its value: 0x00000001
+U24X8_DS swizzled: pixels with a value between them: 0x00000000
 U32_RRRR linear: set up the texture: 0x00000000
 U32_RRRR linear: draw: 0x00000000
 U32_RRRR linear: the middle of each column has its value: 0x00000001
