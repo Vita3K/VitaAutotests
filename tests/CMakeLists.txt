@@ -1255,6 +1255,7 @@ vita_test(render_transfer_next_to_surface render/render_transfer_next_to_surface
 vita_test(render_transfer_convert render/render_transfer_convert.c)
 vita_test(render_surface_downscale render/render_surface_downscale.c)
 vita_test(render_msaa_all_samples render/render_msaa_all_samples.c)
+vita_test(render_msaa_change_downscale render/render_msaa_change_downscale.c)
 vita_test(render_msaa_resolve render/render_msaa_resolve.c)
 vita_test(render_depth_encode render/render_depth_encode.c)
 vita_test(render_depth_encode_d16 render/render_depth_encode_d16.c)

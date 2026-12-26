@@ -12,8 +12,9 @@
 //   the last 32 by 32 pixels of the target, which its valid region doesn't have. So nothing can be green, and the
 //   surface is counted
 // - "depth as a texture": the same as the first case with a DF32 surface that is stored, and the depths 0x3E800040
-//   instead of red and 0x3F4000C0 instead of green. The output gets the red the shader reads from an F32 texture, which
-//   is the lowest byte of a depth, so 0x40 and 0xC0. It can be 1 away.
+//   instead of red and 0x3F4000C0 instead of green. It has a depth for each sample, also if the scene downscales. The
+//   output gets the red the shader reads from an F32 texture, which is the lowest byte of a depth, so 0x40 and 0xC0. It
+//   can be 1 away
 // All scenes are waited for before the CPU counts.
 #include <psp2/kernel/sysmem.h>
 
@@ -45,12 +46,12 @@ static const struct {
     const char *name;
     SceGxmMultisampleMode multisample;
     SceGxmColorSurfaceScaleMode scale;
-    // Pixels of the surface for each one of the target, in x and in y
-    int factor;
+    // Pixels and samples of the surface for each pixel of the target, in x and in y
+    int factor, samples;
 } modes[] = {
-    { "1x", SCE_GXM_MULTISAMPLE_NONE, SCE_GXM_COLOR_SURFACE_SCALE_NONE, 1 },
-    { "4x", SCE_GXM_MULTISAMPLE_4X, SCE_GXM_COLOR_SURFACE_SCALE_NONE, 2 },
-    { "4x downscale", SCE_GXM_MULTISAMPLE_4X, SCE_GXM_COLOR_SURFACE_SCALE_MSAA_DOWNSCALE, 1 },
+    { "1x", SCE_GXM_MULTISAMPLE_NONE, SCE_GXM_COLOR_SURFACE_SCALE_NONE, 1, 1 },
+    { "4x", SCE_GXM_MULTISAMPLE_4X, SCE_GXM_COLOR_SURFACE_SCALE_NONE, 2, 2 },
+    { "4x downscale", SCE_GXM_MULTISAMPLE_4X, SCE_GXM_COLOR_SURFACE_SCALE_MSAA_DOWNSCALE, 1, 2 },
 };
 
 typedef enum { AS_TEXTURE, THEN_SCENE, CLIP_OUTSIDE, DEPTH_AS_TEXTURE, KINDS } case_kind;
@@ -58,19 +59,21 @@ typedef enum { AS_TEXTURE, THEN_SCENE, CLIP_OUTSIDE, DEPTH_AS_TEXTURE, KINDS } c
 static const char *const kind_names[KINDS]
     = { "as a texture", "then a scene", "clip outside of the region", "depth as a texture" };
 
-// The output targets are as large as the surfaces of the mode
-static SceGxmRenderTarget *targets[COUNT(modes)], *output_targets[COUNT(modes)];
+// The first output target is as large as the targets, the second one has a pixel for each sample with 4x
+static SceGxmRenderTarget *targets[COUNT(modes)], *output_targets[2];
 static SceGxmFragmentProgram *programs[COUNT(modes)], *copy_program, *red_program;
 
 static int begin(SceGxmRenderTarget *target, const SceGxmValidRegion *region, volatile unsigned int *color_memory,
-                 int size, SceGxmColorSurfaceScaleMode scale, volatile unsigned int *depth_memory, int target_size) {
+                 int size, SceGxmColorSurfaceScaleMode scale, volatile unsigned int *depth_memory, int depth_stride,
+                 int target_size) {
     SceGxmColorSurface color;
     SceGxmDepthStencilSurface depth;
     int error = sceGxmColorSurfaceInit(&color, SCE_GXM_COLOR_FORMAT_A8B8G8R8, SCE_GXM_COLOR_SURFACE_LINEAR, scale,
                                        SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT, size, size, size, (void *)color_memory);
     if (error == 0 && depth_memory != NULL) {
         error = sceGxmDepthStencilSurfaceInit(&depth, SCE_GXM_DEPTH_STENCIL_FORMAT_DF32,
-                                              SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, size, (void *)depth_memory, NULL);
+                                              SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR, depth_stride, (void *)depth_memory,
+                                              NULL);
         sceGxmDepthStencilSurfaceSetForceStoreMode(&depth, SCE_GXM_DEPTH_STENCIL_FORCE_STORE_ENABLED);
     }
     if (error < 0)
@@ -88,8 +91,7 @@ static int begin(SceGxmRenderTarget *target, const SceGxmValidRegion *region, vo
     return 0;
 }
 
-static int draw_texture(int mode, case_kind kind, const volatile unsigned int *memory, volatile unsigned int *output) {
-    const int size = TARGET * modes[mode].factor;
+static int draw_texture(case_kind kind, const volatile unsigned int *memory, int size, volatile unsigned int *output) {
     SceGxmTexture texture;
     const SceGxmTextureFormat format
         = kind == DEPTH_AS_TEXTURE ? SCE_GXM_TEXTURE_FORMAT_F32_R : SCE_GXM_TEXTURE_FORMAT_A8B8G8R8;
@@ -99,7 +101,8 @@ static int draw_texture(int mode, case_kind kind, const volatile unsigned int *m
     if (error == 0)
         error = sceGxmTextureSetMagFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);
     if (error == 0)
-        error = begin(output_targets[mode], NULL, output, size, SCE_GXM_COLOR_SURFACE_SCALE_NONE, NULL, size);
+        error = begin(output_targets[size / TARGET - 1], NULL, output, size, SCE_GXM_COLOR_SURFACE_SCALE_NONE, NULL, 0,
+                      size);
     if (error < 0)
         return error;
     render_textured_rect(kind == DEPTH_AS_TEXTURE ? red_program : copy_program, &texture, 0, 0, size, size, 0, 0, 1, 1);
@@ -115,7 +118,9 @@ static int is_right(case_kind kind, unsigned int pixel, int in_region) {
 
 static void run_case(int mode, case_kind kind, volatile unsigned int *memory) {
     static const SceGxmValidRegion region = { REGION_WIDTH - 1, REGION_HEIGHT - 1 };
-    const int factor = modes[mode].factor, size = TARGET * factor;
+    // The depth has samples, all else that is counted has pixels
+    const int factor = kind == DEPTH_AS_TEXTURE ? modes[mode].samples : modes[mode].factor, size = TARGET * factor;
+    const int color_size = TARGET * modes[mode].factor;
     volatile unsigned int *depth = kind == DEPTH_AS_TEXTURE ? memory + MAX_PIXELS : NULL;
     volatile unsigned int *output = memory + 2 * MAX_PIXELS;
     for (int i = 0; i < size * size; i++)
@@ -123,7 +128,8 @@ static void run_case(int mode, case_kind kind, volatile unsigned int *memory) {
 
     int error = 0;
     for (int scene = 0; scene < 2 && error == 0; scene++) {
-        error = begin(targets[mode], scene == 0 ? NULL : &region, memory, size, modes[mode].scale, depth, TARGET);
+        error = begin(targets[mode], scene == 0 ? NULL : &region, memory, color_size, modes[mode].scale, depth, size,
+                      TARGET);
         if (error < 0)
             break;
         if (scene == 1 && kind == CLIP_OUTSIDE)
@@ -134,13 +140,13 @@ static void run_case(int mode, case_kind kind, volatile unsigned int *memory) {
         error = render_end_surface();
     }
     if (error == 0 && kind == THEN_SCENE) {
-        error = begin(targets[mode], NULL, memory, size, modes[mode].scale, NULL, TARGET);
+        error = begin(targets[mode], NULL, memory, color_size, modes[mode].scale, NULL, 0, TARGET);
         if (error == 0) {
             render_rect(programs[mode], TARGET - PART, TARGET - PART, TARGET, TARGET, 0.5f, WHITE);
             error = render_end_surface();
         }
     } else if (error == 0 && kind != CLIP_OUTSIDE) {
-        error = draw_texture(mode, kind, depth != NULL ? depth : memory, output);
+        error = draw_texture(kind, depth != NULL ? depth : memory, size, output);
     }
     PRINTF(error, "%s, %s: scenes", modes[mode].name, kind_names[kind]);
     if (error < 0)
@@ -170,11 +176,11 @@ int main(void) {
     PRINT("set up rendering", setup);
     if (setup < 0)
         test_exit();
-    int error = 0;
+    int error = render_create_target(TARGET, TARGET, &output_targets[0]);
+    if (error == 0)
+        error = render_create_target(2 * TARGET, 2 * TARGET, &output_targets[1]);
     for (unsigned int i = 0; i < COUNT(modes) && error == 0; i++) {
-        error = render_create_target(TARGET * modes[i].factor, TARGET * modes[i].factor, &output_targets[i]);
-        if (error == 0)
-            error = render_create_target_multisample(TARGET, TARGET, modes[i].multisample, &targets[i]);
+        error = render_create_target_multisample(TARGET, TARGET, modes[i].multisample, &targets[i]);
         if (error == 0)
             programs[i] = render_color_program_multisample(NULL, modes[i].multisample, &error);
     }
@@ -188,8 +194,7 @@ int main(void) {
     copy_program = render_texture_program(NULL);
     red_program = render_texture_program(&red_only);
     PRINT("create the texture programs", copy_program == NULL || red_program == NULL ? -1 : 0);
-    // The depth of a multisampled scene has other samples than its pixels, so it is only checked without
-    const int cases = COUNT(modes) * 3 + 1;
+    const int cases = COUNT(modes) * KINDS;
     volatile unsigned int *memory = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE,
                                                           cases * CASE_SURFACES * MAX_PIXELS * 4, &error);
     PRINT("allocate the memory", error);
@@ -198,9 +203,8 @@ int main(void) {
 
     int index = 0;
     for (unsigned int i = 0; i < COUNT(modes); i++)
-        for (int kind = AS_TEXTURE; kind <= CLIP_OUTSIDE; kind++)
+        for (int kind = AS_TEXTURE; kind < KINDS; kind++)
             run_case(i, kind, memory + index++ * CASE_SURFACES * MAX_PIXELS);
-    run_case(0, DEPTH_AS_TEXTURE, memory + index * CASE_SURFACES * MAX_PIXELS);
     test_exit();
     return 0;
 }
