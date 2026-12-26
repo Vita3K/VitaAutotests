@@ -1,0 +1,15 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+create the render target: 0x00000000
+make the program: 0x00000000
+initialize the surface: 0x00000000
+made without downscale: scale mode: 0x00000000
+made without downscale: begin a scene: 0x805B0009
+made without downscale: every pixel is drawn: 0x00000000
+set to downscale: scale mode: 0x00000001
+set to downscale: begin a scene: 0x00000000
+set to downscale: every pixel is drawn: 0x00000001
+set to none: scale mode: 0x00000000
+set to none: begin a scene: 0x805B0009
+set to none: every pixel is drawn: 0x00000000
+DONE
