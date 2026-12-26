@@ -1,0 +1,32 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+no multisampling, stored: draw: 0x00000000
+no multisampling, stored: pixels with the color: 0x00000000
+no multisampling, stored: pixels with the depth: 0x00001000
+no multisampling, not stored: draw: 0x00000000
+no multisampling, not stored: pixels with the color: 0x00001000
+no multisampling, not stored: pixels with the depth: 0x00000000
+no multisampling, stored before the color: draw: 0x00000000
+no multisampling, stored before the color: pixels with the color: 0x00001000
+no multisampling, stored before the color: pixels with the depth: 0x00000000
+2x, stored: draw: 0x00000000
+2x, stored: pixels with the color: 0x00000000
+2x, stored: pixels with the depth: 0x00001000
+2x, not stored: draw: 0x00000000
+2x, not stored: pixels with the color: 0x00001000
+2x, not stored: pixels with the depth: 0x00000000
+2x, stored before the color: draw: 0x00000000
+2x, stored before the color: pixels with the color: 0x00001000
+2x, stored before the color: pixels with the depth: 0x00000000
+4x, stored: draw: 0x00000000
+4x, stored: pixels with the color: 0x00000000
+4x, stored: pixels with the depth: 0x00001000
+4x, not stored: draw: 0x00000000
+4x, not stored: pixels with the color: 0x00001000
+4x, not stored: pixels with the depth: 0x00000000
+4x, stored before the color: draw: 0x00000000
+4x, stored before the color: pixels with the color: 0x00001000
+4x, stored before the color: pixels with the depth: 0x00000000
+DONE
