@@ -7,8 +7,10 @@
 // red the shader gets from a texture with the format of the depth is v, however it gets 16 bits or a float. A U8U8 or
 // U8U8U8U8 texture gives the lowest byte as red. With those the lowest byte of the depth is v and the highest 255 - v.
 // The stencil is v. The texture scene writes only red.
-// The textures are linear with the stride of the surface, or tiled. The test prints how many output pixels have the
-// value of their block as red, at most 1 away. The values of blocks next to each other are 3 apart or more.
+// The textures are linear with the stride of the surface, or tiled. The last one of each case starts near the end of a
+// row and is wider than the rest of it, so it goes on with the start of the next row. The test prints how many output
+// pixels have the value of their block as red, at most 1 away. The values of blocks next to each other are 3 apart or
+// more.
 #include <psp2/kernel/sysmem.h>
 
 #include "render.h"
@@ -20,7 +22,7 @@
 #define BLOCKS (SIZE / BLOCK)
 #define TILE 32
 #define ROUNDS 2
-#define MAX_TEXTURES 3
+#define MAX_TEXTURES 4
 // The depth or stencil, the color surface of its scene, and the output
 #define CASE_BYTES (3 * SAMPLES * 4)
 #define COUNT(array) (sizeof(array) / sizeof((array)[0]))
@@ -42,8 +44,8 @@ typedef struct depth_case {
 
 #define LINEAR SCE_GXM_DEPTH_STENCIL_SURFACE_LINEAR
 #define TILED SCE_GXM_DEPTH_STENCIL_SURFACE_TILED
-#define LINEAR_PARTS { { 48, 80, 32, 32 }, { 0, 64, 128, 64 }, { 0, 0, 128, 128 } }
-#define TILED_PARTS { { 64, 32, 32, 32 }, { 0, 64, 128, 64 }, { 0, 0, 128, 128 } }
+#define LINEAR_PARTS { { 48, 80, 32, 32 }, { 0, 64, 128, 64 }, { 0, 0, 128, 128 }, { 96, 24, 64, 32 } }
+#define TILED_PARTS { { 64, 32, 32, 32 }, { 0, 64, 128, 64 }, { 0, 0, 128, 128 }, { 96, 32, 64, 32 } }
 
 static const depth_case cases[] = {
     { "linear D16 as U16", SCE_GXM_DEPTH_STENCIL_FORMAT_D16, LINEAR, SCE_GXM_TEXTURE_FORMAT_U16_R, 2, LINEAR_PARTS },
@@ -158,7 +160,9 @@ static void sample_part(const depth_case *test, int round, const part *part, vol
     int right = 0;
     for (int y = 0; y < part->height; y++) {
         for (int x = 0; x < part->width; x++) {
-            const unsigned int value = block_value(round, part->x + x, part->y + y);
+            // Past the end of a row is the next row of samples or of tiles
+            const int column = part->x + x, next_row = column / SIZE * (test->layout == LINEAR ? 1 : TILE);
+            const unsigned int value = block_value(round, column % SIZE, part->y + y + next_row);
             const unsigned int pixel = output[y * SIZE + x];
             right += pixel >= value - 1 && pixel <= value + 1;
         }
