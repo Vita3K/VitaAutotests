@@ -49,6 +49,7 @@ static const format formats[] = {
     F(F32_RRRR, 4, 0x3F800000, 0),
     F(F32M_RRRR, 4, 0x3F800000, 0),
     F(X8U24_SD, 4, 0x00FFFFFF, 0),
+    F(U24X8_DS, 4, 0xFFFFFF00, 0),
     I(U32_RRRR, 4, 0x3F800000, 0),
     I(S32_RRRR, 4, 0x3F800000, 0),
     F(F32F32_GRGR, 8, 0x3F800000, 0x3F800000),
