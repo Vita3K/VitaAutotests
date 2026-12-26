@@ -78,7 +78,7 @@ def main() -> None:
         f"The render tests on Vita3K build {args.build} ({args.date}).\n\n"
         f"- Vita3K: https://github.com/Vita3K/Vita3K/commit/{args.commit}\n"
         f"- VitaAutotests: {args.autotests_ref}\n\n"
-        "Read by the render tests page of https://vita3k.org.\n\n"
+        "Read by the render tests page https://vita3k.org/rendertest.\n\n"
         f"<!-- rendertest {json.dumps(meta, separators=(',', ':')).replace('>', '\\u003e')} -->\n"
     )
     (args.out / "notes.md").write_text(notes)
