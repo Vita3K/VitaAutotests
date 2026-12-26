@@ -1175,6 +1175,7 @@ vita_test(gxm_transfer_copy_checks gxm/gxm_transfer_copy_checks.c)
 vita_test(gxm_render_target_limits gxm/gxm_render_target_limits.c)
 vita_test(gxm_depth_stencil_surface_init_checks gxm/gxm_depth_stencil_surface_init_checks.c)
 vita_test(gxm_begin_scene_checks gxm/gxm_begin_scene_checks.c)
+vita_test(gxm_begin_scene_scale_mode gxm/gxm_begin_scene_scale_mode.c)
 vita_test(gxm_render_target_create_checks gxm/gxm_render_target_create_checks.c)
 
 # Render tests, which capture what they draw, see common/capture.h and common/render.h
