@@ -48,7 +48,7 @@ static int make_program(void) {
     char *name = (char *)sceGxmProgramParameterGetName(sceGxmProgramGetParameter(copy, 0));
     name[0] = 'c';
     int error;
-    program = render_texture_program_from(copy, &error);
+    program = render_texture_program_from(copy, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, &error);
     return error;
 }
 
