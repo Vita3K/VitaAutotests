@@ -9,6 +9,9 @@ allocate the memory: 0x00000000
 1x, then a scene: right pixels in the region: 0x00000800
 1x, then a scene: right pixels outside of it: 0x00003700
 1x, then a scene: white pixels: 0x00000100
+1x, clip outside of the region: scenes: 0x00000000
+1x, clip outside of the region: right pixels in the region: 0x00000800
+1x, clip outside of the region: right pixels outside of it: 0x00003800
 4x, as a texture: scenes: 0x00000000
 4x, as a texture: right pixels in the region: 0x00002000
 4x, as a texture: right pixels outside of it: 0x0000E000
@@ -16,6 +19,9 @@ allocate the memory: 0x00000000
 4x, then a scene: right pixels in the region: 0x00002000
 4x, then a scene: right pixels outside of it: 0x0000DC00
 4x, then a scene: white pixels: 0x00000400
+4x, clip outside of the region: scenes: 0x00000000
+4x, clip outside of the region: right pixels in the region: 0x00002000
+4x, clip outside of the region: right pixels outside of it: 0x0000E000
 4x downscale, as a texture: scenes: 0x00000000
 4x downscale, as a texture: right pixels in the region: 0x00000800
 4x downscale, as a texture: right pixels outside of it: 0x00003800
@@ -23,6 +29,9 @@ allocate the memory: 0x00000000
 4x downscale, then a scene: right pixels in the region: 0x00000800
 4x downscale, then a scene: right pixels outside of it: 0x00003700
 4x downscale, then a scene: white pixels: 0x00000100
+4x downscale, clip outside of the region: scenes: 0x00000000
+4x downscale, clip outside of the region: right pixels in the region: 0x00000800
+4x downscale, clip outside of the region: right pixels outside of it: 0x00003800
 1x, depth as a texture: scenes: 0x00000000
 1x, depth as a texture: right pixels in the region: 0x00000800
 1x, depth as a texture: right pixels outside of it: 0x00003800

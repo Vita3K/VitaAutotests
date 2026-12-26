@@ -8,6 +8,9 @@
 // - "as a texture": a scene draws the surface 1:1 with point filtering to an output surface, which is counted
 // - "then a scene": a scene without a valid region draws white over the last 16 by 16 pixels of the target, which are
 //   outside of the region, then the surface is counted
+// - "clip outside of the region": the second scene draws green with SCE_GXM_REGION_CLIP_OUTSIDE and a region clip of
+//   the last 32 by 32 pixels of the target, which its valid region doesn't have. So nothing can be green, and the
+//   surface is counted
 // - "depth as a texture": the same as the first case with a DF32 surface that is stored, and the depths 0x3E800040
 //   instead of red and 0x3F4000C0 instead of green. The output gets the red the shader reads from an F32 texture, which
 //   is the lowest byte of a depth, so 0x40 and 0xC0. It can be 1 away.
@@ -21,6 +24,7 @@
 #define REGION_WIDTH 64
 #define REGION_HEIGHT 32
 #define PART 16
+#define CLIP 32
 #define MAX_SIZE (2 * TARGET)
 #define MAX_PIXELS (MAX_SIZE * MAX_SIZE)
 #define RED 0xFF0000FFu
@@ -49,9 +53,10 @@ static const struct {
     { "4x downscale", SCE_GXM_MULTISAMPLE_4X, SCE_GXM_COLOR_SURFACE_SCALE_MSAA_DOWNSCALE, 1 },
 };
 
-typedef enum { AS_TEXTURE, THEN_SCENE, DEPTH_AS_TEXTURE, KINDS } case_kind;
+typedef enum { AS_TEXTURE, THEN_SCENE, CLIP_OUTSIDE, DEPTH_AS_TEXTURE, KINDS } case_kind;
 
-static const char *const kind_names[KINDS] = { "as a texture", "then a scene", "depth as a texture" };
+static const char *const kind_names[KINDS]
+    = { "as a texture", "then a scene", "clip outside of the region", "depth as a texture" };
 
 // The output targets are as large as the surfaces of the mode
 static SceGxmRenderTarget *targets[COUNT(modes)], *output_targets[COUNT(modes)];
@@ -103,7 +108,7 @@ static int draw_texture(int mode, case_kind kind, const volatile unsigned int *m
 
 static int is_right(case_kind kind, unsigned int pixel, int in_region) {
     if (kind != DEPTH_AS_TEXTURE)
-        return pixel == (in_region ? GREEN : RED);
+        return pixel == (in_region && kind != CLIP_OUTSIDE ? GREEN : RED);
     const unsigned int red = (in_region ? region_depth.word : first_depth.word) & 0xFF;
     return pixel >= red - 1 && pixel <= red + 1;
 }
@@ -121,6 +126,9 @@ static void run_case(int mode, case_kind kind, volatile unsigned int *memory) {
         error = begin(targets[mode], scene == 0 ? NULL : &region, memory, size, modes[mode].scale, depth, TARGET);
         if (error < 0)
             break;
+        if (scene == 1 && kind == CLIP_OUTSIDE)
+            sceGxmSetRegionClip(render_context, SCE_GXM_REGION_CLIP_OUTSIDE, TARGET - CLIP, TARGET - CLIP, TARGET - 1,
+                                TARGET - 1);
         render_rect(programs[mode], 0, 0, TARGET, TARGET, scene == 0 ? first_depth.depth : region_depth.depth,
                     scene == 0 ? RED : GREEN);
         error = render_end_surface();
@@ -131,14 +139,14 @@ static void run_case(int mode, case_kind kind, volatile unsigned int *memory) {
             render_rect(programs[mode], TARGET - PART, TARGET - PART, TARGET, TARGET, 0.5f, WHITE);
             error = render_end_surface();
         }
-    } else if (error == 0) {
+    } else if (error == 0 && kind != CLIP_OUTSIDE) {
         error = draw_texture(mode, kind, depth != NULL ? depth : memory, output);
     }
     PRINTF(error, "%s, %s: scenes", modes[mode].name, kind_names[kind]);
     if (error < 0)
         return;
 
-    const volatile unsigned int *counted = kind == THEN_SCENE ? memory : output;
+    const volatile unsigned int *counted = kind == THEN_SCENE || kind == CLIP_OUTSIDE ? memory : output;
     int inside = 0, outside = 0, part = 0;
     for (int y = 0; y < size; y++) {
         for (int x = 0; x < size; x++) {
@@ -181,7 +189,7 @@ int main(void) {
     red_program = render_texture_program(&red_only);
     PRINT("create the texture programs", copy_program == NULL || red_program == NULL ? -1 : 0);
     // The depth of a multisampled scene has other samples than its pixels, so it is only checked without
-    const int cases = COUNT(modes) * 2 + 1;
+    const int cases = COUNT(modes) * 3 + 1;
     volatile unsigned int *memory = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE,
                                                           cases * CASE_SURFACES * MAX_PIXELS * 4, &error);
     PRINT("allocate the memory", error);
@@ -190,7 +198,7 @@ int main(void) {
 
     int index = 0;
     for (unsigned int i = 0; i < COUNT(modes); i++)
-        for (int kind = AS_TEXTURE; kind <= THEN_SCENE; kind++)
+        for (int kind = AS_TEXTURE; kind <= CLIP_OUTSIDE; kind++)
             run_case(i, kind, memory + index++ * CASE_SURFACES * MAX_PIXELS);
     run_case(0, DEPTH_AS_TEXTURE, memory + index * CASE_SURFACES * MAX_PIXELS);
     test_exit();
