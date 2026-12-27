@@ -1,0 +1,132 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+create the render target: 0x00000000
+U8_R: init: 0x00000000
+U8_R: draw all of it: 0x00000000
+U8_R: fill: 0x00000000
+U8_R: draw the last pixel: 0x00000000
+U8_R: pixels with the value: 0x00000080
+U8_R: other pixels with the color: 0x0000037F
+U8_R: the first scene drew another value: 0x00000001
+U8_R: the second scene drew the last pixel: 0x00000001
+U8U8_GR: init: 0x00000000
+U8U8_GR: draw all of it: 0x00000000
+U8U8_GR: fill: 0x00000000
+U8U8_GR: draw the last pixel: 0x00000000
+U8U8_GR: pixels with the value: 0x00000080
+U8U8_GR: other pixels with the color: 0x0000037F
+U8U8_GR: the first scene drew another value: 0x00000001
+U8U8_GR: the second scene drew the last pixel: 0x00000001
+U8U8U8_BGR: init: 0x00000000
+U8U8U8_BGR: draw all of it: 0x00000000
+U8U8U8_BGR: fill: 0x00000000
+U8U8U8_BGR: draw the last pixel: 0x00000000
+U8U8U8_BGR: pixels with the value: 0x00000080
+U8U8U8_BGR: other pixels with the color: 0x0000037F
+U8U8U8_BGR: the first scene drew another value: 0x00000001
+U8U8U8_BGR: the second scene drew the last pixel: 0x00000001
+U4U4U4U4_ABGR: init: 0x00000000
+U4U4U4U4_ABGR: draw all of it: 0x00000000
+U4U4U4U4_ABGR: fill: 0x00000000
+U4U4U4U4_ABGR: draw the last pixel: 0x00000000
+U4U4U4U4_ABGR: pixels with the value: 0x00000080
+U4U4U4U4_ABGR: other pixels with the color: 0x0000037F
+U4U4U4U4_ABGR: the first scene drew another value: 0x00000001
+U4U4U4U4_ABGR: the second scene drew the last pixel: 0x00000001
+U5U6U5_BGR: init: 0x00000000
+U5U6U5_BGR: draw all of it: 0x00000000
+U5U6U5_BGR: fill: 0x00000000
+U5U6U5_BGR: draw the last pixel: 0x00000000
+U5U6U5_BGR: pixels with the value: 0x00000080
+U5U6U5_BGR: other pixels with the color: 0x0000037F
+U5U6U5_BGR: the first scene drew another value: 0x00000001
+U5U6U5_BGR: the second scene drew the last pixel: 0x00000001
+U1U5U5U5_ABGR: init: 0x00000000
+U1U5U5U5_ABGR: draw all of it: 0x00000000
+U1U5U5U5_ABGR: fill: 0x00000000
+U1U5U5U5_ABGR: draw the last pixel: 0x00000000
+U1U5U5U5_ABGR: pixels with the value: 0x00000080
+U1U5U5U5_ABGR: other pixels with the color: 0x0000037F
+U1U5U5U5_ABGR: the first scene drew another value: 0x00000001
+U1U5U5U5_ABGR: the second scene drew the last pixel: 0x00000001
+U8U3U3U2_ARGB: init: 0x00000000
+U8U3U3U2_ARGB: draw all of it: 0x00000000
+U8U3U3U2_ARGB: fill: 0x00000000
+U8U3U3U2_ARGB: draw the last pixel: 0x00000000
+U8U3U3U2_ARGB: pixels with the value: 0x00000080
+U8U3U3U2_ARGB: other pixels with the color: 0x0000037F
+U8U3U3U2_ARGB: the first scene drew another value: 0x00000001
+U8U3U3U2_ARGB: the second scene drew the last pixel: 0x00000001
+U8U8U8U8_ABGR: init: 0x00000000
+U8U8U8U8_ABGR: draw all of it: 0x00000000
+U8U8U8U8_ABGR: fill: 0x00000000
+U8U8U8U8_ABGR: draw the last pixel: 0x00000000
+U8U8U8U8_ABGR: pixels with the value: 0x00000080
+U8U8U8U8_ABGR: other pixels with the color: 0x0000037F
+U8U8U8U8_ABGR: the first scene drew another value: 0x00000001
+U8U8U8U8_ABGR: the second scene drew the last pixel: 0x00000001
+S8S8S8S8_ABGR: init: 0x00000000
+S8S8S8S8_ABGR: draw all of it: 0x00000000
+S8S8S8S8_ABGR: fill: 0x00000000
+S8S8S8S8_ABGR: draw the last pixel: 0x00000000
+S8S8S8S8_ABGR: pixels with the value: 0x00000080
+S8S8S8S8_ABGR: other pixels with the color: 0x0000037F
+S8S8S8S8_ABGR: the first scene drew another value: 0x00000001
+S8S8S8S8_ABGR: the second scene drew the last pixel: 0x00000001
+U2U10U10U10_ABGR: init: 0x00000000
+U2U10U10U10_ABGR: draw all of it: 0x00000000
+U2U10U10U10_ABGR: fill: 0x00000000
+U2U10U10U10_ABGR: draw the last pixel: 0x00000000
+U2U10U10U10_ABGR: pixels with the value: 0x00000080
+U2U10U10U10_ABGR: other pixels with the color: 0x0000037F
+U2U10U10U10_ABGR: the first scene drew another value: 0x00000001
+U2U10U10U10_ABGR: the second scene drew the last pixel: 0x00000001
+F16_R: init: 0x00000000
+F16_R: draw all of it: 0x00000000
+F16_R: fill: 0x00000000
+F16_R: draw the last pixel: 0x00000000
+F16_R: pixels with the value: 0x00000080
+F16_R: other pixels with the color: 0x0000037F
+F16_R: the first scene drew another value: 0x00000001
+F16_R: the second scene drew the last pixel: 0x00000001
+F16F16_GR: init: 0x00000000
+F16F16_GR: draw all of it: 0x00000000
+F16F16_GR: fill: 0x00000000
+F16F16_GR: draw the last pixel: 0x00000000
+F16F16_GR: pixels with the value: 0x00000080
+F16F16_GR: other pixels with the color: 0x0000037F
+F16F16_GR: the first scene drew another value: 0x00000001
+F16F16_GR: the second scene drew the last pixel: 0x00000001
+F32_R: init: 0x00000000
+F32_R: draw all of it: 0x00000000
+F32_R: fill: 0x00000000
+F32_R: draw the last pixel: 0x00000000
+F32_R: pixels with the value: 0x00000080
+F32_R: other pixels with the color: 0x0000037F
+F32_R: the first scene drew another value: 0x00000001
+F32_R: the second scene drew the last pixel: 0x00000001
+U2F10F10F10_ABGR: init: 0x00000000
+U2F10F10F10_ABGR: draw all of it: 0x00000000
+U2F10F10F10_ABGR: fill: 0x00000000
+U2F10F10F10_ABGR: draw the last pixel: 0x00000000
+U2F10F10F10_ABGR: pixels with the value: 0x00000080
+U2F10F10F10_ABGR: other pixels with the color: 0x0000037F
+U2F10F10F10_ABGR: the first scene drew another value: 0x00000001
+U2F10F10F10_ABGR: the second scene drew the last pixel: 0x00000001
+F10F11F11_BGR: init: 0x00000000
+F10F11F11_BGR: draw all of it: 0x00000000
+F10F11F11_BGR: fill: 0x00000000
+F10F11F11_BGR: draw the last pixel: 0x00000000
+F10F11F11_BGR: pixels with the value: 0x00000080
+F10F11F11_BGR: other pixels with the color: 0x0000037F
+F10F11F11_BGR: the first scene drew another value: 0x00000001
+F10F11F11_BGR: the second scene drew the last pixel: 0x00000001
+SE5M9M9M9_BGR: init: 0x00000000
+SE5M9M9M9_BGR: draw all of it: 0x00000000
+SE5M9M9M9_BGR: fill: 0x00000000
+SE5M9M9M9_BGR: draw the last pixel: 0x00000000
+SE5M9M9M9_BGR: pixels with the value: 0x00000080
+SE5M9M9M9_BGR: other pixels with the color: 0x0000037F
+SE5M9M9M9_BGR: the first scene drew another value: 0x00000001
+SE5M9M9M9_BGR: the second scene drew the last pixel: 0x00000001
+DONE
