@@ -180,4 +180,92 @@ U32U32_GRGR swizzled: set up the texture: 0x00000000
 U32U32_GRGR swizzled: draw: 0x00000000
 U32U32_GRGR swizzled: the middle of each column has its value: 0x00000001
 U32U32_GRGR swizzled: pixels with a value between them: 0x00000000
+U8_RRRR levels: set up the texture: 0x00000000
+U8_RRRR levels: draw: 0x00000000
+U8_RRRR levels: all pixels have a value between them: 0x00000001
+U8_RRRR levels: all pixels have the first one: 0x00000000
+S8_RRRR levels: set up the texture: 0x00000000
+S8_RRRR levels: draw: 0x00000000
+S8_RRRR levels: all pixels have a value between them: 0x00000001
+S8_RRRR levels: all pixels have the first one: 0x00000000
+U8U8U8U8_ABGR levels: set up the texture: 0x00000000
+U8U8U8U8_ABGR levels: draw: 0x00000000
+U8U8U8U8_ABGR levels: all pixels have a value between them: 0x00000001
+U8U8U8U8_ABGR levels: all pixels have the first one: 0x00000000
+U5U6U5_RGB levels: set up the texture: 0x00000000
+U5U6U5_RGB levels: draw: 0x00000000
+U5U6U5_RGB levels: all pixels have a value between them: 0x00000001
+U5U6U5_RGB levels: all pixels have the first one: 0x00000000
+U16_RRRR levels: set up the texture: 0x00000000
+U16_RRRR levels: draw: 0x00000000
+U16_RRRR levels: all pixels have a value between them: 0x00000001
+U16_RRRR levels: all pixels have the first one: 0x00000000
+S16_RRRR levels: set up the texture: 0x00000000
+S16_RRRR levels: draw: 0x00000000
+S16_RRRR levels: all pixels have a value between them: 0x00000001
+S16_RRRR levels: all pixels have the first one: 0x00000000
+F16_RRRR levels: set up the texture: 0x00000000
+F16_RRRR levels: draw: 0x00000000
+F16_RRRR levels: all pixels have a value between them: 0x00000001
+F16_RRRR levels: all pixels have the first one: 0x00000000
+U16U16_GRGR levels: set up the texture: 0x00000000
+U16U16_GRGR levels: draw: 0x00000000
+U16U16_GRGR levels: all pixels have a value between them: 0x00000001
+U16U16_GRGR levels: all pixels have the first one: 0x00000000
+F16F16_GRGR levels: set up the texture: 0x00000000
+F16F16_GRGR levels: draw: 0x00000000
+F16F16_GRGR levels: all pixels have a value between them: 0x00000001
+F16F16_GRGR levels: all pixels have the first one: 0x00000000
+U2F10F10F10_ABGR levels: set up the texture: 0x00000000
+U2F10F10F10_ABGR levels: draw: 0x00000000
+U2F10F10F10_ABGR levels: all pixels have a value between them: 0x00000001
+U2F10F10F10_ABGR levels: all pixels have the first one: 0x00000000
+F10F11F11_BGR levels: set up the texture: 0x00000000
+F10F11F11_BGR levels: draw: 0x00000000
+F10F11F11_BGR levels: all pixels have a value between them: 0x00000001
+F10F11F11_BGR levels: all pixels have the first one: 0x00000000
+SE5M9M9M9_BGR levels: set up the texture: 0x00000000
+SE5M9M9M9_BGR levels: draw: 0x00000000
+SE5M9M9M9_BGR levels: all pixels have a value between them: 0x00000001
+SE5M9M9M9_BGR levels: all pixels have the first one: 0x00000000
+U16U16U16U16_ABGR levels: set up the texture: 0x00000000
+U16U16U16U16_ABGR levels: draw: 0x00000000
+U16U16U16U16_ABGR levels: all pixels have a value between them: 0x00000001
+U16U16U16U16_ABGR levels: all pixels have the first one: 0x00000000
+F16F16F16F16_ABGR levels: set up the texture: 0x00000000
+F16F16F16F16_ABGR levels: draw: 0x00000000
+F16F16F16F16_ABGR levels: all pixels have a value between them: 0x00000001
+F16F16F16F16_ABGR levels: all pixels have the first one: 0x00000000
+F32_RRRR levels: set up the texture: 0x00000000
+F32_RRRR levels: draw: 0x00000000
+F32_RRRR levels: all pixels have a value between them: 0x00000000
+F32_RRRR levels: all pixels have the first one: 0x00000001
+F32M_RRRR levels: set up the texture: 0x00000000
+F32M_RRRR levels: draw: 0x00000000
+F32M_RRRR levels: all pixels have a value between them: 0x00000000
+F32M_RRRR levels: all pixels have the first one: 0x00000001
+X8U24_SD levels: set up the texture: 0x00000000
+X8U24_SD levels: draw: 0x00000000
+X8U24_SD levels: all pixels have a value between them: 0x00000000
+X8U24_SD levels: all pixels have the first one: 0x00000001
+U24X8_DS levels: set up the texture: 0x00000000
+U24X8_DS levels: draw: 0x00000000
+U24X8_DS levels: all pixels have a value between them: 0x00000000
+U24X8_DS levels: all pixels have the first one: 0x00000001
+U32_RRRR levels: set up the texture: 0x00000000
+U32_RRRR levels: draw: 0x00000000
+U32_RRRR levels: all pixels have a value between them: 0x00000000
+U32_RRRR levels: all pixels have the first one: 0x00000001
+S32_RRRR levels: set up the texture: 0x00000000
+S32_RRRR levels: draw: 0x00000000
+S32_RRRR levels: all pixels have a value between them: 0x00000000
+S32_RRRR levels: all pixels have the first one: 0x00000001
+F32F32_GRGR levels: set up the texture: 0x00000000
+F32F32_GRGR levels: draw: 0x00000000
+F32F32_GRGR levels: all pixels have a value between them: 0x00000000
+F32F32_GRGR levels: all pixels have the first one: 0x00000001
+U32U32_GRGR levels: set up the texture: 0x00000000
+U32U32_GRGR levels: draw: 0x00000000
+U32U32_GRGR levels: all pixels have a value between them: 0x00000000
+U32U32_GRGR levels: all pixels have the first one: 0x00000001
 DONE
