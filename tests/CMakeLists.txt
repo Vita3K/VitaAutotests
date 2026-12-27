@@ -1180,6 +1180,7 @@ vita_test(gxm_render_target_create_checks gxm/gxm_render_target_create_checks.c)
 
 # Render tests, which capture what they draw, see common/capture.h and common/render.h
 vita_test(render_clear render/render_clear.c)
+vita_test(render_program_reads_surface render/render_program_reads_surface.c)
 vita_test(render_rasterization render/render_rasterization.c)
 vita_test(render_vertex_color render/render_vertex_color.c)
 vita_test(render_blend render/render_blend.c)
