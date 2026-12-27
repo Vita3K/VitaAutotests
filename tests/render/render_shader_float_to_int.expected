@@ -182,4 +182,150 @@ half to unsigned 8 bits: -infinity: 0x00000000
 half to signed 8 bits: -infinity: 0xFFFFFF80
 half to unsigned 8 bits: NaN: 0x00000000
 half to signed 8 bits: NaN: 0x00000000
+scaled float to 16 bits: draw: 0x00000000
+scaled float to unsigned 16 bits: 0.2: 0x00003333
+scaled float to signed 16 bits: 0.2: 0x00001999
+scaled float to unsigned 16 bits: 0.35: 0x00005999
+scaled float to signed 16 bits: 0.35: 0x00002CCC
+scaled float to unsigned 16 bits: 0.5: 0x00008000
+scaled float to signed 16 bits: 0.5: 0x00004000
+scaled float to unsigned 16 bits: 1: 0x0000FFFF
+scaled float to signed 16 bits: 1: 0x00007FFF
+scaled float to unsigned 16 bits: 1.5: 0x0000FFFF
+scaled float to signed 16 bits: 1.5: 0x00007FFF
+scaled float to unsigned 16 bits: 300: 0x0000FFFF
+scaled float to signed 16 bits: 300: 0x00007FFF
+scaled float to unsigned 16 bits: -0.2: 0x00000000
+scaled float to signed 16 bits: -0.2: 0xFFFFE667
+scaled float to unsigned 16 bits: -0.35: 0x00000000
+scaled float to signed 16 bits: -0.35: 0xFFFFD334
+scaled float to unsigned 16 bits: -0.5: 0x00000000
+scaled float to signed 16 bits: -0.5: 0xFFFFC000
+scaled float to unsigned 16 bits: -1: 0x00000000
+scaled float to signed 16 bits: -1: 0xFFFF8001
+scaled float to unsigned 16 bits: -1.5: 0x00000000
+scaled float to signed 16 bits: -1.5: 0xFFFF8001
+scaled float to unsigned 16 bits: infinity: 0x0000FFFF
+scaled float to signed 16 bits: infinity: 0x00007FFF
+scaled float to unsigned 16 bits: -infinity: 0x00000000
+scaled float to signed 16 bits: -infinity: 0xFFFF8001
+scaled float to unsigned 16 bits: NaN: 0x00000000
+scaled float to signed 16 bits: NaN: 0x00000000
+scaled half to 16 bits: draw: 0x00000000
+scaled half to unsigned 16 bits: 0.2: 0x00003330
+scaled half to signed 16 bits: 0.2: 0x00001998
+scaled half to unsigned 16 bits: 0.35: 0x000059A0
+scaled half to signed 16 bits: 0.35: 0x00002CD0
+scaled half to unsigned 16 bits: 0.5: 0x00008000
+scaled half to signed 16 bits: 0.5: 0x00004000
+scaled half to unsigned 16 bits: 1: 0x0000FFFF
+scaled half to signed 16 bits: 1: 0x00007FFF
+scaled half to unsigned 16 bits: 1.5: 0x0000FFFF
+scaled half to signed 16 bits: 1.5: 0x00007FFF
+scaled half to unsigned 16 bits: 300: 0x0000FFFF
+scaled half to signed 16 bits: 300: 0x00007FFF
+scaled half to unsigned 16 bits: -0.2: 0x00000000
+scaled half to signed 16 bits: -0.2: 0xFFFFE668
+scaled half to unsigned 16 bits: -0.35: 0x00000000
+scaled half to signed 16 bits: -0.35: 0xFFFFD330
+scaled half to unsigned 16 bits: -0.5: 0x00000000
+scaled half to signed 16 bits: -0.5: 0xFFFFC000
+scaled half to unsigned 16 bits: -1: 0x00000000
+scaled half to signed 16 bits: -1: 0xFFFF8001
+scaled half to unsigned 16 bits: -1.5: 0x00000000
+scaled half to signed 16 bits: -1.5: 0xFFFF8001
+scaled half to unsigned 16 bits: infinity: 0x0000FFFF
+scaled half to signed 16 bits: infinity: 0x00007FFF
+scaled half to unsigned 16 bits: -infinity: 0x00000000
+scaled half to signed 16 bits: -infinity: 0xFFFF8001
+scaled half to unsigned 16 bits: NaN: 0x00000000
+scaled half to signed 16 bits: NaN: 0x00000000
+scaled float to 8 bits: draw: 0x00000000
+scaled float to unsigned 8 bits: 0.2: 0x00000033
+scaled float to signed 8 bits: 0.2: 0x00000019
+scaled float to unsigned 8 bits: 0.35: 0x00000059
+scaled float to signed 8 bits: 0.35: 0x0000002C
+scaled float to unsigned 8 bits: 0.5: 0x00000080
+scaled float to signed 8 bits: 0.5: 0x00000040
+scaled float to unsigned 8 bits: 1: 0x000000FF
+scaled float to signed 8 bits: 1: 0x0000007F
+scaled float to unsigned 8 bits: 1.5: 0x000000FF
+scaled float to signed 8 bits: 1.5: 0x0000007F
+scaled float to unsigned 8 bits: 300: 0x000000FF
+scaled float to signed 8 bits: 300: 0x0000007F
+scaled float to unsigned 8 bits: -0.2: 0x00000000
+scaled float to signed 8 bits: -0.2: 0xFFFFFFE7
+scaled float to unsigned 8 bits: -0.35: 0x00000000
+scaled float to signed 8 bits: -0.35: 0xFFFFFFD4
+scaled float to unsigned 8 bits: -0.5: 0x00000000
+scaled float to signed 8 bits: -0.5: 0xFFFFFFC0
+scaled float to unsigned 8 bits: -1: 0x00000000
+scaled float to signed 8 bits: -1: 0xFFFFFF81
+scaled float to unsigned 8 bits: -1.5: 0x00000000
+scaled float to signed 8 bits: -1.5: 0xFFFFFF81
+scaled float to unsigned 8 bits: infinity: 0x000000FF
+scaled float to signed 8 bits: infinity: 0x0000007F
+scaled float to unsigned 8 bits: -infinity: 0x00000000
+scaled float to signed 8 bits: -infinity: 0xFFFFFF81
+scaled float to unsigned 8 bits: NaN: 0x00000000
+scaled float to signed 8 bits: NaN: 0x00000000
+scaled half to 8 bits: draw: 0x00000000
+scaled half to unsigned 8 bits: 0.2: 0x00000033
+scaled half to signed 8 bits: 0.2: 0x00000019
+scaled half to unsigned 8 bits: 0.35: 0x00000059
+scaled half to signed 8 bits: 0.35: 0x0000002C
+scaled half to unsigned 8 bits: 0.5: 0x00000080
+scaled half to signed 8 bits: 0.5: 0x00000040
+scaled half to unsigned 8 bits: 1: 0x000000FF
+scaled half to signed 8 bits: 1: 0x0000007F
+scaled half to unsigned 8 bits: 1.5: 0x000000FF
+scaled half to signed 8 bits: 1.5: 0x0000007F
+scaled half to unsigned 8 bits: 300: 0x000000FF
+scaled half to signed 8 bits: 300: 0x0000007F
+scaled half to unsigned 8 bits: -0.2: 0x00000000
+scaled half to signed 8 bits: -0.2: 0xFFFFFFE7
+scaled half to unsigned 8 bits: -0.35: 0x00000000
+scaled half to signed 8 bits: -0.35: 0xFFFFFFD4
+scaled half to unsigned 8 bits: -0.5: 0x00000000
+scaled half to signed 8 bits: -0.5: 0xFFFFFFC0
+scaled half to unsigned 8 bits: -1: 0x00000000
+scaled half to signed 8 bits: -1: 0xFFFFFF81
+scaled half to unsigned 8 bits: -1.5: 0x00000000
+scaled half to signed 8 bits: -1.5: 0xFFFFFF81
+scaled half to unsigned 8 bits: infinity: 0x000000FF
+scaled half to signed 8 bits: infinity: 0x0000007F
+scaled half to unsigned 8 bits: -infinity: 0x00000000
+scaled half to signed 8 bits: -infinity: 0xFFFFFF81
+scaled half to unsigned 8 bits: NaN: 0x00000000
+scaled half to signed 8 bits: NaN: 0x00000000
+float to fixed point: draw: 0x00000000
+float to fixed point: 0.2: 0x00000033
+float to fixed point: 0.35: 0x00000059
+float to fixed point: 0.5: 0x00000080
+float to fixed point: 1: 0x000000FF
+float to fixed point: 1.5: 0x0000017E
+float to fixed point: 300: 0x000001FE
+float to fixed point: -0.2: 0x000003CD
+float to fixed point: -0.35: 0x000003A7
+float to fixed point: -0.5: 0x00000380
+float to fixed point: -1: 0x00000301
+float to fixed point: -1.5: 0x00000282
+float to fixed point: infinity: 0x000001FE
+float to fixed point: -infinity: 0x00000202
+float to fixed point: NaN: 0x00000000
+half to fixed point: draw: 0x00000000
+half to fixed point: 0.2: 0x00000033
+half to fixed point: 0.35: 0x00000059
+half to fixed point: 0.5: 0x00000080
+half to fixed point: 1: 0x000000FF
+half to fixed point: 1.5: 0x0000017E
+half to fixed point: 300: 0x000001FE
+half to fixed point: -0.2: 0x000003CD
+half to fixed point: -0.35: 0x000003A7
+half to fixed point: -0.5: 0x00000380
+half to fixed point: -1: 0x00000301
+half to fixed point: -1.5: 0x00000282
+half to fixed point: infinity: 0x000001FE
+half to fixed point: -infinity: 0x00000202
+half to fixed point: NaN: 0x00000000
 DONE
