@@ -7,28 +7,49 @@ U8U8U8U8_ABGR: set up the texture: 0x00000000
 U8U8U8U8_ABGR: draw: 0x00000000
 U8U8U8U8_ABGR: pixels with the color of their half row: 0x00000400
 U8U8U8U8_ABGR: of these in the last row: 0x00000020
+U8U8U8U8_ABGR: draw after a write to the end: 0x00000000
+U8U8U8U8_ABGR: pixels that are the same: 0x000003F0
+U8U8U8U8_ABGR: pixels of the end that changed: 0x00000010
 U1U5U5U5_ABGR: set up the texture: 0x00000000
 U1U5U5U5_ABGR: draw: 0x00000000
 U1U5U5U5_ABGR: pixels with the color of their half row: 0x00000400
 U1U5U5U5_ABGR: of these in the last row: 0x00000020
+U1U5U5U5_ABGR: draw after a write to the end: 0x00000000
+U1U5U5U5_ABGR: pixels that are the same: 0x000003F0
+U1U5U5U5_ABGR: pixels of the end that changed: 0x00000010
 U5U5U5U1_RGBA: set up the texture: 0x00000000
 U5U5U5U1_RGBA: draw: 0x00000000
 U5U5U5U1_RGBA: pixels with the color of their half row: 0x00000400
 U5U5U5U1_RGBA: of these in the last row: 0x00000020
+U5U5U5U1_RGBA: draw after a write to the end: 0x00000000
+U5U5U5U1_RGBA: pixels that are the same: 0x000003F0
+U5U5U5U1_RGBA: pixels of the end that changed: 0x00000010
 U2U10U10U10_ABGR: set up the texture: 0x00000000
 U2U10U10U10_ABGR: draw: 0x00000000
 U2U10U10U10_ABGR: pixels with the color of their half row: 0x00000400
 U2U10U10U10_ABGR: of these in the last row: 0x00000020
+U2U10U10U10_ABGR: draw after a write to the end: 0x00000000
+U2U10U10U10_ABGR: pixels that are the same: 0x000003F0
+U2U10U10U10_ABGR: pixels of the end that changed: 0x00000010
 U10U10U10U2_RGBA: set up the texture: 0x00000000
 U10U10U10U2_RGBA: draw: 0x00000000
 U10U10U10U2_RGBA: pixels with the color of their half row: 0x00000400
 U10U10U10U2_RGBA: of these in the last row: 0x00000020
+U10U10U10U2_RGBA: draw after a write to the end: 0x00000000
+U10U10U10U2_RGBA: pixels that are the same: 0x000003F0
+U10U10U10U2_RGBA: pixels of the end that changed: 0x00000010
 F10F11F11_BGR: set up the texture: 0x00000000
 F10F11F11_BGR: draw: 0x00000000
 F10F11F11_BGR: pixels with the color of their half row: 0x00000400
 F10F11F11_BGR: of these in the last row: 0x00000020
+F10F11F11_BGR: draw after a write to the end: 0x00000000
+F10F11F11_BGR: pixels that are the same: 0x000003F0
+F10F11F11_BGR: pixels of the end that changed: 0x00000010
 F11F11F10_RGB: set up the texture: 0x00000000
 F11F11F10_RGB: draw: 0x00000000
 F11F11F10_RGB: pixels with the color of their half row: 0x00000400
 F11F11F10_RGB: of these in the last row: 0x00000020
+F11F11F10_RGB: draw after a write to the end: 0x00000000
+F11F11F10_RGB: pixels that are the same: 0x000003F0
+F11F11F10_RGB: pixels of the end that changed: 0x00000010
 DONE
