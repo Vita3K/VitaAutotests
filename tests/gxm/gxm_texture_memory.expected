@@ -199,7 +199,9 @@ set a palette where a block was freed: it keeps it: 0x00000001
 linear texture: NULL data: 0x00000000
 linear texture: NULL data: it keeps the data: 0x00000001
 linear texture: NULL data: validate it: 0x805B0019
-set a palette NULL: 0x805B0004
+set a palette NULL SCE_GXM_TEXTURE_FORMAT_P8_ABGR: 0x805B0004
+set a palette NULL SCE_GXM_TEXTURE_FORMAT_U8U8U8U8_RGBA: 0x00000000
+set a palette NULL SCE_GXM_TEXTURE_FORMAT_U8U8U8U8_RGBA: it keeps it: 0x00000001
 linear texture: a NULL texture: 0x805B0004
 terminate libgxm: 0x00000000
 DONE

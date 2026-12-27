@@ -189,10 +189,14 @@ static void set_data(const char *what, const void *data) {
 }
 
 // Sets the palette of a valid P8 texture, and prints the result and whether it keeps it
-static void set_palette(const char *what, const void *palette) {
+static void set_palette(const char *what, const void *palette, int different_texture_format) {
     SceGxmTexture texture;
     sceClibMemset(&texture, 0, sizeof(texture));
-    sceGxmTextureInitLinear(&texture, mapped, SCE_GXM_TEXTURE_FORMAT_P8_ABGR, 256, 256, 1);
+    if (different_texture_format) 
+        sceGxmTextureInitLinear(&texture, mapped, SCE_GXM_TEXTURE_FORMAT_U8U8U8U8_ABGR, 256, 256, 1);
+    else 
+        sceGxmTextureInitLinear(&texture, mapped, SCE_GXM_TEXTURE_FORMAT_P8_ABGR, 256, 256, 1);
+
     const int set = sceGxmTextureSetPalette(&texture, palette);
     PRINTF(set, "set a palette %s", what);
     if (set == 0)
@@ -208,13 +212,13 @@ static void setters(void) {
     SceGxmTexture texture;
     PRINT("init a P8 texture",
           sceGxmTextureInitLinear(&texture, mapped, SCE_GXM_TEXTURE_FORMAT_P8_ABGR, 256, 256, 1));
-    set_palette("at the block's base", mapped);
-    set_palette("16 bytes in", mapped + 16);
-    set_palette("32 bytes in", mapped + 32);
-    set_palette("64 bytes in", mapped + 64);
+    set_palette("at the block's base", mapped, 0);
+    set_palette("16 bytes in", mapped + 16, 0);
+    set_palette("32 bytes in", mapped + 32, 0);
+    set_palette("64 bytes in", mapped + 64, 0);
     SceUID uid;
     char *const base = alloc(&uid, SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE);
-    set_palette("in a block that isn't mapped", base);
+    set_palette("in a block that isn't mapped", base, 0);
     sceKernelFreeMemBlock(uid);
 }
 
@@ -234,11 +238,12 @@ int main(void) {
     char *const gone = alloc(&freed, SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE);
     sceKernelFreeMemBlock(freed);
     valid(LINEAR, "where a block was freed", gone);
-    set_palette("where a block was freed", gone);
+    set_palette("where a block was freed", gone, 0);
 
     // NULL pointers go last, so an implementation that crashes on them loses nothing else
     valid(LINEAR, "NULL data", NULL);
-    set_palette("NULL", NULL);
+    set_palette("NULL SCE_GXM_TEXTURE_FORMAT_P8_ABGR", NULL, 0);
+    set_palette("NULL SCE_GXM_TEXTURE_FORMAT_U8U8U8U8_RGBA", NULL, 1);
     PRINT("linear texture: a NULL texture",
           sceGxmTextureInitLinear(NULL, mapped, FORMAT, 256, 256, 1));
 
