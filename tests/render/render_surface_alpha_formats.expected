@@ -1,0 +1,175 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+create the render target: 0x00000000
+make the programs: 0x00000001
+U8_R: initialize the surface: 0x00000000
+U8_R, no blending: draw: 0x00000000
+U8_R, no blending: background: 0x00000030
+U8_R, no blending: drawn: 0x00000080
+U8_R, largest color, smallest alpha: draw: 0x00000000
+U8_R, largest color, smallest alpha: background: 0x00000030
+U8_R, largest color, smallest alpha: drawn: 0x00000080
+U8_R, smallest color, largest alpha: draw: 0x00000000
+U8_R, smallest color, largest alpha: background: 0x00000030
+U8_R, smallest color, largest alpha: drawn: 0x00000030
+U8_R, colors added, alpha kept: draw: 0x00000000
+U8_R, colors added, alpha kept: background: 0x00000030
+U8_R, colors added, alpha kept: drawn: 0x000000B0
+U8_R, times the source alpha: draw: 0x00000000
+U8_R, times the source alpha: background: 0x00000030
+U8_R, times the source alpha: drawn: 0x00000020
+U8_R, times the old alpha: draw: 0x00000000
+U8_R, times the old alpha: background: 0x00000030
+U8_R, times the old alpha: drawn: 0x00000030
+U8_R, times the old color: draw: 0x00000000
+U8_R, times the old color: background: 0x00000030
+U8_R, times the old color: drawn: 0x00000018
+U8_R, only red: draw: 0x00000000
+U8_R, only red: background: 0x00000030
+U8_R, only red: drawn: 0x00000080
+U8_R, only green: draw: 0x00000000
+U8_R, only green: background: 0x00000030
+U8_R, only green: drawn: 0x00000030
+U8_R, only alpha: draw: 0x00000000
+U8_R, only alpha: background: 0x00000030
+U8_R, only alpha: drawn: 0x00000030
+U8_R, over memory: draw: 0x00000000
+U8_R, over memory: not drawn: 0x00000034
+U8_R, over memory: drawn: 0x00000080
+U8_A: initialize the surface: 0x00000000
+U8_A, no blending: draw: 0x00000000
+U8_A, no blending: background: 0x00000060
+U8_A, no blending: drawn: 0x00000040
+U8_A, largest color, smallest alpha: draw: 0x00000000
+U8_A, largest color, smallest alpha: background: 0x00000060
+U8_A, largest color, smallest alpha: drawn: 0x00000040
+U8_A, smallest color, largest alpha: draw: 0x00000000
+U8_A, smallest color, largest alpha: background: 0x00000060
+U8_A, smallest color, largest alpha: drawn: 0x00000060
+U8_A, colors added, alpha kept: draw: 0x00000000
+U8_A, colors added, alpha kept: background: 0x00000060
+U8_A, colors added, alpha kept: drawn: 0x00000060
+U8_A, times the source alpha: draw: 0x00000000
+U8_A, times the source alpha: background: 0x00000060
+U8_A, times the source alpha: drawn: 0x00000010
+U8_A, times the old alpha: draw: 0x00000000
+U8_A, times the old alpha: background: 0x00000060
+U8_A, times the old alpha: drawn: 0x00000018
+U8_A, times the old color: draw: 0x00000000
+U8_A, times the old color: background: 0x00000060
+U8_A, times the old color: drawn: 0x00000018
+U8_A, only red: draw: 0x00000000
+U8_A, only red: background: 0x00000060
+U8_A, only red: drawn: 0x00000060
+U8_A, only green: draw: 0x00000000
+U8_A, only green: background: 0x00000060
+U8_A, only green: drawn: 0x00000060
+U8_A, only alpha: draw: 0x00000000
+U8_A, only alpha: background: 0x00000060
+U8_A, only alpha: drawn: 0x00000040
+U8_A, over memory: draw: 0x00000000
+U8_A, over memory: not drawn: 0x00000034
+U8_A, over memory: drawn: 0x00000040
+U8U8_GR: initialize the surface: 0x00000000
+U8U8_GR, no blending: draw: 0x00000000
+U8U8_GR, no blending: background: 0x00009030
+U8U8_GR, no blending: drawn: 0x00002080
+U8U8_GR, largest color, smallest alpha: draw: 0x00000000
+U8U8_GR, largest color, smallest alpha: background: 0x00009030
+U8U8_GR, largest color, smallest alpha: drawn: 0x00009080
+U8U8_GR, smallest color, largest alpha: draw: 0x00000000
+U8U8_GR, smallest color, largest alpha: background: 0x00009030
+U8U8_GR, smallest color, largest alpha: drawn: 0x00002030
+U8U8_GR, colors added, alpha kept: draw: 0x00000000
+U8U8_GR, colors added, alpha kept: background: 0x00009030
+U8U8_GR, colors added, alpha kept: drawn: 0x0000B0B0
+U8U8_GR, times the source alpha: draw: 0x00000000
+U8U8_GR, times the source alpha: background: 0x00009030
+U8U8_GR, times the source alpha: drawn: 0x00000820
+U8U8_GR, times the old alpha: draw: 0x00000000
+U8U8_GR, times the old alpha: background: 0x00009030
+U8U8_GR, times the old alpha: drawn: 0x00000C30
+U8U8_GR, times the old color: draw: 0x00000000
+U8U8_GR, times the old color: background: 0x00009030
+U8U8_GR, times the old color: drawn: 0x00001218
+U8U8_GR, only red: draw: 0x00000000
+U8U8_GR, only red: background: 0x00009030
+U8U8_GR, only red: drawn: 0x00009080
+U8U8_GR, only green: draw: 0x00000000
+U8U8_GR, only green: background: 0x00009030
+U8U8_GR, only green: drawn: 0x00002030
+U8U8_GR, only alpha: draw: 0x00000000
+U8U8_GR, only alpha: background: 0x00009030
+U8U8_GR, only alpha: drawn: 0x00009030
+U8U8_GR, over memory: draw: 0x00000000
+U8U8_GR, over memory: not drawn: 0x00001234
+U8U8_GR, over memory: drawn: 0x00002080
+U8U8_RA: initialize the surface: 0x00000000
+U8U8_RA, no blending: draw: 0x00000000
+U8U8_RA, no blending: background: 0x00003060
+U8U8_RA, no blending: drawn: 0x00008040
+U8U8_RA, largest color, smallest alpha: draw: 0x00000000
+U8U8_RA, largest color, smallest alpha: background: 0x00003060
+U8U8_RA, largest color, smallest alpha: drawn: 0x00008040
+U8U8_RA, smallest color, largest alpha: draw: 0x00000000
+U8U8_RA, smallest color, largest alpha: background: 0x00003060
+U8U8_RA, smallest color, largest alpha: drawn: 0x00003060
+U8U8_RA, colors added, alpha kept: draw: 0x00000000
+U8U8_RA, colors added, alpha kept: background: 0x00003060
+U8U8_RA, colors added, alpha kept: drawn: 0x0000B060
+U8U8_RA, times the source alpha: draw: 0x00000000
+U8U8_RA, times the source alpha: background: 0x00003060
+U8U8_RA, times the source alpha: drawn: 0x00002010
+U8U8_RA, times the old alpha: draw: 0x00000000
+U8U8_RA, times the old alpha: background: 0x00003060
+U8U8_RA, times the old alpha: drawn: 0x00003018
+U8U8_RA, times the old color: draw: 0x00000000
+U8U8_RA, times the old color: background: 0x00003060
+U8U8_RA, times the old color: drawn: 0x00001818
+U8U8_RA, only red: draw: 0x00000000
+U8U8_RA, only red: background: 0x00003060
+U8U8_RA, only red: drawn: 0x00008060
+U8U8_RA, only green: draw: 0x00000000
+U8U8_RA, only green: background: 0x00003060
+U8U8_RA, only green: drawn: 0x00003060
+U8U8_RA, only alpha: draw: 0x00000000
+U8U8_RA, only alpha: background: 0x00003060
+U8U8_RA, only alpha: drawn: 0x00003040
+U8U8_RA, over memory: draw: 0x00000000
+U8U8_RA, over memory: not drawn: 0x00001234
+U8U8_RA, over memory: drawn: 0x00008040
+U8U8_AR: initialize the surface: 0x00000000
+U8U8_AR, no blending: draw: 0x00000000
+U8U8_AR, no blending: background: 0x00006030
+U8U8_AR, no blending: drawn: 0x00004080
+U8U8_AR, largest color, smallest alpha: draw: 0x00000000
+U8U8_AR, largest color, smallest alpha: background: 0x00006030
+U8U8_AR, largest color, smallest alpha: drawn: 0x00004080
+U8U8_AR, smallest color, largest alpha: draw: 0x00000000
+U8U8_AR, smallest color, largest alpha: background: 0x00006030
+U8U8_AR, smallest color, largest alpha: drawn: 0x00006030
+U8U8_AR, colors added, alpha kept: draw: 0x00000000
+U8U8_AR, colors added, alpha kept: background: 0x00006030
+U8U8_AR, colors added, alpha kept: drawn: 0x000060B0
+U8U8_AR, times the source alpha: draw: 0x00000000
+U8U8_AR, times the source alpha: background: 0x00006030
+U8U8_AR, times the source alpha: drawn: 0x00001020
+U8U8_AR, times the old alpha: draw: 0x00000000
+U8U8_AR, times the old alpha: background: 0x00006030
+U8U8_AR, times the old alpha: drawn: 0x00001830
+U8U8_AR, times the old color: draw: 0x00000000
+U8U8_AR, times the old color: background: 0x00006030
+U8U8_AR, times the old color: drawn: 0x00001818
+U8U8_AR, only red: draw: 0x00000000
+U8U8_AR, only red: background: 0x00006030
+U8U8_AR, only red: drawn: 0x00006080
+U8U8_AR, only green: draw: 0x00000000
+U8U8_AR, only green: background: 0x00006030
+U8U8_AR, only green: drawn: 0x00006030
+U8U8_AR, only alpha: draw: 0x00000000
+U8U8_AR, only alpha: background: 0x00006030
+U8U8_AR, only alpha: drawn: 0x00004030
+U8U8_AR, over memory: draw: 0x00000000
+U8U8_AR, over memory: not drawn: 0x00001234
+U8U8_AR, over memory: drawn: 0x00004080
+DONE
