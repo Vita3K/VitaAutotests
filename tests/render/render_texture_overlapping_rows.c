@@ -5,6 +5,8 @@
 // blue in turns, or green, blue and alpha for the formats that have it, so each half has another color than its
 // neighbours. The memory after the last one is 0. A scene draws the texture 1:1 with point filtering over an A8B8G8R8
 // surface. It prints how many pixels have the color of their half row, for all rows and for the last one.
+// Then the CPU writes 0 to the half row that only the last row has, and another scene draws the texture again. It
+// prints how many pixels are the same as before, and how many of the others are the ones of that half row.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
 #include <string.h>
@@ -96,6 +98,24 @@ int main(void) {
         }
         PRINTF(right, "%s: pixels with the color of their half row", formats[i].name);
         PRINTF(last_row, "%s: of these in the last row", formats[i].name);
+
+        static unsigned int before[SIZE * SIZE];
+        for (int pixel = 0; pixel < SIZE * SIZE; pixel++)
+            before[pixel] = pixels[pixel];
+        memset(texels + SIZE * STRIDE * bytes, 0, STRIDE * bytes);
+        const int again = render_begin_surface(target, NULL, &surface, NULL, SIZE, SIZE);
+        if (again >= 0)
+            render_textured_rect(program, &texture, 0, 0, SIZE, SIZE, 0, 0, 1, 1);
+        const int ended = render_end_surface();
+        PRINTF(again < 0 ? again : ended, "%s: draw after a write to the end", formats[i].name);
+        int kept = 0, changed = 0;
+        for (int pixel = 0; pixel < SIZE * SIZE; pixel++) {
+            const int same = pixels[pixel] == before[pixel];
+            kept += same;
+            changed += !same && pixel >= SIZE * SIZE - STRIDE;
+        }
+        PRINTF(kept, "%s: pixels that are the same", formats[i].name);
+        PRINTF(changed, "%s: pixels of the end that changed", formats[i].name);
     }
     test_exit();
     return 0;
