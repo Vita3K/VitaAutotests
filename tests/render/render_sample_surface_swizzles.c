@@ -8,7 +8,7 @@
 // the surface it is, or 0 or 1 if it is the same in every column. It is ? for anything else, like a texture component
 // with bits of two surface components, and ! if the pixels of a column differ, which never happens. Then it prints the
 // first pixel of each column of the surface in memory.
-// A texture without an alpha of its own gives 1, so the U5U6U5 and F11F11F10 textures end in 1.
+// A texture without an alpha of its own gives 1, so the U5U6U5, U8U8U8, F11F11F10 and SE5M9M9M9 textures end in 1.
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -41,6 +41,8 @@ static const format_case formats[] = {
     { "U2F10F10F10", SCE_GXM_COLOR_BASE_FORMAT_U2F10F10F10, SCE_GXM_TEXTURE_BASE_FORMAT_U2F10F10F10, 4, 1, 4, 8 },
     { "F11F11F10", SCE_GXM_COLOR_BASE_FORMAT_F11F11F10, SCE_GXM_TEXTURE_BASE_FORMAT_F11F11F10, 4, 1, 2, 2 },
     { "U5U6U5", SCE_GXM_COLOR_BASE_FORMAT_U5U6U5, SCE_GXM_TEXTURE_BASE_FORMAT_U5U6U5, 2, 0, 2, 2 },
+    { "U8U8U8", SCE_GXM_COLOR_BASE_FORMAT_U8U8U8, SCE_GXM_TEXTURE_BASE_FORMAT_U8U8U8, 3, 0, 2, 2 },
+    { "SE5M9M9M9", SCE_GXM_COLOR_BASE_FORMAT_SE5M9M9M9, SCE_GXM_TEXTURE_BASE_FORMAT_SE5M9M9M9, 4, 1, 2, 2 },
 };
 
 static const char *const four_names[MAX_ORDERS] = { "ABGR", "ARGB", "RGBA", "BGRA", "1BGR", "1RGB", "RGB1", "BGR1" };
@@ -157,10 +159,11 @@ static void run_case(const format_case *format, int order, volatile unsigned cha
     print_orders(format, name, "drawn", output);
     print_orders(format, name, "copied", copy_output);
     for (int i = 0; i < COMPONENTS; i++) {
-        const int pixel = i * COLUMN;
-        PRINTF(format->bytes == 2 ? ((volatile unsigned short *)surface)[pixel]
-                                  : ((volatile unsigned int *)surface)[pixel],
-               "%s_%s: %c in memory", format->name, name, "RGBA"[i]);
+        const volatile unsigned char *bytes = surface + i * COLUMN * format->bytes;
+        unsigned int pixel = 0;
+        for (int b = 0; b < format->bytes; b++)
+            pixel |= (unsigned int)bytes[b] << (b * 8);
+        PRINTF(pixel, "%s_%s: %c in memory", format->name, name, "RGBA"[i]);
     }
 }
 
