@@ -1,0 +1,32 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+create the render target: 0x00000000
+U8_R: initialize the surface: 0x00000000
+U8_R: draw: 0x00000000
+U8_R: background: 0x00000030
+U8_R: times the old alpha: 0x00000030
+U8_A: initialize the surface: 0x00000000
+U8_A: draw: 0x00000000
+U8_A: background: 0x00000060
+U8_A: times the old alpha: 0x00000018
+U8U8_GR: initialize the surface: 0x00000000
+U8U8_GR: draw: 0x00000000
+U8U8_GR: background: 0x00009030
+U8U8_GR: times the old alpha: 0x00000C30
+U8U8_RG: initialize the surface: 0x00000000
+U8U8_RG: draw: 0x00000000
+U8U8_RG: background: 0x00003090
+U8U8_RG: times the old alpha: 0x0000300C
+U8U8_RA: initialize the surface: 0x00000000
+U8U8_RA: draw: 0x00000000
+U8U8_RA: background: 0x00003060
+U8U8_RA: times the old alpha: 0x00003018
+U8U8_AR: initialize the surface: 0x00000000
+U8U8_AR: draw: 0x00000000
+U8U8_AR: background: 0x00006030
+U8U8_AR: times the old alpha: 0x00001830
+U8U8U8_BGR: initialize the surface: 0x00000000
+U8U8U8_BGR: draw: 0x00000000
+U8U8U8_BGR: background: 0x00509030
+U8U8U8_BGR: times the old alpha: 0x003C0C30
+DONE

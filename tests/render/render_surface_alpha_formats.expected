@@ -18,9 +18,6 @@ U8_R, colors added, alpha kept: drawn: 0x000000B0
 U8_R, times the source alpha: draw: 0x00000000
 U8_R, times the source alpha: background: 0x00000030
 U8_R, times the source alpha: drawn: 0x00000020
-U8_R, times the old alpha: draw: 0x00000000
-U8_R, times the old alpha: background: 0x00000030
-U8_R, times the old alpha: drawn: 0x00000030
 U8_R, times the old color: draw: 0x00000000
 U8_R, times the old color: background: 0x00000030
 U8_R, times the old color: drawn: 0x00000018
@@ -52,9 +49,6 @@ U8_A, colors added, alpha kept: drawn: 0x00000060
 U8_A, times the source alpha: draw: 0x00000000
 U8_A, times the source alpha: background: 0x00000060
 U8_A, times the source alpha: drawn: 0x00000010
-U8_A, times the old alpha: draw: 0x00000000
-U8_A, times the old alpha: background: 0x00000060
-U8_A, times the old alpha: drawn: 0x00000018
 U8_A, times the old color: draw: 0x00000000
 U8_A, times the old color: background: 0x00000060
 U8_A, times the old color: drawn: 0x00000018
@@ -86,9 +80,6 @@ U8U8_GR, colors added, alpha kept: drawn: 0x0000B0B0
 U8U8_GR, times the source alpha: draw: 0x00000000
 U8U8_GR, times the source alpha: background: 0x00009030
 U8U8_GR, times the source alpha: drawn: 0x00000820
-U8U8_GR, times the old alpha: draw: 0x00000000
-U8U8_GR, times the old alpha: background: 0x00009030
-U8U8_GR, times the old alpha: drawn: 0x00000C30
 U8U8_GR, times the old color: draw: 0x00000000
 U8U8_GR, times the old color: background: 0x00009030
 U8U8_GR, times the old color: drawn: 0x00001218
@@ -120,9 +111,6 @@ U8U8_RA, colors added, alpha kept: drawn: 0x0000B060
 U8U8_RA, times the source alpha: draw: 0x00000000
 U8U8_RA, times the source alpha: background: 0x00003060
 U8U8_RA, times the source alpha: drawn: 0x00002010
-U8U8_RA, times the old alpha: draw: 0x00000000
-U8U8_RA, times the old alpha: background: 0x00003060
-U8U8_RA, times the old alpha: drawn: 0x00003018
 U8U8_RA, times the old color: draw: 0x00000000
 U8U8_RA, times the old color: background: 0x00003060
 U8U8_RA, times the old color: drawn: 0x00001818
@@ -154,9 +142,6 @@ U8U8_AR, colors added, alpha kept: drawn: 0x000060B0
 U8U8_AR, times the source alpha: draw: 0x00000000
 U8U8_AR, times the source alpha: background: 0x00006030
 U8U8_AR, times the source alpha: drawn: 0x00001020
-U8U8_AR, times the old alpha: draw: 0x00000000
-U8U8_AR, times the old alpha: background: 0x00006030
-U8U8_AR, times the old alpha: drawn: 0x00001830
 U8U8_AR, times the old color: draw: 0x00000000
 U8U8_AR, times the old color: background: 0x00006030
 U8U8_AR, times the old color: drawn: 0x00001818

@@ -4,6 +4,7 @@
 // The surface is linear and has 32 by 32 pixels. Each scene draws BACKGROUND over all of it without blending, and then
 // SOURCE over the right half with one of the modes. The test prints a pixel of both halves. No result is close to the
 // middle between two integers, so the precision of the blending doesn't count.
+// render_surface_old_alpha has the modes that use the old alpha.
 // Last, the CPU writes a value to all pixels and a scene draws only the right half, so the left half has to stay.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
@@ -42,7 +43,6 @@ static const struct {
     { "smallest color, largest alpha", { MASK(ALL), FN(MIN), FN(MAX), F(ONE), F(ONE), F(ONE), F(ONE) } },
     { "colors added, alpha kept", { MASK(ALL), FN(ADD), FN(ADD), F(ONE), F(ONE), F(ZERO), F(ONE) } },
     { "times the source alpha", { MASK(ALL), FN(ADD), FN(ADD), F(SRC_ALPHA), F(ZERO), F(SRC_ALPHA), F(ZERO) } },
-    { "times the old alpha", { MASK(ALL), FN(ADD), FN(ADD), F(DST_ALPHA), F(ZERO), F(DST_ALPHA), F(ZERO) } },
     { "times the old color", { MASK(ALL), FN(ADD), FN(ADD), F(DST_COLOR), F(ZERO), F(DST_COLOR), F(ZERO) } },
     { "only red", { MASK(R), FN(NONE), FN(NONE), F(ONE), F(ZERO), F(ONE), F(ZERO) } },
     { "only green", { MASK(G), FN(NONE), FN(NONE), F(ONE), F(ZERO), F(ONE), F(ZERO) } },
