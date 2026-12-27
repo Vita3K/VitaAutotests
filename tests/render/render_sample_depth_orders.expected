@@ -1,0 +1,19 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the programs: 0x00000000
+D16 as U16 000R: red depth, green 0, all pixels, the copy too
+D16 as U16 111R: red depth, green 1, all pixels, the copy too
+D16 as U16 RRRR: red depth, green depth, all pixels, the copy too
+D16 as U16 0RRR: red depth, green depth, all pixels, the copy too
+D16 as U16 1RRR: red depth, green depth, all pixels, the copy too
+D16 as U16 R000: red 0, green 0, all pixels, the copy too
+D16 as U16 R111: red 1, green 1, all pixels, the copy too
+DF32 as F32 000R: red depth, green 0, all pixels, the copy too
+DF32 as F32 111R: red depth, green 1, all pixels, the copy too
+DF32 as F32 RRRR: red depth, green depth, all pixels, the copy too
+DF32 as F32 0RRR: red depth, green depth, all pixels, the copy too
+DF32 as F32 1RRR: red depth, green depth, all pixels, the copy too
+DF32 as F32 R000: red 0, green 0, all pixels, the copy too
+DF32 as F32 R111: red 1, green 1, all pixels, the copy too
+DONE
