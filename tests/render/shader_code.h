@@ -45,8 +45,8 @@ static inline void shader_load(shader_code *shader, int reg, unsigned int value)
     }
 }
 
-// Makes the program. shader has to stay in memory. Returns NULL and sets *error when it can't be made.
-static inline SceGxmFragmentProgram *shader_end(shader_code *shader, SceGxmOutputRegisterFormat output, int *error) {
+// Writes the program with its instructions into shader->program
+static inline void shader_make(shader_code *shader) {
     const unsigned int start = (sceGxmProgramGetSize(color_f_gxp) + 15) & ~15u;
     const unsigned int size = start + shader->count * sizeof(shader->code[0]);
     const unsigned int offset = start - SHADER_CODE_OFFSET;
@@ -56,6 +56,11 @@ static inline SceGxmFragmentProgram *shader_end(shader_code *shader, SceGxmOutpu
     memcpy(shader->program + SHADER_SIZE, &size, sizeof(size));
     memcpy(shader->program + SHADER_COUNT, &shader->count, sizeof(shader->count));
     memcpy(shader->program + SHADER_CODE_OFFSET, &offset, sizeof(offset));
+}
+
+// Makes the program. shader has to stay in memory. Returns NULL and sets *error when it can't be made.
+static inline SceGxmFragmentProgram *shader_end(shader_code *shader, SceGxmOutputRegisterFormat output, int *error) {
+    shader_make(shader);
     return render_color_program_from((const SceGxmProgram *)shader->program, output, error);
 }
 

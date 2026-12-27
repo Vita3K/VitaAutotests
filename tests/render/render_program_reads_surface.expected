@@ -1,0 +1,178 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the programs with UCHAR4 output: 0x00000000
+create the programs with CHAR4 output: 0x00000000
+create the programs with USHORT2 output: 0x00000000
+create the programs with SHORT2 output: 0x00000000
+create the programs with HALF2 output: 0x00000000
+create the programs with HALF4 output: 0x00000000
+allocate the memory: 0x00000000
+U8U8U8U8_ABGR with UCHAR4: draw: 0x00000000
+U8U8U8U8_ABGR, top left: 00FF00FF
+U8U8U8U8_ABGR, top right: FF00FF00
+U8U8U8U8_ABGR, bottom left: FFFFFF00
+U8U8U8U8_ABGR, bottom right: 000000FF
+U8U8U8U8_ABGR: each quarter has one color: 0x00000001
+U8U8U8U8_ARGB with UCHAR4: draw: 0x00000000
+U8U8U8U8_ARGB, top left: 00FF00FF
+U8U8U8U8_ARGB, top right: FF00FF00
+U8U8U8U8_ARGB, bottom left: FF00FFFF
+U8U8U8U8_ARGB, bottom right: 00FF0000
+U8U8U8U8_ARGB: each quarter has one color: 0x00000001
+U8_R with UCHAR4: draw: 0x00000000
+U8_R, top left: FF
+U8_R, top right: 00
+U8_R, bottom left: 00
+U8_R, bottom right: FF
+U8_R: each quarter has one color: 0x00000001
+U8_A with UCHAR4: draw: 0x00000000
+U8_A, top left: 00
+U8_A, top right: FF
+U8_A, bottom left: FF
+U8_A, bottom right: 00
+U8_A: each quarter has one color: 0x00000001
+U8U8_GR with UCHAR4: draw: 0x00000000
+U8U8_GR, top left: 00FF
+U8U8_GR, top right: FF00
+U8U8_GR, bottom left: FF00
+U8U8_GR, bottom right: 00FF
+U8U8_GR: each quarter has one color: 0x00000001
+U8U8_RA with UCHAR4: draw: 0x00000000
+U8U8_RA, top left: FF00
+U8U8_RA, top right: 00FF
+U8U8_RA, bottom left: 00FF
+U8U8_RA, bottom right: FF00
+U8U8_RA: each quarter has one color: 0x00000001
+U5U6U5_BGR with UCHAR4: draw: 0x00000000
+U5U6U5_BGR, top left: F81F
+U5U6U5_BGR, top right: 07E0
+U5U6U5_BGR, bottom left: FFE0
+U5U6U5_BGR, bottom right: 001F
+U5U6U5_BGR: each quarter has one color: 0x00000001
+U4U4U4U4_ABGR with UCHAR4: draw: 0x00000000
+U4U4U4U4_ABGR, top left: 0F0F
+U4U4U4U4_ABGR, top right: F0F0
+U4U4U4U4_ABGR, bottom left: FFF0
+U4U4U4U4_ABGR, bottom right: 000F
+U4U4U4U4_ABGR: each quarter has one color: 0x00000001
+U1U5U5U5_ABGR with UCHAR4: draw: 0x00000000
+U1U5U5U5_ABGR, top left: 7C1F
+U1U5U5U5_ABGR, top right: 83E0
+U1U5U5U5_ABGR, bottom left: FFE0
+U1U5U5U5_ABGR, bottom right: 001F
+U1U5U5U5_ABGR: each quarter has one color: 0x00000001
+S8S8S8S8_ABGR with CHAR4: draw: 0x00000000
+S8S8S8S8_ABGR, top left: 007F007F
+S8S8S8S8_ABGR, top right: 7F007F00
+S8S8S8S8_ABGR, bottom left: 69253C70
+S8S8S8S8_ABGR, bottom right: 165A430F
+S8S8S8S8_ABGR: each quarter has one color: 0x00000001
+S8_R with CHAR4: draw: 0x00000000
+S8_R, top left: 7F
+S8_R, top right: 00
+S8_R, bottom left: 70
+S8_R, bottom right: 0F
+S8_R: each quarter has one color: 0x00000001
+S8_A with CHAR4: draw: 0x00000000
+S8_A, top left: 00
+S8_A, top right: 7F
+S8_A, bottom left: 69
+S8_A, bottom right: 16
+S8_A: each quarter has one color: 0x00000001
+S8S8_GR with CHAR4: draw: 0x00000000
+S8S8_GR, top left: 007F
+S8S8_GR, top right: 7F00
+S8S8_GR, bottom left: 3C70
+S8S8_GR, bottom right: 430F
+S8S8_GR: each quarter has one color: 0x00000001
+S8S8_RA with CHAR4: draw: 0x00000000
+S8S8_RA, top left: 7F00
+S8S8_RA, top right: 007F
+S8S8_RA, bottom left: 7069
+S8S8_RA, bottom right: 0F16
+S8S8_RA: each quarter has one color: 0x00000001
+U16U16_GR with USHORT2: draw: 0x00000000
+U16U16_GR, top left: 0000FFFF
+U16U16_GR, top right: FFFF0000
+U16U16_GR, bottom left: 5678EDCB
+U16U16_GR, bottom right: A9871234
+U16U16_GR: each quarter has one color: 0x00000001
+U16_R with USHORT2: draw: 0x00000000
+U16_R, top left: FFFF
+U16_R, top right: 0000
+U16_R, bottom left: EDCB
+U16_R, bottom right: 1234
+U16_R: each quarter has one color: 0x00000001
+U16_G with USHORT2: draw: 0x00000000
+U16_G, top left: 0000
+U16_G, top right: FFFF
+U16_G, bottom left: 5678
+U16_G, bottom right: A987
+U16_G: each quarter has one color: 0x00000001
+S16S16_GR with SHORT2: draw: 0x00000000
+S16S16_GR, top left: 00007FFF
+S16S16_GR, top right: 7FFF0000
+S16S16_GR, bottom left: 56786DCB
+S16S16_GR, bottom right: 29871234
+S16S16_GR: each quarter has one color: 0x00000001
+S16_R with SHORT2: draw: 0x00000000
+S16_R, top left: 7FFF
+S16_R, top right: 0000
+S16_R, bottom left: 6DCB
+S16_R, bottom right: 1234
+S16_R: each quarter has one color: 0x00000001
+S16_G with SHORT2: draw: 0x00000000
+S16_G, top left: 0000
+S16_G, top right: 7FFF
+S16_G, bottom left: 5678
+S16_G, bottom right: 2987
+S16_G: each quarter has one color: 0x00000001
+F16F16_GR with HALF2: draw: 0x00000000
+F16F16_GR, top left: 00003C00
+F16F16_GR, top right: 3C000000
+F16F16_GR, bottom left: 08003800
+F16F16_GR, bottom right: 34000400
+F16F16_GR: each quarter has one color: 0x00000001
+F16_R with HALF2: draw: 0x00000000
+F16_R, top left: 3C00
+F16_R, top right: 0000
+F16_R, bottom left: 3800
+F16_R, bottom right: 0400
+F16_R: each quarter has one color: 0x00000001
+F16_G with HALF2: draw: 0x00000000
+F16_G, top left: 0000
+F16_G, top right: 3C00
+F16_G, bottom left: 0800
+F16_G, bottom right: 3400
+F16_G: each quarter has one color: 0x00000001
+F16F16F16F16_ABGR with HALF4: draw: 0x00000000
+F16F16F16F16_ABGR, top left: 00003C0000003C00
+F16F16F16F16_ABGR, top right: 3C0000003C000000
+F16F16F16F16_ABGR, bottom left: 00003C003C000000
+F16F16F16F16_ABGR, bottom right: 3C00000000003C00
+F16F16F16F16_ABGR: each quarter has one color: 0x00000001
+U2F10F10F10_ABGR with HALF4: draw: 0x00000000
+U2F10F10F10_ABGR, top left: 1E0001E0
+U2F10F10F10_ABGR, top right: C0078000
+U2F10F10F10_ABGR, bottom left: 1E078000
+U2F10F10F10_ABGR, bottom right: C00001E0
+U2F10F10F10_ABGR: each quarter has one color: 0x00000001
+F10F11F11_BGR with HALF4: draw: 0x00000000
+F10F11F11_BGR, top left: 780003C0
+F10F11F11_BGR, top right: 001E0000
+F10F11F11_BGR, bottom left: 781E0000
+F10F11F11_BGR, bottom right: 000003C0
+F10F11F11_BGR: each quarter has one color: 0x00000001
+U2U10U10U10_ABGR with HALF4: draw: 0x00000000
+U2U10U10U10_ABGR, top left: 3FF003FF
+U2U10U10U10_ABGR, top right: C00FFC00
+U2U10U10U10_ABGR, bottom left: 3FFFFC00
+U2U10U10U10_ABGR, bottom right: C00003FF
+U2U10U10U10_ABGR: each quarter has one color: 0x00000001
+U8U8U8U8_ABGR with UCHAR4: draw: 0x00000000
+U8U8U8U8_ABGR, top left: 00FF00FF
+U8U8U8U8_ABGR, top right: FF00FF00
+U8U8U8U8_ABGR, bottom left: FFFFFF00
+U8U8U8U8_ABGR, bottom right: 000000FF
+U8U8U8U8_ABGR: each quarter has one color: 0x00000001
+DONE
