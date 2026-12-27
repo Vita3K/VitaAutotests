@@ -6,6 +6,9 @@
 // over 128 by 8 pixels of a linear F16F16F16F16 surface, which gets the first 64 bits of each read as they are. With a
 // filter the pixels between two columns get values between both, without one each pixel is one of the texels.
 // It prints for each format whether the middle of each column has its value and whether pixels are between both.
+// Then each format is used with the mip filter on, in a texture whose first level is 0 and whose second level has the
+// largest value. It is drawn a bit smaller, so the level of detail is about 0.3, and a mip filter gives values between
+// the two levels. It prints whether all pixels have such a value, and whether all have the one of the first level.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
 #include <string.h>
@@ -126,6 +129,42 @@ int main(void) {
         const int one = row[(SCALE + SCALE / 2) * 2] > 0.9f, zero = row[(SCALE * 2 + SCALE / 2) * 2] < 0.1f;
         PRINTF(one && zero, "%s %s: the middle of each column has its value", f->name, layout);
         PRINTF(between, "%s %s: pixels with a value between them", f->name, layout);
+    }
+
+    for (int i = 0; i < FORMATS; i++) {
+        const format *f = &formats[i];
+        unsigned char *texels = render_texture_memory((SIZE * SIZE + SIZE * SIZE / 4) * f->bytes);
+        memset(texels, 0, SIZE * SIZE * f->bytes);
+        for (int j = 0; j < SIZE * SIZE / 4; j++)
+            memcpy(texels + (SIZE * SIZE + j) * f->bytes, f->one, f->bytes);
+        SceGxmTexture texture;
+        int result = sceGxmTextureInitSwizzled(&texture, texels, f->format, SIZE, SIZE, 2);
+        if (result >= 0)
+            result = sceGxmTextureSetMinFilter(&texture, SCE_GXM_TEXTURE_FILTER_LINEAR);
+        if (result >= 0)
+            result = sceGxmTextureSetMagFilter(&texture, SCE_GXM_TEXTURE_FILTER_LINEAR);
+        if (result >= 0)
+            result = sceGxmTextureSetMipFilter(&texture, SCE_GXM_TEXTURE_MIP_FILTER_ENABLED);
+        PRINTF(result, "%s levels: set up the texture", f->name);
+        if (result < 0)
+            continue;
+        memset(pixels, 0x5A, BLOCK_SIZE);
+        const int begin = render_begin_surface(target, NULL, &surface, NULL, WIDTH, HEIGHT);
+        // 1.23 texels a pixel
+        if (begin >= 0)
+            render_textured_rect(programs[f->read], &texture, 0, 0, SIZE, SIZE, 0, 0, 1.23f, 1.23f);
+        const int end = render_end_surface();
+        PRINTF(begin < 0 ? begin : end, "%s levels: draw", f->name);
+        int between = 0, first = 0;
+        for (int y = 0; y < SIZE; y++) {
+            for (int x = 0; x < SIZE; x++) {
+                const float value = ((const volatile float *)pixels)[(y * WIDTH + x) * 2];
+                between += value > 0.1f && value < 0.9f;
+                first += value == 0;
+            }
+        }
+        PRINTF(between == SIZE * SIZE, "%s levels: all pixels have a value between them", f->name);
+        PRINTF(first == SIZE * SIZE, "%s levels: all pixels have the first one", f->name);
     }
     test_exit();
     return 0;
