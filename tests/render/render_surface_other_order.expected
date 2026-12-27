@@ -1,0 +1,85 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the programs: 0x00000000
+U8_R then U8_A, right half: draw: 0x00000000
+U8_R then U8_A, right half: left of the texture: 0x00000030
+U8_R then U8_A, right half: right of the texture: 0x00000040
+U8_R then U8_A, right half: left in memory: 0x00000030
+U8_R then U8_A, right half: right in memory: 0x00000040
+U8_R then U8_A, all: draw: 0x00000000
+U8_R then U8_A, all: left of the texture: 0x00000040
+U8_R then U8_A, all: right of the texture: 0x00000040
+U8_R then U8_A, all: left in memory: 0x00000040
+U8_R then U8_A, all: right in memory: 0x00000040
+U8_A then U8_R, right half: draw: 0x00000000
+U8_A then U8_R, right half: left of the texture: 0x00000060
+U8_A then U8_R, right half: right of the texture: 0x00000080
+U8_A then U8_R, right half: left in memory: 0x00000060
+U8_A then U8_R, right half: right in memory: 0x00000080
+U8_A then U8_R, all: draw: 0x00000000
+U8_A then U8_R, all: left of the texture: 0x00000080
+U8_A then U8_R, all: right of the texture: 0x00000080
+U8_A then U8_R, all: left in memory: 0x00000080
+U8_A then U8_R, all: right in memory: 0x00000080
+U8U8_GR then U8U8_RG, right half: draw: 0x00000000
+U8U8_GR then U8U8_RG, right half: left of the texture: 0x00009030
+U8U8_GR then U8U8_RG, right half: right of the texture: 0x00008020
+U8U8_GR then U8U8_RG, right half: left in memory: 0x00009030
+U8U8_GR then U8U8_RG, right half: right in memory: 0x00008020
+U8U8_GR then U8U8_RG, all: draw: 0x00000000
+U8U8_GR then U8U8_RG, all: left of the texture: 0x00008020
+U8U8_GR then U8U8_RG, all: right of the texture: 0x00008020
+U8U8_GR then U8U8_RG, all: left in memory: 0x00008020
+U8U8_GR then U8U8_RG, all: right in memory: 0x00008020
+U8U8_GR then U8U8_RA, right half: draw: 0x00000000
+U8U8_GR then U8U8_RA, right half: left of the texture: 0x00009030
+U8U8_GR then U8U8_RA, right half: right of the texture: 0x00008040
+U8U8_GR then U8U8_RA, right half: left in memory: 0x00009030
+U8U8_GR then U8U8_RA, right half: right in memory: 0x00008040
+U8U8_GR then U8U8_RA, all: draw: 0x00000000
+U8U8_GR then U8U8_RA, all: left of the texture: 0x00008040
+U8U8_GR then U8U8_RA, all: right of the texture: 0x00008040
+U8U8_GR then U8U8_RA, all: left in memory: 0x00008040
+U8U8_GR then U8U8_RA, all: right in memory: 0x00008040
+U8U8_RA then U8U8_AR, right half: draw: 0x00000000
+U8U8_RA then U8U8_AR, right half: left of the texture: 0x00003060
+U8U8_RA then U8U8_AR, right half: right of the texture: 0x00004080
+U8U8_RA then U8U8_AR, right half: left in memory: 0x00003060
+U8U8_RA then U8U8_AR, right half: right in memory: 0x00004080
+U8U8_RA then U8U8_AR, all: draw: 0x00000000
+U8U8_RA then U8U8_AR, all: left of the texture: 0x00004080
+U8U8_RA then U8U8_AR, all: right of the texture: 0x00004080
+U8U8_RA then U8U8_AR, all: left in memory: 0x00004080
+U8U8_RA then U8U8_AR, all: right in memory: 0x00004080
+U8U8_AR then U8U8_GR, right half: draw: 0x00000000
+U8U8_AR then U8U8_GR, right half: left of the texture: 0x00006030
+U8U8_AR then U8U8_GR, right half: right of the texture: 0x00002080
+U8U8_AR then U8U8_GR, right half: left in memory: 0x00006030
+U8U8_AR then U8U8_GR, right half: right in memory: 0x00002080
+U8U8_AR then U8U8_GR, all: draw: 0x00000000
+U8U8_AR then U8U8_GR, all: left of the texture: 0x00002080
+U8U8_AR then U8U8_GR, all: right of the texture: 0x00002080
+U8U8_AR then U8U8_GR, all: left in memory: 0x00002080
+U8U8_AR then U8U8_GR, all: right in memory: 0x00002080
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, right half: draw: 0x00000000
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, right half: left of the texture: 0x60509030
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, right half: right of the texture: 0x408020A0
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, right half: left in memory: 0x60509030
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, right half: right in memory: 0x408020A0
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, all: draw: 0x00000000
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, all: left of the texture: 0x408020A0
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, all: right of the texture: 0x408020A0
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, all: left in memory: 0x408020A0
+U8U8U8U8_ABGR then U8U8U8U8_ARGB, all: right in memory: 0x408020A0
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, right half: draw: 0x00000000
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, right half: left of the texture: 0x50903060
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, right half: right of the texture: 0x40A02080
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, right half: left in memory: 0x50903060
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, right half: right in memory: 0x40A02080
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, all: draw: 0x00000000
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, all: left of the texture: 0x40A02080
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, all: right of the texture: 0x40A02080
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, all: left in memory: 0x40A02080
+U8U8U8U8_BGRA then U8U8U8U8_ABGR, all: right in memory: 0x40A02080
+DONE
