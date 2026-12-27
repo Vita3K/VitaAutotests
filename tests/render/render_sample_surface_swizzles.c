@@ -8,7 +8,7 @@
 // the surface it is, or 0 or 1 if it is the same in every column. It is ? for anything else, like a texture component
 // with bits of two surface components, and ! if the pixels of a column differ, which never happens. Then it prints the
 // first pixel of each column of the surface in memory.
-// A texture without an alpha of its own gives 1, so the U5U6U5 textures end in 1.
+// A texture without an alpha of its own gives 1, so the U5U6U5 and F11F11F10 textures end in 1.
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -38,6 +38,8 @@ static const format_case formats[] = {
     { "U4U4U4U4", SCE_GXM_COLOR_BASE_FORMAT_U4U4U4U4, SCE_GXM_TEXTURE_BASE_FORMAT_U4U4U4U4, 2, 0, 4, 8 },
     { "U1U5U5U5", SCE_GXM_COLOR_BASE_FORMAT_U1U5U5U5, SCE_GXM_TEXTURE_BASE_FORMAT_U1U5U5U5, 2, 0, 4, 8 },
     { "U2U10U10U10", SCE_GXM_COLOR_BASE_FORMAT_U2U10U10U10, SCE_GXM_TEXTURE_BASE_FORMAT_U2U10U10U10, 4, 1, 4, 8 },
+    { "U2F10F10F10", SCE_GXM_COLOR_BASE_FORMAT_U2F10F10F10, SCE_GXM_TEXTURE_BASE_FORMAT_U2F10F10F10, 4, 1, 4, 8 },
+    { "F11F11F10", SCE_GXM_COLOR_BASE_FORMAT_F11F11F10, SCE_GXM_TEXTURE_BASE_FORMAT_F11F11F10, 4, 1, 2, 2 },
     { "U5U6U5", SCE_GXM_COLOR_BASE_FORMAT_U5U6U5, SCE_GXM_TEXTURE_BASE_FORMAT_U5U6U5, 2, 0, 2, 2 },
 };
 
