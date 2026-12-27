@@ -1,0 +1,122 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+make the programs: 0x00000001
+S8_R: initialize the surface: 0x00000000
+S8_R: draw the channels: 0x00000000
+S8_R: only red: 0x0000007F
+S8_R: only green: 0x00000000
+S8_R: only blue: 0x00000000
+S8_R: only alpha: 0x00000000
+S8_R, over memory: draw: 0x00000000
+S8_R, over memory: not drawn: 0x00000034
+S8_R, over memory: drawn: 0x0000007F
+S8_A: initialize the surface: 0x00000000
+S8_A: draw the channels: 0x00000000
+S8_A: only red: 0x00000000
+S8_A: only green: 0x00000000
+S8_A: only blue: 0x00000000
+S8_A: only alpha: 0x0000007F
+S8_A, over memory: draw: 0x00000000
+S8_A, over memory: not drawn: 0x00000034
+S8_A, over memory: drawn: 0x0000007F
+S8S8_GR: initialize the surface: 0x00000000
+S8S8_GR: draw the channels: 0x00000000
+S8S8_GR: only red: 0x0000007F
+S8S8_GR: only green: 0x00007F00
+S8S8_GR: only blue: 0x00000000
+S8S8_GR: only alpha: 0x00000000
+S8S8_GR, over memory: draw: 0x00000000
+S8S8_GR, over memory: not drawn: 0x00001234
+S8S8_GR, over memory: drawn: 0x00007F7F
+S8S8_RA: initialize the surface: 0x00000000
+S8S8_RA: draw the channels: 0x00000000
+S8S8_RA: only red: 0x00007F00
+S8S8_RA: only green: 0x00000000
+S8S8_RA: only blue: 0x00000000
+S8S8_RA: only alpha: 0x0000007F
+S8S8_RA, over memory: draw: 0x00000000
+S8S8_RA, over memory: not drawn: 0x00001234
+S8S8_RA, over memory: drawn: 0x00007F7F
+S8S8_AR: initialize the surface: 0x00000000
+S8S8_AR: draw the channels: 0x00000000
+S8S8_AR: only red: 0x0000007F
+S8S8_AR: only green: 0x00000000
+S8S8_AR: only blue: 0x00000000
+S8S8_AR: only alpha: 0x00007F00
+S8S8_AR, over memory: draw: 0x00000000
+S8S8_AR, over memory: not drawn: 0x00001234
+S8S8_AR, over memory: drawn: 0x00007F7F
+U16_R: initialize the surface: 0x00000000
+U16_R: draw the channels: 0x00000000
+U16_R: only red: 0x0000FFFF
+U16_R: only green: 0x00000000
+U16_R: only blue: 0x00000000
+U16_R: only alpha: 0x00000000
+U16_R, over memory: draw: 0x00000000
+U16_R, over memory: not drawn: 0x00001234
+U16_R, over memory: drawn: 0x0000FFFF
+U16_G: initialize the surface: 0x00000000
+U16_G: draw the channels: 0x00000000
+U16_G: only red: 0x00000000
+U16_G: only green: 0x0000FFFF
+U16_G: only blue: 0x00000000
+U16_G: only alpha: 0x00000000
+U16_G, over memory: draw: 0x00000000
+U16_G, over memory: not drawn: 0x00001234
+U16_G, over memory: drawn: 0x0000FFFF
+S16_R: initialize the surface: 0x00000000
+S16_R: draw the channels: 0x00000000
+S16_R: only red: 0x00007FFF
+S16_R: only green: 0x00000000
+S16_R: only blue: 0x00000000
+S16_R: only alpha: 0x00000000
+S16_R, over memory: draw: 0x00000000
+S16_R, over memory: not drawn: 0x00001234
+S16_R, over memory: drawn: 0x00007FFF
+S16_G: initialize the surface: 0x00000000
+S16_G: draw the channels: 0x00000000
+S16_G: only red: 0x00000000
+S16_G: only green: 0x00007FFF
+S16_G: only blue: 0x00000000
+S16_G: only alpha: 0x00000000
+S16_G, over memory: draw: 0x00000000
+S16_G, over memory: not drawn: 0x00001234
+S16_G, over memory: drawn: 0x00007FFF
+F16_R: initialize the surface: 0x00000000
+F16_R: draw the channels: 0x00000000
+F16_R: only red: 0x00003C00
+F16_R: only green: 0x00000000
+F16_R: only blue: 0x00000000
+F16_R: only alpha: 0x00000000
+F16_R, over memory: draw: 0x00000000
+F16_R, over memory: not drawn: 0x00001234
+F16_R, over memory: drawn: 0x00003C00
+F16_G: initialize the surface: 0x00000000
+F16_G: draw the channels: 0x00000000
+F16_G: only red: 0x00000000
+F16_G: only green: 0x00003C00
+F16_G: only blue: 0x00000000
+F16_G: only alpha: 0x00000000
+F16_G, over memory: draw: 0x00000000
+F16_G, over memory: not drawn: 0x00001234
+F16_G, over memory: drawn: 0x00003C00
+F16F16_GR: initialize the surface: 0x00000000
+F16F16_GR: draw the channels: 0x00000000
+F16F16_GR: only red: 0x00003C00
+F16F16_GR: only green: 0x3C000000
+F16F16_GR: only blue: 0x00000000
+F16F16_GR: only alpha: 0x00000000
+F16F16_GR, over memory: draw: 0x00000000
+F16F16_GR, over memory: not drawn: 0x56781234
+F16F16_GR, over memory: drawn: 0x3C003C00
+F16F16_RG: initialize the surface: 0x00000000
+F16F16_RG: draw the channels: 0x00000000
+F16F16_RG: only red: 0x3C000000
+F16F16_RG: only green: 0x00003C00
+F16F16_RG: only blue: 0x00000000
+F16F16_RG: only alpha: 0x00000000
+F16F16_RG, over memory: draw: 0x00000000
+F16F16_RG, over memory: not drawn: 0x56781234
+F16F16_RG, over memory: drawn: 0x3C003C00
+DONE
