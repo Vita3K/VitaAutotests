@@ -48,6 +48,14 @@ int main(void) {
     static const SceSize sizes[] = { 0x3000, 0x21000, 0x81000, MIB + 0x1000, 3 * MIB + 0x1000 };
     int made[2][COUNT(sizes)], taken[2][COUNT(sizes)], back[2][COUNT(sizes)];
     unsigned mapped[2][COUNT(sizes)];
+    // The UID table of the process takes a page of main memory for each 128 UIDs the most it held
+    // at once need, and keeps it. So that no measure holds more UIDs than were ever held, and takes a
+    // page that stays, every probe and the measured block are held once first.
+    static SceUID warm[PROBES + 2];
+    for (unsigned i = 0; i < COUNT(warm); i++)
+        warm[i] = sceKernelAllocMemBlock("warm", SCE_KERNEL_MEMBLOCK_TYPE_USER_RW, 4 * KIB, NULL);
+    for (unsigned i = 0; i < COUNT(warm); i++)
+        sceKernelFreeMemBlock(warm[i]);
     measure();
     for (int form = 0; form < 2; form++) {
         for (unsigned i = 0; i < COUNT(sizes); i++) {
