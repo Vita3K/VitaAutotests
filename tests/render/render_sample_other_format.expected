@@ -16,4 +16,16 @@ A2B10G10R10F as A8B8G8R8: scenes: 0x00000000
 A2B10G10R10F as A8B8G8R8: first drawn pixel: 0xDE0001E0
 A2B10G10R10F as A8B8G8R8: pixels equal to it: 0x00004000
 A2B10G10R10F as A8B8G8R8: first pixel in memory: 0xDE0001E0
+A8B8G8R8 as R10G10B10A2: scenes: 0x00000000
+A8B8G8R8 as R10G10B10A2: first drawn pixel: 0x00FF00FF
+A8B8G8R8 as R10G10B10A2: pixels equal to it: 0x00004000
+A8B8G8R8 as R10G10B10A2: first pixel in memory: 0xFFC00FFC
+A8B8G8R8 as R11G11B10F: scenes: 0x00000000
+A8B8G8R8 as R11G11B10F: first drawn pixel: 0xFF00FFFF
+A8B8G8R8 as R11G11B10F: pixels equal to it: 0x00004000
+A8B8G8R8 as R11G11B10F: first pixel in memory: 0x780F0000
+G8R8 as R5G5B5A1: scenes: 0x00000000
+G8R8 as R5G5B5A1: first drawn pixel: 0x00FF00FF
+G8R8 as R5G5B5A1: pixels equal to it: 0x00004000
+G8R8 as R5G5B5A1: first pixel in memory: 0x0000F83E
 DONE
