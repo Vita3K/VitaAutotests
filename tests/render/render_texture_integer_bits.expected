@@ -13,6 +13,7 @@ F32: red of the bits of 1: 0x3F800000
 F32: red of the bits of -1: 0xBF800000
 F32: red of 1: 0x00000001
 F32: red of 255: 0x000000FF
+F32: red of -1: 0xFFFFFFFF
 U32: set up the texture: 0x00000000
 U32: draw: 0x00000000
 U32: red of 0: 0x00000000
@@ -23,6 +24,7 @@ U32: red of the bits of 1: 0x3F800000
 U32: red of the bits of -1: 0xBF800000
 U32: red of 1: 0x00000001
 U32: red of 255: 0x000000FF
+U32: red of -1: 0xFFFFFFFF
 S32: set up the texture: 0x00000000
 S32: draw: 0x00000000
 S32: red of 0: 0x00000000
@@ -33,6 +35,7 @@ S32: red of the bits of 1: 0x3F800000
 S32: red of the bits of -1: 0xBF800000
 S32: red of 1: 0x00000001
 S32: red of 255: 0x000000FF
+S32: red of -1: 0xFFFFFFFF
 F32F32: set up the texture: 0x00000000
 F32F32: draw: 0x00000000
 F32F32: red of 0: 0x00000000
@@ -43,6 +46,7 @@ F32F32: red of the bits of 1: 0x3F800000
 F32F32: red of the bits of -1: 0xBF800000
 F32F32: red of 1: 0x00000001
 F32F32: red of 255: 0x000000FF
+F32F32: red of -1: 0xFFFFFFFF
 F32F32: green of 0: 0x00000000
 F32F32: green of the bits of 0.25: 0x3E800000
 F32F32: green of the bits of 0.5: 0x3F000000
@@ -51,6 +55,7 @@ F32F32: green of the bits of 1: 0x3F800000
 F32F32: green of the bits of -1: 0xBF800000
 F32F32: green of 1: 0x00000001
 F32F32: green of 255: 0x000000FF
+F32F32: green of -1: 0xFFFFFFFF
 U32U32: set up the texture: 0x00000000
 U32U32: draw: 0x00000000
 U32U32: red of 0: 0x00000000
@@ -61,6 +66,7 @@ U32U32: red of the bits of 1: 0x3F800000
 U32U32: red of the bits of -1: 0xBF800000
 U32U32: red of 1: 0x00000001
 U32U32: red of 255: 0x000000FF
+U32U32: red of -1: 0xFFFFFFFF
 U32U32: green of 0: 0x00000000
 U32U32: green of the bits of 0.25: 0x3E800000
 U32U32: green of the bits of 0.5: 0x3F000000
@@ -69,4 +75,5 @@ U32U32: green of the bits of 1: 0x3F800000
 U32U32: green of the bits of -1: 0xBF800000
 U32U32: green of 1: 0x00000001
 U32U32: green of 255: 0x000000FF
+U32U32: green of -1: 0xFFFFFFFF
 DONE

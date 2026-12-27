@@ -1,7 +1,7 @@
 // What a shader gets from the texture formats of 32 bit integers when it reads the texels as they are. The 32 bit float
 // formats with the same texels are there to compare.
 //
-// Each texture has 8 by 1 texels with point filters and is drawn over 8 by 1 pixels of a linear F16F16F16F16 surface,
+// Each texture has 9 by 1 texels with point filters and is drawn over 9 by 1 pixels of a linear F16F16F16F16 surface,
 // which gets the first 64 bits of each read as they are. The texels are the bits of a few floats and integers.
 // It prints the first 32 bits of each pixel, and the other 32 too for the formats with two channels, whose second
 // channel has the texels in the opposite order.
@@ -13,7 +13,7 @@
 #include "shader_code.h"
 #include "test.h"
 
-#define TEXELS 8
+#define TEXELS 9
 #define WIDTH 32
 #define HEIGHT 32
 #define BLOCK_SIZE (64 * 1024)
@@ -40,6 +40,7 @@ static const struct {
     { "the bits of -1", 0xBF800000 },
     { "1", 1 },
     { "255", 255 },
+    { "-1", 0xFFFFFFFF },
 };
 
 int main(void) {
