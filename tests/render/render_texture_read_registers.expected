@@ -1,0 +1,60 @@
+set up rendering: 0x00000000
+U8_R, floats: 25, 1024 pixels
+U8_R, halves: 25, 1024 pixels
+U8_R, bits: 0x00000040, 1024 pixels
+S8_R, floats: 50, 1024 pixels
+S8_R, halves: 50, 1024 pixels
+S8_R, bits: 0x00000040, 1024 pixels
+U16_R, floats: 25, 1024 pixels
+U16_R, bits: 0x00004000, 1024 pixels
+S16_R, floats: 50, 1024 pixels
+S16_R, bits: 0x00004000, 1024 pixels
+F16_R, floats: 25, 1024 pixels
+F16_R, halves: 25, 1024 pixels
+F16_R, bits: 0x00003400, 1024 pixels
+F32_R, floats: 25, 1024 pixels
+F32_R, bits: 0x3E800000, 1024 pixels
+F32M_R, floats: 25, 1024 pixels
+F32M_R, bits: 0x3E800000, 1024 pixels
+X8U24_SD, floats: 25, 1024 pixels
+UBC4_R, floats: 25, 1024 pixels
+UBC4_R, halves: 25, 1024 pixels
+UBC4_R, bits: 0x00000040, 1024 pixels
+SBC4_R, floats: 50, 1024 pixels
+SBC4_R, halves: 50, 1024 pixels
+SBC4_R, bits: 0x00000040, 1024 pixels
+U8U8_GR, floats: 25, then 0x3F400000, 1024 pixels
+U8U8_GR, halves: 25, 1024 pixels
+U8U8_GR, bits: 0x00008040, 1024 pixels
+S8S8_GR, floats: 50, then 0x3F400000, 1024 pixels
+S8S8_GR, halves: 50, 1024 pixels
+S8S8_GR, bits: 0x00003040, 1024 pixels
+U16U16_GR, floats: 25, then 0x3F400000, 1024 pixels
+U16U16_GR, bits: 0x80004000, 1024 pixels
+S16S16_GR, floats: 50, then 0x3F400000, 1024 pixels
+S16S16_GR, bits: 0x30004000, 1024 pixels
+F16F16_GR, floats: 25, then 0x3F400000, 1024 pixels
+F16F16_GR, halves: 25, 1024 pixels
+F16F16_GR, bits: 0x38003400, 1024 pixels
+F32F32_GR, floats: 25, then 0x3F400000, 1024 pixels
+F32F32_GR, bits: 0x3E800000, then 0x3F400000, 1024 pixels
+UBC5_GR, floats: 25, then 0x3F400000, 1024 pixels
+UBC5_GR, halves: 25, 1024 pixels
+UBC5_GR, bits: 0x00008040, 1024 pixels
+SBC5_GR, floats: 50, then 0x3F400000, 1024 pixels
+SBC5_GR, halves: 50, 1024 pixels
+SBC5_GR, bits: 0x00003040, 1024 pixels
+U8_1RRR, floats: 25, then 0x3F400000, 1024 pixels
+U8_1RRR, halves: 25, then 0x3F400000, 1024 pixels
+U8U8_GRGR, floats: 25, then 0x3F400000, 1024 pixels
+U8U8_GRGR, halves: 25, then 0x3F400000, 1024 pixels
+U8U8_GRGR, bits: 0x80408040, 1024 pixels
+UBC4_1RRR, floats: 25, then 0x3F400000, 1024 pixels
+UBC4_1RRR, halves: 25, then 0x3F400000, 1024 pixels
+UBC5_GRGR, floats: 25, then 0x3F400000, 1024 pixels
+UBC5_GRGR, halves: 25, then 0x3F400000, 1024 pixels
+UBC5_GRGR, bits: 0x80408040, 1024 pixels
+U8U8U8U8_ABGR, floats: 25, then 0x3F400000, 1024 pixels
+U8U8U8U8_ABGR, halves: 25, then 0x3F400000, 1024 pixels
+U8U8U8U8_ABGR, bits: 0x30C08040, 1024 pixels
+DONE
