@@ -191,3 +191,7 @@ int sceGxmBeginSceneEx(SceGxmContext *context, unsigned int flags, const SceGxmR
 // Ends the scene of render_begin_surface() and waits until the GPU is done with sceGxmFinish().
 // Returns 0, or the first error of a call since the scene began.
 int render_end_surface(void);
+
+// The same without the wait, with the notifications of the scene or NULL. The GPU has to be done with the scene
+// before render_begin_surface() starts another one, because the scenes share the memory for vertices.
+int render_end_surface_notify(const SceGxmNotification *vertex, const SceGxmNotification *fragment);

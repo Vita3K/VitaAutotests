@@ -575,11 +575,16 @@ int render_begin_surface_load(SceGxmRenderTarget *surface_target, const SceGxmVa
     return result;
 }
 
-int render_end_surface(void) {
-    check(sceGxmEndScene(render_context, NULL, NULL));
-    sceGxmFinish(render_context);
+int render_end_surface_notify(const SceGxmNotification *vertex, const SceGxmNotification *fragment) {
+    check(sceGxmEndScene(render_context, vertex, fragment));
     transform = wvp;
     const int result = render_error;
     render_error = 0;
+    return result;
+}
+
+int render_end_surface(void) {
+    const int result = render_end_surface_notify(NULL, NULL);
+    sceGxmFinish(render_context);
     return result;
 }
