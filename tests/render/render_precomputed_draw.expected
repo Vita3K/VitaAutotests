@@ -1,0 +1,43 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the vertex memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the fragment program: 0x00000000
+make the fragment program that clears: 0x00000000
+make the program that adds: 0x00000000
+make the draws: 0x00000000
+one scene: draw: 0x00000000
+precomputed draw: red and green: 0x4D003C00
+precomputed draw: blue and alpha: 0x51004F80
+normal draw after it: red and green: 0x4D004000
+normal draw after it: blue and alpha: 0x51004F80
+normal draw after it with another stream 0: red and green: 0x4D004000
+normal draw after it with another stream 0: blue and alpha: 0x51004F80
+triangle fan: red and green: 0x4D004400
+triangle fan: blue and alpha: 0x51004F80
+32 bit indices: red and green: 0x4D004500
+32 bit indices: blue and alpha: 0x51004F80
+4 instances: red and green: 0x44004B80
+4 instances: blue and alpha: 0x44004600
+drawn twice: red and green: 0x4D004700
+drawn twice: blue and alpha: 0x51004F80
+drawn twice with another matrix: red and green: 0x4D004700
+drawn twice with another matrix: blue and alpha: 0x51004F80
+added twice: red and green: 0x51004C80
+added twice: blue and alpha: 0x55005380
+before the changes: draw: 0x00000000
+first colors: red and green: 0x4D003C00
+first colors: blue and alpha: 0x51004F80
+first indices: red and green: 0x00003C00
+first indices: blue and alpha: 0x3C000000
+first indices, second cell: red and green: 0x00000000
+first indices, second cell: blue and alpha: 0x00000000
+after the changes: draw: 0x00000000
+other colors: red and green: 0x4D005640
+other colors: blue and alpha: 0x51004F80
+other indices, first cell: red and green: 0x00000000
+other indices, first cell: blue and alpha: 0x00000000
+other indices: red and green: 0x00004000
+other indices: blue and alpha: 0x3C000000
+DONE

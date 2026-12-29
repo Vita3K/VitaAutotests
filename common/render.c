@@ -348,6 +348,10 @@ SceGxmFragmentProgram *render_mask_update_program(int *error) {
     return program;
 }
 
+SceGxmVertexProgram *render_texture_vertex_program(void) {
+    return texture_vertex;
+}
+
 SceGxmVertexProgram *render_value_vertex_program(const SceGxmVertexAttribute *attributes, int attribute_count,
                                                  const SceGxmVertexStream *streams, int stream_count, int *error) {
     SceGxmVertexProgram *program = NULL;

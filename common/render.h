@@ -84,6 +84,10 @@ SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo 
 // It returns NULL and sets *error when the program can't be made.
 SceGxmFragmentProgram *render_mask_update_program(int *error);
 
+// The vertex program of the textured draws, for tests that make them on their own. It takes a render_texture_vertex
+// from stream 0, and the matrix wvp of texture_v from its default uniform buffer.
+SceGxmVertexProgram *render_texture_vertex_program(void);
+
 // Programs that take four values from the attribute aColor to the output registers. A vertex color is limited to 0 to 1
 // on the way, these values are not. The test sets up the attributes and streams of value_v and makes the draws itself.
 // They return NULL and set *error when the program can't be made.
