@@ -1,0 +1,81 @@
+set up rendering: 0x00000000
+allocate the surface memory: 0x00000000
+create the render targets: 0x00000000
+create the color program: 0x00000000
+128x128, viewport 64 64 by 16 -16, all: scene: 0x00000000
+128x128, viewport 64 64 by 16 -16, all: first column: 0x00000028
+128x128, viewport 64 64 by 16 -16, all: last column: 0x00000057
+128x128, viewport 64 64 by 16 -16, all: first row: 0x00000028
+128x128, viewport 64 64 by 16 -16, all: last row: 0x00000057
+128x128, viewport 64 64 by 16 -16, all: pixels missing: 0x00000000
+128x128, viewport 64 64 by 32 -16, all: scene: 0x00000000
+128x128, viewport 64 64 by 32 -16, all: first column: 0x00000010
+128x128, viewport 64 64 by 32 -16, all: last column: 0x0000006F
+128x128, viewport 64 64 by 32 -16, all: first row: 0x00000028
+128x128, viewport 64 64 by 32 -16, all: last row: 0x00000057
+128x128, viewport 64 64 by 32 -16, all: pixels missing: 0x00000000
+128x128, viewport 64 64 by 16 32, all: scene: 0x00000000
+128x128, viewport 64 64 by 16 32, all: first column: 0x00000028
+128x128, viewport 64 64 by 16 32, all: last column: 0x00000057
+128x128, viewport 64 64 by 16 32, all: first row: 0x00000010
+128x128, viewport 64 64 by 16 32, all: last row: 0x0000006F
+128x128, viewport 64 64 by 16 32, all: pixels missing: 0x00000000
+128x128, viewport 40 80 by 16 -16, all: scene: 0x00000000
+128x128, viewport 40 80 by 16 -16, all: first column: 0x00000010
+128x128, viewport 40 80 by 16 -16, all: last column: 0x0000003F
+128x128, viewport 40 80 by 16 -16, all: first row: 0x00000038
+128x128, viewport 40 80 by 16 -16, all: last row: 0x00000067
+128x128, viewport 40 80 by 16 -16, all: pixels missing: 0x00000000
+128x128, viewport 64 64 by 16 -16, side: scene: 0x00000000
+128x128, viewport 64 64 by 16 -16, side: first column: 0x00000052
+128x128, viewport 64 64 by 16 -16, side: last column: 0x00000055
+128x128, viewport 64 64 by 16 -16, side: first row: 0x00000030
+128x128, viewport 64 64 by 16 -16, side: last row: 0x0000004F
+128x128, viewport 64 64 by 16 -16, side: pixels missing: 0x00000000
+128x128, viewport 64 64 by -16 -16, all: scene: 0x00000000
+128x128, viewport 64 64 by -16 -16, all: first column: 0x00000028
+128x128, viewport 64 64 by -16 -16, all: last column: 0x00000057
+128x128, viewport 64 64 by -16 -16, all: first row: 0x00000028
+128x128, viewport 64 64 by -16 -16, all: last row: 0x00000057
+128x128, viewport 64 64 by -16 -16, all: pixels missing: 0x00000000
+128x128, viewport 64 64 by -16 -16, side: scene: 0x00000000
+128x128, viewport 64 64 by -16 -16, side: first column: 0x0000002A
+128x128, viewport 64 64 by -16 -16, side: last column: 0x0000002D
+128x128, viewport 64 64 by -16 -16, side: first row: 0x00000030
+128x128, viewport 64 64 by -16 -16, side: last row: 0x0000004F
+128x128, viewport 64 64 by -16 -16, side: pixels missing: 0x00000000
+128x128, viewport 64 64 by 16 -16, halves: scene: 0x00000000
+128x128, viewport 64 64 by 16 -16, halves: first column: 0x00000030
+128x128, viewport 64 64 by 16 -16, halves: last column: 0x0000004F
+128x128, viewport 64 64 by 16 -16, halves: first row: 0x00000030
+128x128, viewport 64 64 by 16 -16, halves: last row: 0x0000004F
+128x128, viewport 64 64 by 16 -16, halves: pixels missing: 0x00000000
+128x128, viewport 64 64 by 16 -16, halves: color of the first column: 0xFF0000FF
+128x128, viewport 64 64 by 16 -16, halves: color of the last column: 0xFF00FF00
+128x128, viewport 64 64 by -16 -16, halves: scene: 0x00000000
+128x128, viewport 64 64 by -16 -16, halves: first column: 0x00000030
+128x128, viewport 64 64 by -16 -16, halves: last column: 0x0000004F
+128x128, viewport 64 64 by -16 -16, halves: first row: 0x00000030
+128x128, viewport 64 64 by -16 -16, halves: last row: 0x0000004F
+128x128, viewport 64 64 by -16 -16, halves: pixels missing: 0x00000000
+128x128, viewport 64 64 by -16 -16, halves: color of the first column: 0xFF00FF00
+128x128, viewport 64 64 by -16 -16, halves: color of the last column: 0xFF0000FF
+960x544, viewport 480 272 by 128 -128, all: scene: 0x00000000
+960x544, viewport 480 272 by 128 -128, all: first column: 0x00000120
+960x544, viewport 480 272 by 128 -128, all: last column: 0x0000029F
+960x544, viewport 480 272 by 128 -128, all: first row: 0x00000050
+960x544, viewport 480 272 by 128 -128, all: last row: 0x000001CF
+960x544, viewport 480 272 by 128 -128, all: pixels missing: 0x00000000
+960x544, viewport 480 272 by 240 -136, all: scene: 0x00000000
+960x544, viewport 480 272 by 240 -136, all: first column: 0x00000078
+960x544, viewport 480 272 by 240 -136, all: last column: 0x00000347
+960x544, viewport 480 272 by 240 -136, all: first row: 0x00000044
+960x544, viewport 480 272 by 240 -136, all: last row: 0x000001DB
+960x544, viewport 480 272 by 240 -136, all: pixels missing: 0x00000000
+960x544, viewport 200 272 by 64 -64, side: scene: 0x00000000
+960x544, viewport 200 272 by 64 -64, side: first column: 0x00000110
+960x544, viewport 200 272 by 64 -64, side: last column: 0x0000011F
+960x544, viewport 200 272 by 64 -64, side: first row: 0x000000D0
+960x544, viewport 200 272 by 64 -64, side: last row: 0x0000014F
+960x544, viewport 200 272 by 64 -64, side: pixels missing: 0x00000000
+DONE

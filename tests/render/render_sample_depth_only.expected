@@ -1,0 +1,17 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+none, with a program: scenes: 0x00000000
+none, with a program: right pixels: 0x00001000
+none, program disabled: scenes: 0x00000000
+none, program disabled: right pixels: 0x00001000
+2x, with a program: scenes: 0x00000000
+2x, with a program: right pixels: 0x00002000
+2x, program disabled: scenes: 0x00000000
+2x, program disabled: right pixels: 0x00002000
+4x, with a program: scenes: 0x00000000
+4x, with a program: right pixels: 0x00004000
+4x, program disabled: scenes: 0x00000000
+4x, program disabled: right pixels: 0x00004000
+DONE

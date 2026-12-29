@@ -1,0 +1,21 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target that stays: 0x00000000
+create the program: 0x00000000
+color, round 0: pixels: 0x00004000
+color, round 1: pixels: 0x00004000
+color, round 2: pixels: 0x00004000
+color: scenes: 0x00000000
+color, another scene, round 0: pixels: 0x00004000
+color, another scene, round 1: pixels: 0x00004000
+color, another scene, round 2: pixels: 0x00004000
+color, another scene: scenes: 0x00000000
+depth, round 0: pixels: 0x00004000
+depth, round 1: pixels: 0x00004000
+depth, round 2: pixels: 0x00004000
+depth: scenes: 0x00000000
+depth, another scene, round 0: pixels: 0x00004000
+depth, another scene, round 1: pixels: 0x00004000
+depth, another scene, round 2: pixels: 0x00004000
+depth, another scene: scenes: 0x00000000
+DONE

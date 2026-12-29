@@ -29,4 +29,22 @@ half the stride and back: right pixels of the first scene: 0x00000E00
 tiled and back: scenes: 0x00000000
 tiled and back: right pixels: 0x00001000
 tiled and back: right pixels of the first scene: 0x00000E00
+linear, then swizzled: scenes: 0x00000000
+linear, then swizzled: right pixels: 0x00001000
+linear, then swizzled: right pixels of the first scene: 0x00000F00
+swizzled, then tiled: scenes: 0x00000000
+swizzled, then tiled: right pixels: 0x00001000
+swizzled, then tiled: right pixels of the first scene: 0x00000F00
+swizzled, twice the width: scenes: 0x00000000
+swizzled, twice the width: right pixels: 0x00001000
+swizzled, twice the width: right pixels of the first scene: 0x00000F00
+swizzled and back: scenes: 0x00000000
+swizzled and back: right pixels: 0x00001000
+swizzled and back: right pixels of the first scene: 0x00000E00
+swizzled, half the rows: scenes: 0x00000000
+swizzled, half the rows: right pixels: 0x00001000
+swizzled, half the rows: right pixels of the first scene: 0x00000F00
+swizzled, twice the stride: scenes: 0x00000000
+swizzled, twice the stride: right pixels: 0x00001000
+swizzled, twice the stride: right pixels of the first scene: 0x00000F00
 DONE

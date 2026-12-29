@@ -1,0 +1,62 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+linear, no write: scenes: 0x00000000
+linear, no write: right pixels in the first half: 0x00001000
+linear, no write: right pixels in the second half: 0x00001000
+linear, CPU before: scenes: 0x00000000
+linear, CPU before: right pixels in the first half: 0x00001000
+linear, CPU before: right pixels in the second half: 0x00001000
+linear, CPU after: scenes: 0x00000000
+linear, CPU after: right pixels in the first half: 0x00001000
+linear, CPU after: right pixels in the second half: 0x00001000
+linear, scene before: scenes: 0x00000000
+linear, scene before: right pixels in the first half: 0x00001000
+linear, scene before: right pixels in the second half: 0x00001000
+linear, scene after: scenes: 0x00000000
+linear, scene after: right pixels in the first half: 0x00001000
+linear, scene after: right pixels in the second half: 0x00001000
+linear, scene after a read: first pixel after the first scene: 0xFFFF0000
+linear, scene after a read: scenes: 0x00000000
+linear, scene after a read: right pixels in the first half: 0x00001000
+linear, scene after a read: right pixels in the second half: 0x00001000
+tiled, no write: scenes: 0x00000000
+tiled, no write: right pixels in the first half: 0x00001000
+tiled, no write: right pixels in the second half: 0x00001000
+tiled, CPU before: scenes: 0x00000000
+tiled, CPU before: right pixels in the first half: 0x00001000
+tiled, CPU before: right pixels in the second half: 0x00001000
+tiled, CPU after: scenes: 0x00000000
+tiled, CPU after: right pixels in the first half: 0x00001000
+tiled, CPU after: right pixels in the second half: 0x00001000
+tiled, scene before: scenes: 0x00000000
+tiled, scene before: right pixels in the first half: 0x00001000
+tiled, scene before: right pixels in the second half: 0x00001000
+tiled, scene after: scenes: 0x00000000
+tiled, scene after: right pixels in the first half: 0x00001000
+tiled, scene after: right pixels in the second half: 0x00001000
+tiled, scene after a read: first pixel after the first scene: 0xFFFF0000
+tiled, scene after a read: scenes: 0x00000000
+tiled, scene after a read: right pixels in the first half: 0x00001000
+tiled, scene after a read: right pixels in the second half: 0x00001000
+swizzled, no write: scenes: 0x00000000
+swizzled, no write: right pixels in the first half: 0x00001000
+swizzled, no write: right pixels in the second half: 0x00001000
+swizzled, CPU before: scenes: 0x00000000
+swizzled, CPU before: right pixels in the first half: 0x00001000
+swizzled, CPU before: right pixels in the second half: 0x00001000
+swizzled, CPU after: scenes: 0x00000000
+swizzled, CPU after: right pixels in the first half: 0x00001000
+swizzled, CPU after: right pixels in the second half: 0x00001000
+swizzled, scene before: scenes: 0x00000000
+swizzled, scene before: right pixels in the first half: 0x00001000
+swizzled, scene before: right pixels in the second half: 0x00001000
+swizzled, scene after: scenes: 0x00000000
+swizzled, scene after: right pixels in the first half: 0x00001000
+swizzled, scene after: right pixels in the second half: 0x00001000
+swizzled, scene after a read: first pixel after the first scene: 0xFFFF0000
+swizzled, scene after a read: scenes: 0x00000000
+swizzled, scene after a read: right pixels in the first half: 0x00001000
+swizzled, scene after a read: right pixels in the second half: 0x00001000
+DONE
