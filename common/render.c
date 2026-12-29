@@ -28,6 +28,7 @@ static int back;
 static SceGxmDepthStencilSurface depth_surface;
 static SceGxmShaderPatcher *patcher;
 static SceGxmShaderPatcherId clear_v_id, clear_f_id, color_v_id, color_f_id, texture_v_id, texture_f_id, discard_f_id;
+static SceGxmShaderPatcherId value_v_id, value_f_id;
 static SceGxmVertexProgram *clear_vertex, *color_vertex, *texture_vertex;
 static SceGxmFragmentProgram *clear_fragment;
 static const SceGxmProgramParameter *clear_color_param, *color_wvp_param, *texture_wvp_param;
@@ -229,6 +230,8 @@ int render_init(void) {
     STEP("register texture_v", register_program(texture_v_gxp, &texture_v_id));
     STEP("register texture_f", register_program(texture_f_gxp, &texture_f_id));
     STEP("register discard_f", register_program(discard_f_gxp, &discard_f_id));
+    STEP("register value_v", register_program(value_v_gxp, &value_v_id));
+    STEP("register value_f", register_program(value_f_gxp, &value_f_id));
 
     SceGxmVertexAttribute attrs[2];
     SceGxmVertexStream stream = { 0, SCE_GXM_INDEX_SOURCE_INDEX_16BIT };
@@ -337,6 +340,19 @@ SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *b
 SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo *blend,
                                                           SceGxmMultisampleMode multisample, int *error) {
     return fragment_program(discard_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, multisample, error);
+}
+
+SceGxmVertexProgram *render_value_vertex_program(const SceGxmVertexAttribute *attributes, int attribute_count,
+                                                 const SceGxmVertexStream *streams, int stream_count, int *error) {
+    SceGxmVertexProgram *program = NULL;
+    *error = sceGxmShaderPatcherCreateVertexProgram(patcher, value_v_id, attributes, attribute_count, streams,
+                                                    stream_count, &program);
+    return program;
+}
+
+SceGxmFragmentProgram *render_value_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                   int *error) {
+    return fragment_program(value_f_id, value_v_gxp, blend, output, SCE_GXM_MULTISAMPLE_NONE, error);
 }
 
 void *render_texture_memory(unsigned int size) {
