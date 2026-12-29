@@ -1279,6 +1279,7 @@ vita_test(render_surface_cpu_fill_unread render/render_surface_cpu_fill_unread.c
 vita_test(render_surface_unread_writers render/render_surface_unread_writers.c)
 vita_test(render_surface_freed_memory render/render_surface_freed_memory.c)
 vita_test(render_surface_files render/render_surface_files.c)
+vita_test(render_surface_few_pixels render/render_surface_few_pixels.c)
 vita_test(render_blend_quantization render/render_blend_quantization.c)
 vita_test(render_texture_layouts render/render_texture_layouts.c)
 vita_test(render_texture_large render/render_texture_large.c)

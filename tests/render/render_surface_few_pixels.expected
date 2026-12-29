@@ -1,0 +1,70 @@
+1x1: 1 pixels drawn, 63 around it grey, 4096 of 4096 sampled
+2x1: 2 pixels drawn, 62 around it grey, 4096 of 4096 sampled
+1x2: 2 pixels drawn, 62 around it grey, 4096 of 4096 sampled
+3x1: 3 pixels drawn, 61 around it grey, 4096 of 4096 sampled
+1x3: 3 pixels drawn, 61 around it grey, 4096 of 4096 sampled
+3x3: 9 pixels drawn, 55 around it grey, 4096 of 4096 sampled
+5x2: 10 pixels drawn, 54 around it grey, 4096 of 4096 sampled
+2x5: 10 pixels drawn, 54 around it grey, 4096 of 4096 sampled
+7x7: 49 pixels drawn, 15 around it grey, 4096 of 4096 sampled
+averages, 1x1 (0, 0): 0xFF409060
+averages, 2x2 (0, 0): 0xFF407020
+averages, 2x2 (1, 0): 0xFF4070A0
+averages, 2x2 (0, 1): 0xFF40B020
+averages, 2x2 (1, 1): 0xFF40B0A0
+averages, 4x4 (0, 0): 0xFF406020
+averages, 4x4 (3, 0): 0xFF4060A0
+averages, 4x4 (0, 3): 0xFF40C020
+averages, 4x4 (3, 3): 0xFF40C0A0
+averages, 8x8 (0, 0): 0xFF406020
+averages, 8x8 (7, 0): 0xFF4060A0
+averages, 8x8 (0, 7): 0xFF40C020
+averages, 8x8 (7, 7): 0xFF40C0A0
+averages, point filter, 64 pixels: 0xFF409060
+averages, linear filter, 64 pixels: 0xFF409060
+averages in one target, 1x1 (0, 0): 0xFF409060
+averages in one target, 2x2 (0, 0): 0xFF407020
+averages in one target, 2x2 (1, 0): 0xFF4070A0
+averages in one target, 2x2 (0, 1): 0xFF40B020
+averages in one target, 2x2 (1, 1): 0xFF40B0A0
+averages in one target, 4x4 (0, 0): 0xFF406020
+averages in one target, 4x4 (3, 0): 0xFF4060A0
+averages in one target, 4x4 (0, 3): 0xFF40C020
+averages in one target, 4x4 (3, 3): 0xFF40C0A0
+averages in one target, 8x8 (0, 0): 0xFF406020
+averages in one target, 8x8 (7, 0): 0xFF4060A0
+averages in one target, 8x8 (0, 7): 0xFF40C020
+averages in one target, 8x8 (7, 7): 0xFF40C0A0
+averages in one target, point filter, 64 pixels: 0xFF409060
+averages in one target, linear filter, 64 pixels: 0xFF409060
+averages of half floats, 1x1 (0, 0): 0x41003E00 0x3C003800
+averages of half floats, 2x2 (0, 0): 0x3E003800 0x3C003800
+averages of half floats, 2x2 (1, 0): 0x3E004100 0x3C003800
+averages of half floats, 2x2 (0, 1): 0x43003800 0x3C003800
+averages of half floats, 2x2 (1, 1): 0x43004100 0x3C003800
+averages of half floats, 4x4 (0, 0): 0x3C003800 0x3C003800
+averages of half floats, 4x4 (3, 0): 0x3C004100 0x3C003800
+averages of half floats, 4x4 (0, 3): 0x44003800 0x3C003800
+averages of half floats, 4x4 (3, 3): 0x44004100 0x3C003800
+averages of half floats, 8x8 (0, 0): 0x3C003800 0x3C003800
+averages of half floats, 8x8 (7, 0): 0x3C004100 0x3C003800
+averages of half floats, 8x8 (0, 7): 0x44003800 0x3C003800
+averages of half floats, 8x8 (7, 7): 0x44004100 0x3C003800
+averages of half floats, point filter, 64 pixels: 0x41003E00 0x3C003800
+averages of half floats, linear filter, 64 pixels: 0x41003E00 0x3C003800
+averages of half floats in one target, 1x1 (0, 0): 0x41003E00 0x3C003800
+averages of half floats in one target, 2x2 (0, 0): 0x3E003800 0x3C003800
+averages of half floats in one target, 2x2 (1, 0): 0x3E004100 0x3C003800
+averages of half floats in one target, 2x2 (0, 1): 0x43003800 0x3C003800
+averages of half floats in one target, 2x2 (1, 1): 0x43004100 0x3C003800
+averages of half floats in one target, 4x4 (0, 0): 0x3C003800 0x3C003800
+averages of half floats in one target, 4x4 (3, 0): 0x3C004100 0x3C003800
+averages of half floats in one target, 4x4 (0, 3): 0x44003800 0x3C003800
+averages of half floats in one target, 4x4 (3, 3): 0x44004100 0x3C003800
+averages of half floats in one target, 8x8 (0, 0): 0x3C003800 0x3C003800
+averages of half floats in one target, 8x8 (7, 0): 0x3C004100 0x3C003800
+averages of half floats in one target, 8x8 (0, 7): 0x44003800 0x3C003800
+averages of half floats in one target, 8x8 (7, 7): 0x44004100 0x3C003800
+averages of half floats in one target, point filter, 64 pixels: 0x41003E00 0x3C003800
+averages of half floats in one target, linear filter, 64 pixels: 0x41003E00 0x3C003800
+DONE
