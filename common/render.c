@@ -365,6 +365,15 @@ SceGxmFragmentProgram *render_value_program_output(const SceGxmBlendInfo *blend,
     return fragment_program(value_f_id, value_v_gxp, blend, output, SCE_GXM_MULTISAMPLE_NONE, error);
 }
 
+SceGxmFragmentProgram *render_value_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
+                                                 int *error) {
+    SceGxmShaderPatcherId id;
+    *error = register_program(fragment, &id);
+    if (*error < 0)
+        return NULL;
+    return fragment_program(id, value_v_gxp, NULL, output, SCE_GXM_MULTISAMPLE_NONE, error);
+}
+
 void *render_texture_memory(unsigned int size) {
     size = (size + 255) & ~255u;
     if (texture_mem == NULL || texture_used + size > TEXTURE_MEM_SIZE) {

@@ -1,0 +1,250 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the texture memory: 0x00000000
+make the fragment program: 0x00000000
+make the render target: 0x00000000
+make the surface: 0x00000000
+CSC0: draw: 0x00000000
+CSC0: pixels that differ from the middle of their block: 0x00000000
+CSC0: Y 16, U 128, V 128: 0xFF000000
+CSC0: Y 235, U 128, V 128: 0xFFFEFEFE
+CSC0: Y 0, U 128, V 128: 0xFF000000
+CSC0: Y 255, U 128, V 128: 0xFFFFFFFF
+CSC0: Y 126, U 128, V 128: 0xFF7F7F7F
+CSC0: Y 81, U 90, V 240: 0xFF0000FE
+CSC0: Y 145, U 54, V 34: 0xFF00FF00
+CSC0: Y 41, U 240, V 110: 0xFFFE0000
+CSC0: Y 210, U 16, V 146: 0xFF00FFFE
+CSC0: Y 170, U 166, V 16: 0xFFFFFF00
+CSC0: Y 106, U 202, V 222: 0xFFFD00FE
+CSC0: Y 128, U 16, V 128: 0xFF00AE82
+CSC0: Y 128, U 240, V 128: 0xFFFF5682
+CSC0: Y 128, U 128, V 16: 0xFF82DD00
+CSC0: Y 128, U 128, V 240: 0xFF8227FF
+CSC0: Y 128, U 0, V 255: 0xFF004DFF
+CSC0: Y 128, U 255, V 0: 0xFFFFB800
+CSC0: Y 235, U 240, V 240: 0xFFFF77FF
+CSC0: Y 16, U 16, V 16: 0xFF008600
+CSC0: Y 17, U 129, V 127: 0xFF030100
+CSC0: Y 18, U 127, V 129: 0xFF000103
+CSC0: Y 100, U 120, V 140: 0xFF515B74
+CSC0: Y 60, U 140, V 120: 0xFF4B3426
+CSC0: Y 200, U 110, V 150: 0xFFB1CBF9
+CSC0: Y 50, U 100, V 200: 0xFF00009A
+CSC0: Y 90, U 200, V 100: 0xFFE75029
+CSC0: Y 180, U 60, V 90: 0xFF35F882
+CSC0: Y 220, U 90, V 60: 0xFFA0FF80
+CSC0: Y 30, U 150, V 170: 0xFF3C0053
+CSC0: Y 150, U 180, V 180: 0xFFFF5DEE
+CSC0: Y 110, U 30, V 220: 0xFF0049FF
+CSC0: Y 75, U 75, V 75: 0xFF008400
+CSC1: draw: 0x00000000
+CSC1: pixels that differ from the middle of their block: 0x00000000
+CSC1: Y 16, U 128, V 128: 0xFF000000
+CSC1: Y 235, U 128, V 128: 0xFFFFFFFF
+CSC1: Y 0, U 128, V 128: 0xFF000000
+CSC1: Y 255, U 128, V 128: 0xFFFFFFFF
+CSC1: Y 126, U 128, V 128: 0xFF808080
+CSC1: Y 81, U 90, V 240: 0xFF0018FF
+CSC1: Y 145, U 54, V 34: 0xFF00D800
+CSC1: Y 41, U 240, V 110: 0xFFFF0E00
+CSC1: Y 210, U 16, V 146: 0xFF00F0FF
+CSC1: Y 170, U 166, V 16: 0xFFFFE700
+CSC1: Y 106, U 202, V 222: 0xFFFF27FF
+CSC1: Y 128, U 16, V 128: 0xFF009A82
+CSC1: Y 128, U 240, V 128: 0xFFFF6A82
+CSC1: Y 128, U 128, V 16: 0xFF82BE00
+CSC1: Y 128, U 128, V 240: 0xFF8246FF
+CSC1: Y 128, U 0, V 255: 0xFF005AFF
+CSC1: Y 128, U 255, V 0: 0xFFFFAB00
+CSC1: Y 235, U 240, V 240: 0xFFFFABFF
+CSC1: Y 16, U 16, V 16: 0xFF005300
+CSC1: Y 17, U 129, V 127: 0xFF030100
+CSC1: Y 18, U 127, V 129: 0xFF000204
+CSC1: Y 100, U 120, V 140: 0xFF515D77
+CSC1: Y 60, U 140, V 120: 0xFF4C3525
+CSC1: Y 200, U 110, V 150: 0xFFB0CEFD
+CSC1: Y 50, U 100, V 200: 0xFF0007A8
+CSC1: Y 90, U 200, V 100: 0xFFEE5524
+CSC1: Y 180, U 60, V 90: 0xFF2FE17A
+CSC1: Y 220, U 90, V 60: 0xFF9DFF73
+CSC1: Y 30, U 150, V 170: 0xFF3E005B
+CSC1: Y 150, U 180, V 180: 0xFFFF75F9
+CSC1: Y 110, U 30, V 220: 0xFF0051FF
+CSC1: Y 75, U 75, V 75: 0xFF006C00
+YVU420P2_CSC0: draw: 0x00000000
+YVU420P2_CSC0: pixels that differ from the middle of their block: 0x00000000
+YVU420P2_CSC0: blocks with another color than YVU420P2: 0x00000000
+YVU420P2_CSC1: draw: 0x00000000
+YVU420P2_CSC1: pixels that differ from the middle of their block: 0x00000000
+YVU420P2_CSC1: blocks with another color than YVU420P2: 0x00000000
+YVU420P2_CSC0, 40x24: draw: 0x00000000
+YVU420P2_CSC0, 40x24: pixels that differ from the middle of their block: 0x00000000
+YVU420P2_CSC0, 40x24: blocks with another color than YVU420P2: 0x00000000
+YVU420P2_CSC0, 44x24, 1 mipmap: draw: 0x00000000
+YVU420P2_CSC0, 44x24, 1 mipmap: pixels that differ from the middle of their block: 0x00000000
+YVU420P2_CSC0, 44x24, 1 mipmap: blocks with another color than YVU420P2: 0x00000000
+YVU420P2_CSC0, 40x24, 1 mipmap: draw: 0x00000000
+YVU420P2_CSC0, 40x24, 1 mipmap: pixels that differ from the middle of their block: 0x00000000
+YVU420P2_CSC0, 40x24, 1 mipmap: blocks with another color than YVU420P2: 0x00000000
+YVU420P2_CSC0, 80x48, second level: draw: 0x00000000
+YVU420P2_CSC0, 80x48, second level: pixels that differ from the middle of their block: 0x00000000
+YVU420P2_CSC0, 80x48, second level: blocks with another color than YVU420P2: 0x00000000
+YVU420P2_CSC0, 32x64, third level: draw: 0x00000000
+YVU420P2_CSC0, 32x64, third level: pixels that differ from the middle of their block: 0x00000000
+YVU420P2_CSC0, 32x64, third level: blocks with another color than YVU420P2: 0x00000000
+YUV420P2_CSC0: draw: 0x00000000
+YUV420P2_CSC0: pixels that differ from the middle of their block: 0x00000000
+YUV420P2_CSC0: blocks with another color than YVU420P2: 0x00000000
+YUV420P2_CSC1: draw: 0x00000000
+YUV420P2_CSC1: pixels that differ from the middle of their block: 0x00000000
+YUV420P2_CSC1: blocks with another color than YVU420P2: 0x00000000
+YUV420P2_CSC0, 40x24: draw: 0x00000000
+YUV420P2_CSC0, 40x24: pixels that differ from the middle of their block: 0x00000000
+YUV420P2_CSC0, 40x24: blocks with another color than YVU420P2: 0x00000000
+YUV420P2_CSC0, 44x24, 1 mipmap: draw: 0x00000000
+YUV420P2_CSC0, 44x24, 1 mipmap: pixels that differ from the middle of their block: 0x00000000
+YUV420P2_CSC0, 44x24, 1 mipmap: blocks with another color than YVU420P2: 0x00000000
+YUV420P2_CSC0, 40x24, 1 mipmap: draw: 0x00000000
+YUV420P2_CSC0, 40x24, 1 mipmap: pixels that differ from the middle of their block: 0x00000000
+YUV420P2_CSC0, 40x24, 1 mipmap: blocks with another color than YVU420P2: 0x00000000
+YUV420P2_CSC0, 80x48, second level: draw: 0x00000000
+YUV420P2_CSC0, 80x48, second level: pixels that differ from the middle of their block: 0x00000000
+YUV420P2_CSC0, 80x48, second level: blocks with another color than YVU420P2: 0x00000000
+YUV420P2_CSC0, 32x64, third level: draw: 0x00000000
+YUV420P2_CSC0, 32x64, third level: pixels that differ from the middle of their block: 0x00000000
+YUV420P2_CSC0, 32x64, third level: blocks with another color than YVU420P2: 0x00000000
+YUV420P3_CSC0: draw: 0x00000000
+YUV420P3_CSC0: pixels that differ from the middle of their block: 0x00000000
+YUV420P3_CSC0: blocks with another color than YVU420P2: 0x00000000
+YUV420P3_CSC1: draw: 0x00000000
+YUV420P3_CSC1: pixels that differ from the middle of their block: 0x00000000
+YUV420P3_CSC1: blocks with another color than YVU420P2: 0x00000000
+YUV420P3_CSC0, 44x24, 1 mipmap: draw: 0x00000000
+YUV420P3_CSC0, 44x24, 1 mipmap: pixels that differ from the middle of their block: 0x00000000
+YUV420P3_CSC0, 44x24, 1 mipmap: blocks with another color than YVU420P2: 0x00000000
+YUV420P3_CSC0, 40x24, 1 mipmap: draw: 0x00000000
+YUV420P3_CSC0, 40x24, 1 mipmap: pixels that differ from the middle of their block: 0x00000000
+YUV420P3_CSC0, 40x24, 1 mipmap: blocks with another color than YVU420P2: 0x00000000
+YUV420P3_CSC0, 80x48, second level: draw: 0x00000000
+YUV420P3_CSC0, 80x48, second level: pixels that differ from the middle of their block: 0x00000000
+YUV420P3_CSC0, 80x48, second level: blocks with another color than YVU420P2: 0x00000000
+YUV420P3_CSC0, 32x64, third level: draw: 0x00000000
+YUV420P3_CSC0, 32x64, third level: pixels that differ from the middle of their block: 0x00000000
+YUV420P3_CSC0, 32x64, third level: blocks with another color than YVU420P2: 0x00000000
+YVU420P3_CSC0: draw: 0x00000000
+YVU420P3_CSC0: pixels that differ from the middle of their block: 0x00000000
+YVU420P3_CSC0: blocks with another color than YVU420P2: 0x00000000
+YVU420P3_CSC1: draw: 0x00000000
+YVU420P3_CSC1: pixels that differ from the middle of their block: 0x00000000
+YVU420P3_CSC1: blocks with another color than YVU420P2: 0x00000000
+YVU420P3_CSC0, 44x24, 1 mipmap: draw: 0x00000000
+YVU420P3_CSC0, 44x24, 1 mipmap: pixels that differ from the middle of their block: 0x00000000
+YVU420P3_CSC0, 44x24, 1 mipmap: blocks with another color than YVU420P2: 0x00000000
+YVU420P3_CSC0, 40x24, 1 mipmap: draw: 0x00000000
+YVU420P3_CSC0, 40x24, 1 mipmap: pixels that differ from the middle of their block: 0x00000000
+YVU420P3_CSC0, 40x24, 1 mipmap: blocks with another color than YVU420P2: 0x00000000
+YVU420P3_CSC0, 80x48, second level: draw: 0x00000000
+YVU420P3_CSC0, 80x48, second level: pixels that differ from the middle of their block: 0x00000000
+YVU420P3_CSC0, 80x48, second level: blocks with another color than YVU420P2: 0x00000000
+YVU420P3_CSC0, 32x64, third level: draw: 0x00000000
+YVU420P3_CSC0, 32x64, third level: pixels that differ from the middle of their block: 0x00000000
+YVU420P3_CSC0, 32x64, third level: blocks with another color than YVU420P2: 0x00000000
+YUYV422_CSC0: draw: 0x00000000
+YUYV422_CSC0: pixels that differ from the middle of their block: 0x00000000
+YUYV422_CSC0: blocks with another color than YVU420P2: 0x00000000
+YUYV422_CSC1: draw: 0x00000000
+YUYV422_CSC1: pixels that differ from the middle of their block: 0x00000000
+YUYV422_CSC1: blocks with another color than YVU420P2: 0x00000000
+YVYU422_CSC0: draw: 0x00000000
+YVYU422_CSC0: pixels that differ from the middle of their block: 0x00000000
+YVYU422_CSC0: blocks with another color than YVU420P2: 0x00000000
+YVYU422_CSC1: draw: 0x00000000
+YVYU422_CSC1: pixels that differ from the middle of their block: 0x00000000
+YVYU422_CSC1: blocks with another color than YVU420P2: 0x00000000
+UYVY422_CSC0: draw: 0x00000000
+UYVY422_CSC0: pixels that differ from the middle of their block: 0x00000000
+UYVY422_CSC0: blocks with another color than YVU420P2: 0x00000000
+UYVY422_CSC1: draw: 0x00000000
+UYVY422_CSC1: pixels that differ from the middle of their block: 0x00000000
+UYVY422_CSC1: blocks with another color than YVU420P2: 0x00000000
+VYUY422_CSC0: draw: 0x00000000
+VYUY422_CSC0: pixels that differ from the middle of their block: 0x00000000
+VYUY422_CSC0: blocks with another color than YVU420P2: 0x00000000
+VYUY422_CSC1: draw: 0x00000000
+VYUY422_CSC1: pixels that differ from the middle of their block: 0x00000000
+VYUY422_CSC1: blocks with another color than YVU420P2: 0x00000000
+YUYV422_CSC0 with a stride: draw: 0x00000000
+YUYV422_CSC0 with a stride: pixels that differ from the middle of their block: 0x00000000
+YUYV422_CSC0 with a stride: blocks with another color than YVU420P2: 0x00000000
+set CSC0 to BT.601 full range: 0x00000000
+set CSC1 to BT.709 full range: 0x00000000
+CSC0, BT.601 full range: draw: 0x00000000
+CSC0, BT.601 full range: pixels that differ from the middle of their block: 0x00000000
+CSC0, BT.601 full range: Y 16, U 128, V 128: 0xFF0F1010
+CSC0, BT.601 full range: Y 235, U 128, V 128: 0xFFEAEBEB
+CSC0, BT.601 full range: Y 0, U 128, V 128: 0xFF000000
+CSC0, BT.601 full range: Y 255, U 128, V 128: 0xFFFEFFFF
+CSC0, BT.601 full range: Y 126, U 128, V 128: 0xFF7D7E7E
+CSC0, BT.601 full range: Y 81, U 90, V 240: 0xFF0D0EEE
+CSC0, BT.601 full range: Y 145, U 54, V 34: 0xFF0DED0D
+CSC0, BT.601 full range: Y 41, U 240, V 110: 0xFFEF0F0F
+CSC0, BT.601 full range: Y 210, U 16, V 146: 0xFF0BEBEB
+CSC0, BT.601 full range: Y 170, U 166, V 16: 0xFFEDED0C
+CSC0, BT.601 full range: Y 106, U 202, V 222: 0xFFEC0DED
+CSC0, BT.601 full range: Y 128, U 16, V 128: 0xFF00A680
+CSC0, BT.601 full range: Y 128, U 240, V 128: 0xFFFF5980
+CSC0, BT.601 full range: Y 128, U 128, V 16: 0xFF7FD000
+CSC0, BT.601 full range: Y 128, U 128, V 240: 0xFF7F2FFF
+CSC0, BT.601 full range: Y 128, U 0, V 255: 0xFF0051FF
+CSC0, BT.601 full range: Y 128, U 255, V 0: 0xFFFFAF00
+CSC0, BT.601 full range: Y 235, U 240, V 240: 0xFFFF74FF
+CSC0, BT.601 full range: Y 16, U 16, V 16: 0xFF008600
+CSC0, BT.601 full range: Y 17, U 129, V 127: 0xFF12110F
+CSC0, BT.601 full range: Y 18, U 127, V 129: 0xFF0F1113
+CSC0, BT.601 full range: Y 100, U 120, V 140: 0xFF555E74
+CSC0, BT.601 full range: Y 60, U 140, V 120: 0xFF513D30
+CSC0, BT.601 full range: Y 200, U 110, V 150: 0xFFA7BEE6
+CSC0, BT.601 full range: Y 50, U 100, V 200: 0xFF000896
+CSC0, BT.601 full range: Y 90, U 200, V 100: 0xFFD95532
+CSC0, BT.601 full range: Y 180, U 60, V 90: 0xFF3BE67E
+CSC0, BT.601 full range: Y 220, U 90, V 60: 0xFF98FF7C
+CSC0, BT.601 full range: Y 30, U 150, V 170: 0xFF440058
+CSC0, BT.601 full range: Y 150, U 180, V 180: 0xFFF15EDE
+CSC0, BT.601 full range: Y 110, U 30, V 220: 0xFF004DEF
+CSC0, BT.601 full range: Y 75, U 75, V 75: 0xFF008300
+CSC1, BT.709 full range: draw: 0x00000000
+CSC1, BT.709 full range: pixels that differ from the middle of their block: 0x00000000
+CSC1, BT.709 full range: Y 16, U 128, V 128: 0xFF101010
+CSC1, BT.709 full range: Y 235, U 128, V 128: 0xFFEBEBEB
+CSC1, BT.709 full range: Y 0, U 128, V 128: 0xFF000000
+CSC1, BT.709 full range: Y 255, U 128, V 128: 0xFFFFFFFF
+CSC1, BT.709 full range: Y 126, U 128, V 128: 0xFF7E7E7E
+CSC1, BT.709 full range: Y 81, U 90, V 240: 0xFF0A23FF
+CSC1, BT.709 full range: Y 145, U 54, V 34: 0xFF07CA00
+CSC1, BT.709 full range: Y 41, U 240, V 110: 0xFFF81C0C
+CSC1, BT.709 full range: Y 210, U 16, V 146: 0xFF02DEEE
+CSC1, BT.709 full range: Y 170, U 166, V 16: 0xFFF0D700
+CSC1, BT.709 full range: Y 106, U 202, V 222: 0xFFF330FD
+CSC1, BT.709 full range: Y 128, U 16, V 128: 0xFF009580
+CSC1, BT.709 full range: Y 128, U 240, V 128: 0xFFFF6B80
+CSC1, BT.709 full range: Y 128, U 128, V 16: 0xFF80B400
+CSC1, BT.709 full range: Y 128, U 128, V 240: 0xFF804BFF
+CSC1, BT.709 full range: Y 128, U 0, V 255: 0xFF005CFF
+CSC1, BT.709 full range: Y 128, U 255, V 0: 0xFFFFA400
+CSC1, BT.709 full range: Y 235, U 240, V 240: 0xFFFFA1FF
+CSC1, BT.709 full range: Y 16, U 16, V 16: 0xFF005900
+CSC1, BT.709 full range: Y 17, U 129, V 127: 0xFF12110F
+CSC1, BT.709 full range: Y 18, U 127, V 129: 0xFF101113
+CSC1, BT.709 full range: Y 100, U 120, V 140: 0xFF555F76
+CSC1, BT.709 full range: Y 60, U 140, V 120: 0xFF523D2F
+CSC1, BT.709 full range: Y 200, U 110, V 150: 0xFFA6C1EA
+CSC1, BT.709 full range: Y 50, U 100, V 200: 0xFF0015A3
+CSC1, BT.709 full range: Y 90, U 200, V 100: 0xFFDF592D
+CSC1, BT.709 full range: Y 180, U 60, V 90: 0xFF35D278
+CSC1, BT.709 full range: Y 220, U 90, V 60: 0xFF95FF70
+CSC1, BT.709 full range: Y 30, U 150, V 170: 0xFF460660
+CSC1, BT.709 full range: Y 150, U 180, V 180: 0xFFF673E7
+CSC1, BT.709 full range: Y 110, U 30, V 220: 0xFF0055FE
+CSC1, BT.709 full range: Y 75, U 75, V 75: 0xFF006D00
+DONE

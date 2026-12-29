@@ -96,6 +96,11 @@ SceGxmVertexProgram *render_value_vertex_program(const SceGxmVertexAttribute *at
 SceGxmFragmentProgram *render_value_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
                                                    int *error);
 
+// A program that draws with fragment, a program for the vertex program above, which gives it the four values as texture
+// coordinate 0. fragment has to stay in memory. It returns NULL and sets *error when the program can't be made.
+SceGxmFragmentProgram *render_value_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
+                                                 int *error);
+
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
 
