@@ -1,0 +1,16 @@
+set up rendering: 0x00000000
+filled, edges 7: top 1, slope 0, left 1, inside 1
+filled, edges 0: top 1, slope 0, left 1, inside 1
+filled, 32 bit indices, edges 7: top 1, slope 0, left 1, inside 1
+two filled, edges 1: top 1, slope 0, left 1, inside 1, second: bottom 0, slope 1, right 0, inside 1
+lines, edges 0: top 0, slope 0, left 0, inside 0
+lines, edges 1: top 1, slope 0, left 0, inside 0
+lines, edges 2: top 0, slope 1, left 0, inside 0
+lines, edges 3: top 1, slope 1, left 0, inside 0
+lines, edges 4: top 0, slope 0, left 1, inside 0
+lines, edges 5: top 1, slope 0, left 1, inside 0
+lines, edges 6: top 0, slope 1, left 1, inside 0
+lines, edges 7: top 1, slope 1, left 1, inside 0
+lines, 32 bit indices, edges 2: top 0, slope 1, left 0, inside 0
+two with lines, edges 4: top 0, slope 0, left 1, inside 0, second: bottom 1, slope 1, right 1, inside 0
+DONE
