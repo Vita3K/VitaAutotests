@@ -1,0 +1,52 @@
+set up rendering: 0x00000000
+whole, size 100 at 3250 3250: columns 32 to 32, rows 32 to 32, 1 pixels
+whole, size 200 at 3200 3200: columns 31 to 32, rows 31 to 32, 4 pixels
+whole, size 300 at 3250 3250: columns 31 to 33, rows 31 to 33, 9 pixels
+whole, size 400 at 3200 3200: columns 30 to 33, rows 30 to 33, 16 pixels
+whole, size 800 at 3200 3200: columns 28 to 35, rows 28 to 35, 64 pixels
+whole, size 3100 at 3250 3250: columns 17 to 47, rows 17 to 47, 961 pixels
+fraction, size 150 at 3250 3250: columns 32 to 32, rows 32 to 32, 1 pixels
+fraction, size 250 at 3250 3250: columns 31 to 33, rows 31 to 33, 9 pixels
+fraction, size 325 at 3225 3225: columns 31 to 33, rows 31 to 33, 9 pixels
+fraction, size 550 at 3200 3200: columns 29 to 34, rows 29 to 34, 36 pixels
+below a pixel, size 75 at 3250 3250: columns 32 to 32, rows 32 to 32, 1 pixels
+below a pixel, size 75 at 3210 3210: nothing
+below a pixel, size 25 at 3250 3250: columns 32 to 32, rows 32 to 32, 1 pixels
+below a pixel, size 25 at 3210 3210: nothing
+none, size 0 at 3250 3250: nothing
+none, size 0 at 3210 3210: nothing
+edges in the middle of pixels, size 100 at 3200 3200: columns 31 to 31, rows 31 to 31, 1 pixels
+edges in the middle of pixels, size 300 at 3200 3200: columns 30 to 32, rows 30 to 32, 9 pixels
+over the left edge, size 1600 at 200 3200: columns 0 to 9, rows 24 to 39, 160 pixels
+over the right edge, size 1600 at 6200 3200: columns 54 to 63, rows 24 to 39, 160 pixels
+over the top edge, size 1600 at 3200 200: columns 24 to 39, rows 0 to 9, 160 pixels
+over the bottom edge, size 1600 at 3200 6200: columns 24 to 39, rows 54 to 63, 160 pixels
+middle left of the surface, size 1600 at -200 3200: columns 0 to 5, rows 24 to 39, 96 pixels
+middle right of the surface, size 1600 at 6600 3200: columns 58 to 63, rows 24 to 39, 96 pixels
+middle above the surface, size 1600 at 3200 -200: columns 24 to 39, rows 0 to 5, 96 pixels
+middle below the surface, size 1600 at 3200 6600: columns 24 to 39, rows 58 to 63, 96 pixels
+cull clockwise, size 400 at 3200 3200: columns 30 to 33, rows 30 to 33, 16 pixels, 205 205 205 205
+cull counterclockwise, size 400 at 3200 3200: columns 30 to 33, rows 30 to 33, 16 pixels, 205 205 205 205
+two in a draw, the first one, size 300 at 1050 1050: columns 9 to 44, rows 9 to 44, 90 pixels, 205 000 000 205
+corners of a triangle, the first one, size 900 at 1650 1650: columns 14 to 50, rows 14 to 50, 75 pixels, 205 205 205 000
+multisampled, size 100 at 3250 3250: columns 64 to 65, rows 64 to 65, 4 pixels, 205 205 205 205
+multisampled, size 400 at 3200 3200: columns 60 to 67, rows 60 to 67, 64 pixels, 205 205 205 205
+multisampled, size 500 at 3250 3250: columns 60 to 69, rows 60 to 69, 100 pixels, 205 205 205 205
+multisampled, size 1600 at 200 6200: columns 0 to 19, rows 108 to 127, 400 pixels, 205 205 205 205
+sprite 01UV, whole, size 800 at 3200 3200: columns 28 to 35, rows 28 to 35, 64 pixels, 000 007 700 707
+sprite 01UV, whole, size 1600 at 3200 3200: columns 24 to 39, rows 24 to 39, 256 pixels, 000 007 700 707
+sprite 01UV, a quarter of a pixel further, size 800 at 3225 3225: columns 28 to 35, rows 28 to 35, 64 pixels, 000 007 700 707
+sprite 01UV, over the top left corner, size 1600 at 200 200: columns 0 to 9, rows 0 to 9, 100 pixels, 303 307 703 707
+sprite 01UV, over the bottom right corner, size 1600 at 6200 6200: columns 54 to 63, rows 54 to 63, 100 pixels, 000 004 400 404
+values of whole, size 800 at 3200 3200: columns 28 to 35, rows 28 to 35, 64 pixels, 1010 10ef ef10 efef
+values of whole, size 1600 at 3200 3200: columns 24 to 39, rows 24 to 39, 256 pixels, 0808 08f7 f708 f7f7
+values of a quarter of a pixel further, size 800 at 3225 3225: columns 28 to 35, rows 28 to 35, 64 pixels, 0808 08e7 e708 e7e7
+sprite 10UV, whole, size 800 at 3200 3200: columns 28 to 35, rows 28 to 35, 64 pixels, 700 707 000 007
+sprite 10UV, whole, size 1600 at 3200 3200: columns 24 to 39, rows 24 to 39, 256 pixels, 700 707 000 007
+sprite 10UV, a quarter of a pixel further, size 800 at 3225 3225: columns 28 to 35, rows 28 to 35, 64 pixels, 700 707 000 007
+sprite 10UV, over the top left corner, size 1600 at 200 200: columns 0 to 9, rows 0 to 9, 100 pixels, 403 407 003 007
+sprite 10UV, over the bottom right corner, size 1600 at 6200 6200: columns 54 to 63, rows 54 to 63, 100 pixels, 700 704 300 304
+values of whole, size 800 at 3200 3200: columns 28 to 35, rows 28 to 35, 64 pixels, ef10 efef 1010 10ef
+values of whole, size 1600 at 3200 3200: columns 24 to 39, rows 24 to 39, 256 pixels, f708 f7f7 0808 08f7
+values of a quarter of a pixel further, size 800 at 3225 3225: columns 28 to 35, rows 28 to 35, 64 pixels, f708 f7e7 1808 18e7
+DONE

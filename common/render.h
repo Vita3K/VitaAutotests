@@ -101,6 +101,15 @@ SceGxmFragmentProgram *render_value_program_output(const SceGxmBlendInfo *blend,
 SceGxmFragmentProgram *render_value_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
                                                  int *error);
 
+// A vertex program of the test, and a program that draws with fragment for it and the multisample mode. The test makes
+// the draws itself, and both have to stay in memory. They return NULL and set *error when the program can't be made.
+SceGxmVertexProgram *render_vertex_program_from(const SceGxmProgram *vertex, const SceGxmVertexAttribute *attributes,
+                                                int attribute_count, const SceGxmVertexStream *streams,
+                                                int stream_count, int *error);
+SceGxmFragmentProgram *render_program_from(const SceGxmProgram *fragment, const SceGxmProgram *vertex,
+                                           SceGxmOutputRegisterFormat output, SceGxmMultisampleMode multisample,
+                                           int *error);
+
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
 
