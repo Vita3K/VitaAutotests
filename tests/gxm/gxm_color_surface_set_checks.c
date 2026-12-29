@@ -34,6 +34,8 @@
 //   size, a size with which U8U8U8U8_ABGR takes R, with the result, the mode read back and whether it
 //   is enabled. Then R and GR, each on a new valid surface with the 64 bit output size, with the result
 //   and the mode read back.
+// - get clip: after (8, 16, 31, 47) on the valid surface, each of the four values alone, with NULL for the
+//   other three, then all four with NULL.
 // Then the NULL surface last, for set data, set format and set gamma mode.
 #include <psp2/gxm.h>
 #include <psp2/kernel/sysmem.h>
@@ -308,6 +310,23 @@ static void set_gamma_mode(void) {
         set_gamma("64 bit output, gamma GR", &surface, SCE_GXM_COLOR_SURFACE_GAMMA_GR);
 }
 
+static void get_clip(void) {
+    static const char *const names[4] = { "x min", "y min", "x max", "y max" };
+    const char *what = "clip (8, 16, 31, 47)";
+    SceGxmColorSurface surface;
+    if (make_valid(what, &surface) < 0)
+        return;
+    sceGxmColorSurfaceSetClip(&surface, 8, 16, 31, 47);
+    for (int i = 0; i < 4; i++) {
+        unsigned int value = 0;
+        sceGxmColorSurfaceGetClip(&surface, i == 0 ? &value : NULL, i == 1 ? &value : NULL, i == 2 ? &value : NULL,
+                                  i == 3 ? &value : NULL);
+        PRINTF(value, "%s: only clip %s", what, names[i]);
+    }
+    sceGxmColorSurfaceGetClip(&surface, NULL, NULL, NULL, NULL);
+    print_clip("the same after a get without outputs", &surface);
+}
+
 int main(void) {
     PRINT("initialize libgxm", initialize());
     const SceUID block =
@@ -327,7 +346,8 @@ int main(void) {
     set_scale_mode();
     set_gamma_mode();
 
-    // NULL surfaces go last, so an implementation that crashes on them loses nothing else
+    // NULL pointers go last, so an implementation that crashes on them loses nothing else
+    get_clip();
     PRINT("set data on a NULL surface", sceGxmColorSurfaceSetData(NULL, mapped + DATA_OFFSET));
     PRINT("set format on a NULL surface", sceGxmColorSurfaceSetFormat(NULL, SCE_GXM_COLOR_FORMAT_U8U8U8U8_ARGB));
     PRINT("set gamma mode on a NULL surface", sceGxmColorSurfaceSetGammaMode(NULL, SCE_GXM_COLOR_SURFACE_GAMMA_NONE));
