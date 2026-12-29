@@ -1,0 +1,129 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the large vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the large vertex program: 0x00002000
+default uniforms of the fragment program: 0x00000010
+create a context with memory: 0x00000000
+created: get the commands memory: 0x00000000
+created: free commands memory starts at: 0x00000000
+created: get the vertex memory: 0x00000000
+created: free vertex memory starts at: 0x00000000
+created: get the fragment memory: 0x00000000
+created: free fragment memory starts at: 0x00000000
+created: first list: 0x00000000
+created: vertex uniforms at: 0x00000000
+created: fragment uniforms at: 0x00000000
+created: get the commands memory after it: 0x00000000
+created: the list used commands memory: 0x00000001
+created: get the vertex memory after it: 0x00000000
+created: the list used vertex memory: 0x00000001
+created: get the fragment memory after it: 0x00000000
+created: the list used fragment memory: 0x00000001
+created: second list: 0x00000000
+created: vertex uniforms of the second list behind it: 0x00000000
+created: fragment uniforms of the second list behind it: 0x00000000
+created: calls of the callbacks: 0x00000000
+set the commands memory: 0x00000000
+set the vertex memory: 0x00000000
+set the fragment memory: 0x00000000
+set: get the commands memory: 0x00000000
+set: free commands memory starts at: 0x00000000
+set: get the vertex memory: 0x00000000
+set: free vertex memory starts at: 0x00000000
+set: get the fragment memory: 0x00000000
+set: free fragment memory starts at: 0x00000000
+set: first list: 0x00000000
+set: vertex uniforms at: 0x00000000
+set: fragment uniforms at: 0x00000000
+set: get the commands memory after it: 0x00000000
+set: the list used commands memory: 0x00000001
+set: get the vertex memory after it: 0x00000000
+set: the list used vertex memory: 0x00000001
+set: get the fragment memory after it: 0x00000000
+set: the list used fragment memory: 0x00000001
+set: second list: 0x00000000
+set: vertex uniforms of the second list behind it: 0x00000000
+set: fragment uniforms of the second list behind it: 0x00000000
+set: calls of the callbacks: 0x00000000
+take the commands memory away: 0x00000000
+take the vertex memory away: 0x00000000
+take the fragment memory away: 0x00000000
+taken away: list: 0x00000000
+taken away: calls of the commands callback: 0x00000001
+taken away: calls of the vertex callback: 0x00000001
+taken away: calls of the fragment callback: 0x00000001
+taken away: vertex uniforms at: 0x00000000
+taken away: fragment uniforms at: 0x00000000
+set commands: not aligned: 0x805B0005
+set commands: 4 bytes too small: 0x805B0003
+set commands: size not aligned: 0x805B0005
+set commands: NULL with a size: 0x805B0003
+set commands: immediate context: 0x805B0003
+get commands: immediate context: 0x805B0003
+set commands: smallest size: 0x00000000
+set vertex: not aligned: 0x805B0005
+set vertex: 4 bytes too small: 0x805B0003
+set vertex: size not aligned: 0x805B0005
+set vertex: NULL with a size: 0x805B0003
+set vertex: immediate context: 0x805B0003
+get vertex: immediate context: 0x805B0003
+set vertex: smallest size: 0x00000000
+set fragment: not aligned: 0x805B0005
+set fragment: 4 bytes too small: 0x805B0003
+set fragment: size not aligned: 0x805B0005
+set fragment: NULL with a size: 0x805B0003
+set fragment: immediate context: 0x805B0003
+get fragment: immediate context: 0x805B0003
+set fragment: smallest size: 0x00000000
+begin a list: 0x00000000
+begin a list in a list: 0x805B002C
+set commands: in a list: 0x805B002C
+get commands: in a list: 0x805B002C
+set vertex: in a list: 0x805B002C
+get vertex: in a list: 0x805B002C
+set fragment: in a list: 0x805B002C
+get fragment: in a list: 0x805B002C
+end the list: 0x00000000
+end the list again: 0x805B002D
+calls of the callbacks: 0x00000000
+create without memory: 0x00000000
+create: host memory not aligned: 0x805B0005
+create: host memory 4 bytes too small: 0x805B0003
+create: size of the host memory not aligned: 0x805B0005
+create: commands memory not aligned: 0x805B0005
+create: commands memory 4 bytes too small: 0x805B0003
+create: size of the commands memory not aligned: 0x805B0005
+create: NULL for the commands memory with a size: 0x805B0003
+create: vertex memory not aligned: 0x805B0005
+create: vertex memory 4 bytes too small: 0x805B0003
+create: size of the vertex memory not aligned: 0x805B0005
+create: NULL for the vertex memory with a size: 0x805B0003
+create: fragment memory not aligned: 0x805B0005
+create: fragment memory 4 bytes too small: 0x805B0003
+create: size of the fragment memory not aligned: 0x805B0005
+create: NULL for the fragment memory with a size: 0x805B0003
+set commands: NULL context: 0x805B0004
+get commands: NULL context: 0x805B0004
+get commands: NULL for the memory: 0x805B0004
+set vertex: NULL context: 0x805B0004
+get vertex: NULL context: 0x805B0004
+get vertex: NULL for the memory: 0x805B0004
+set fragment: NULL context: 0x805B0004
+get fragment: NULL context: 0x805B0004
+get fragment: NULL for the memory: 0x805B0004
+begin with a NULL context: 0x805B0004
+end with a NULL context: 0x805B0004
+begin the last list: 0x00000000
+end with a NULL list: 0x805B0004
+end the last list: 0x00000000
+create: NULL for the host memory: 0x805B0004
+create: NULL for the commands callback: 0x805B0004
+create: NULL for the vertex callback: 0x805B0004
+create: NULL for the fragment callback: 0x805B0004
+create: NULL parameters: 0x805B0004
+create: NULL for the context: 0x805B0004
+destroy the context: 0x00000000
+DONE
