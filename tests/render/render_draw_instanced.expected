@@ -1,0 +1,37 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the vertex memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the fragment program: 0x00000000
+make the fragment program that clears: 0x00000000
+make the program that adds: 0x00000000
+instances: draw: 0x00000000
+16 bit instance, 16 bit indices: red and green: 0x44004B80
+16 bit instance, 16 bit indices: blue and alpha: 0x44004600
+32 bit instance, 16 bit indices: red and green: 0x44004B80
+32 bit instance, 16 bit indices: blue and alpha: 0x44004600
+16 bit instance, 32 bit indices: red and green: 0x44004B80
+16 bit instance, 32 bit indices: blue and alpha: 0x44004600
+32 bit instance, 32 bit indices: red and green: 0x44004B80
+32 bit instance, 32 bit indices: blue and alpha: 0x44004600
+offset 2100, stride 7: red and green: 0x44004B80
+offset 2100, stride 7: blue and alpha: 0x44004600
+instance with a stride of 0: red and green: 0x44004400
+instance with a stride of 0: blue and alpha: 0x44000000
+index with a stride of 0: red and green: 0x44004400
+index with a stride of 0: blue and alpha: 0x44000000
+3 instances: red and green: 0x42004700
+3 instances: blue and alpha: 0x42004200
+not instanced: red and green: 0x3C003C00
+not instanced: blue and alpha: 0x3C000000
+indices from 5 on: draw: 0x00000000
+16 bit index, 16 bit indices: red and green: 0x4D004900
+16 bit index, 16 bit indices: blue and alpha: 0x51004F80
+32 bit index, 16 bit indices: red and green: 0x4D004900
+32 bit index, 16 bit indices: blue and alpha: 0x51004F80
+16 bit index, 32 bit indices: red and green: 0x4D004900
+16 bit index, 32 bit indices: blue and alpha: 0x51004F80
+32 bit index, 32 bit indices: red and green: 0x4D004900
+32 bit index, 32 bit indices: blue and alpha: 0x51004F80
+DONE

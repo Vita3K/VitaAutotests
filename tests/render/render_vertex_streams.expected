@@ -1,0 +1,67 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the vertex memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the fragment program: 0x00000000
+make the fragment program that clears: 0x00000000
+colors in their own stream: draw: 0x00000000
+offset 0, stride 4: red and green: 0x52600000
+offset 0, stride 4: blue and alpha: 0x5BF85BF8
+offset 2044, stride 4: red and green: 0x52603C00
+offset 2044, stride 4: blue and alpha: 0x5BF85BF0
+offset 2047, stride 4: red and green: 0x52604000
+offset 2047, stride 4: blue and alpha: 0x5BF85BE8
+offset 2048, stride 4: red and green: 0x52604200
+offset 2048, stride 4: blue and alpha: 0x5BF85BE0
+offset 2052, stride 8: red and green: 0x52604400
+offset 2052, stride 8: blue and alpha: 0x5BF85BD8
+offset 4097, stride 8: red and green: 0x52604500
+offset 4097, stride 8: blue and alpha: 0x5BF85BD0
+offset 65532, stride 16: red and green: 0x52604600
+offset 65532, stride 16: blue and alpha: 0x5BF85BC8
+offset 0, stride 5: red and green: 0x52604700
+offset 0, stride 5: blue and alpha: 0x5BF85BC0
+offset 0, stride 6: red and green: 0x52604800
+offset 0, stride 6: blue and alpha: 0x5BF85BB8
+offset 1, stride 7: red and green: 0x52604880
+offset 1, stride 7: blue and alpha: 0x5BF85BB0
+offset 3, stride 13: red and green: 0x52604900
+offset 3, stride 13: blue and alpha: 0x5BF85BA8
+offset 0, stride 512: red and green: 0x52604980
+offset 0, stride 512: blue and alpha: 0x5BF85BA0
+offset 508, stride 512: red and green: 0x52604A00
+offset 508, stride 512: blue and alpha: 0x5BF85B98
+offset 0, stride 2044: red and green: 0x52604A80
+offset 0, stride 2044: blue and alpha: 0x5BF85B90
+offset 0, stride 2048: red and green: 0x52604B00
+offset 0, stride 2048: blue and alpha: 0x5BF85B88
+offset 0, stride 0: red and green: 0x52604B80
+offset 0, stride 0: blue and alpha: 0x5BF85B80
+offset 7, stride 0: red and green: 0x52604C00
+offset 7, stride 0: blue and alpha: 0x5BF85B78
+offset 2044, stride 0: red and green: 0x52604C40
+offset 2044, stride 0: blue and alpha: 0x5BF85B70
+offset 2048, stride 0: red and green: 0x52604C80
+offset 2048, stride 0: blue and alpha: 0x5BF85B68
+offset 65532, stride 0: red and green: 0x52604CC0
+offset 65532, stride 0: blue and alpha: 0x5BF85B60
+shared streams: draw: 0x00000000
+position, then color: red and green: 0x52600000
+position, then color: blue and alpha: 0x5BF85BF8
+color, then position: red and green: 0x52603C00
+color, then position: blue and alpha: 0x5BF85BF0
+all positions, then all colors: red and green: 0x52604000
+all positions, then all colors: blue and alpha: 0x5BF85BE8
+all colors, then all positions: red and green: 0x52604200
+all colors, then all positions: blue and alpha: 0x5BF85BE0
+packed into 15 bytes: red and green: 0x52604400
+packed into 15 bytes: blue and alpha: 0x3C005BD8
+color from the depth: red and green: 0x00003800
+color from the depth: blue and alpha: 0x3C000000
+streams 15 and 3: red and green: 0x52604600
+streams 15 and 3: blue and alpha: 0x5BF85BC8
+programs in turns: draw: 0x00000000
+wrong cells with another program for each draw: 0x00000000
+wrong cells with another stream for each draw: 0x00000000
+DONE

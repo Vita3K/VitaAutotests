@@ -4,3 +4,4 @@ The compiled shaders of [libvita2d](https://github.com/xerpi/libvita2d), under i
 - `color_v`, `color_f`: `aPosition` times `wvp`, and the color `aColor`.
 - `texture_v`, `texture_f`: `aPosition` times `wvp`, and `aTexcoord` to sample `tex`.
 - `discard_f`: `color_f` with a first phase that kills every fragment, for the color vertex program. `tools/make_discard_f.py` builds it from `color_f.gxp`.
+- `value_v`, `value_f`: `color_v` and `color_f` with the color in a texture coordinate, which isn't limited to 0 to 1. `tools/make_value_shaders.py` builds them.

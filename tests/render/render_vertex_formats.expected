@@ -1,0 +1,99 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the vertex memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the fragment program: 0x00000000
+make the fragment program that clears: 0x00000000
+formats: draw: 0x00000000
+U8 x1: red and green: 0x00003C00
+U8 x1: blue and alpha: 0x3C000000
+U8 x2: red and green: 0x56403C00
+U8 x2: blue and alpha: 0x3C000000
+U8 x3: red and green: 0x56403C00
+U8 x3: blue and alpha: 0x3C005A40
+U8 x4: red and green: 0x56403C00
+U8 x4: blue and alpha: 0x5BF85A40
+U8: other colors with one element for each vertex: 0x00000000
+S8 x1: red and green: 0x0000BC00
+S8 x1: blue and alpha: 0x3C000000
+S8 x2: red and green: 0x5640BC00
+S8 x2: blue and alpha: 0x3C000000
+S8 x3: red and green: 0x5640BC00
+S8 x3: blue and alpha: 0x3C00D800
+S8 x4: red and green: 0x5640BC00
+S8 x4: blue and alpha: 0x57F0D800
+S8: other colors with one element for each vertex: 0x00000000
+U16 x1: red and green: 0x00003C00
+U16 x1: blue and alpha: 0x3C000000
+U16 x2: red and green: 0x63D03C00
+U16 x2: blue and alpha: 0x3C000000
+U16 x3: red and green: 0x63D03C00
+U16 x3: blue and alpha: 0x3C0078E2
+U16 x4: red and green: 0x63D03C00
+U16 x4: blue and alpha: 0x7BFF78E2
+U16: other colors with one element for each vertex: 0x00000000
+S16 x1: red and green: 0x0000BC00
+S16 x1: blue and alpha: 0x3C000000
+S16 x2: red and green: 0x63D0BC00
+S16 x2: blue and alpha: 0x3C000000
+S16 x3: red and green: 0x63D0BC00
+S16 x3: blue and alpha: 0x3C00F800
+S16 x4: red and green: 0x63D0BC00
+S16 x4: blue and alpha: 0x7753F800
+S16: other colors with one element for each vertex: 0x00000000
+U8N x1: red and green: 0x00003266
+U8N x1: blue and alpha: 0x3C000000
+U8N x2: red and green: 0x36663266
+U8N x2: blue and alpha: 0x3C000000
+U8N x3: red and green: 0x36663266
+U8N x3: blue and alpha: 0x3C003A66
+U8N x4: red and green: 0x36663266
+U8N x4: blue and alpha: 0x3C003A66
+U8N: other colors with one element for each vertex: 0x00000000
+S8N x1: red and green: 0x00003808
+S8N x1: blue and alpha: 0x3C000000
+S8N x2: red and green: 0xBC003808
+S8N x2: blue and alpha: 0x3C000000
+S8N x3: red and green: 0xBC003808
+S8N x3: blue and alpha: 0x3C00BC00
+S8N x4: red and green: 0xBC003808
+S8N x4: blue and alpha: 0x3C00BC00
+S8N: other colors with one element for each vertex: 0x00000000
+U16N x1: red and green: 0x00003266
+U16N x1: blue and alpha: 0x3C000000
+U16N x2: red and green: 0x36663266
+U16N x2: blue and alpha: 0x3C000000
+U16N x3: red and green: 0x36663266
+U16N x3: blue and alpha: 0x3C003A66
+U16N x4: red and green: 0x36663266
+U16N x4: blue and alpha: 0x3C003A66
+U16N: other colors with one element for each vertex: 0x00000000
+S16N x1: red and green: 0x00003266
+S16N x1: blue and alpha: 0x3C000000
+S16N x2: red and green: 0xBC003266
+S16N x2: blue and alpha: 0x3C000000
+S16N x3: red and green: 0xBC003266
+S16N x3: blue and alpha: 0x3C00BC00
+S16N x4: red and green: 0xBC003266
+S16N x4: blue and alpha: 0x3C00BC00
+S16N: other colors with one element for each vertex: 0x00000000
+F16 x1: red and green: 0x00003E00
+F16 x1: blue and alpha: 0x3C000000
+F16 x2: red and green: 0xC0003E00
+F16 x2: blue and alpha: 0x3C000000
+F16 x3: red and green: 0xC0003E00
+F16 x3: blue and alpha: 0x3C007BFF
+F16 x4: red and green: 0xC0003E00
+F16 x4: blue and alpha: 0x04007BFF
+F16: other colors with one element for each vertex: 0x00000000
+F32 x1: red and green: 0x00003E00
+F32 x1: blue and alpha: 0x3C000000
+F32 x2: red and green: 0xC0003E00
+F32 x2: blue and alpha: 0x3C000000
+F32 x3: red and green: 0xC0003E00
+F32 x3: blue and alpha: 0x3C007BFF
+F32 x4: red and green: 0xC0003E00
+F32 x4: blue and alpha: 0x04007BFF
+F32: other colors with one element for each vertex: 0x00000000
+DONE

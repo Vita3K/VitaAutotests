@@ -23,6 +23,8 @@ extern const SceGxmProgram *const color_f_gxp;
 extern const SceGxmProgram *const texture_v_gxp;
 extern const SceGxmProgram *const texture_f_gxp;
 extern const SceGxmProgram *const discard_f_gxp;
+extern const SceGxmProgram *const value_v_gxp;
+extern const SceGxmProgram *const value_f_gxp;
 
 // A color is 0xAABBGGRR, as A8B8G8R8 holds it
 typedef struct render_color_vertex {
@@ -77,6 +79,14 @@ SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *b
 // NULL and sets *error when the program can't be made.
 SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo *blend,
                                                           SceGxmMultisampleMode multisample, int *error);
+
+// Programs that take four values from the attribute aColor to the output registers. A vertex color is limited to 0 to 1
+// on the way, these values are not. The test sets up the attributes and streams of value_v and makes the draws itself.
+// They return NULL and set *error when the program can't be made.
+SceGxmVertexProgram *render_value_vertex_program(const SceGxmVertexAttribute *attributes, int attribute_count,
+                                                 const SceGxmVertexStream *streams, int stream_count, int *error);
+SceGxmFragmentProgram *render_value_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
+                                                   int *error);
 
 // Memory the GPU reads, for textures. Returns NULL when it's used up.
 void *render_texture_memory(unsigned int size);
