@@ -1,0 +1,32 @@
+set up rendering: 0x00000000
+1 sample, line from left to right, width 1: columns 0 to 63, rows 32 to 32, 64 drawn
+1 sample, line from left to right, width 3: columns 0 to 63, rows 31 to 33, 192 drawn
+1 sample, line from left to right, width 5: columns 0 to 63, rows 30 to 34, 320 drawn
+1 sample, line from top to bottom, width 1: columns 32 to 32, rows 0 to 63, 64 drawn
+1 sample, line from top to bottom, width 3: columns 31 to 33, rows 0 to 63, 192 drawn
+1 sample, line from top to bottom, width 5: columns 30 to 34, rows 0 to 63, 320 drawn
+1 sample, upper edge, width 1: columns 0 to 63, rows 16 to 16, 64 drawn
+1 sample, upper edge, width 3: columns 0 to 63, rows 15 to 17, 192 drawn
+1 sample, upper edge, width 5: columns 0 to 63, rows 14 to 18, 320 drawn
+1 sample, left edge, width 1: columns 16 to 16, rows 0 to 63, 64 drawn
+1 sample, left edge, width 3: columns 15 to 17, rows 0 to 63, 192 drawn
+1 sample, left edge, width 5: columns 14 to 18, rows 0 to 63, 320 drawn
+1 sample, corners, width 1: columns 16 to 48, rows 16 to 48, 3 drawn
+1 sample, corners, width 3: columns 15 to 49, rows 15 to 49, 27 drawn
+1 sample, corners, width 5: columns 14 to 50, rows 14 to 50, 75 drawn
+4 samples, line from left to right, width 1: columns 0 to 127, rows 64 to 65, 256 drawn
+4 samples, line from left to right, width 3: columns 0 to 127, rows 62 to 67, 768 drawn
+4 samples, line from left to right, width 5: columns 0 to 127, rows 60 to 69, 1280 drawn
+4 samples, line from top to bottom, width 1: columns 64 to 65, rows 0 to 127, 256 drawn
+4 samples, line from top to bottom, width 3: columns 62 to 67, rows 0 to 127, 768 drawn
+4 samples, line from top to bottom, width 5: columns 60 to 69, rows 0 to 127, 1280 drawn
+4 samples, upper edge, width 1: columns 0 to 127, rows 32 to 33, 256 drawn
+4 samples, upper edge, width 3: columns 0 to 127, rows 30 to 35, 768 drawn
+4 samples, upper edge, width 5: columns 0 to 127, rows 28 to 37, 1280 drawn
+4 samples, left edge, width 1: columns 32 to 33, rows 0 to 127, 256 drawn
+4 samples, left edge, width 3: columns 30 to 35, rows 0 to 127, 768 drawn
+4 samples, left edge, width 5: columns 28 to 37, rows 0 to 127, 1280 drawn
+4 samples, corners, width 1: columns 32 to 97, rows 32 to 97, 12 drawn
+4 samples, corners, width 3: columns 30 to 99, rows 30 to 99, 108 drawn
+4 samples, corners, width 5: columns 28 to 101, rows 28 to 101, 300 drawn
+DONE
