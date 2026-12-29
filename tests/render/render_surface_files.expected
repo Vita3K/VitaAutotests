@@ -1,0 +1,20 @@
+set up rendering: 0x00000000
+write a surface: 0x00040000
+read the file: 0x00040000
+right pixels in the file: 0x00010000
+write a surface behind the start: 0x00040000
+read the file: 0x00040000
+right pixels in the file: 0x00010000
+write a depth surface: 0x00040000
+read the file: 0x00040000
+right depths in the file: 0x00010000
+read a file into a surface: 0x00040000
+right pixels in its memory: 0x00010000
+read another file into it: 0x00040000
+right pixels of a scene that samples it: 0x00010000
+read a file into the texture: 0x00040000
+right pixels of the next scene: 0x00010000
+read a file into a surface again: 0x00040000
+right pixels after a scene drew over one square: 0x00010000
+remove the file: 0x00000000
+DONE
