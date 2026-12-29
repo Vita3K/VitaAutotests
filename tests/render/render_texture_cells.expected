@@ -1,0 +1,9 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the texture: 0x00000000
+create the render target: 0x00000000
+create the program: 0x00000000
+initialize the surface: 0x00000000
+linear: 0x00000000, 128 and 128 of 128
+swizzled: 0x00000000, 128 and 128 of 128
+DONE
