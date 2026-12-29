@@ -1,0 +1,215 @@
+initialize libgxm: 0x00000000
+allocate the memory: 0x00000000
+get its address: 0x00000000
+linear, SetWidth, 0: 805B0003 40, 1: 0 1, 1F: 0 1F, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+linear, SetHeight, 0: 805B0003 40, 1: 0 1, 1F: 0 1F, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+linear, SetMipmapCount, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, D: 0 D, E: 805B0003 0
+linear, SetLodMin, 0: 0 0, 1: 0 1, C: 0 C, D: 805B0003 0, 10: 805B0003 0
+linear, SetLodBias, 0: 0 0, 1F: 0 1F, 3F: 0 3F, 40: 805B0003 1F
+linear, SetStride, 0: 805B0009 0, 4: 805B0009 0, FE: 805B0009 0, 100: 805B0009 0, 104: 805B0009 0, 20000: 805B0009 0, 20004: 805B0009 0
+linear, SetUAddrMode, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+linear, SetVAddrMode, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+linear, SetUAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+linear, SetVAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+linear, SetMinFilter, 0: 0 0, 1: 0 1
+linear, SetMagFilter, 0: 0 0, 1: 0 1
+linear, SetMipFilter, 0: 0 0, 200: 0 200
+linear, SetNormalizeMode, 0: 0 0, 80000000: 0 80000000
+linear, SetGammaMode, 0: 0 0, 8000000: 0 8000000
+strided, SetWidth, 0: 805B0003 40, 1: 0 1, 1F: 0 1F, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+strided, SetHeight, 0: 805B0003 40, 1: 0 1, 1F: 0 1F, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+strided, SetMipmapCount, 0: 805B0009 0, 1: 805B0009 0, 2: 805B0009 0, 3: 805B0009 0, D: 805B0009 0, E: 805B0009 0
+strided, SetLodMin, 0: 805B0009 0, 1: 805B0009 0, C: 805B0009 0, D: 805B0009 0, 10: 805B0009 0
+strided, SetLodBias, 0: 805B0009 0, 1F: 805B0009 0, 3F: 805B0009 0, 40: 805B0009 0
+strided, SetStride, 0: 805B0003 100, 4: 0 4, FE: 805B0005 100, 100: 0 100, 104: 0 104, 20000: 0 20000, 20004: 805B0003 100
+strided, SetUAddrMode, 0: 805B0009 2, 1: 805B0009 2, 2: 0 2, 3: 805B0009 2, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+strided, SetVAddrMode, 0: 805B0009 2, 1: 805B0009 2, 2: 0 2, 3: 805B0009 2, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+strided, SetUAddrModeSafe, 0: 805B0009 2, 1: 805B0009 2, 2: 0 2, 3: 805B0009 2, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+strided, SetVAddrModeSafe, 0: 805B0009 2, 1: 805B0009 2, 2: 0 2, 3: 805B0009 2, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+strided, SetMinFilter, 0: 805B0009 0, 1: 805B0009 0
+strided, SetMagFilter, 0: 0 0, 1: 0 1
+strided, SetMipFilter, 0: 805B0009 0, 200: 805B0009 0
+strided, SetNormalizeMode, 0: 0 0, 80000000: 0 80000000
+strided, SetGammaMode, 0: 0 0, 8000000: 0 8000000
+tiled, SetWidth, 0: 805B0003 40, 1: 805B0003 40, 1F: 805B0003 40, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+tiled, SetHeight, 0: 805B0003 40, 1: 805B0003 40, 1F: 805B0003 40, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+tiled, SetMipmapCount, 0: 0 0, 1: 0 1, 2: 0 2, 3: 805B0003 0, D: 805B0003 0, E: 805B0003 0
+tiled, SetLodMin, 0: 0 0, 1: 0 1, C: 0 C, D: 805B0003 0, 10: 805B0003 0
+tiled, SetLodBias, 0: 0 0, 1F: 0 1F, 3F: 0 3F, 40: 805B0003 1F
+tiled, SetStride, 0: 805B0009 0, 4: 805B0009 0, FE: 805B0009 0, 100: 805B0009 0, 104: 805B0009 0, 20000: 805B0009 0, 20004: 805B0009 0
+tiled, SetUAddrMode, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+tiled, SetVAddrMode, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+tiled, SetUAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+tiled, SetVAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+tiled, SetMinFilter, 0: 0 0, 1: 0 1
+tiled, SetMagFilter, 0: 0 0, 1: 0 1
+tiled, SetMipFilter, 0: 0 0, 200: 0 200
+tiled, SetNormalizeMode, 0: 0 0, 80000000: 0 80000000
+tiled, SetGammaMode, 0: 0 0, 8000000: 0 8000000
+swizzled, SetWidth, 0: 805B0003 40, 1: 0 1, 1F: 805B0005 40, 20: 0 20, 30: 805B0005 40, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+swizzled, SetHeight, 0: 805B0003 40, 1: 0 1, 1F: 805B0005 40, 20: 0 20, 30: 805B0005 40, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+swizzled, SetMipmapCount, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, D: 0 D, E: 805B0003 0
+swizzled, SetLodMin, 0: 0 0, 1: 0 1, C: 0 C, D: 805B0003 0, 10: 805B0003 0
+swizzled, SetLodBias, 0: 0 0, 1F: 0 1F, 3F: 0 3F, 40: 805B0003 1F
+swizzled, SetStride, 0: 805B0009 0, 4: 805B0009 0, FE: 805B0009 0, 100: 805B0009 0, 104: 805B0009 0, 20000: 805B0009 0, 20004: 805B0009 0
+swizzled, SetUAddrMode, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, 4: 0 4, 5: 0 5, 6: 0 6, 7: 0 7
+swizzled, SetVAddrMode, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, 4: 0 4, 5: 0 5, 6: 0 6, 7: 0 7
+swizzled, SetUAddrModeSafe, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, 4: 0 4, 5: 0 5, 6: 0 6, 7: 0 7
+swizzled, SetVAddrModeSafe, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, 4: 0 4, 5: 0 5, 6: 0 6, 7: 0 7
+swizzled, SetMinFilter, 0: 0 0, 1: 0 1
+swizzled, SetMagFilter, 0: 0 0, 1: 0 1
+swizzled, SetMipFilter, 0: 0 0, 200: 0 200
+swizzled, SetNormalizeMode, 0: 0 0, 80000000: 0 80000000
+swizzled, SetGammaMode, 0: 0 0, 8000000: 0 8000000
+swizzled arbitrary, SetWidth, 0: 805B0003 40, 1: 0 1, 1F: 0 1F, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+swizzled arbitrary, SetHeight, 0: 805B0003 40, 1: 0 1, 1F: 0 1F, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+swizzled arbitrary, SetMipmapCount, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, D: 0 D, E: 805B0003 0
+swizzled arbitrary, SetLodMin, 0: 0 0, 1: 0 1, C: 0 C, D: 805B0003 0, 10: 805B0003 0
+swizzled arbitrary, SetLodBias, 0: 0 0, 1F: 0 1F, 3F: 0 3F, 40: 805B0003 1F
+swizzled arbitrary, SetStride, 0: 805B0009 0, 4: 805B0009 0, FE: 805B0009 0, 100: 805B0009 0, 104: 805B0009 0, 20000: 805B0009 0, 20004: 805B0009 0
+swizzled arbitrary, SetUAddrMode, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 0 4, 5: 0 5, 6: 0 6, 7: 0 7
+swizzled arbitrary, SetVAddrMode, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 0 4, 5: 0 5, 6: 0 6, 7: 0 7
+swizzled arbitrary, SetUAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 0 4, 5: 0 5, 6: 0 6, 7: 0 7
+swizzled arbitrary, SetVAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 0 4, 5: 0 5, 6: 0 6, 7: 0 7
+swizzled arbitrary, SetMinFilter, 0: 0 0, 1: 0 1
+swizzled arbitrary, SetMagFilter, 0: 0 0, 1: 0 1
+swizzled arbitrary, SetMipFilter, 0: 0 0, 200: 0 200
+swizzled arbitrary, SetNormalizeMode, 0: 0 0, 80000000: 0 80000000
+swizzled arbitrary, SetGammaMode, 0: 0 0, 8000000: 0 8000000
+cube, SetWidth, 0: 805B0003 40, 1: 0 1, 1F: 805B0005 40, 20: 0 20, 30: 805B0005 40, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+cube, SetHeight, 0: 805B0003 40, 1: 0 1, 1F: 805B0005 40, 20: 0 20, 30: 805B0005 40, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+cube, SetMipmapCount, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, D: 0 D, E: 805B0003 0
+cube, SetLodMin, 0: 0 0, 1: 0 1, C: 0 C, D: 805B0003 0, 10: 805B0003 0
+cube, SetLodBias, 0: 0 0, 1F: 0 1F, 3F: 0 3F, 40: 805B0003 1F
+cube, SetStride, 0: 805B0009 0, 4: 805B0009 0, FE: 805B0009 0, 100: 805B0009 0, 104: 805B0009 0, 20000: 805B0009 0, 20004: 805B0009 0
+cube, SetUAddrMode, 0: 805B0009 2, 1: 805B0009 2, 2: 0 2, 3: 805B0009 2, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+cube, SetVAddrMode, 0: 805B0009 2, 1: 805B0009 2, 2: 0 2, 3: 805B0009 2, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+cube, SetUAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+cube, SetVAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+cube, SetMinFilter, 0: 0 0, 1: 0 1
+cube, SetMagFilter, 0: 0 0, 1: 0 1
+cube, SetMipFilter, 0: 0 0, 200: 0 200
+cube, SetNormalizeMode, 0: 0 0, 80000000: 0 80000000
+cube, SetGammaMode, 0: 0 0, 8000000: 0 8000000
+cube arbitrary, SetWidth, 0: 805B0003 40, 1: 0 1, 1F: 0 1F, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+cube arbitrary, SetHeight, 0: 805B0003 40, 1: 0 1, 1F: 0 1F, 20: 0 20, 30: 0 30, 80: 0 80, 1000: 0 1000, 1001: 805B0003 40
+cube arbitrary, SetMipmapCount, 0: 0 0, 1: 0 1, 2: 0 2, 3: 0 3, D: 0 D, E: 805B0003 0
+cube arbitrary, SetLodMin, 0: 0 0, 1: 0 1, C: 0 C, D: 805B0003 0, 10: 805B0003 0
+cube arbitrary, SetLodBias, 0: 0 0, 1F: 0 1F, 3F: 0 3F, 40: 805B0003 1F
+cube arbitrary, SetStride, 0: 805B0009 0, 4: 805B0009 0, FE: 805B0009 0, 100: 805B0009 0, 104: 805B0009 0, 20000: 805B0009 0, 20004: 805B0009 0
+cube arbitrary, SetUAddrMode, 0: 805B0009 2, 1: 805B0009 2, 2: 0 2, 3: 805B0009 2, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+cube arbitrary, SetVAddrMode, 0: 805B0009 2, 1: 805B0009 2, 2: 0 2, 3: 805B0009 2, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+cube arbitrary, SetUAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+cube arbitrary, SetVAddrModeSafe, 0: 0 0, 1: 805B0009 2, 2: 0 2, 3: 0 3, 4: 805B0009 2, 5: 805B0009 2, 6: 805B0009 2, 7: 805B0009 2
+cube arbitrary, SetMinFilter, 0: 0 0, 1: 0 1
+cube arbitrary, SetMagFilter, 0: 0 0, 1: 0 1
+cube arbitrary, SetMipFilter, 0: 0 0, 200: 0 200
+cube arbitrary, SetNormalizeMode, 0: 0 0, 80000000: 0 80000000
+cube arbitrary, SetGammaMode, 0: 0 0, 8000000: 0 8000000
+linear U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+linear U5U6U5: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+linear U8U8U8U8 ARGB: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+linear S8S8S8S8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+linear F32: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+linear F16F16F16F16: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 805B0005 0 0 8 0 10
+linear UBC1: init 805B0009
+linear UBC2: init 805B0009
+linear P8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+linear U8U8U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+linear YUV420P2: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+linear YUV422: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+strided U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+strided U5U6U5: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+strided U8U8U8U8 ARGB: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+strided S8S8S8S8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+strided F32: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+strided F16F16F16F16: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 805B0005 0 0 8 0 10
+strided UBC1: init 805B0009
+strided UBC2: init 805B0009
+strided P8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+strided U8U8U8: init 805B0009
+strided YUV420P2: init 805B0009
+strided YUV422: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+tiled U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+tiled U5U6U5: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+tiled U8U8U8U8 ARGB: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+tiled S8S8S8S8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+tiled F32: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+tiled F16F16F16F16: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 805B0005 0 0 8 0 10
+tiled UBC1: init 805B0009
+tiled UBC2: init 805B0009
+tiled P8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+tiled U8U8U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+tiled YUV420P2: init 805B0009
+tiled YUV422: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+swizzled U8: init 0, address mode 0 1, address mode 0 4, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled U5U6U5: init 0, address mode 0 1, address mode 0 4, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled U8U8U8U8 ARGB: init 0, address mode 0 1, address mode 0 4, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled S8S8S8S8: init 0, address mode 0 1, address mode 0 4, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+swizzled F32: init 0, address mode 0 1, address mode 0 4, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+swizzled F16F16F16F16: init 0, address mode 0 1, address mode 0 4, gamma 805B0003 0, data 805B0005 0 805B0005 0 0 8 0 10
+swizzled UBC1: init 0, address mode 0 1, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 805B0005 0 0 8 0 10
+swizzled UBC2: init 0, address mode 0 1, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 805B0005 0 805B0005 0 0 10
+swizzled P8: init 0, address mode 0 1, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled U8U8U8: init 0, address mode 0 1, address mode 0 4, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled YUV420P2: init 805B0009
+swizzled YUV422: init 805B0009
+swizzled arbitrary U8: init 0, address mode 805B0009 2, address mode 0 4, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled arbitrary U5U6U5: init 0, address mode 805B0009 2, address mode 0 4, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled arbitrary U8U8U8U8 ARGB: init 0, address mode 805B0009 2, address mode 0 4, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled arbitrary S8S8S8S8: init 0, address mode 805B0009 2, address mode 0 4, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+swizzled arbitrary F32: init 0, address mode 805B0009 2, address mode 0 4, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+swizzled arbitrary F16F16F16F16: init 0, address mode 805B0009 2, address mode 0 4, gamma 805B0003 0, data 805B0005 0 805B0005 0 0 8 0 10
+swizzled arbitrary UBC1: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 805B0005 0 0 8 0 10
+swizzled arbitrary UBC2: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 805B0005 0 805B0005 0 0 10
+swizzled arbitrary P8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled arbitrary U8U8U8: init 0, address mode 805B0009 2, address mode 0 4, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+swizzled arbitrary YUV420P2: init 805B0009
+swizzled arbitrary YUV422: init 805B0009
+cube U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube U5U6U5: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube U8U8U8U8 ARGB: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube S8S8S8S8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+cube F32: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+cube F16F16F16F16: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 805B0005 0 0 8 0 10
+cube UBC1: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 805B0005 0 0 8 0 10
+cube UBC2: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 805B0005 0 805B0005 0 0 10
+cube P8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube U8U8U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube YUV420P2: init 805B0009
+cube YUV422: init 805B0009
+cube arbitrary U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube arbitrary U5U6U5: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube arbitrary U8U8U8U8 ARGB: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube arbitrary S8S8S8S8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+cube arbitrary F32: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 0 4 0 8 0 10
+cube arbitrary F16F16F16F16: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 805B0003 0, data 805B0005 0 805B0005 0 0 8 0 10
+cube arbitrary UBC1: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 805B0005 0 0 8 0 10
+cube arbitrary UBC2: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 805B0005 0 805B0005 0 0 10
+cube arbitrary P8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube arbitrary U8U8U8: init 0, address mode 805B0009 2, address mode 805B0009 2, gamma 0 8000000, data 805B0005 0 0 4 0 8 0 10
+cube arbitrary YUV420P2: init 805B0009
+cube arbitrary YUV422: init 805B0009
+linear, SetFormat, U8: 805B0009 C000000, U5U6U5: 805B0009 C000000, U8U8U8U8 ARGB: 0 C001000, S8S8S8S8: 0 D000000, F32: 0 12000000, F16F16F16F16: 805B0009 C000000, UBC1: 805B0009 C000000, UBC2: 805B0009 C000000, P8: 805B0009 C000000, U8U8U8: 805B0009 C000000, YUV420P2: 805B0009 C000000, YUV422: 805B0009 C000000
+strided, SetFormat, U8: 805B0009 C000000, U5U6U5: 805B0009 C000000, U8U8U8U8 ARGB: 0 C001000, S8S8S8S8: 0 D000000, F32: 0 12000000, F16F16F16F16: 805B0009 C000000, UBC1: 805B0009 C000000, UBC2: 805B0009 C000000, P8: 805B0009 C000000, U8U8U8: 805B0009 C000000, YUV420P2: 805B0009 C000000, YUV422: 805B0009 C000000
+tiled, SetFormat, U8: 805B0009 C000000, U5U6U5: 805B0009 C000000, U8U8U8U8 ARGB: 0 C001000, S8S8S8S8: 0 D000000, F32: 0 12000000, F16F16F16F16: 805B0009 C000000, UBC1: 805B0009 C000000, UBC2: 805B0009 C000000, P8: 805B0009 C000000, U8U8U8: 805B0009 C000000, YUV420P2: 805B0009 C000000, YUV422: 805B0009 C000000
+swizzled, SetFormat, U8: 805B0009 C000000, U5U6U5: 805B0009 C000000, U8U8U8U8 ARGB: 0 C001000, S8S8S8S8: 0 D000000, F32: 0 12000000, F16F16F16F16: 805B0009 C000000, UBC1: 805B0009 C000000, UBC2: 805B0009 C000000, P8: 805B0009 C000000, U8U8U8: 805B0009 C000000, YUV420P2: 805B0009 C000000, YUV422: 805B0009 C000000
+swizzled arbitrary, SetFormat, U8: 805B0009 C000000, U5U6U5: 805B0009 C000000, U8U8U8U8 ARGB: 0 C001000, S8S8S8S8: 0 D000000, F32: 0 12000000, F16F16F16F16: 805B0009 C000000, UBC1: 805B0009 C000000, UBC2: 805B0009 C000000, P8: 805B0009 C000000, U8U8U8: 805B0009 C000000, YUV420P2: 805B0009 C000000, YUV422: 805B0009 C000000
+cube, SetFormat, U8: 805B0009 C000000, U5U6U5: 805B0009 C000000, U8U8U8U8 ARGB: 0 C001000, S8S8S8S8: 0 D000000, F32: 0 12000000, F16F16F16F16: 805B0009 C000000, UBC1: 805B0009 C000000, UBC2: 805B0009 C000000, P8: 805B0009 C000000, U8U8U8: 805B0009 C000000, YUV420P2: 805B0009 C000000, YUV422: 805B0009 C000000
+cube arbitrary, SetFormat, U8: 805B0009 C000000, U5U6U5: 805B0009 C000000, U8U8U8U8 ARGB: 0 C001000, S8S8S8S8: 0 D000000, F32: 0 12000000, F16F16F16F16: 805B0009 C000000, UBC1: 805B0009 C000000, UBC2: 805B0009 C000000, P8: 805B0009 C000000, U8U8U8: 805B0009 C000000, YUV420P2: 805B0009 C000000, YUV422: 805B0009 C000000
+palette of P8, 0: 0 0, 20: 805B0005 FFFFFFFF, 40: 0 40, NULL: 805B0004
+palette of U8U8U8U8, 0: 805B0004 FFFFFFFF, 20: 805B0005 FFFFFFFF, 40: 805B0004 FFFFFFFF, NULL: 0
+validate linear: 0x00000000
+validate strided: 0x00000000
+validate tiled: 0x00000000
+validate swizzled: 0x00000000
+validate swizzled arbitrary: 0x00000000
+validate cube: 0x00000000
+validate cube arbitrary: 0x00000000
+validate without data: 0x805B0019
+validate P8 without a palette: 0x805B001A
+validate P8 with a palette: 0x00000000
+validate with a border only in U: 0x805B0009
+validate with a border in U and V: 0x00000000
+validate NULL: 0x805B0004
+DONE
