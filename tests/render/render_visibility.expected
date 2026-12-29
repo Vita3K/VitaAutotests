@@ -1,0 +1,43 @@
+set up rendering: 0x00000000
+make the color memory: 0x00000000
+make the depth memory: 0x00000000
+make the memory of the counters: 0x00000000
+make the surface: 0x00000000
+make the depth surface: 0x00000000
+make the render target: 0x00000000
+make the programs: 0x00000000
+set the counters: 0x00000000
+scene 1: 0x00000000
+scene 1: one rectangle: 0x00001000
+scene 1: two rectangles: 0x00000800
+scene 1: half hidden: 0x00000800
+scene 1: hidden: 0x00000000
+scene 1: past the edge: 0x00000800
+scene 1: drawn twice: 0x00000800
+scene 1: disabled: 0x00000000
+scene 1: stencil: 0x00000400
+scene 1: region clip: 0x00000400
+scene 1: set: 0x00000001
+scene 1: set, hidden: 0x00000000
+scene 1: set, discarded: 0x00000000
+scene 2: 0x00000000
+scene 2: one rectangle: 0x00002000
+scene 2: hidden: 0x00000100
+scene 2: set, hidden: 0x00000100
+scene 2: two rectangles, which it doesn't draw: 0x00000800
+4 samples: set up: 0x00000000
+4 samples: 0x00000000
+4 samples: one rectangle: 0x00004000
+2 samples: set up: 0x00000000
+2 samples: 0x00000000
+2 samples: one rectangle: 0x00002000
+two sided: 0x00000000
+two sided: counter of the front: 0x00000000
+two sided: counter of the back: 0x00000C00
+two sided, only the front: 0x00000000
+two sided, only the front: counter of the front: 0x00000000
+two sided, only the front: counter of the back: 0x00000000
+two sided, only the back: 0x00000000
+two sided, only the back: counter of the front: 0x00000000
+two sided, only the back: counter of the back: 0x00000C00
+DONE
