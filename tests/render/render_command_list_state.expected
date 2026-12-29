@@ -1,0 +1,32 @@
+set up rendering: 0x00000000
+create the deferred context: 0x00000000
+init the texture: 0x00000000
+create the programs: 0x00000000
+allocate the counters: 0x00000000
+set the visibility buffer: 0x00000000
+after a list, cull mode: 0x00000000, ff000000 ff40ff20, list ff181008
+after a list, depth function: 0x00000000, ff000000 ff40ff20, list ff181008
+after a list, stencil function: 0x00000000, ff2040ff ff40ff20, list ff181008
+after a list, two sided: 0x00000000, ff2040ff ff000000, list ff181008
+after a list, viewport: 0x00000000, ff000000 ff2040ff, list ff181008
+after a list, viewport enable: 0x00000000, ff2040ff ff40ff20, list ff181008
+after a list, region clip: 0x00000000, ff2040ff ff000000, list ff181008
+after a list, no region clip: 0x00000000, ff2040ff ff40ff20, list ff181008
+after a list, visibility test: 0x00000000, ff2040ff ff40ff20, list ff181008
+after a list, first counter: 0x00006400
+after a list, second counter: 0x00000001
+the same draw again, vertex colors: 0x00000000, ff406080 ff000000, list ffff8040
+the same draw again, texture: 0x00000000, ff302010 ff000000, list ffff8040
+in the next list, cull mode: 0x00000000, ff000000 ff40ff20, list ff181008
+in the next list, depth function: 0x00000000, ff000000 ff40ff20, list ff181008
+in the next list, stencil function: 0x00000000, ff2040ff ff40ff20, list ff181008
+in the next list, two sided: 0x00000000, ff2040ff ff000000, list ff181008
+in the next list, viewport: 0x00000000, ff000000 ff2040ff, list ff181008
+in the next list, viewport enable: 0x00000000, ff2040ff ff40ff20, list ff181008
+in the next list, region clip: 0x00000000, ff2040ff ff000000, list ff181008
+in the next list, no region clip: 0x00000000, ff2040ff ff40ff20, list ff181008
+in the next list, visibility test: 0x00000000, ff2040ff ff40ff20, list ff181008
+in the next list, first counter: 0x00006400
+in the next list, second counter: 0x00000000
+destroy the deferred context: 0x00000000
+DONE
