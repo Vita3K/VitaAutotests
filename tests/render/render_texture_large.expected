@@ -1,0 +1,26 @@
+set up rendering: 0x00000000
+allocate the large texture: 0x00000000
+allocate the small texture: 0x00000000
+allocate the surface: 0x00000000
+create the render target: 0x00000000
+initialize the surface: 0x00000000
+U8U3U3U2, swizzled, 1024x1024: 0x00000000, 1024 the same, 0x00000000 0x1655b624 0xff00ffff
+U8U3U3U2, tiled, 1024x1024: 0x00000000, 1024 the same, 0x00000000 0x8baadb00 0xff00ffff
+U8U3U3U2, swizzled arbitrary, 1000x600: 0x00000000, 1024 the same, 0x00000000 0xffaab624 0x0e554900
+U8, swizzled, 1024x2048: 0x00000000, 1024 the same, 0xff000000 0xff353535 0xff3c3c3c
+U8, tiled, 1500x1000: 0x00000000, 1024 the same, 0xff000000 0xff595959 0xffe2e2e2
+P4, swizzled, 1024x1024: 0x00000000, 1024 the same, 0x9e3645df 0xb54db0bf 0x08d13c5f
+P8, swizzled, 1024x1024: 0x00000000, 1024 the same, 0x9e3645df 0x5fb31431 0x5cd3fa4b
+P8, swizzled arbitrary, 960x544: 0x00000000, 1024 the same, 0x9e3645df 0xb3369942 0x7812aa70
+U5U6U5, swizzled, 2048x512: 0x00000000, 1024 the same, 0xff000000 0xffbd185a 0xffe7ffff
+U1U5U5U5, swizzled, 1024x1024: 0x00000000, 1024 the same, 0x00000000 0x00ad8c29 0xffe7ffff
+U1U5U5U5, tiled, 960x544: 0x00000000, 1024 the same, 0x00000000 0xff0084b5 0x00ada563
+U4U4U4U4, swizzled, 1024x1024: 0x00000000, 1024 the same, 0x00000000 0x11553366 0xffccffff
+U8U8U8, swizzled, 512x1024: 0x00000000, 1024 the same, 0xff000000 0xffe77fcd 0xffa1b1dc
+U8U8U8, tiled, 700x500: 0x00000000, 1024 the same, 0xff000000 0xfff70621 0xff03e010
+U8U8U8U8, swizzled, 1024x512: 0x00000000, 1024 the same, 0x00000000 0xf0791635 0x5ea1b1dc
+U8U8U8U8, swizzled arbitrary, 500x1000: 0x00000000, 1024 the same, 0x00000000 0xdde77fcd 0x0e98a9ef
+U2F10F10F10, swizzled, 512x1024: 0x00000000, 1024 the same, 0x00000000 0xfff7fbb3 0x55ff00ef
+U2F10F10F10, tiled, 600x800: 0x00000000, 1024 the same, 0x00000000 0x558b0700 0x55130413
+F16F16F16F16, swizzled, 512x512: 0x00000000, 1024 the same, 0x02000000 0xff0001ff 0x1d01001b
+DONE
