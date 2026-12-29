@@ -1,0 +1,134 @@
+64x64: 0x00000000
+0x64: 0x805B0003
+64x0: 0x805B0003
+1x1: 0x00000000
+1024x1: 0x00000000
+1025x1: 0x805B0003
+1x1024: 0x00000000
+1024x1024: 0x00000000
+1x1025: 0x805B0003
+a stride of 258: 0x805B0003
+a stride of 254: 0x805B0003
+a stride of 2: 0x805B0003
+a stride of 128: 0x00000000
+a stride of 0: 0x00000000
+a stride of -256: 0x00000000
+a stride of 32764: 0x00000000
+a stride of 32768: 0x805B0003
+a stride of -32768: 0x00000000
+a stride of -32772: 0x805B0003
+U5U6U5_BGR with a stride of 130: 0x00000000
+U5U6U5_BGR with a stride of 129: 0x805B0003
+U8U8U8_BGR with a stride of 192: 0x00000000
+U8U8U8_BGR with a stride of 196: 0x805B0003
+YUYV422 with a stride of 128: 0x00000000
+YUYV422 with a stride of 130: 0x805B0003
+1x1 at (8190, 0): 0x00000000
+1x1 at (8191, 0): 0x805B0003
+1x1 at (8192, 0): 0x805B0003
+1x1 at (0, 8190): 0x00000000
+1x1 at (0, 8191): 0x805B0003
+1024x1 at (7167, 0): 0x00000000
+1024x1 at (7168, 0): 0x805B0003
+1x1024 at (0, 7167): 0x00000000
+1x1024 at (0, 7168): 0x805B0003
+U8_R: 0x00000000
+U8_R, address + 1: 0x00000000
+U8_R, address + 2: 0x00000000
+U8_R, address + 4: 0x00000000
+U4U4U4U4_ABGR: 0x00000000
+U4U4U4U4_ABGR, address + 1: 0x805B0005
+U4U4U4U4_ABGR, address + 2: 0x00000000
+U4U4U4U4_ABGR, address + 4: 0x00000000
+U1U5U5U5_ABGR: 0x00000000
+U1U5U5U5_ABGR, address + 1: 0x805B0005
+U1U5U5U5_ABGR, address + 2: 0x00000000
+U1U5U5U5_ABGR, address + 4: 0x00000000
+U5U6U5_BGR: 0x00000000
+U5U6U5_BGR, address + 1: 0x805B0005
+U5U6U5_BGR, address + 2: 0x00000000
+U5U6U5_BGR, address + 4: 0x00000000
+U8U8_GR: 0x00000000
+U8U8_GR, address + 1: 0x805B0005
+U8U8_GR, address + 2: 0x00000000
+U8U8_GR, address + 4: 0x00000000
+U8U8U8_BGR: 0x00000000
+U8U8U8_BGR, address + 1: 0x805B0005
+U8U8U8_BGR, address + 2: 0x805B0005
+U8U8U8_BGR, address + 4: 0x00000000
+U8U8U8U8_ABGR: 0x00000000
+U8U8U8U8_ABGR, address + 1: 0x805B0005
+U8U8U8U8_ABGR, address + 2: 0x805B0005
+U8U8U8U8_ABGR, address + 4: 0x00000000
+U2U10U10U10_ABGR: 0x00000000
+U2U10U10U10_ABGR, address + 1: 0x805B0005
+U2U10U10U10_ABGR, address + 2: 0x805B0005
+U2U10U10U10_ABGR, address + 4: 0x00000000
+VYUY422: 0x00000000
+VYUY422, address + 1: 0x805B0005
+VYUY422, address + 2: 0x805B0005
+VYUY422, address + 4: 0x00000000
+YVYU422: 0x00000000
+YVYU422, address + 1: 0x805B0005
+YVYU422, address + 2: 0x805B0005
+YVYU422, address + 4: 0x00000000
+UYVY422: 0x00000000
+UYVY422, address + 1: 0x805B0005
+UYVY422, address + 2: 0x805B0005
+UYVY422, address + 4: 0x00000000
+YUYV422: 0x00000000
+YUYV422, address + 1: 0x805B0005
+YUYV422, address + 2: 0x805B0005
+YUYV422, address + 4: 0x00000000
+RAW16: 0x805B0009
+RAW16, address + 1: 0x805B0009
+RAW16, address + 2: 0x805B0009
+RAW16, address + 4: 0x805B0009
+RAW32: 0x805B0009
+RAW32, address + 1: 0x805B0009
+RAW32, address + 2: 0x805B0009
+RAW32, address + 4: 0x805B0009
+RAW64: 0x805B0009
+RAW64, address + 1: 0x805B0009
+RAW64, address + 2: 0x805B0009
+RAW64, address + 4: 0x805B0009
+RAW128: 0x805B0009
+RAW128, address + 1: 0x805B0009
+RAW128, address + 2: 0x805B0009
+RAW128, address + 4: 0x805B0009
+format 11: 0x805B0003
+format 11, address + 1: 0x805B0003
+format 11, address + 2: 0x805B0003
+format 11, address + 4: 0x805B0003
+format 12: 0x805B0003
+format 12, address + 1: 0x805B0003
+format 12, address + 2: 0x805B0003
+format 12, address + 4: 0x805B0003
+format 14: 0x805B0003
+format 14, address + 1: 0x805B0003
+format 14, address + 2: 0x805B0003
+format 14, address + 4: 0x805B0003
+format 16: 0x805B0003
+format 16, address + 1: 0x805B0003
+format 16, address + 2: 0x805B0003
+format 16, address + 4: 0x805B0003
+YUYV422 with a width of 63: 0x805B0003
+YUYV422 with a width of 62: 0x00000000
+YUYV422 with a width of 62 at x 1: 0x805B0003
+YUYV422 with a width of 62 at x 2: 0x00000000
+YUYV422 with a height of 63 at y 1: 0x00000000
+RAW32 and address + 2: 0x805B0009
+format 11 and address + 2: 0x805B0003
+address + 2 and a width of 0: 0x805B0005
+address + 2 and a stride of 258: 0x805B0005
+a notification in the notification region: 0x00000000
+wait for it: 0x00000000
+its value: 0x00000007
+a notification in other memory: 0x805B0003
+no address: 0x805B0004
+no address and a width of 0: 0x805B0004
+no address and RAW32: 0x805B0009
+no address and format 11: 0x805B0003
+unmap the destination: 0x00000000
+terminate libgxm: 0x00000000
+DONE
