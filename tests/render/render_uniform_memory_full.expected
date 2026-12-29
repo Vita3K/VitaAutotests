@@ -1,0 +1,19 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+create the render target: 0x00000000
+init the color surface: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+find the uniforms: 0x00000001
+create a context with little memory: 0x00000000
+enough memory: first error: 0x00000000
+enough memory: cells that were drawn: 0x00001000
+enough memory: cells with their color: 0x00001000
+one scene: first error: 0x00000000
+one scene: cells that were drawn: 0x00001000
+one scene: cells with their color: 0x00001000
+16 scenes: first error: 0x00000000
+16 scenes: cells that were drawn: 0x00001000
+16 scenes: cells with their color: 0x00001000
+destroy the context: 0x00000000
+DONE
