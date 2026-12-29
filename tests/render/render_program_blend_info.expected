@@ -1,0 +1,29 @@
+set up rendering: 0x00000000
+make the programs: 0x00000000
+create the render target: 0x00000000
+allocate the color surface: 0x00000000
+initialize the color surface: 0x00000000
+begin the scene: 0x00000000
+end the scene: 0x00000000
+color, blend info none: 0x80604020
+color, blend info add: 0xC0906030
+color, blend info red only: 0x40302020
+color, blend info no channel: 0x40302010
+color, blend info keep: 0x40302010
+own output, blend info none: 0x80604020
+own output, blend info add: 0x80604020
+own output, blend info red only: 0x80604020
+own output, blend info no channel: 0x80604020
+own output, blend info keep: 0x80604020
+own output, reads, blend info none: 0xC0506030
+own output, reads, blend info add: 0xC0506030
+own output, reads, blend info red only: 0xC0506030
+own output, reads, blend info no channel: 0xC0506030
+own output, reads, blend info keep: 0xC0506030
+no color, blend info none: 0x40302010
+no color, blend info add: 0x40302010
+no color, blend info red only: 0x40302010
+no color, blend info no channel: 0x40302010
+no color, blend info keep: 0x40302010
+outside of the cells: 0x40302010
+DONE
