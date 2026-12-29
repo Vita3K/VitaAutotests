@@ -159,6 +159,14 @@ disabled, 64 bit output, gamma R: enabled: 0x00000000
 64 bit output, gamma R: gamma mode: 0x00001000
 64 bit output, gamma GR: set gamma mode: 0x00000000
 64 bit output, gamma GR: gamma mode: 0x00003000
+clip (8, 16, 31, 47): only clip x min: 0x00000008
+clip (8, 16, 31, 47): only clip y min: 0x00000010
+clip (8, 16, 31, 47): only clip x max: 0x0000001F
+clip (8, 16, 31, 47): only clip y max: 0x0000002F
+the same after a get without outputs: clip x min: 0x00000008
+the same after a get without outputs: clip y min: 0x00000010
+the same after a get without outputs: clip x max: 0x0000001F
+the same after a get without outputs: clip y max: 0x0000002F
 set data on a NULL surface: 0x805B0004
 set format on a NULL surface: 0x805B0004
 set gamma mode on a NULL surface: 0x805B0004
