@@ -1,0 +1,17 @@
+set up rendering: 0x00000000
+off, z / w 0.25: 2500 2500 2500 2500 2500 2500 2500 2500
+on, z / w 0.25: 40000 20000 10000 6667 5000 2500 1000 10
+on, z / w 0.25, offset 0.5, scale 0.25: 15000 10000 7500 6667 6250 5625 5250 5003
+on, z / w 0.25, offset 1, scale -1: 0 0 0 3333 5000 7500 9000 9990
+on, z / w -0.5: 40000 20000 10000 6667 5000 2500 1000 10
+on, z / w 2: -1 -1 -1 -1 -1 -1 -1 -1
+on, z / w -2: -1 -1 -1 -1 -1 -1 -1 -1
+off, w from 1 to 4: 7500 7500 7500 7500
+on, w from 1 to 4: 9473 7598 5723 3848
+off, the color of three rectangles: 0xFF00FF00
+on, the color of three rectangles: 0xFFFF0000
+not clamped, w 0.5: from 16, 32 columns, depth 2500
+clamped to 1, w 0.5: from 24, 16 columns, depth 1250
+clamped to 1, w 2: from 16, 32 columns, depth 2500
+clamped to 1, w 0.5, with W buffering: from 24, 16 columns, depth 10000
+DONE
