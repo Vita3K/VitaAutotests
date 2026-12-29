@@ -1,0 +1,21 @@
+set up rendering: 0x00000000
+make the memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+YVU420P2, point, across, scale 1: 0, 98 98 98 98 98 162 162 162 162 162
+YUYV422, point, across, scale 1: 0, 98 98 98 98 98 162 162 162 162 162
+YVU420P2, linear, across, scale 1: 0, 98 98 98 98 98 162 162 162 162 162
+YUYV422, linear, across, scale 1: 0, 98 98 98 98 98 162 162 162 162 162
+YVU420P2, point, across, scale 2: 0, 98 98 98 98 98 162 162 162 162 162
+YUYV422, point, across, scale 2: 0, 98 98 98 98 98 162 162 162 162 162
+YVU420P2, linear, across, scale 2: 0, 98 98 98 98 114 146 162 162 162 162
+YUYV422, linear, across, scale 2: 0, 98 98 98 98 114 146 162 162 162 162
+YVU420P2, point, down, scale 1: 0, 98 98 98 98 98 162 162 162 162 162
+YUYV422, point, down, scale 1: 0, 98 98 98 98 98 162 162 162 162 162
+YVU420P2, linear, down, scale 1: 0, 98 98 98 98 98 162 162 162 162 162
+YUYV422, linear, down, scale 1: 0, 98 98 98 98 98 162 162 162 162 162
+YVU420P2, point, down, scale 2: 0, 98 98 98 98 98 162 162 162 162 162
+YUYV422, point, down, scale 2: 0, 98 98 98 98 98 162 162 162 162 162
+YVU420P2, linear, down, scale 2: 0, 98 98 98 98 114 146 162 162 162 162
+YUYV422, linear, down, scale 2: 0, 98 98 98 98 114 146 162 162 162 162
+DONE

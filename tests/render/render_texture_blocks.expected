@@ -1,0 +1,162 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the texture program: 0x00000000
+UBC1 32x32: init: 0x00000000
+UBC1 32x32: render: 0x00000000
+UBC1 32x32: texels of another block: 0x00000000
+UBC1 32x32: texels with the other color of their block: 0x00000000
+UBC1 32x32: texels with another alpha: 0x00000000
+UBC1 32x32: block in column 1 and row 0: 0x00000002
+UBC1 32x32: block in column 0 and row 1: 0x00000001
+UBC1 32x32: block in column 3 and row 2: 0x0000000E
+UBC1 32x32: block in column 7 and row 7: 0x0000003F
+UBC2 32x32: init: 0x00000000
+UBC2 32x32: render: 0x00000000
+UBC2 32x32: texels of another block: 0x00000000
+UBC2 32x32: texels with the other color of their block: 0x00000000
+UBC2 32x32: texels with another alpha: 0x00000000
+UBC2 32x32: block in column 1 and row 0: 0x00000002
+UBC2 32x32: block in column 0 and row 1: 0x00000001
+UBC2 32x32: block in column 3 and row 2: 0x0000000E
+UBC2 32x32: block in column 7 and row 7: 0x0000003F
+UBC3 32x32: init: 0x00000000
+UBC3 32x32: render: 0x00000000
+UBC3 32x32: texels of another block: 0x00000000
+UBC3 32x32: texels with the other color of their block: 0x00000000
+UBC3 32x32: texels with another alpha: 0x00000000
+UBC3 32x32: block in column 1 and row 0: 0x00000002
+UBC3 32x32: block in column 0 and row 1: 0x00000001
+UBC3 32x32: block in column 3 and row 2: 0x0000000E
+UBC3 32x32: block in column 7 and row 7: 0x0000003F
+UBC4 32x32: init: 0x00000000
+UBC4 32x32: render: 0x00000000
+UBC4 32x32: texels of another block: 0x00000000
+UBC4 32x32: texels with the other color of their block: 0x00000000
+UBC4 32x32: texels with another alpha: 0x00000000
+UBC4 32x32: block in column 1 and row 0: 0x00000002
+UBC4 32x32: block in column 0 and row 1: 0x00000001
+UBC4 32x32: block in column 3 and row 2: 0x0000000E
+UBC4 32x32: block in column 7 and row 7: 0x0000003F
+SBC4 32x32: init: 0x00000000
+SBC4 32x32: render: 0x00000000
+SBC4 32x32: texels of another block: 0x00000000
+SBC4 32x32: texels with the other color of their block: 0x00000000
+SBC4 32x32: texels with another alpha: 0x00000000
+SBC4 32x32: block in column 1 and row 0: 0x00000002
+SBC4 32x32: block in column 0 and row 1: 0x00000001
+SBC4 32x32: block in column 3 and row 2: 0x0000000E
+SBC4 32x32: block in column 7 and row 7: 0x0000003F
+UBC5 32x32: init: 0x00000000
+UBC5 32x32: render: 0x00000000
+UBC5 32x32: texels of another block: 0x00000000
+UBC5 32x32: texels with the other color of their block: 0x00000000
+UBC5 32x32: texels with another green: 0x00000000
+UBC5 32x32: block in column 1 and row 0: 0x00000002
+UBC5 32x32: block in column 0 and row 1: 0x00000001
+UBC5 32x32: block in column 3 and row 2: 0x0000000E
+UBC5 32x32: block in column 7 and row 7: 0x0000003F
+SBC5 32x32: init: 0x00000000
+SBC5 32x32: render: 0x00000000
+SBC5 32x32: texels of another block: 0x00000000
+SBC5 32x32: texels with the other color of their block: 0x00000000
+SBC5 32x32: texels with another green: 0x00000000
+SBC5 32x32: block in column 1 and row 0: 0x00000002
+SBC5 32x32: block in column 0 and row 1: 0x00000001
+SBC5 32x32: block in column 3 and row 2: 0x0000000E
+SBC5 32x32: block in column 7 and row 7: 0x0000003F
+PVRT2BPP 32x32: init: 0x00000000
+PVRT2BPP 32x32: render: 0x00000000
+PVRT2BPP 32x32: texels of another block: 0x00000000
+PVRT2BPP 32x32: texels with the other color of their block: 0x00000000
+PVRT2BPP 32x32: texels with another alpha: 0x00000000
+PVRT2BPP 32x32: block in column 1 and row 0: 0x00000002
+PVRT2BPP 32x32: block in column 0 and row 1: 0x00000001
+PVRT2BPP 32x32: block in column 3 and row 2: 0x0000000E
+PVRT4BPP 32x32: init: 0x00000000
+PVRT4BPP 32x32: render: 0x00000000
+PVRT4BPP 32x32: texels of another block: 0x00000000
+PVRT4BPP 32x32: texels with the other color of their block: 0x00000000
+PVRT4BPP 32x32: texels with another alpha: 0x00000000
+PVRT4BPP 32x32: block in column 1 and row 0: 0x00000002
+PVRT4BPP 32x32: block in column 0 and row 1: 0x00000001
+PVRT4BPP 32x32: block in column 3 and row 2: 0x0000000E
+PVRT4BPP 32x32: block in column 7 and row 7: 0x0000003F
+PVRTII2BPP 32x32: init: 0x00000000
+PVRTII2BPP 32x32: render: 0x00000000
+PVRTII2BPP 32x32: texels of another block: 0x00000000
+PVRTII2BPP 32x32: texels with the other color of their block: 0x00000000
+PVRTII2BPP 32x32: texels with another alpha: 0x00000000
+PVRTII2BPP 32x32: block in column 1 and row 0: 0x00000002
+PVRTII2BPP 32x32: block in column 0 and row 1: 0x00000001
+PVRTII2BPP 32x32: block in column 3 and row 2: 0x0000000E
+PVRTII4BPP 32x32: init: 0x00000000
+PVRTII4BPP 32x32: render: 0x00000000
+PVRTII4BPP 32x32: texels of another block: 0x00000000
+PVRTII4BPP 32x32: texels with the other color of their block: 0x00000000
+PVRTII4BPP 32x32: texels with another alpha: 0x00000000
+PVRTII4BPP 32x32: block in column 1 and row 0: 0x00000002
+PVRTII4BPP 32x32: block in column 0 and row 1: 0x00000001
+PVRTII4BPP 32x32: block in column 3 and row 2: 0x0000000E
+PVRTII4BPP 32x32: block in column 7 and row 7: 0x0000003F
+UBC1 64x16: init: 0x00000000
+UBC1 64x16: render: 0x00000000
+UBC1 64x16: texels of another block: 0x00000000
+UBC1 64x16: texels with the other color of their block: 0x00000000
+UBC1 64x16: texels with another alpha: 0x00000000
+UBC1 64x16: block in column 1 and row 0: 0x00000002
+UBC1 64x16: block in column 0 and row 1: 0x00000001
+UBC1 64x16: block in column 3 and row 2: 0x0000000E
+UBC3 16x64: init: 0x00000000
+UBC3 16x64: render: 0x00000000
+UBC3 16x64: texels of another block: 0x00000000
+UBC3 16x64: texels with the other color of their block: 0x00000000
+UBC3 16x64: texels with another alpha: 0x00000000
+UBC3 16x64: block in column 1 and row 0: 0x00000002
+UBC3 16x64: block in column 0 and row 1: 0x00000001
+UBC3 16x64: block in column 3 and row 2: 0x0000000E
+UBC3 16x64: block in column 2 and row 9: 0x00000029
+PVRT2BPP 64x16: init: 0x00000000
+PVRT2BPP 64x16: render: 0x00000000
+PVRT2BPP 64x16: texels of another block: 0x00000000
+PVRT2BPP 64x16: texels with the other color of their block: 0x00000000
+PVRT2BPP 64x16: texels with another alpha: 0x00000000
+PVRT2BPP 64x16: block in column 1 and row 0: 0x00000002
+PVRT2BPP 64x16: block in column 0 and row 1: 0x00000001
+PVRT2BPP 64x16: block in column 3 and row 2: 0x0000000E
+PVRT4BPP 64x32: init: 0x00000000
+PVRT4BPP 64x32: render: 0x00000000
+PVRT4BPP 64x32: texels of another block: 0x00000000
+PVRT4BPP 64x32: texels with the other color of their block: 0x00000000
+PVRT4BPP 64x32: texels with another alpha: 0x00000000
+PVRT4BPP 64x32: block in column 1 and row 0: 0x00000002
+PVRT4BPP 64x32: block in column 0 and row 1: 0x00000001
+PVRT4BPP 64x32: block in column 3 and row 2: 0x0000000E
+PVRT4BPP 64x32: block in column 7 and row 7: 0x0000003F
+PVRT4BPP 64x32: block in column 11 and row 5: 0x0000005B
+UBC1 arbitrary 48x24: init: 0x00000000
+UBC1 arbitrary 48x24: render: 0x00000000
+UBC1 arbitrary 48x24: texels of another block: 0x00000000
+UBC1 arbitrary 48x24: texels with the other color of their block: 0x00000000
+UBC1 arbitrary 48x24: texels with another alpha: 0x00000000
+UBC1 arbitrary 48x24: block in column 1 and row 0: 0x00000002
+UBC1 arbitrary 48x24: block in column 0 and row 1: 0x00000001
+UBC1 arbitrary 48x24: block in column 3 and row 2: 0x0000000E
+UBC1 arbitrary 48x24: block in column 11 and row 5: 0x0000005B
+UBC3 arbitrary 24x48: init: 0x00000000
+UBC3 arbitrary 24x48: render: 0x00000000
+UBC3 arbitrary 24x48: texels of another block: 0x00000000
+UBC3 arbitrary 24x48: texels with the other color of their block: 0x00000000
+UBC3 arbitrary 24x48: texels with another alpha: 0x00000000
+UBC3 arbitrary 24x48: block in column 1 and row 0: 0x00000002
+UBC3 arbitrary 24x48: block in column 0 and row 1: 0x00000001
+UBC3 arbitrary 24x48: block in column 3 and row 2: 0x0000000E
+UBC3 arbitrary 24x48: block in column 2 and row 9: 0x00000049
+UBC5 arbitrary 20x32: init: 0x00000000
+UBC5 arbitrary 20x32: render: 0x00000000
+UBC5 arbitrary 20x32: texels of another block: 0x00000000
+UBC5 arbitrary 20x32: texels with the other color of their block: 0x00000000
+UBC5 arbitrary 20x32: texels with another green: 0x00000000
+UBC5 arbitrary 20x32: block in column 1 and row 0: 0x00000002
+UBC5 arbitrary 20x32: block in column 0 and row 1: 0x00000001
+UBC5 arbitrary 20x32: block in column 3 and row 2: 0x0000000E
+DONE
