@@ -1,0 +1,89 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the vertex memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the fragment program: 0x00000000
+make the fragment program that clears: 0x00000000
+make the memory of the tested surfaces: 0x00000000
+U8U8U8U8_ABGR: make the fragment program: 0x00000000
+U8U8U8U8_ABGR: draw: 0x00000000
+U8U8U8U8_ABGR, -10000 hundredths: 0x00000000
+U8U8U8U8_ABGR, -200 hundredths: 0x00000000
+U8U8U8U8_ABGR, -150 hundredths: 0x00000000
+U8U8U8U8_ABGR, -125 hundredths: 0x00000000
+U8U8U8U8_ABGR, 125 hundredths: 0xFFFFFFFF
+U8U8U8U8_ABGR, 150 hundredths: 0xFFFFFFFF
+U8U8U8U8_ABGR, 200 hundredths: 0xFFFFFFFF
+U8U8U8U8_ABGR, 10000 hundredths: 0xFFFFFFFF
+S8_R: make the fragment program: 0x00000000
+S8_R: draw: 0x00000000
+S8_R, -10000 hundredths: 0x00000081
+S8_R, -200 hundredths: 0x00000081
+S8_R, -150 hundredths: 0x00000081
+S8_R, -125 hundredths: 0x00000081
+S8_R, 125 hundredths: 0x0000007F
+S8_R, 150 hundredths: 0x0000007F
+S8_R, 200 hundredths: 0x0000007F
+S8_R, 10000 hundredths: 0x0000007F
+S8S8_GR: make the fragment program: 0x00000000
+S8S8_GR: draw: 0x00000000
+S8S8_GR, -10000 hundredths: 0x00008181
+S8S8_GR, -200 hundredths: 0x00008181
+S8S8_GR, -150 hundredths: 0x00008181
+S8S8_GR, -125 hundredths: 0x00008181
+S8S8_GR, 125 hundredths: 0x00007F7F
+S8S8_GR, 150 hundredths: 0x00007F7F
+S8S8_GR, 200 hundredths: 0x00007F7F
+S8S8_GR, 10000 hundredths: 0x00007F7F
+S8S8S8S8_ABGR: make the fragment program: 0x00000000
+S8S8S8S8_ABGR: draw: 0x00000000
+S8S8S8S8_ABGR, -10000 hundredths: 0x81818181
+S8S8S8S8_ABGR, -200 hundredths: 0x81818181
+S8S8S8S8_ABGR, -150 hundredths: 0x81818181
+S8S8S8S8_ABGR, -125 hundredths: 0x81818181
+S8S8S8S8_ABGR, 125 hundredths: 0x7F7F7F7F
+S8S8S8S8_ABGR, 150 hundredths: 0x7F7F7F7F
+S8S8S8S8_ABGR, 200 hundredths: 0x7F7F7F7F
+S8S8S8S8_ABGR, 10000 hundredths: 0x7F7F7F7F
+U16_R: make the fragment program: 0x00000000
+U16_R: draw: 0x00000000
+U16_R, -10000 hundredths: 0x00000000
+U16_R, -200 hundredths: 0x00000000
+U16_R, -150 hundredths: 0x00000000
+U16_R, -125 hundredths: 0x00000000
+U16_R, 125 hundredths: 0x0000FFFF
+U16_R, 150 hundredths: 0x0000FFFF
+U16_R, 200 hundredths: 0x0000FFFF
+U16_R, 10000 hundredths: 0x0000FFFF
+S16_R: make the fragment program: 0x00000000
+S16_R: draw: 0x00000000
+S16_R, -10000 hundredths: 0x00008001
+S16_R, -200 hundredths: 0x00008001
+S16_R, -150 hundredths: 0x00008001
+S16_R, -125 hundredths: 0x00008001
+S16_R, 125 hundredths: 0x00007FFF
+S16_R, 150 hundredths: 0x00007FFF
+S16_R, 200 hundredths: 0x00007FFF
+S16_R, 10000 hundredths: 0x00007FFF
+U16U16_GR: make the fragment program: 0x00000000
+U16U16_GR: draw: 0x00000000
+U16U16_GR, -10000 hundredths: 0x00000000
+U16U16_GR, -200 hundredths: 0x00000000
+U16U16_GR, -150 hundredths: 0x00000000
+U16U16_GR, -125 hundredths: 0x00000000
+U16U16_GR, 125 hundredths: 0xFFFFFFFF
+U16U16_GR, 150 hundredths: 0xFFFFFFFF
+U16U16_GR, 200 hundredths: 0xFFFFFFFF
+U16U16_GR, 10000 hundredths: 0xFFFFFFFF
+S16S16_GR: make the fragment program: 0x00000000
+S16S16_GR: draw: 0x00000000
+S16S16_GR, -10000 hundredths: 0x80018001
+S16S16_GR, -200 hundredths: 0x80018001
+S16S16_GR, -150 hundredths: 0x80018001
+S16S16_GR, -125 hundredths: 0x80018001
+S16S16_GR, 125 hundredths: 0x7FFF7FFF
+S16S16_GR, 150 hundredths: 0x7FFF7FFF
+S16S16_GR, 200 hundredths: 0x7FFF7FFF
+S16S16_GR, 10000 hundredths: 0x7FFF7FFF
+DONE
