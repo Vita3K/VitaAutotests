@@ -1,0 +1,77 @@
+set up rendering: 0x00000000
+make the memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the mask update program: 0x00000000
+no surface, depth, front: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+no surface, stencil, front: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+no surface, depth, back: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+no surface, stencil, back: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+no surface, depth, back, one sided: 0 0 0 0 0 0 0 0
+no surface, stencil, back, one sided: 0 0 0 0 0 0 0 0
+no surface: only writes: 0x00000000
+no surface: mask update: 0x805B001F
+DF32: make the depth stencil surface: 0x00000000
+DF32, depth, front: 0 0 0 0 0 0 0 0
+DF32, stencil, front: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+DF32, depth, back: 0 0 0 0 0 0 0 0
+DF32, stencil, back: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+DF32, depth, back, one sided: 0 0 0 0 0 0 0 0
+DF32, stencil, back, one sided: 0 0 0 0 0 0 0 0
+DF32: only writes: 0x00000000
+DF32: mask update: 0x805B001F
+S8: make the depth stencil surface: 0x00000000
+S8, depth, front: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+S8, stencil, front: 0 0 0 0 0 0 0 0
+S8, depth, back: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+S8, stencil, back: 0 0 0 0 0 0 0 0
+S8, depth, back, one sided: 0 0 0 0 0 0 0 0
+S8, stencil, back, one sided: 0 0 0 0 0 0 0 0
+S8: only writes: 0x00000000
+S8: mask update: 0x805B001F
+DF32_S8: make the depth stencil surface: 0x00000000
+DF32_S8, depth, front: 0 0 0 0 0 0 0 0
+DF32_S8, stencil, front: 0 0 0 0 0 0 0 0
+DF32_S8, depth, back: 0 0 0 0 0 0 0 0
+DF32_S8, stencil, back: 0 0 0 0 0 0 0 0
+DF32_S8, depth, back, one sided: 0 0 0 0 0 0 0 0
+DF32_S8, stencil, back, one sided: 0 0 0 0 0 0 0 0
+DF32_S8: only writes: 0x00000000
+DF32_S8: mask update: 0x805B001F
+DF32M: make the depth stencil surface: 0x00000000
+DF32M, depth, front: 0 0 0 0 0 0 0 0
+DF32M, stencil, front: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+DF32M, depth, back: 0 0 0 0 0 0 0 0
+DF32M, stencil, back: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+DF32M, depth, back, one sided: 0 0 0 0 0 0 0 0
+DF32M, stencil, back, one sided: 0 0 0 0 0 0 0 0
+DF32M: only writes: 0x00000000
+DF32M: mask update: 0x00000000
+DF32M_S8: make the depth stencil surface: 0x00000000
+DF32M_S8, depth, front: 0 0 0 0 0 0 0 0
+DF32M_S8, stencil, front: 0 0 0 0 0 0 0 0
+DF32M_S8, depth, back: 0 0 0 0 0 0 0 0
+DF32M_S8, stencil, back: 0 0 0 0 0 0 0 0
+DF32M_S8, depth, back, one sided: 0 0 0 0 0 0 0 0
+DF32M_S8, stencil, back, one sided: 0 0 0 0 0 0 0 0
+DF32M_S8: only writes: 0x00000000
+DF32M_S8: mask update: 0x00000000
+S8D24: make the depth stencil surface: 0x00000000
+S8D24, depth, front: 0 0 0 0 0 0 0 0
+S8D24, stencil, front: 0 0 0 0 0 0 0 0
+S8D24, depth, back: 0 0 0 0 0 0 0 0
+S8D24, stencil, back: 0 0 0 0 0 0 0 0
+S8D24, depth, back, one sided: 0 0 0 0 0 0 0 0
+S8D24, stencil, back, one sided: 0 0 0 0 0 0 0 0
+S8D24: only writes: 0x00000000
+S8D24: mask update: 0x805B001F
+D16: make the depth stencil surface: 0x00000000
+D16, depth, front: 0 0 0 0 0 0 0 0
+D16, stencil, front: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+D16, depth, back: 0 0 0 0 0 0 0 0
+D16, stencil, back: 0 805B001F 805B001F 805B001F 805B001F 805B001F 805B001F 0
+D16, depth, back, one sided: 0 0 0 0 0 0 0 0
+D16, stencil, back, one sided: 0 0 0 0 0 0 0 0
+D16: only writes: 0x00000000
+D16: mask update: 0x805B001F
+DONE

@@ -1,0 +1,93 @@
+initialize libgxm: 0x00000000
+clear_v: check 0, type 0, size 266, parameters 1, default uniform buffer 0
+clear_v uses: discard 0, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+clear_v: outputs 1, inputs 0, output register 805B0003, type F, components F
+clear_v parameter 0: index 0, name aPosition, category 0, type 0, components 4, array 1, container 0, resource 0
+clear_v parameter 0: semantic 0 0, register format 0, cube 0
+clear_v: a parameter after the last is NULL: 1
+clear_v, found by name, 'aPosition': 0, 'aColor': FFFFFFFF, 'wvp': FFFFFFFF, 'tex': FFFFFFFF, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+clear_v, found by semantic: 0
+clear_f: check 0, type 1, size 244, parameters 1, default uniform buffer 16
+clear_f uses: discard 0, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+clear_f: outputs 0, inputs 0, output register 0, type 1, components 4
+clear_f parameter 0: index 0, name uClearColor, category 1, type 0, components 4, array 1, container 14, resource 0
+clear_f parameter 0: semantic 0 0, register format 0, cube 0
+clear_f: a parameter after the last is NULL: 1
+clear_f, found by name, 'aPosition': FFFFFFFF, 'aColor': FFFFFFFF, 'wvp': FFFFFFFF, 'tex': FFFFFFFF, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+clear_f, found by semantic: 0
+color_v: check 0, type 0, size 341, parameters 3, default uniform buffer 64
+color_v uses: discard 0, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+color_v: outputs 5, inputs 0, output register 805B0003, type F, components F
+color_v parameter 0: index 0, name aPosition, category 0, type 0, components 4, array 1, container 0, resource 0
+color_v parameter 0: semantic 0 0, register format 0, cube 0
+color_v parameter 1: index 1, name aColor, category 0, type 0, components 4, array 1, container 0, resource 4
+color_v parameter 1: semantic 0 0, register format 0, cube 0
+color_v parameter 2: index 2, name wvp, category 1, type 0, components 4, array 4, container 14, resource 0
+color_v parameter 2: semantic 0 0, register format 0, cube 0
+color_v: a parameter after the last is NULL: 1
+color_v, found by name, 'aPosition': 0, 'aColor': 1, 'wvp': 2, 'tex': FFFFFFFF, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+color_v, found by semantic: 0
+color_f: check 0, type 1, size 216, parameters 0, default uniform buffer 0
+color_f uses: discard 0, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+color_f: outputs 0, inputs 4, output register 0, type 1, components 4
+color_f: a parameter after the last is NULL: 1
+color_f, found by name, 'aPosition': FFFFFFFF, 'aColor': FFFFFFFF, 'wvp': FFFFFFFF, 'tex': FFFFFFFF, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+color_f, found by semantic: 0
+texture_v: check 0, type 0, size 344, parameters 3, default uniform buffer 64
+texture_v uses: discard 0, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+texture_v: outputs 11, inputs 0, output register 805B0003, type F, components F
+texture_v parameter 0: index 0, name aPosition, category 0, type 0, components 4, array 1, container 0, resource 0
+texture_v parameter 0: semantic 0 0, register format 0, cube 0
+texture_v parameter 1: index 1, name aTexcoord, category 0, type 0, components 4, array 1, container 0, resource 4
+texture_v parameter 1: semantic 0 0, register format 0, cube 0
+texture_v parameter 2: index 2, name wvp, category 1, type 0, components 4, array 4, container 14, resource 0
+texture_v parameter 2: semantic 0 0, register format 0, cube 0
+texture_v: a parameter after the last is NULL: 1
+texture_v, found by name, 'aPosition': 0, 'aColor': FFFFFFFF, 'wvp': 2, 'tex': FFFFFFFF, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+texture_v, found by semantic: 0
+texture_f: check 0, type 1, size 228, parameters 1, default uniform buffer 0
+texture_f uses: discard 0, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+texture_f: outputs 0, inputs 10, output register 0, type 1, components 4
+texture_f parameter 0: index 0, name tex, category 2, type 0, components 4, array 1, container 0, resource 0
+texture_f parameter 0: semantic 0 0, register format 0, cube 0
+texture_f: a parameter after the last is NULL: 1
+texture_f, found by name, 'aPosition': FFFFFFFF, 'aColor': FFFFFFFF, 'wvp': FFFFFFFF, 'tex': 0, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+texture_f, found by semantic: 0
+discard_f: check 0, type 1, size 256, parameters 0, default uniform buffer 0
+discard_f uses: discard 1, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+discard_f: outputs 0, inputs 4, output register 0, type 1, components 4
+discard_f: a parameter after the last is NULL: 1
+discard_f, found by name, 'aPosition': FFFFFFFF, 'aColor': FFFFFFFF, 'wvp': FFFFFFFF, 'tex': FFFFFFFF, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+discard_f, found by semantic: 0
+value_v: check 0, type 0, size 341, parameters 3, default uniform buffer 64
+value_v uses: discard 0, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+value_v: outputs 11, inputs 0, output register 805B0003, type F, components F
+value_v parameter 0: index 0, name aPosition, category 0, type 0, components 4, array 1, container 0, resource 0
+value_v parameter 0: semantic 0 0, register format 0, cube 0
+value_v parameter 1: index 1, name aColor, category 0, type 0, components 4, array 1, container 0, resource 4
+value_v parameter 1: semantic 0 0, register format 0, cube 0
+value_v parameter 2: index 2, name wvp, category 1, type 0, components 4, array 4, container 14, resource 0
+value_v parameter 2: semantic 0 0, register format 0, cube 0
+value_v: a parameter after the last is NULL: 1
+value_v, found by name, 'aPosition': 0, 'aColor': 1, 'wvp': 2, 'tex': FFFFFFFF, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+value_v, found by semantic: 0
+value_f: check 0, type 1, size 216, parameters 0, default uniform buffer 0
+value_f uses: discard 0, depth replace 0, sprite coordinates 0, native color 0, surface color 0
+value_f: outputs 0, inputs 10, output register 0, type 1, components 4
+value_f: a parameter after the last is NULL: 1
+value_f, found by name, 'aPosition': FFFFFFFF, 'aColor': FFFFFFFF, 'wvp': FFFFFFFF, 'tex': FFFFFFFF, 'wv': FFFFFFFF, 'WVP': FFFFFFFF, '': FFFFFFFF, NULL: FFFFFFFF
+value_f, found by semantic: 0
+clear_v is equivalent to 1 0 0 0 0 0 0 0 0, to a copy 1
+clear_f is equivalent to 0 1 0 0 0 0 0 0 0, to a copy 1
+color_v is equivalent to 0 0 1 0 0 0 0 0 0, to a copy 1
+color_f is equivalent to 0 0 0 1 0 0 0 0 0, to a copy 1
+texture_v is equivalent to 0 0 0 0 1 0 0 0 0, to a copy 1
+texture_f is equivalent to 0 0 0 0 0 1 0 0 0, to a copy 1
+discard_f is equivalent to 0 0 0 0 0 0 1 0 0, to a copy 1
+value_v is equivalent to 0 0 0 0 0 0 0 1 0, to a copy 1
+value_f is equivalent to 0 0 0 0 0 0 0 0 1, to a copy 1
+check NULL: 0x805B0004
+check a shader at an address that isn't a multiple of 4: 0x805B0005
+check a shader at an address that is only a multiple of 4: 0x00000000
+check memory with zeros: 0x805B0003
+DONE

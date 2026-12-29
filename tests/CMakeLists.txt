@@ -1167,6 +1167,7 @@ vita_test(gxm_deferred_callback_recorder gxm/gxm_deferred_callback_recorder.c)
 vita_test(gxm_begin_scene_load_store_checks gxm/gxm_begin_scene_load_store_checks.c)
 vita_test(gxm_deferred_scene_calls gxm/gxm_deferred_scene_calls.c)
 vita_test(gxm_texture_strided gxm/gxm_texture_strided.c)
+vita_test(gxm_texture_set_checks gxm/gxm_texture_set_checks.c)
 vita_test(gxm_fragment_program_cache gxm/gxm_fragment_program_cache.c)
 vita_test(gxm_color_surface_init_checks gxm/gxm_color_surface_init_checks.c)
 vita_test(gxm_color_surface_set_checks gxm/gxm_color_surface_set_checks.c)
@@ -1177,6 +1178,9 @@ vita_test(gxm_depth_stencil_surface_init_checks gxm/gxm_depth_stencil_surface_in
 vita_test(gxm_begin_scene_checks gxm/gxm_begin_scene_checks.c)
 vita_test(gxm_begin_scene_scale_mode gxm/gxm_begin_scene_scale_mode.c)
 vita_test(gxm_render_target_create_checks gxm/gxm_render_target_create_checks.c)
+vita_test(gxm_draw_depth_stencil_parts gxm/gxm_draw_depth_stencil_parts.c)
+vita_test(gxm_program_queries gxm/gxm_program_queries.c)
+vita_test(gxm_shader_patcher_counts gxm/gxm_shader_patcher_counts.c)
 
 # Render tests, which capture what they draw, see common/capture.h and common/render.h
 vita_test(render_clear render/render_clear.c)

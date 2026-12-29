@@ -1,0 +1,87 @@
+initialize libgxm: 0x00000000
+map the memory for the buffers: 0x00000000
+map the memory for the vertex code: 0x00000000
+map the memory for the fragment code: 0x00000000
+create the first patcher: 0x00000000
+its user data is right: 0x00000001
+nothing made: reported right 1 1 1 1
+register the vertex shader: 0x00000000
+register the fragment shader: 0x00000000
+the shaders of the IDs are right: 0x00000001
+shaders registered: reported right 1 1 1 1
+vertex program made three times, 0 and 1 references, 0 and 2 references, 0 and 3 references, the same program 1
+made: reported right 1 1 1 1
+vertex program, add a reference: 0 and 4 references
+vertex program, release it, 0 and 3 references, 0 and 2 references, 0 and 1 references, 0
+released: reported right 1 1 1 1, as much as before 1 1 1 1
+fragment program made three times, 0 and 1 references, 0 and 2 references, 0 and 3 references, the same program 1
+made: reported right 1 1 1 1
+fragment program, add a reference: 0 and 4 references
+fragment program, release it, 0 and 3 references, 0 and 2 references, 0 and 1 references, 0
+released: reported right 1 1 1 1, as much as before 1 1 1 1
+mask update program made three times, 0 and 1 references, 0 and 2 references, 0 and 3 references, the same program 1
+made: reported right 1 1 1 1
+mask update program, add a reference: 0 and 4 references
+mask update program, release it, 0 and 3 references, 0 and 2 references, 0 and 1 references, 0
+released: reported right 1 1 1 1, as much as before 1 1 1 1
+set the user data: 0x00000000
+its user data is right: 0x00000001
+make a program of each: 0 0
+the callbacks get it: 0x00000001
+programs made: reported right 1 1 1 1
+create the second patcher: 0x00000000
+other patcher, add a vertex reference: 0x805B0003
+other patcher, count of a vertex program: 0x805B0003
+other patcher, release a vertex program: 0x805B0003
+other patcher, add a fragment reference: 0x805B0003
+other patcher, count of a fragment program: 0x805B0003
+other patcher, release a fragment program: 0x805B0003
+references left: 1 1
+other patcher, make a vertex program: 0x805B0003
+other patcher, make a fragment program: 0x805B0003
+add a vertex reference, NULL patcher: 0x805B0004
+add a vertex reference, NULL program: 0x805B0004
+add a fragment reference, NULL patcher: 0x805B0004
+add a fragment reference, NULL program: 0x805B0004
+count of a vertex program, NULL patcher: 0x805B0004
+count of a vertex program, NULL program: 0x805B0004
+count of a vertex program, NULL count: 0x805B0004
+count of a fragment program, NULL patcher: 0x805B0004
+count of a fragment program, NULL program: 0x805B0004
+count of a fragment program, NULL count: 0x805B0004
+release a vertex program, NULL patcher: 0x805B0004
+release a vertex program, NULL program: 0x805B0004
+release a fragment program, NULL patcher: 0x805B0004
+release a fragment program, NULL program: 0x805B0004
+unregister, NULL patcher: 0x805B0004
+unregister, NULL shader: 0x805B0004
+forced unregister, NULL patcher: 0x805B0004
+forced unregister, NULL shader: 0x805B0004
+mask update program, NULL patcher: 0x805B0004
+mask update program, NULL program: 0x805B0004
+destroy NULL: 0x805B0004
+user data of NULL: 0x00000000
+set the user data of NULL: 0x805B0004
+memory of NULL: 0 0 0 0
+references left: 1 1
+second patcher, register the vertex shader: 0x00000000
+second patcher, register the fragment shader: 0x00000000
+second patcher, register another shader: 0x00000000
+second patcher, make a program of each: 0 0
+second patcher, forced unregister of the vertex shader: 0x00000000
+second patcher, forced unregister of the fragment shader: 0x00000000
+programs gone: reported right 1 1 1 1
+destroy it with a shader registered: 0x00000000
+second patcher, memory left: 0 0 0 0, wrong frees 0
+unregister the vertex shader while a program uses it: 0x805B000C
+unregister the fragment shader while a program uses it: 0x805B000C
+destroy the patcher while its programs are in use: 0x805B000C
+references left: 1 1
+release the vertex program: 0x00000000
+release the fragment program: 0x00000000
+unregister the vertex shader: 0x00000000
+unregister the fragment shader: 0x00000000
+shaders unregistered: reported right 1 1 1 1
+destroy the patcher: 0x00000000
+first patcher, memory left: 0 0 0 0, wrong frees 0
+DONE
