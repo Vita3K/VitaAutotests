@@ -1,5 +1,6 @@
 // What a scene stores for colors below 0 and above 1 in the signed, unsigned and float color formats, and what
-// textures of the surface have. render_store_encodings has the colors from 0 to 1.
+// textures of the surface have. render_store_encodings has the colors from 0 to 1, and render_store_out_of_range the
+// ones that signed formats can't hold.
 // The first scene draws 8 cells of 4x4 pixels to a surface of the format. Cell i has values[i] in red, and the second,
 // fourth and sixth value after it in green, blue and alpha. The test prints the first pixel of each cell in memory.
 // Then two scenes draw the surface to a F16F16F16F16 one: as a texture with the same pixels, and as one that is twice
@@ -50,7 +51,7 @@ static const format_case formats[] = {
 
 #define FORMAT_COUNT (int)(sizeof(formats) / sizeof(formats[0]))
 
-static const float values[CELLS] = { -2, -1, -0.75f, -0.25f, -0.00390625f, 0.25f, 1, 1.5f };
+static const float values[CELLS] = { -0.375f, -1, -0.75f, -0.25f, -0.00390625f, 0.25f, 1, 1.5f };
 
 static volatile unsigned char *memory;
 // These read half floats and 32 bit floats
