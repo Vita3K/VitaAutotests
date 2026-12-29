@@ -1,0 +1,37 @@
+set up rendering: 0x00000000
+create the render targets and programs: 0x00000000
+allocate the memory: 0x00000000
+textures and their program: 0x00000001
+1x, whole tiles: 4096 drawn, columns 32 to 95, rows 64 to 127, 12288 as before
+1x, any pixels: 4500 drawn, columns 11 to 100, rows 22 to 71, 11884 as before
+1x, one pixel: 1 drawn, columns 37 to 37, rows 41 to 41, 16383 as before
+1x, no column: 0 drawn, columns 0 to 0, rows 0 to 0, 16384 as before
+1x, past the surface: 1036 drawn, columns 100 to 127, rows 91 to 127, 15348 as before
+4x, whole tiles: 4096 drawn, columns 32 to 95, rows 64 to 127, 61440 as before
+4x, any pixels: 4500 drawn, columns 11 to 100, rows 22 to 71, 61036 as before
+4x, one pixel: 1 drawn, columns 37 to 37, rows 41 to 41, 65535 as before
+4x, no column: 0 drawn, columns 0 to 0, rows 0 to 0, 65536 as before
+4x, past the surface: 25740 drawn, columns 100 to 255, rows 91 to 255, 39796 as before
+2x downscale, whole tiles: 4096 drawn, columns 32 to 95, rows 64 to 127, 12288 as before
+2x downscale, any pixels: 4500 drawn, columns 11 to 100, rows 22 to 71, 11884 as before
+2x downscale, one pixel: 1 drawn, columns 37 to 37, rows 41 to 41, 16383 as before
+2x downscale, no column: 0 drawn, columns 0 to 0, rows 0 to 0, 16384 as before
+2x downscale, past the surface: 1036 drawn, columns 100 to 127, rows 91 to 127, 15348 as before
+4x downscale, whole tiles: 4096 drawn, columns 32 to 95, rows 64 to 127, 12288 as before
+4x downscale, any pixels: 4500 drawn, columns 11 to 100, rows 22 to 71, 11884 as before
+4x downscale, one pixel: 1 drawn, columns 37 to 37, rows 41 to 41, 16383 as before
+4x downscale, no column: 0 drawn, columns 0 to 0, rows 0 to 0, 16384 as before
+4x downscale, past the surface: 1036 drawn, columns 100 to 127, rows 91 to 127, 15348 as before
+1x, with a region clip: 210 drawn, columns 11 to 31, rows 22 to 31, 16174 as before
+1x, draw next to it: 0 drawn, columns 0 to 0, rows 0 to 0, 16384 as before
+surfaces for the GPU: 0x00000000
+two halves: 0x00000000
+read as a texture, two halves: 8192 drawn, columns 64 to 127, rows 0 to 127, 8192 as before
+after a scene: 0x00000000
+read as a texture, after a scene: 4500 drawn, columns 11 to 100, rows 22 to 71, 11884 as before
+without the clip: 0x00000000
+read as a texture, without the clip: 16384 drawn, columns 0 to 127, rows 0 to 127, 0 as before
+tiled, any pixels: 4500 drawn, columns 11 to 100, rows 22 to 71, 11884 as before
+swizzled, any pixels: 4500 drawn, columns 11 to 100, rows 22 to 71, 11884 as before
+linear R5G6B5, any pixels: 4500 drawn, columns 11 to 100, rows 22 to 71, 11884 as before
+DONE

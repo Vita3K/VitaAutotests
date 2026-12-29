@@ -1243,6 +1243,7 @@ vita_test(render_color_over_stored_depth render/render_color_over_stored_depth.c
 vita_test(render_depth_load_after_empty_scene render/render_depth_load_after_empty_scene.c)
 vita_test(render_surface_notification render/render_surface_notification.c)
 vita_test(render_surface_cached render/render_surface_cached.c)
+vita_test(render_surface_clip render/render_surface_clip.c)
 vita_test(render_surface_untouched render/render_surface_untouched.c)
 vita_test(render_near_far_planes render/render_near_far_planes.c)
 vita_test(render_overlapping_scenes render/render_overlapping_scenes.c)
