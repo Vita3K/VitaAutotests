@@ -342,6 +342,12 @@ SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo 
     return fragment_program(discard_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, multisample, error);
 }
 
+SceGxmFragmentProgram *render_mask_update_program(int *error) {
+    SceGxmFragmentProgram *program = NULL;
+    *error = sceGxmShaderPatcherCreateMaskUpdateFragmentProgram(patcher, &program);
+    return program;
+}
+
 SceGxmVertexProgram *render_value_vertex_program(const SceGxmVertexAttribute *attributes, int attribute_count,
                                                  const SceGxmVertexStream *streams, int stream_count, int *error) {
     SceGxmVertexProgram *program = NULL;

@@ -1,0 +1,26 @@
+set up rendering: 0x00000000
+make the memory: 0x00000000
+make the surface: 0x00000000
+make the depth surface: 0x00000000
+make the render target: 0x00000000
+make the mask update program: 0x00000000
+window: ........ ........ ..GGGG.. ..GGGG.. ..GGGG.. ..GGGG.. ........ ........
+hole: GGGGGGGG GGGGGGGG GG....GG GG....GG GG....GG GG....GG GGGGGGGG GGGGGGGG
+program first: GGGGGGGG GGGGGGGG GG....GG GG....GG GG....GG GG....GG GGGGGGGG GGGGGGGG
+background mask 0: ........ ........ ..GGGG.. ..GGGG.. ..GGGG.. ..GGGG.. ........ ........
+changed between draws: BBBBRRRR BBBBRRRR BBBBRRRR BBBBRRRR GGGGRRRR GGGGRRRR GGGGRRRR GGGGRRRR
+depth function NEVER: ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG
+nothing else written: GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG
+stencil test after it: RRRRGGGG RRRRGGGG RRRRGGGG RRRRGGGG ........ ........ ........ ........
+depth writes stay off: ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG
+masked out samples: GGGGRRRR GGGGRRRR GGGGRRRR GGGGRRRR GGGGBBBB GGGGBBBB GGGGBBBB GGGGBBBB
+region clip: ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG
+next scene, first: ........ ........ ........ ........ ........ ........ ........ ........
+next scene: GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG GGGGGGGG
+visible samples: 0x00000400
+4 samples: 0x00000000
+4 samples: pixel (16, 39): 0x00000000
+4 samples: pixel (16, 40): 0x00000000
+4 samples: pixel (16, 41): 0xFF00FF00
+4 samples: pixel (16, 42): 0xFF00FF00
+DONE

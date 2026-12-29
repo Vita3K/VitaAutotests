@@ -1,0 +1,14 @@
+set up rendering: 0x00000000
+make the memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the mask update program: 0x00000000
+DF32M, stored: ........ ........ ........ ........ ........ ........ ........ ........
+DF32M, memory: 00000000 00000000 00111100 00111100 00111100 00111100 00000000 00000000
+DF32M, loaded: ........ ........ ..GGGG.. ..GGGG.. ..GGGG.. ..GGGG.. ........ ........
+DF32M, loaded, changed by the CPU: ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG
+DF32M_S8, stored: ........ ........ ........ ........ ........ ........ ........ ........
+DF32M_S8, memory: 00000000 00000000 00111100 00111100 00111100 00111100 00000000 00000000
+DF32M_S8, loaded: ........ ........ ..GGGG.. ..GGGG.. ..GGGG.. ..GGGG.. ........ ........
+DF32M_S8, loaded, changed by the CPU: ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG ....GGGG
+DONE
