@@ -1,0 +1,5 @@
+32x32, first block: 0xff112233 0xff05fcbc 0xff1c3b2c
+32x32, block after it was freed: 0xff224466 0xff171eef 0xff2d5d5f
+128x128, first block: 0xff112233 0xff303d6c 0xffd1df2c
+128x128, block after it was freed: 0xff224466 0xff415f9f 0xffe3015f
+DONE

@@ -1,0 +1,18 @@
+set up rendering: 0x00000000
+textures: scene: 0x00000000
+textures: wrong pixels of 1500: 0x00000000
+textures again: scene: 0x00000000
+textures again: wrong pixels of 1500: 0x00000000
+textures that changed, in the other order: scene: 0x00000000
+textures that changed, in the other order: wrong pixels of 1500: 0x00000000
+textures twice in a scene: scene: 0x00000000
+textures twice in a scene: wrong pixels of 3000: 0x00000000
+palettes: scene: 0x00000000
+palettes: wrong pixels of 600: 0x00000000
+palettes again: scene: 0x00000000
+palettes again: wrong pixels of 600: 0x00000000
+samplers: scene: 0x00000000
+samplers: wrong pixels of 900: 0x00000000
+samplers again: scene: 0x00000000
+samplers again: wrong pixels of 900: 0x00000000
+DONE
