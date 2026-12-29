@@ -1,0 +1,105 @@
+64x64: 0x00000000
+0x2: 0x805B0003
+1x2: 0x805B0003
+2x2: 0x00000000
+3x2: 0x805B0003
+4x2: 0x00000000
+14x2: 0x00000000
+15x2: 0x805B0003
+16x2: 0x00000000
+18x2: 0x805B0003
+24x2: 0x805B0003
+32x2: 0x00000000
+48x2: 0x00000000
+50x2: 0x805B0003
+96x2: 0x00000000
+1008x2: 0x00000000
+1016x2: 0x805B0003
+1024x2: 0x00000000
+1026x2: 0x805B0003
+1040x2: 0x805B0003
+16x0: 0x805B0003
+16x1: 0x805B0003
+16x3: 0x805B0003
+16x6: 0x00000000
+16x1022: 0x00000000
+16x1024: 0x00000000
+16x1026: 0x805B0003
+1024x1024: 0x00000000
+a source stride of 258: 0x805B0003
+a source stride of 254: 0x805B0003
+a source stride of 2: 0x805B0003
+a source stride of 128: 0x00000000
+a source stride of 0: 0x00000000
+a source stride of -256: 0x00000000
+a source stride of 32764: 0x00000000
+a source stride of 32768: 0x805B0003
+a source stride of -32768: 0x00000000
+a source stride of -32772: 0x805B0003
+a destination stride of 258: 0x805B0003
+a destination stride of 254: 0x805B0003
+a destination stride of 2: 0x805B0003
+a destination stride of 128: 0x00000000
+a destination stride of 0: 0x00000000
+a destination stride of -256: 0x00000000
+a destination stride of 32764: 0x00000000
+a destination stride of 32768: 0x805B0003
+a destination stride of -32768: 0x00000000
+a destination stride of -32772: 0x805B0003
+2x2 at srcX 1: 0x00000000
+2x2 at srcY 1: 0x00000000
+2x2 at srcX 8189: 0x00000000
+2x2 at srcX 8190: 0x805B0003
+2x2 at srcY 8189: 0x00000000
+2x2 at srcY 8190: 0x805B0003
+2x2 at dstX 8190: 0x00000000
+2x2 at dstX 8191: 0x805B0003
+2x2 at dstY 8190: 0x00000000
+2x2 at dstY 8191: 0x805B0003
+1024x2 at srcX 7167: 0x00000000
+1024x2 at srcX 7168: 0x805B0003
+1024x2 at dstX 7679: 0x00000000
+1024x2 at dstX 7680: 0x805B0003
+from U8_R: 0x00000000
+to U8_R: 0x00000000
+from U4U4U4U4_ABGR: 0x00000000
+to U4U4U4U4_ABGR: 0x00000000
+from U1U5U5U5_ABGR: 0x00000000
+to U1U5U5U5_ABGR: 0x00000000
+from U5U6U5_BGR: 0x00000000
+to U5U6U5_BGR: 0x00000000
+from U8U8_GR: 0x00000000
+to U8U8_GR: 0x00000000
+from U8U8U8_BGR: 0x00000000
+to U8U8U8_BGR: 0x00000000
+from U2U10U10U10_ABGR: 0x00000000
+to U2U10U10U10_ABGR: 0x00000000
+from YUYV422: 0x805B0009
+to YUYV422: 0x805B0009
+from RAW16: 0x805B0009
+to RAW16: 0x805B0009
+from RAW32: 0x805B0009
+to RAW32: 0x805B0009
+from RAW64: 0x805B0009
+to RAW64: 0x805B0009
+from RAW128: 0x805B0009
+to RAW128: 0x805B0009
+from format 11: 0x805B0003
+to format 11: 0x805B0003
+source + 2: 0x805B0005
+source + 2 and a source stride of 258: 0x805B0005
+destination + 2: 0x805B0005
+destination + 2 and a source stride of 258: 0x805B0003
+destination + 2 and srcX 8191: 0x805B0005
+a notification in the notification region: 0x00000000
+wait for it: 0x00000000
+its value: 0x00000007
+a notification in other memory: 0x805B0003
+no source: 0x805B0004
+no source and a width of 18: 0x805B0003
+no destination: 0x805B0004
+no destination and from RAW32: 0x805B0009
+no destination and to RAW32: 0x805B0009
+unmap the images: 0x00000000
+terminate libgxm: 0x00000000
+DONE

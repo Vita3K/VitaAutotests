@@ -1,0 +1,27 @@
+add the display queue entry: 0x00000000
+wait for its callback: 0x00000000
+in the callback: fill: 0x805B0018
+in the callback: copy: 0x805B0018
+in the callback: downscale: 0x805B0018
+in the callback: finish: 0x805B0018
+in the callback: fill with a width of 0: 0x805B0018
+in the callback: copy with a width of 0: 0x805B0018
+in the callback: downscale with a width of 0: 0x805B0018
+in the callback: pixels filled: 0x00000000
+in the callback: pixels copied: 0x00000000
+in the callback: pixels downscaled: 0x00000000
+on the main thread: fill: 0x00000000
+on the main thread: copy: 0x00000000
+on the main thread: downscale: 0x00000000
+on the main thread: finish: 0x00000000
+on the main thread: fill with a width of 0: 0x805B0003
+on the main thread: copy with a width of 0: 0x805B0003
+on the main thread: downscale with a width of 0: 0x805B0003
+on the main thread: pixels filled: 0x00000100
+on the main thread: pixels copied: 0x00000100
+on the main thread: pixels downscaled: 0x00000040
+destroy the sync object: 0x00000000
+destroy the other: 0x00000000
+unmap the images: 0x00000000
+terminate libgxm: 0x00000000
+DONE
