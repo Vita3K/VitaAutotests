@@ -1,0 +1,14 @@
+set up rendering: 0x00000000
+S8, normalized: -1 -1, bits 0x00000081 0x00000081
+S8, integers: -128 -127, bits 0x00000080 0x00000081
+S8S8, normalized: -1 -1, bits 0x00008181 0x00008181
+S8S8, integers: -128 -127, bits 0x00008180 0x00008081
+S8S8S8S8, normalized: -1 -1, bits 0x81818181 0x81818181
+S8S8S8S8, integers: -128 -127, bits 0x80818180 0x81808081
+S16, normalized: -1 -1, bits 0x00008001 0x00008080
+S16, integers: -32768 -32640, bits 0x00008000 0x00008080
+S16S16, normalized: -1 -1, bits 0x80808001 0x80018080
+S16S16, integers: -32768 -32640, bits 0x80808000 0x80008080
+SBC4, normalized: -1 -1, bits 0x00000081 0x00000081
+SBC4, integers: -127 -127, bits 0x00000081 0x00000081
+DONE
