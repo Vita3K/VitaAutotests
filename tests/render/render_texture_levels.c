@@ -14,9 +14,12 @@
 // - Tiled levels have whole tiles of 32x32 texels. The next level starts after the memory of the sides rounded up to
 //   powers of two and halved for each level, at least one tile.
 // - The faces of a cube with a mip count of 1 or more are as far from each other as faces with all levels would be.
-//   They start at a multiple of 2048 bytes when their size rounded up to a power of two is 16x16 or more with texels of
-//   32 bits, or 32x32 or more with 8 bits and less. The faces of a cube with a mip count of 0 follow each other.
+//   They start at a multiple of 2048 bytes when their size rounded up to a power of two is 8x8 or more with texels of
+//   64 bits, 16x16 or more with 32, 24 and 16 bits, or 32x32 or more with 8 bits and less. The faces of a cube with a
+//   mip count of 0 follow each other.
 // U8 and P4 textures are drawn once for each 8 or 4 bits of the places. UBC1 has the place in both colors of a block.
+// Faces of U8U8U8 can start between two texels, so their places are counted from the start of the face, plus 65536 for
+// each face before it.
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
@@ -35,7 +38,7 @@ int sceGxmTextureInitCubeArbitrary(SceGxmTexture *texture, const void *data, Sce
 int sceGxmTextureSetLodMin(SceGxmTexture *texture, unsigned int lodMin);
 
 enum layout { LINEAR, TILED, SWIZZLED, ARBITRARY, CUBE, CUBE_ARBITRARY };
-enum texel { U8U8U8U8, U8, P4, UBC1 };
+enum texel { U8U8U8U8, U8, P4, UBC1, U5U6U5, U8U8U8, F16F16F16F16 };
 
 static const struct texture_case {
     enum layout layout;
@@ -80,6 +83,14 @@ static const struct texture_case {
     { SWIZZLED, P4, 32, 8, 6 },
     { ARBITRARY, P4, 33, 14, 6 },
     { LINEAR, P4, 50, 20, 6 },
+    { CUBE, U5U6U5, 8, 8, 4 },
+    { CUBE, U5U6U5, 16, 16, 5 },
+    { CUBE_ARBITRARY, U5U6U5, 10, 10, 4 },
+    { CUBE, U8U8U8, 8, 8, 4 },
+    { CUBE, U8U8U8, 16, 16, 5 },
+    { CUBE, F16F16F16F16, 4, 4, 3 },
+    { CUBE, F16F16F16F16, 8, 8, 4 },
+    { CUBE_ARBITRARY, F16F16F16F16, 5, 5, 3 },
 };
 
 static const char *const layout_names[] = { "linear",       "tiled", "swizzled", "swizzled arbitrary", "cube",
@@ -94,6 +105,9 @@ static const struct {
     { "U8", SCE_GXM_TEXTURE_FORMAT_U8_RRRR, 8, 2 },
     { "P4", SCE_GXM_TEXTURE_FORMAT_P4_ABGR, 4, 4 },
     { "UBC1", SCE_GXM_TEXTURE_FORMAT_UBC1_ABGR, 64, 1 },
+    { "U5U6U5", SCE_GXM_TEXTURE_FORMAT_U5U6U5_RGB, 16, 1 },
+    { "U8U8U8", SCE_GXM_TEXTURE_FORMAT_U8U8U8_BGR, 24, 1 },
+    { "F16F16F16F16", SCE_GXM_TEXTURE_FORMAT_F16F16F16F16_ABGR, 64, 1 },
 };
 
 struct vertex {
@@ -166,20 +180,23 @@ static unsigned int level_start(const struct texture_case *c, int level) {
     return start;
 }
 
+// The bytes from one face to the next one
 static unsigned int face_size(const struct texture_case *c) {
+    const unsigned int bits = texels[c->texel].bits;
     if (c->mip_count == 0)
-        return level_start(c, 1);
+        return level_start(c, 1) * bits / 8;
     const unsigned int size = next_power_of_two(c->width);
     int all_levels = 1;
     while (size >> all_levels != 0)
         all_levels++;
-    const int bits = texels[c->texel].bits;
-    const unsigned int alignment = size >= (c->texel == U8U8U8U8 ? 16 : 32) ? 2048 : 4;
-    return align(level_start(c, all_levels), max(alignment * 8 / bits, 1));
+    const unsigned int large = c->texel == F16F16F16F16 ? 8 : bits > 8 && c->texel != UBC1 ? 16 : 32;
+    return align(level_start(c, all_levels) * bits / 8, size >= large ? 2048 : 4);
 }
 
 static unsigned int texel_place(const struct texture_case *c, int face, int level, unsigned int x, unsigned int y) {
-    const unsigned int start = (face == 0 ? 0 : face * face_size(c)) + level_start(c, level);
+    unsigned int start = level_start(c, level);
+    if (face != 0)
+        start += face * (c->texel == U8U8U8 ? 65536 : face_size(c) * 8 / texels[c->texel].bits);
     const unsigned int width = max(c->width >> level, 1), height = max(c->height >> level, 1);
     if (c->layout == LINEAR)
         return start + y * align(width, 8) + x;
@@ -200,11 +217,20 @@ static void *new_data(unsigned int size) {
     return memory;
 }
 
+// A byte as a half float from 0 to 1
+static unsigned short half_of(unsigned int byte) {
+    const union {
+        float value;
+        unsigned int bits;
+    } number = { byte / 255.0f };
+    return byte == 0 ? 0 : ((number.bits + 0x1000) >> 13) - (112 << 10);
+}
+
 // The memory of a texture where every texel holds some of the bits of its place
 static const void *make_texture_data(const struct texture_case *c, int pass) {
-    const int levels = max(c->mip_count, 1);
-    const unsigned int count = is_cube(c) ? FACES * face_size(c) : level_start(c, levels);
-    unsigned char *bytes = new_data(count * texels[c->texel].bits / 8 + 1);
+    const unsigned int bits = texels[c->texel].bits;
+    const unsigned int count = is_cube(c) ? FACES * face_size(c) * 8 / bits : level_start(c, max(c->mip_count, 1));
+    unsigned char *bytes = new_data(count * bits / 8 + 1);
     unsigned int *words = (unsigned int *)bytes;
     for (unsigned int i = 0; i < count; i++) {
         switch (c->texel) {
@@ -214,6 +240,17 @@ static const void *make_texture_data(const struct texture_case *c, int pass) {
         case UBC1:
             words[i * 2] = i << 16 | i;
             words[i * 2 + 1] = 0;
+            break;
+        case U5U6U5: ((unsigned short *)bytes)[i] = i; break;
+        case U8U8U8: {
+            const unsigned int face_count = face_size(c) / 3, face = i / face_count, place = i % face_count;
+            if (face < FACES)
+                memcpy(bytes + face * face_size(c) + place * 3, &(unsigned int){ face << 16 | place }, 3);
+            break;
+        }
+        case F16F16F16F16:
+            words[i * 2] = half_of(i >> 8 & 0xFF) << 16 | half_of(i & 0xFF);
+            words[i * 2 + 1] = half_of(255) << 16 | half_of(i >> 16 & 0xFF);
             break;
         }
     }
@@ -282,7 +319,9 @@ static int draw_face(const SceGxmTexture *texture, int face, float left, float t
 // The bits of a place that a pixel has
 static unsigned int bits_of(enum texel texel, unsigned int color) {
     switch (texel) {
-    case U8U8U8U8: return color & 0xFFFFFF;
+    case U8U8U8U8:
+    case U8U8U8:
+    case F16F16F16F16: return color & 0xFFFFFF;
     case U8: return color & 0xFF;
     case P4: return color & 15;
     default: return (color >> 3 & 31) << 11 | (color >> 10 & 63) << 5 | (color >> 19 & 31);
