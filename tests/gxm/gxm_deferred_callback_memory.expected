@@ -1,0 +1,105 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the large vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the large vertex program: 0x00002000
+default uniforms of the fragment program: 0x00000010
+create the deferred context: 0x00000000
+begin: result: 0x00000000
+begin: calls of the commands callback: 0x00000001
+begin: bytes it was asked for: 0x00000400
+begin: size before the callback sets it: 0x00000000
+begin: calls of the other callbacks: 0x00000000
+set the vertex stream: 0x00000000
+vertex: result: 0x00000000
+vertex: calls of the vertex callback: 0x00000001
+vertex: bytes it was asked for: 0x00000400
+vertex: size before the callback sets it: 0x00000000
+vertex: calls of the other callbacks: 0x00000000
+vertex: place in the memory: 0x00000000
+vertex again: result: 0x00000000
+vertex again: calls of the vertex callback: 0x00000000
+vertex again: calls of the other callbacks: 0x00000000
+vertex again: place in the memory: 0x00000000
+vertex again: the same buffer: 0x00000001
+fragment: result: 0x00000000
+fragment: calls of the fragment callback: 0x00000001
+fragment: bytes it was asked for: 0x00000400
+fragment: size before the callback sets it: 0x00000000
+fragment: calls of the other callbacks: 0x00000000
+fragment: place in the memory: 0x00000000
+draw: 0x00000000
+vertex after a draw: result: 0x00000000
+vertex after a draw: calls of the vertex callback: 0x00000000
+vertex after a draw: calls of the other callbacks: 0x00000000
+vertex after a draw: behind the first buffer: 0x00000001
+large: result: 0x00000000
+large: calls of the vertex callback: 0x00000001
+large: bytes it was asked for: 0x00002004
+large: size before the callback sets it: 0x00000000
+large: calls of the other callbacks: 0x00000000
+large: place in the memory: 0x00000000
+small after large: result: 0x00000000
+small after large: calls of the vertex callback: 0x00000000
+small after large: calls of the other callbacks: 0x00000000
+small after large: place in the memory: 0x00000000
+small after large: draw: 0x00000000
+too little: result: 0x805B000B
+too little: calls of the vertex callback: 0x00000001
+too little: bytes it was asked for: 0x00002004
+too little: size before the callback sets it: 0x00000000
+too little: calls of the other callbacks: 0x00000000
+none: result: 0x805B000B
+none: calls of the vertex callback: 0x00000001
+none: bytes it was asked for: 0x00002004
+none: size before the callback sets it: 0x00000000
+none: calls of the other callbacks: 0x00000000
+small after none: result: 0x00000000
+small after none: calls of the vertex callback: 0x00000000
+small after none: calls of the other callbacks: 0x00000000
+small after none: in the memory from before: 0x00000001
+not aligned: result: 0x00000000
+not aligned: calls of the vertex callback: 0x00000001
+not aligned: bytes it was asked for: 0x00002004
+not aligned: size before the callback sets it: 0x00000000
+not aligned: calls of the other callbacks: 0x00000000
+not aligned: place in the memory: 0x00000004
+draws without memory: first error: 0x805B000B
+draws without memory: some draws worked: 0x00000001
+draws without memory: a callback was called: 0x00000001
+draws with memory again: vertex buffer: 0x00000000
+draws with memory again: fragment buffer: 0x00000000
+draws with memory again: draw: 0x00000000
+end the command list: 0x00000000
+take the memory for commands away: 0x00000000
+begin without memory: result: 0x805B000B
+begin without memory: calls of the commands callback: 0x00000001
+begin without memory: bytes it was asked for: 0x00000400
+begin without memory: size before the callback sets it: 0x00000000
+begin without memory: calls of the other callbacks: 0x00000000
+begin with too little: result: 0x805B000B
+begin with too little: calls of the commands callback: 0x00000001
+begin with too little: bytes it was asked for: 0x00000400
+begin with too little: size before the callback sets it: 0x00000000
+begin with too little: calls of the other callbacks: 0x00000000
+begin with memory again: result: 0x00000000
+begin with memory again: end: 0x00000000
+vertex outside of a command list: 0x805B002D
+fragment outside of a command list: 0x805B002D
+vertex outside of a scene: 0x805B0006
+fragment outside of a scene: 0x805B0006
+destroy the deferred context: 0x00000000
+create it again: 0x00000000
+begin a list without programs: 0x00000000
+vertex without a program: 0x805B0008
+fragment without a program: 0x805B0008
+without a program: calls of the callbacks: 0x00000000
+vertex with NULL for the buffer: 0x805B0004
+fragment with NULL for the buffer: 0x805B0004
+vertex with NULL for the context: 0x805B0004
+fragment with NULL for the context: 0x805B0004
+end the list without programs: 0x00000000
+destroy the context: 0x00000000
+DONE
