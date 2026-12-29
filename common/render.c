@@ -314,22 +314,24 @@ SceGxmFragmentProgram *render_texture_program_output(const SceGxmBlendInfo *blen
     return fragment_program(texture_f_id, texture_v_gxp, blend, output, SCE_GXM_MULTISAMPLE_NONE, error);
 }
 
-SceGxmFragmentProgram *render_texture_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
-                                                   int *error) {
+SceGxmFragmentProgram *render_program_from(const SceGxmProgram *fragment, const SceGxmProgram *vertex,
+                                           SceGxmOutputRegisterFormat output, SceGxmMultisampleMode multisample,
+                                           int *error) {
     SceGxmShaderPatcherId id;
     *error = register_program(fragment, &id);
     if (*error < 0)
         return NULL;
-    return fragment_program(id, texture_v_gxp, NULL, output, SCE_GXM_MULTISAMPLE_NONE, error);
+    return fragment_program(id, vertex, NULL, output, multisample, error);
+}
+
+SceGxmFragmentProgram *render_texture_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
+                                                   int *error) {
+    return render_program_from(fragment, texture_v_gxp, output, SCE_GXM_MULTISAMPLE_NONE, error);
 }
 
 SceGxmFragmentProgram *render_color_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
                                                  int *error) {
-    SceGxmShaderPatcherId id;
-    *error = register_program(fragment, &id);
-    if (*error < 0)
-        return NULL;
-    return fragment_program(id, color_v_gxp, NULL, output, SCE_GXM_MULTISAMPLE_NONE, error);
+    return render_program_from(fragment, color_v_gxp, output, SCE_GXM_MULTISAMPLE_NONE, error);
 }
 
 SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *blend, SceGxmMultisampleMode multisample,
@@ -352,6 +354,18 @@ SceGxmVertexProgram *render_texture_vertex_program(void) {
     return texture_vertex;
 }
 
+SceGxmVertexProgram *render_vertex_program_from(const SceGxmProgram *vertex, const SceGxmVertexAttribute *attributes,
+                                                int attribute_count, const SceGxmVertexStream *streams,
+                                                int stream_count, int *error) {
+    SceGxmShaderPatcherId id;
+    SceGxmVertexProgram *program = NULL;
+    *error = register_program(vertex, &id);
+    if (*error == 0)
+        *error = sceGxmShaderPatcherCreateVertexProgram(patcher, id, attributes, attribute_count, streams,
+                                                        stream_count, &program);
+    return program;
+}
+
 SceGxmVertexProgram *render_value_vertex_program(const SceGxmVertexAttribute *attributes, int attribute_count,
                                                  const SceGxmVertexStream *streams, int stream_count, int *error) {
     SceGxmVertexProgram *program = NULL;
@@ -367,11 +381,7 @@ SceGxmFragmentProgram *render_value_program_output(const SceGxmBlendInfo *blend,
 
 SceGxmFragmentProgram *render_value_program_from(const SceGxmProgram *fragment, SceGxmOutputRegisterFormat output,
                                                  int *error) {
-    SceGxmShaderPatcherId id;
-    *error = register_program(fragment, &id);
-    if (*error < 0)
-        return NULL;
-    return fragment_program(id, value_v_gxp, NULL, output, SCE_GXM_MULTISAMPLE_NONE, error);
+    return render_program_from(fragment, value_v_gxp, output, SCE_GXM_MULTISAMPLE_NONE, error);
 }
 
 void *render_texture_memory(unsigned int size) {
