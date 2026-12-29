@@ -1,0 +1,261 @@
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the vertex memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the fragment program: 0x00000000
+make the fragment program that clears: 0x00000000
+make the memory of the tested surfaces: 0x00000000
+make the fragment program that reads half floats: 0x00000000
+make the fragment program that reads 32 bit floats: 0x00000000
+U8U8U8U8_ABGR: make the surface: 0x00000000
+U8U8U8U8_ABGR: make the fragment program: 0x00000000
+U8U8U8U8_ABGR: draw: 0x00000000
+U8U8U8U8_ABGR: cell 0: 0xFF000000
+U8U8U8U8_ABGR: cell 1: 0xFF400000
+U8U8U8U8_ABGR: cell 2: 0x00FF0000
+U8U8U8U8_ABGR: cell 3: 0x00FF4000
+U8U8U8U8_ABGR: cell 4: 0x0000FF00
+U8U8U8U8_ABGR: cell 5: 0x0000FF40
+U8U8U8U8_ABGR: cell 6: 0x000000FF
+U8U8U8U8_ABGR: cell 7: 0x400000FF
+U8U8U8U8_ABGR: bytes that are not like in the first pixel of their cell: 0x00000000
+U8U8U8U8_ABGR as a texture: draw: 0x00000000
+U8U8U8U8_ABGR as a texture: wrong components: 0x00000000
+U8U8U8U8_ABGR as a texture with half pixels: draw: 0x00000000
+U8U8U8U8_ABGR as a texture with half pixels: wrong components: 0x00000000
+S8_R: make the surface: 0x00000000
+S8_R: make the fragment program: 0x00000000
+S8_R: draw: 0x00000000
+S8_R: cell 0: 0x00000081
+S8_R: cell 1: 0x00000081
+S8_R: cell 2: 0x000000A1
+S8_R: cell 3: 0x000000E0
+S8_R: cell 4: 0x00000000
+S8_R: cell 5: 0x00000020
+S8_R: cell 6: 0x0000007F
+S8_R: cell 7: 0x0000007F
+S8_R: bytes that are not like in the first pixel of their cell: 0x00000000
+S8_R as a texture: draw: 0x00000000
+S8_R as a texture: wrong components: 0x00000000
+S8S8_GR: make the surface: 0x00000000
+S8S8_GR: make the fragment program: 0x00000000
+S8S8_GR: draw: 0x00000000
+S8S8_GR: cell 0: 0x0000A181
+S8S8_GR: cell 1: 0x0000E081
+S8S8_GR: cell 2: 0x000000A1
+S8S8_GR: cell 3: 0x000020E0
+S8S8_GR: cell 4: 0x00007F00
+S8S8_GR: cell 5: 0x00007F20
+S8S8_GR: cell 6: 0x0000817F
+S8S8_GR: cell 7: 0x0000817F
+S8S8_GR: bytes that are not like in the first pixel of their cell: 0x00000000
+S8S8_GR as a texture: draw: 0x00000000
+S8S8_GR as a texture: wrong components: 0x00000000
+S8S8_GR as a texture with half pixels: draw: 0x00000000
+S8S8_GR as a texture with half pixels: wrong components: 0x00000000
+S8S8S8S8_ABGR: make the surface: 0x00000000
+S8S8S8S8_ABGR: make the fragment program: 0x00000000
+S8S8S8S8_ABGR: draw: 0x00000000
+S8S8S8S8_ABGR: cell 0: 0x7F00A181
+S8S8S8S8_ABGR: cell 1: 0x7F20E081
+S8S8S8S8_ABGR: cell 2: 0x817F00A1
+S8S8S8S8_ABGR: cell 3: 0x817F20E0
+S8S8S8S8_ABGR: cell 4: 0xA1817F00
+S8S8S8S8_ABGR: cell 5: 0xE0817F20
+S8S8S8S8_ABGR: cell 6: 0x00A1817F
+S8S8S8S8_ABGR: cell 7: 0x20E0817F
+S8S8S8S8_ABGR: bytes that are not like in the first pixel of their cell: 0x00000000
+S8S8S8S8_ABGR as a texture: draw: 0x00000000
+S8S8S8S8_ABGR as a texture: wrong components: 0x00000000
+S8S8S8S8_ABGR as a texture with half pixels: draw: 0x00000000
+S8S8S8S8_ABGR as a texture with half pixels: wrong components: 0x00000000
+U16_R: make the surface: 0x00000000
+U16_R: make the fragment program: 0x00000000
+U16_R: draw: 0x00000000
+U16_R: cell 0: 0x00000000
+U16_R: cell 1: 0x00000000
+U16_R: cell 2: 0x00000000
+U16_R: cell 3: 0x00000000
+U16_R: cell 4: 0x00000000
+U16_R: cell 5: 0x00004000
+U16_R: cell 6: 0x0000FFFF
+U16_R: cell 7: 0x0000FFFF
+U16_R: bytes that are not like in the first pixel of their cell: 0x00000000
+U16_R as a texture: draw: 0x00000000
+U16_R as a texture: wrong components: 0x00000000
+U16U16_GR: make the surface: 0x00000000
+U16U16_GR: make the fragment program: 0x00000000
+U16U16_GR: draw: 0x00000000
+U16U16_GR: cell 0: 0x00000000
+U16U16_GR: cell 1: 0x00000000
+U16U16_GR: cell 2: 0x00000000
+U16U16_GR: cell 3: 0x40000000
+U16U16_GR: cell 4: 0xFFFF0000
+U16U16_GR: cell 5: 0xFFFF4000
+U16U16_GR: cell 6: 0x0000FFFF
+U16U16_GR: cell 7: 0x0000FFFF
+U16U16_GR: bytes that are not like in the first pixel of their cell: 0x00000000
+U16U16_GR as a texture: draw: 0x00000000
+U16U16_GR as a texture: wrong components: 0x00000000
+U16U16_GR as a texture with half pixels: draw: 0x00000000
+U16U16_GR as a texture with half pixels: wrong components: 0x00000000
+S16_R: make the surface: 0x00000000
+S16_R: make the fragment program: 0x00000000
+S16_R: draw: 0x00000000
+S16_R: cell 0: 0x00008001
+S16_R: cell 1: 0x00008001
+S16_R: cell 2: 0x0000A001
+S16_R: cell 3: 0x0000E000
+S16_R: cell 4: 0x0000FF80
+S16_R: cell 5: 0x00002000
+S16_R: cell 6: 0x00007FFF
+S16_R: cell 7: 0x00007FFF
+S16_R: bytes that are not like in the first pixel of their cell: 0x00000000
+S16_R as a texture: draw: 0x00000000
+S16_R as a texture: wrong components: 0x00000000
+S16S16_GR: make the surface: 0x00000000
+S16S16_GR: make the fragment program: 0x00000000
+S16S16_GR: draw: 0x00000000
+S16S16_GR: cell 0: 0xA0018001
+S16S16_GR: cell 1: 0xE0008001
+S16S16_GR: cell 2: 0xFF80A001
+S16S16_GR: cell 3: 0x2000E000
+S16S16_GR: cell 4: 0x7FFFFF80
+S16S16_GR: cell 5: 0x7FFF2000
+S16S16_GR: cell 6: 0x80017FFF
+S16S16_GR: cell 7: 0x80017FFF
+S16S16_GR: bytes that are not like in the first pixel of their cell: 0x00000000
+S16S16_GR as a texture: draw: 0x00000000
+S16S16_GR as a texture: wrong components: 0x00000000
+S16S16_GR as a texture with half pixels: draw: 0x00000000
+S16S16_GR as a texture with half pixels: wrong components: 0x00000000
+F16_R: make the surface: 0x00000000
+F16_R: make the fragment program: 0x00000000
+F16_R: draw: 0x00000000
+F16_R: cell 0: 0x0000C000
+F16_R: cell 1: 0x0000BC00
+F16_R: cell 2: 0x0000BA00
+F16_R: cell 3: 0x0000B400
+F16_R: cell 4: 0x00009C00
+F16_R: cell 5: 0x00003400
+F16_R: cell 6: 0x00003C00
+F16_R: cell 7: 0x00003E00
+F16_R: bytes that are not like in the first pixel of their cell: 0x00000000
+F16_R as a texture: draw: 0x00000000
+F16_R as a texture: wrong components: 0x00000000
+F16F16_GR: make the surface: 0x00000000
+F16F16_GR: make the fragment program: 0x00000000
+F16F16_GR: draw: 0x00000000
+F16F16_GR: cell 0: 0xBA00C000
+F16F16_GR: cell 1: 0xB400BC00
+F16F16_GR: cell 2: 0x9C00BA00
+F16F16_GR: cell 3: 0x3400B400
+F16F16_GR: cell 4: 0x3C009C00
+F16F16_GR: cell 5: 0x3E003400
+F16F16_GR: cell 6: 0xC0003C00
+F16F16_GR: cell 7: 0xBC003E00
+F16F16_GR: bytes that are not like in the first pixel of their cell: 0x00000000
+F16F16_GR as a texture: draw: 0x00000000
+F16F16_GR as a texture: wrong components: 0x00000000
+F16F16_GR as a texture with half pixels: draw: 0x00000000
+F16F16_GR as a texture with half pixels: wrong components: 0x00000000
+F16F16F16F16_ABGR: make the surface: 0x00000000
+F16F16F16F16_ABGR: make the fragment program: 0x00000000
+F16F16F16F16_ABGR: draw: 0x00000000
+F16F16F16F16_ABGR: cell 0: 0xBA00C000
+F16F16F16F16_ABGR: cell 0, second word: 0x3C009C00
+F16F16F16F16_ABGR: cell 1: 0xB400BC00
+F16F16F16F16_ABGR: cell 1, second word: 0x3E003400
+F16F16F16F16_ABGR: cell 2: 0x9C00BA00
+F16F16F16F16_ABGR: cell 2, second word: 0xC0003C00
+F16F16F16F16_ABGR: cell 3: 0x3400B400
+F16F16F16F16_ABGR: cell 3, second word: 0xBC003E00
+F16F16F16F16_ABGR: cell 4: 0x3C009C00
+F16F16F16F16_ABGR: cell 4, second word: 0xBA00C000
+F16F16F16F16_ABGR: cell 5: 0x3E003400
+F16F16F16F16_ABGR: cell 5, second word: 0xB400BC00
+F16F16F16F16_ABGR: cell 6: 0xC0003C00
+F16F16F16F16_ABGR: cell 6, second word: 0x9C00BA00
+F16F16F16F16_ABGR: cell 7: 0xBC003E00
+F16F16F16F16_ABGR: cell 7, second word: 0x3400B400
+F16F16F16F16_ABGR: bytes that are not like in the first pixel of their cell: 0x00000000
+F16F16F16F16_ABGR as a texture: draw: 0x00000000
+F16F16F16F16_ABGR as a texture: wrong components: 0x00000000
+F16F16F16F16_ABGR as a texture with half pixels: draw: 0x00000000
+F16F16F16F16_ABGR as a texture with half pixels: wrong components: 0x00000000
+F32_R: make the surface: 0x00000000
+F32_R: make the fragment program: 0x00000000
+F32_R: draw: 0x00000000
+F32_R: cell 0: 0xC0000000
+F32_R: cell 1: 0xBF800000
+F32_R: cell 2: 0xBF400000
+F32_R: cell 3: 0xBE800000
+F32_R: cell 4: 0xBB800000
+F32_R: cell 5: 0x3E800000
+F32_R: cell 6: 0x3F800000
+F32_R: cell 7: 0x3FC00000
+F32_R: bytes that are not like in the first pixel of their cell: 0x00000000
+F32_R as a texture: draw: 0x00000000
+F32_R as a texture: wrong components: 0x00000000
+F32F32_GR: make the surface: 0x00000000
+F32F32_GR: make the fragment program: 0x00000000
+F32F32_GR: draw: 0x00000000
+F32F32_GR: cell 0: 0xC0000000
+F32F32_GR: cell 0, second word: 0xBF400000
+F32F32_GR: cell 1: 0xBF800000
+F32F32_GR: cell 1, second word: 0xBE800000
+F32F32_GR: cell 2: 0xBF400000
+F32F32_GR: cell 2, second word: 0xBB800000
+F32F32_GR: cell 3: 0xBE800000
+F32F32_GR: cell 3, second word: 0x3E800000
+F32F32_GR: cell 4: 0xBB800000
+F32F32_GR: cell 4, second word: 0x3F800000
+F32F32_GR: cell 5: 0x3E800000
+F32F32_GR: cell 5, second word: 0x3FC00000
+F32F32_GR: cell 6: 0x3F800000
+F32F32_GR: cell 6, second word: 0xC0000000
+F32F32_GR: cell 7: 0x3FC00000
+F32F32_GR: cell 7, second word: 0xBF800000
+F32F32_GR: bytes that are not like in the first pixel of their cell: 0x00000000
+F32F32_GR as a texture: draw: 0x00000000
+F32F32_GR as a texture: wrong components: 0x00000000
+F32F32_GR as a texture with half pixels: draw: 0x00000000
+F32F32_GR as a texture with half pixels: wrong components: 0x00000000
+SE5M9M9M9_BGR: make the surface: 0x00000000
+SE5M9M9M9_BGR: make the fragment program: 0x00000000
+SE5M9M9M9_BGR: draw: 0x00000000
+SE5M9M9M9_BGR: cell 0: 0x88000000
+SE5M9M9M9_BGR: cell 1: 0x81000000
+SE5M9M9M9_BGR: cell 2: 0x84000000
+SE5M9M9M9_BGR: cell 3: 0x86008000
+SE5M9M9M9_BGR: cell 4: 0x88010000
+SE5M9M9M9_BGR: cell 5: 0x80030040
+SE5M9M9M9_BGR: cell 6: 0x88000080
+SE5M9M9M9_BGR: cell 7: 0x80000180
+SE5M9M9M9_BGR: bytes that are not like in the first pixel of their cell: 0x00000000
+F11F11F10_RGB: make the surface: 0x00000000
+F11F11F10_RGB: make the fragment program: 0x00000000
+F11F11F10_RGB: draw: 0x00000000
+F11F11F10_RGB: cell 0: 0x00000000
+F11F11F10_RGB: cell 1: 0x000001A0
+F11F11F10_RGB: cell 2: 0x000001E0
+F11F11F10_RGB: cell 3: 0x000D01F0
+F11F11F10_RGB: cell 4: 0x000F0000
+F11F11F10_RGB: cell 5: 0x680F8000
+F11F11F10_RGB: cell 6: 0x78000000
+F11F11F10_RGB: cell 7: 0x7C000000
+F11F11F10_RGB: bytes that are not like in the first pixel of their cell: 0x00000000
+U2F10F10F10_ABGR: make the surface: 0x00000000
+U2F10F10F10_ABGR: make the fragment program: 0x00000000
+U2F10F10F10_ABGR: draw: 0x00000000
+U2F10F10F10_ABGR: cell 0: 0xC0000000
+U2F10F10F10_ABGR: cell 1: 0xDA000000
+U2F10F10F10_ABGR: cell 2: 0x1E000000
+U2F10F10F10_ABGR: cell 3: 0x1F068000
+U2F10F10F10_ABGR: cell 4: 0x00078000
+U2F10F10F10_ABGR: cell 5: 0x0007C1A0
+U2F10F10F10_ABGR: cell 6: 0x000001E0
+U2F10F10F10_ABGR: cell 7: 0x400001F0
+U2F10F10F10_ABGR: bytes that are not like in the first pixel of their cell: 0x00000000
+DONE

@@ -1,0 +1,61 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+linear, first half, as a texture: scenes: 0x00000000
+linear, first half, as a texture: right pixels of the first scene: 0x00000800
+linear, first half, as a texture: right pixels of the other surface: 0x00000700
+linear, first half, as a texture: right pixels of the last scene: 0x00000100
+linear, first half, read by the CPU: scenes: 0x00000000
+linear, first half, read by the CPU: right pixels of the first scene: 0x00000800
+linear, first half, read by the CPU: right pixels of the other surface: 0x00000700
+linear, first half, read by the CPU: right pixels of the last scene: 0x00000100
+linear, second half, as a texture: scenes: 0x00000000
+linear, second half, as a texture: right pixels of the first scene: 0x00000700
+linear, second half, as a texture: right pixels of the other surface: 0x00000800
+linear, second half, as a texture: right pixels of the last scene: 0x00000100
+linear, second half, read by the CPU: scenes: 0x00000000
+linear, second half, read by the CPU: right pixels of the first scene: 0x00000700
+linear, second half, read by the CPU: right pixels of the other surface: 0x00000800
+linear, second half, read by the CPU: right pixels of the last scene: 0x00000100
+tiled, first half, as a texture: scenes: 0x00000000
+tiled, first half, as a texture: right pixels of the first scene: 0x00000800
+tiled, first half, as a texture: right pixels of the other surface: 0x00000700
+tiled, first half, as a texture: right pixels of the last scene: 0x00000100
+tiled, first half, read by the CPU: scenes: 0x00000000
+tiled, first half, read by the CPU: right pixels of the first scene: 0x00000800
+tiled, first half, read by the CPU: right pixels of the other surface: 0x00000700
+tiled, first half, read by the CPU: right pixels of the last scene: 0x00000100
+tiled, second half, as a texture: scenes: 0x00000000
+tiled, second half, as a texture: right pixels of the first scene: 0x00000700
+tiled, second half, as a texture: right pixels of the other surface: 0x00000800
+tiled, second half, as a texture: right pixels of the last scene: 0x00000100
+tiled, second half, read by the CPU: scenes: 0x00000000
+tiled, second half, read by the CPU: right pixels of the first scene: 0x00000700
+tiled, second half, read by the CPU: right pixels of the other surface: 0x00000800
+tiled, second half, read by the CPU: right pixels of the last scene: 0x00000100
+swizzled, first half, as a texture: scenes: 0x00000000
+swizzled, first half, as a texture: right pixels of the first scene: 0x00000400
+swizzled, first half, as a texture: right pixels of the other surface: 0x00000300
+swizzled, first half, as a texture: right pixels of the last scene: 0x00000100
+swizzled, first half, read by the CPU: scenes: 0x00000000
+swizzled, first half, read by the CPU: right pixels of the first scene: 0x00000400
+swizzled, first half, read by the CPU: right pixels of the other surface: 0x00000300
+swizzled, first half, read by the CPU: right pixels of the last scene: 0x00000100
+swizzled, second half, as a texture: scenes: 0x00000000
+swizzled, second half, as a texture: right pixels of the first scene: 0x00000300
+swizzled, second half, as a texture: right pixels of the other surface: 0x00000400
+swizzled, second half, as a texture: right pixels of the last scene: 0x00000100
+swizzled, second half, read by the CPU: scenes: 0x00000000
+swizzled, second half, read by the CPU: right pixels of the first scene: 0x00000300
+swizzled, second half, read by the CPU: right pixels of the other surface: 0x00000400
+swizzled, second half, read by the CPU: right pixels of the last scene: 0x00000100
+swizzled, smaller, as a texture: scenes: 0x00000000
+swizzled, smaller, as a texture: right pixels of the first scene: 0x00000000
+swizzled, smaller, as a texture: right pixels of the other surface: 0x00000300
+swizzled, smaller, as a texture: right pixels of the last scene: 0x00000100
+swizzled, smaller, read by the CPU: scenes: 0x00000000
+swizzled, smaller, read by the CPU: right pixels of the first scene: 0x00000000
+swizzled, smaller, read by the CPU: right pixels of the other surface: 0x00000300
+swizzled, smaller, read by the CPU: right pixels of the last scene: 0x00000100
+DONE

@@ -1,0 +1,22 @@
+set up rendering: 0x00000000
+make the memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the small render target: 0x00000000
+make the program: 0x00000000
+A8B8G8R8: draw the surface: 0x00000000
+A8B8G8R8, min point, mag point: 0, larger P, smaller P
+A8B8G8R8, min point, mag linear: 0, larger L, smaller P
+A8B8G8R8, min linear, mag point: 0, larger P, smaller L
+A8B8G8R8, min linear, mag linear: 0, larger L, smaller L
+D16: draw the surface: 0x00000000
+D16, min point, mag point: 0, larger P, smaller P
+D16, min point, mag linear: 0, larger L, smaller P
+D16, min linear, mag point: 0, larger P, smaller L
+D16, min linear, mag linear: 0, larger L, smaller L
+DF32: draw the surface: 0x00000000
+DF32, min point, mag point: 0, larger P, smaller P
+DF32, min point, mag linear: 0, larger P, smaller P
+DF32, min linear, mag point: 0, larger P, smaller P
+DF32, min linear, mag linear: 0, larger P, smaller P
+DONE

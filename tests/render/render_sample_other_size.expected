@@ -1,0 +1,71 @@
+set up rendering: 0x00000000
+create the render targets: 0x00000000
+create the programs: 0x00000000
+allocate the memory: 0x00000000
+linear, same size: scenes: 0x00000000
+linear, same size: right pixels of the scenes: 0x00001000
+linear, same size: right pixels of the CPU: 0x00000000
+linear, larger: scenes: 0x00000000
+linear, larger: right pixels of the scenes: 0x00000400
+linear, larger: right pixels of the CPU: 0x00000C00
+linear, smaller: scenes: 0x00000000
+linear, smaller: right pixels of the scenes: 0x00001000
+linear, smaller: right pixels of the CPU: 0x00000000
+tiled, larger: scenes: 0x00000000
+tiled, larger: right pixels of the scenes: 0x00000400
+tiled, larger: right pixels of the CPU: 0x00000C00
+tiled, smaller: scenes: 0x00000000
+tiled, smaller: right pixels of the scenes: 0x00001000
+tiled, smaller: right pixels of the CPU: 0x00000000
+swizzled, larger: scenes: 0x00000000
+swizzled, larger: right pixels of the scenes: 0x00000400
+swizzled, larger: right pixels of the CPU: 0x00000C00
+swizzled, smaller: scenes: 0x00000000
+swizzled, smaller: right pixels of the scenes: 0x00001000
+swizzled, smaller: right pixels of the CPU: 0x00000000
+swizzled, smaller, only its pixels: scenes: 0x00000000
+swizzled, smaller, only its pixels: right pixels of the scenes: 0x00000400
+swizzled, smaller, only its pixels: right pixels of the CPU: 0x00000000
+swizzled, more rows: scenes: 0x00000000
+swizzled, more rows: right pixels of the scenes: 0x00000400
+swizzled, more rows: right pixels of the CPU: 0x00000400
+swizzled, more columns: scenes: 0x00000000
+swizzled, more columns: right pixels of the scenes: 0x00000400
+swizzled, more columns: right pixels of the CPU: 0x00000400
+swizzled, fewer rows: scenes: 0x00000000
+swizzled, fewer rows: right pixels of the scenes: 0x00000800
+swizzled, fewer rows: right pixels of the CPU: 0x00000000
+swizzled, fewer columns: scenes: 0x00000000
+swizzled, fewer columns: right pixels of the scenes: 0x00000800
+swizzled, fewer columns: right pixels of the CPU: 0x00000000
+swizzled, smaller texture: scenes: 0x00000000
+swizzled, smaller texture: right pixels of the scenes: 0x00000400
+swizzled, smaller texture: right pixels of the CPU: 0x00000000
+swizzled, half as a texture: scenes: 0x00000000
+swizzled, half as a texture: right pixels of the scenes: 0x00000400
+swizzled, half as a texture: right pixels of the CPU: 0x00000000
+linear, one more row: scenes: 0x00000000
+linear, one more row: right pixels of the scenes: 0x00000800
+linear, one more row: right pixels of the CPU: 0x00000040
+linear, larger texture: scenes: 0x00000000
+linear, larger texture: right pixels of the scenes: 0x00000800
+linear, larger texture: right pixels of the CPU: 0x00000800
+tiled, larger texture: scenes: 0x00000000
+tiled, larger texture: right pixels of the scenes: 0x00000800
+tiled, larger texture: right pixels of the CPU: 0x00000800
+swizzled, larger texture: scenes: 0x00000000
+swizzled, larger texture: right pixels of the scenes: 0x00000400
+swizzled, larger texture: right pixels of the CPU: 0x00000400
+swizzled, arbitrary texture: scenes: 0x00000000
+swizzled, arbitrary texture: right pixels of the scenes: 0x00000400
+swizzled, arbitrary texture: right pixels of the CPU: 0x00000100
+linear, larger texture twice: scenes: 0x00000000
+linear, larger texture twice: right pixels of the scenes: 0x00000800
+linear, larger texture twice: right pixels of the CPU: 0x00000800
+tiled, larger texture twice: scenes: 0x00000000
+tiled, larger texture twice: right pixels of the scenes: 0x00000800
+tiled, larger texture twice: right pixels of the CPU: 0x00000800
+swizzled, larger texture twice: scenes: 0x00000000
+swizzled, larger texture twice: right pixels of the scenes: 0x00000400
+swizzled, larger texture twice: right pixels of the CPU: 0x00000400
+DONE

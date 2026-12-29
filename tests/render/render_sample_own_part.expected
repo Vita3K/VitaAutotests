@@ -1,0 +1,26 @@
+set up rendering: 0x00000000
+create the render target of the surface: 0x00000000
+create the render target of the output: 0x00000000
+make the color program: 0x00000000
+make the texture program: 0x00000000
+allocate the memory: 0x00000000
+make the surfaces: 0x00000000
+make the texture: 0x00000000
+fill the surface: 0x00000000
+color 0: draw to the surface: 0x00000000
+color 0: sample the surface: 0x00000000
+color 0: right pixels on the left: 0x00000400
+color 0: right pixels on the right: 0x00000400
+color 1: draw to the surface: 0x00000000
+color 1: sample the surface: 0x00000000
+color 1: right pixels on the left: 0x00000400
+color 1: right pixels on the right: 0x00000400
+color 2: draw to the surface: 0x00000000
+color 2: sample the surface: 0x00000000
+color 2: right pixels on the left: 0x00000400
+color 2: right pixels on the right: 0x00000400
+color 3: draw to the surface: 0x00000000
+color 3: sample the surface: 0x00000000
+color 3: right pixels on the left: 0x00000400
+color 3: right pixels on the right: 0x00000400
+DONE
