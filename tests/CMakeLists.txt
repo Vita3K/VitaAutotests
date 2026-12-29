@@ -1550,6 +1550,7 @@ vita_test(gxm_render_target_block_free gxm/gxm_render_target_block_free.c)
 
 vita_test(gxm_map_lock_count gxm/gxm_map_lock_count.c)
 vita_test(gxm_unmap_list_order gxm/gxm_unmap_list_order.c)
+vita_test(gxm_wait_event gxm/gxm_wait_event.c)
 
 vita_test(clib_memcmp_word_values clib/clib_memcmp_word_values.c)
 vita_test(fd_limit_open_count io/fd_limit_open_count.c)

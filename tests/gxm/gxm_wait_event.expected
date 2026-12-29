@@ -1,0 +1,17 @@
+set up rendering: 0x00000000
+create the render target: 0x00000000
+create the fragment program: 0x00000001
+allocate the memory: 0x00000000
+color surface: 0x00000000
+without work, first call: 0x00000000
+without work, second call: 0x00000000
+long scene: 0x00000000
+long scene: notification: 0x00000001
+long scene: calls that failed: 0x00000000
+long scene: the GPU was still busy: 0x00000001
+long scene: few calls: 0x00000001
+short scenes: 0x00000000
+short scenes: last notification: 0x00000028
+short scenes: calls that failed: 0x00000000
+short scenes: less than a second: 0x00000001
+DONE
