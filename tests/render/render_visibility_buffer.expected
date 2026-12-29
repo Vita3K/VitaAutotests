@@ -1,0 +1,40 @@
+set up rendering: 0x00000000
+make the color memory: 0x00000000
+make the surface: 0x00000000
+make the render target: 0x00000000
+make the program: 0x00000000
+make the memory of the counters: 0x00000000
+set 16 counters: 0x00000000
+first buffer: counter 3 of 16: 0x00000400
+first buffer: counter 15 of 16: 0x00000400
+set 64 counters at the same address: 0x00000000
+larger buffer: counter 40 of 64: 0x00000400
+larger buffer: counter 63 of 64: 0x00000400
+set another buffer: 0x00000000
+second buffer: counter 3 of 16: 0x00000400
+second buffer: what the first one has: 0x00000400
+set the first buffer again: 0x00000000
+first buffer again: counter 4 of 16: 0x00000400
+first buffer again: what the second one has: 0x00000400
+unmap the memory: 0x00000000
+map the memory: 0x00000000
+mapped again: counter 5 of 16: 0x00000400
+unmap the memory: 0x00000000
+map the memory: 0x00000000
+mapped again: counter 6 of 16: 0x00000400
+unmap the memory: 0x00000000
+free the memory: 0x00000000
+make other memory: 0x00000000
+set a buffer in it: 0x00000000
+other memory: counter 7 of 16: 0x00000400
+no context: 0x805B0004
+no buffer: 0x00000000
+set the buffer again: 0x00000000
+address + 8: 0x805B0005
+stride of 72: 0x805B0005
+after these: counter 8 of 16: 0x00000400
+end the scene: 0x00000000
+in a scene: 0x805B0007
+in a scene: what the first one has: 0x00000400
+in a scene: what the second one has: 0x00000000
+DONE
