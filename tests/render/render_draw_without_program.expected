@@ -1,0 +1,43 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the memory of the draws: 0x00000000
+create the render target: 0x00000000
+make the fragment program: 0x00000000
+both programs have uniforms: 0x00000001
+initialize the surface: 0x00000000
+programs: begin: 0x00000000
+programs: end: 0x00000000
+both programs, sceGxmDraw: 0x00000000, yellow
+both programs, sceGxmDrawInstanced: 0x00000000, yellow
+both programs, sceGxmDrawPrecomputed: 0x00000000, yellow
+no vertex program, sceGxmDraw: 0x805B0008, nothing
+no vertex program, sceGxmDrawInstanced: 0x805B0008, nothing
+no vertex program, sceGxmDrawPrecomputed: 0x805B0008, nothing
+vertex program again, sceGxmDraw: 0x00000000, yellow
+vertex program again, sceGxmDrawInstanced: 0x00000000, yellow
+vertex program again, sceGxmDrawPrecomputed: 0x00000000, yellow
+no fragment program, sceGxmDraw: 0x805B0008, nothing
+no fragment program, sceGxmDrawInstanced: 0x805B0008, nothing
+no fragment program, sceGxmDrawPrecomputed: 0x805B0008, nothing
+fragment program again, sceGxmDraw: 0x00000000, yellow
+fragment program again, sceGxmDrawInstanced: 0x00000000, yellow
+fragment program again, sceGxmDrawPrecomputed: 0x00000000, yellow
+reserve the uniforms of a program: 0x00000000
+reserve vertex uniforms without a program: 0x805B0008
+reserve fragment uniforms without a program: 0x805B0008
+make the states: 0x00000000
+states: begin: 0x00000000
+states: end: 0x00000000
+states, both programs, sceGxmDraw: 0x00000000, green
+states, both programs, sceGxmDrawInstanced: 0x00000000, green
+states, both programs, sceGxmDrawPrecomputed: 0x00000000, green
+states, no vertex program, sceGxmDraw: 0x805B0008, nothing
+states, no vertex program, sceGxmDrawInstanced: 0x805B0008, nothing
+states, no vertex program, sceGxmDrawPrecomputed: 0x805B0008, nothing
+states, no fragment program, sceGxmDraw: 0x805B0008, nothing
+states, no fragment program, sceGxmDrawInstanced: 0x805B0008, nothing
+states, no fragment program, sceGxmDrawPrecomputed: 0x805B0008, nothing
+states, both programs again, sceGxmDraw: 0x00000000, green
+states, both programs again, sceGxmDrawInstanced: 0x00000000, green
+states, both programs again, sceGxmDrawPrecomputed: 0x00000000, green
+DONE

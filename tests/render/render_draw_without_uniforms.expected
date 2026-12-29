@@ -1,0 +1,111 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the memory of the draws: 0x00000000
+create the render target: 0x00000000
+make the fragment program: 0x00000000
+both programs have uniforms: 0x00000001
+initialize the surface: 0x00000000
+make the other vertex program: 0x00000000
+make the other fragment program: 0x00000000
+programs: begin: 0x00000000
+programs: end: 0x00000000
+nothing reserved, sceGxmDraw: 0x805B0011, nothing
+nothing reserved, sceGxmDrawInstanced: 0x805B0011, nothing
+nothing reserved, sceGxmDrawPrecomputed: 0x805B0011, nothing
+only vertex uniforms, sceGxmDraw: 0x805B0011, nothing
+only vertex uniforms, sceGxmDrawInstanced: 0x805B0011, nothing
+only vertex uniforms, sceGxmDrawPrecomputed: 0x805B0011, nothing
+both, sceGxmDraw: 0x00000000, yellow
+both, sceGxmDrawInstanced: 0x00000000, yellow
+both, sceGxmDrawPrecomputed: 0x00000000, yellow
+the same programs again, sceGxmDraw: 0x00000000, yellow
+the same programs again, sceGxmDrawInstanced: 0x00000000, yellow
+the same programs again, sceGxmDrawPrecomputed: 0x00000000, yellow
+another vertex program, sceGxmDraw: 0x805B0011, nothing
+another vertex program, sceGxmDrawInstanced: 0x805B0011, nothing
+another vertex program, sceGxmDrawPrecomputed: 0x805B0011, nothing
+another vertex program, reserved, sceGxmDraw: 0x00000000, yellow
+another vertex program, reserved, sceGxmDrawInstanced: 0x00000000, yellow
+another vertex program, reserved, sceGxmDrawPrecomputed: 0x00000000, yellow
+another fragment program, sceGxmDraw: 0x805B0011, nothing
+another fragment program, sceGxmDrawInstanced: 0x805B0011, nothing
+another fragment program, sceGxmDrawPrecomputed: 0x805B0011, nothing
+another fragment program, reserved, sceGxmDraw: 0x00000000, yellow
+another fragment program, reserved, sceGxmDrawInstanced: 0x00000000, yellow
+another fragment program, reserved, sceGxmDrawPrecomputed: 0x00000000, yellow
+reserve and set the uniforms: 0x00000000
+flush: begin: 0x00000000
+flush: end: 0x00000000
+before a flush, sceGxmDraw: 0x00000000, yellow
+before a flush, sceGxmDrawInstanced: 0x00000000, yellow
+before a flush, sceGxmDrawPrecomputed: 0x00000000, yellow
+after a flush that preserves, sceGxmDraw: 0x00000000, yellow
+after a flush that preserves, sceGxmDrawInstanced: 0x00000000, yellow
+after a flush that preserves, sceGxmDrawPrecomputed: 0x00000000, yellow
+after a flush, sceGxmDraw: 0x805B0011, nothing
+after a flush, sceGxmDrawInstanced: 0x805B0011, nothing
+after a flush, sceGxmDrawPrecomputed: 0x805B0011, nothing
+after a flush, vertex uniforms reserved, sceGxmDraw: 0x00000000, yellow
+after a flush, vertex uniforms reserved, sceGxmDrawInstanced: 0x00000000, yellow
+after a flush, vertex uniforms reserved, sceGxmDrawPrecomputed: 0x00000000, yellow
+flush and preserve: 0x00000000
+flush: 0x00000000
+reserve and set the uniforms: 0x00000000
+disabled: begin: 0x00000000
+disabled: end: 0x00000000
+fragment program disabled, sceGxmDraw: 0x00000000, nothing
+fragment program disabled, sceGxmDrawInstanced: 0x00000000, nothing
+fragment program disabled, sceGxmDrawPrecomputed: 0x00000000, nothing
+fragment program enabled, sceGxmDraw: 0x805B0011, nothing
+fragment program enabled, sceGxmDrawInstanced: 0x805B0011, nothing
+fragment program enabled, sceGxmDrawPrecomputed: 0x805B0011, nothing
+fragment program enabled, reserved, sceGxmDraw: 0x00000000, yellow
+fragment program enabled, reserved, sceGxmDrawInstanced: 0x00000000, yellow
+fragment program enabled, reserved, sceGxmDrawPrecomputed: 0x00000000, yellow
+reserve and set the uniforms: 0x00000000
+next scene: begin: 0x00000000
+next scene: end: 0x00000000
+next scene, nothing reserved, sceGxmDraw: 0x805B0011, nothing
+next scene, nothing reserved, sceGxmDrawInstanced: 0x805B0011, nothing
+next scene, nothing reserved, sceGxmDrawPrecomputed: 0x805B0011, nothing
+next scene, only fragment uniforms, sceGxmDraw: 0x805B0011, nothing
+next scene, only fragment uniforms, sceGxmDrawInstanced: 0x805B0011, nothing
+next scene, only fragment uniforms, sceGxmDrawPrecomputed: 0x805B0011, nothing
+next scene, both, sceGxmDraw: 0x00000000, yellow
+next scene, both, sceGxmDrawInstanced: 0x00000000, yellow
+next scene, both, sceGxmDrawPrecomputed: 0x00000000, yellow
+reserve and set the uniforms: 0x00000000
+make the states: 0x00000000
+states: begin: 0x00000000
+states: end: 0x00000000
+both states, sceGxmDraw: 0x00000000, green
+both states, sceGxmDrawInstanced: 0x00000000, green
+both states, sceGxmDrawPrecomputed: 0x00000000, green
+only the vertex state, sceGxmDraw: 0x805B0011, nothing
+only the vertex state, sceGxmDrawInstanced: 0x805B0011, nothing
+only the vertex state, sceGxmDrawPrecomputed: 0x805B0011, nothing
+only the vertex state, fragment uniforms reserved, sceGxmDraw: 0x00000000, yellow
+only the vertex state, fragment uniforms reserved, sceGxmDrawInstanced: 0x00000000, yellow
+only the vertex state, fragment uniforms reserved, sceGxmDrawPrecomputed: 0x00000000, yellow
+no state, only fragment uniforms reserved, sceGxmDraw: 0x805B0011, nothing
+no state, only fragment uniforms reserved, sceGxmDrawInstanced: 0x805B0011, nothing
+no state, only fragment uniforms reserved, sceGxmDrawPrecomputed: 0x805B0011, nothing
+reserve and set the uniforms: 0x00000000
+set the matrix in own memory: 0x00000000
+set the color in own memory: 0x00000000
+own memory: begin: 0x00000000
+own memory: end: 0x00000000
+own memory, sceGxmDraw: 0x00000000, green
+own memory, sceGxmDrawInstanced: 0x00000000, green
+own memory, sceGxmDrawPrecomputed: 0x00000000, green
+own memory, other programs, sceGxmDraw: 0x00000000, green
+own memory, other programs, sceGxmDrawInstanced: 0x00000000, green
+own memory, other programs, sceGxmDrawPrecomputed: 0x00000000, green
+set vertex uniforms in own memory: 0x00000000
+set fragment uniforms in own memory: 0x00000000
+own memory, next scene: begin: 0x00000000
+own memory, next scene: end: 0x00000000
+own memory, next scene, sceGxmDraw: 0x00000000, green
+own memory, next scene, sceGxmDrawInstanced: 0x00000000, green
+own memory, next scene, sceGxmDrawPrecomputed: 0x00000000, green
+DONE
