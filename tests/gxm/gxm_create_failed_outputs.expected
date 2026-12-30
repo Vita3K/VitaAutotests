@@ -1,0 +1,10 @@
+initialize libgxm: 0x00000000
+one render target too many: 0x805B0027
+one render target too many: the output: 0x00000000
+all render targets are destroyed: 0x00000001
+one sync object too many: 0x805B0017
+one sync object too many: the output: 0x11111111
+all sync objects are destroyed: 0x00000001
+a render target with a width of 0: 0x805B0003
+a render target with a width of 0: the output: 0x11111111
+DONE
