@@ -6,8 +6,12 @@
 // - "own output": the shader writes the output registers itself, so it takes care of the color alone
 // - "own output, reads": the same, with an XOR of the color that is in the output registers already
 // - "no color": the shader has no color output, so the surface keeps its color
-// A column has one blend info: none, both colors added, only red written, no channel written, and one
-// that keeps the color of the surface. The test prints the color of each cell.
+// A column has one blend info: none, both colors added, only red written, no channel written, one that
+// keeps the color of the surface, and one that squares the color of the draw, which doesn't need the color
+// of the surface. The test prints the color of each cell, the type of the pass that the program has, and
+// whether it is enabled. A program that changes nothing is disabled.
+// The type and the state are also printed for a program that discards and for one that updates the mask,
+// which don't draw.
 #include <psp2/kernel/clib.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -16,7 +20,7 @@
 #include "test.h"
 
 #define CELL 8
-#define COLUMNS 5
+#define COLUMNS 6
 #define ROWS 4
 #define STRIDE 64
 #define SIZE 64
@@ -33,10 +37,14 @@
 #define SHADER_OUTPUT_TYPE 10
 #define SHADER_OUTPUT_COUNT 11
 
-enum { ADD, RED_ONLY, NO_CHANNEL, KEEP };
+enum { ADD, RED_ONLY, NO_CHANNEL, KEEP, SQUARE };
+
+// vitasdk has no declarations of these
+SceGxmPassType sceGxmFragmentProgramGetPassType(const SceGxmFragmentProgram *program);
+SceBool sceGxmFragmentProgramIsEnabled(const SceGxmFragmentProgram *program);
 
 static const char *const row_names[ROWS] = { "color", "own output", "own output, reads", "no color" };
-static const char *const column_names[COLUMNS] = { "none", "add", "red only", "no channel", "keep" };
+static const char *const column_names[COLUMNS] = { "none", "add", "red only", "no channel", "keep", "square" };
 
 static shader_code own_output, reads_output, no_color;
 
@@ -96,6 +104,21 @@ static void make_blend_infos(void) {
     blend_infos[KEEP].colorFunc = blend_infos[KEEP].alphaFunc = SCE_GXM_BLEND_FUNC_ADD;
     blend_infos[KEEP].colorSrc = blend_infos[KEEP].alphaSrc = SCE_GXM_BLEND_FACTOR_ZERO;
     blend_infos[KEEP].colorDst = blend_infos[KEEP].alphaDst = SCE_GXM_BLEND_FACTOR_ONE;
+    blend_infos[SQUARE].colorFunc = blend_infos[SQUARE].alphaFunc = SCE_GXM_BLEND_FUNC_ADD;
+    blend_infos[SQUARE].colorSrc = blend_infos[SQUARE].alphaSrc = SCE_GXM_BLEND_FACTOR_SRC_COLOR;
+}
+
+// Adds the type of the pass and the state of a program to a line
+static int print_pass(char *line, unsigned int size, const SceGxmFragmentProgram *program) {
+    return sceClibSnprintf(line, size, ", pass 0x%08X, %s\n", sceGxmFragmentProgramGetPassType(program),
+                           sceGxmFragmentProgramIsEnabled(program) ? "enabled" : "disabled");
+}
+
+static void print_program(const char *name, const SceGxmFragmentProgram *program) {
+    char line[128];
+    int length = sceClibSnprintf(line, sizeof(line), "%s", name);
+    length += print_pass(line + length, sizeof(line) - length, program);
+    test_output(line, length);
 }
 
 static const SceGxmProgram *shader_of_row(int row) {
@@ -131,13 +154,18 @@ int main(void) {
         }
     }
     PRINT("make the programs", first_error);
+    SceGxmFragmentProgram *const discards
+        = render_discard_program_output(NULL, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, &error);
+    PRINT("make a program that discards", error);
+    SceGxmFragmentProgram *const mask_update = render_mask_update_program(&error);
+    PRINT("make a program that updates the mask", error);
 
     SceGxmRenderTarget *target = NULL;
     PRINT("create the render target", render_create_target(SIZE, SIZE, &target));
     volatile unsigned int *const pixels
         = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, STRIDE * SIZE * 4, &error);
     PRINT("allocate the color surface", error);
-    if (first_error < 0 || target == NULL || pixels == NULL)
+    if (first_error < 0 || discards == NULL || mask_update == NULL || target == NULL || pixels == NULL)
         test_exit();
 
     SceGxmColorSurface surface;
@@ -164,12 +192,15 @@ int main(void) {
                 for (int x = 0; x < CELL; x++)
                     same &= cell[y * STRIDE + x] == cell[0];
             char line[128];
-            const int length = sceClibSnprintf(line, sizeof(line), "%s, blend info %s: 0x%08X%s\n", row_names[row],
-                                               column_names[column], cell[0], same ? "" : ", but not everywhere");
+            int length = sceClibSnprintf(line, sizeof(line), "%s, blend info %s: 0x%08X%s", row_names[row],
+                                         column_names[column], cell[0], same ? "" : ", but not everywhere");
+            length += print_pass(line + length, sizeof(line) - length, programs[row][column]);
             test_output(line, length);
         }
     }
     PRINT("outside of the cells", pixels[ROWS * CELL * STRIDE]);
+    print_program("discard", discards);
+    print_program("mask update", mask_update);
     test_exit();
     return 0;
 }
