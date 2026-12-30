@@ -1,0 +1,5 @@
+a buffer of 256 MiB: 0x805B0002
+terminate: 0x805B0000
+a buffer of the default size: 0x00000000
+terminate again: 0x00000000
+DONE

@@ -1,0 +1,27 @@
+not initialized: get the threshold: 0x805B0000
+not initialized: threshold: 0x11111111
+buffer of 2048 KiB: 0x00000000
+buffer of 2048 KiB: get the threshold: 0x00000000
+buffer of 2048 KiB: threshold: 0x00180000
+terminate: 0x00000000
+buffer of 4096 KiB: 0x00000000
+buffer of 4096 KiB: get the threshold: 0x00000000
+buffer of 4096 KiB: threshold: 0x00380000
+terminate: 0x00000000
+buffer of 16384 KiB: 0x00000000
+buffer of 16384 KiB: get the threshold: 0x00000000
+buffer of 16384 KiB: threshold: 0x00F80000
+terminate: 0x00000000
+buffer of 16640 KiB: 0x00000000
+buffer of 16640 KiB: get the threshold: 0x00000000
+buffer of 16640 KiB: threshold: 0x00FC0000
+terminate: 0x00000000
+buffer of 32768 KiB: 0x00000000
+buffer of 32768 KiB: get the threshold: 0x00000000
+buffer of 32768 KiB: threshold: 0x01F80000
+terminate: 0x00000000
+terminated: get the threshold: 0x805B0000
+terminated: threshold: 0x11111111
+initialize: 0x00000000
+NULL: 0x805B0004
+DONE
