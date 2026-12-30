@@ -1,0 +1,48 @@
+set up rendering: 0x00000000
+allocate the color surface: 0x00000000
+allocate the depth stencil surface: 0x00000000
+create the render target: 0x00000000
+set up the color surface: 0x00000000
+set up the depth stencil surface: 0x00000000
+make the first vertex program: 0x00000000
+make the second vertex program: 0x00000000
+make the program with a texture: 0x00000000
+make the program with a color: 0x00000000
+make the uniforms and textures: 0x00000000
+create the deferred context: 0x00000000
+make the precomputed vertex state: 0x00000000
+make the precomputed fragment state: 0x00000000
+set its texture: 0x00000000
+cull mode: 0x00000000, A front back, B cd- ---, ABBA ABAB ABAB BABA BABA
+two sided: 0x00000000, A front back, B --- cd-, ABBA ABAB ABAB BABA BABA
+depth function: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA BABA
+depth write: 0x00000000, A front back, B -d- -d-, ABBA ABAB ABAB BABA BABA
+depth bias: 0x00000000, A front back, B -d- -d-, ABBA ABAB ABAB BABA BABA
+polygon mode: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA BABA
+line width: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA BABA
+fragment program enable: 0x00000000, A front back, B c-- c--, ABBA ABAB ABAB BABA BABA
+front stencil function: 0x00000000, A front back, B cd- ---, ABBA ABAB ABAB BABA BABA
+back stencil function: 0x00000000, A front back, B --- cd-, ABBA ABAB ABAB BABA BABA
+front stencil operation: 0x00000000, A front back, B --s ---, ABBA ABAB ABAB BABA BABA
+back stencil operation: 0x00000000, A front back, B --- --s, ABBA ABAB ABAB BABA BABA
+front stencil ref: 0x00000000, A front back, B --s ---, ABBA ABAB ABAB BABA BABA
+back stencil ref: 0x00000000, A front back, B --- --s, ABBA ABAB ABAB BABA BABA
+front stencil compare mask: 0x00000000, A - back, B cd- ---, ABBA ABAB ABAB BABA BABA
+back stencil compare mask: 0x00000000, A front -, B --- cd-, ABBA ABAB ABAB BABA BABA
+front stencil write mask: 0x00000000, A front back, B --s ---, ABBA ABAB ABAB BABA BABA
+back stencil write mask: 0x00000000, A front back, B --- --s, ABBA ABAB ABAB BABA BABA
+viewport position: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA AAAA
+viewport depth: 0x00000000, A front back, B -d- -d-, ABBA ABAB ABAB BABA AAAA
+viewport enable: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA BABA
+region clip: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA AAAA
+region clip mode: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA AAAA
+vertex program: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA BABA
+fragment program: 0x00000000, A front back, B c-- c--, ABBA ABAB ABAB BABA BABA
+texture: 0x00000000, A front back, B c-- c--, ABBA ABAB ABAB BABA BABA
+vertex stream 0: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA BABA
+vertex stream 1: 0x00000000, A front back, B c-- c--, ABBA ABAB ABAB BABA BABA
+vertex uniforms: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA BABA
+fragment uniforms: 0x00000000, A front back, B c-- c--, ABBA ABAB ABAB BABA BABA
+precomputed vertex state: 0x00000000, A front back, B cd- cd-, ABBA ABAB ABAB BABA BABA
+precomputed fragment state: 0x00000000, A front back, B c-- c--, ABBA ABAB ABAB BABA BABA
+DONE

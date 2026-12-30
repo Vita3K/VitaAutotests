@@ -1,0 +1,24 @@
+set up rendering: 0x00000000
+allocate the color surface: 0x00000000
+allocate the depth stencil surface: 0x00000000
+create the render target: 0x00000000
+set up the color surface: 0x00000000
+set up the depth stencil surface: 0x00000000
+make the first vertex program: 0x00000000
+make the second vertex program: 0x00000000
+make the program with a texture: 0x00000000
+make the program with a color: 0x00000000
+make the uniforms and textures: 0x00000000
+create the deferred context: 0x00000000
+back depth function: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back depth write: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back depth bias: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back polygon mode: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back line width: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back fragment program enable: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back stencil function: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back stencil operation: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back stencil ref: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back stencil compare mask: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+back stencil write mask: 0x00000000, A front back, B --- ---, AAAA AAAA AAAA AAAA AAAA
+DONE

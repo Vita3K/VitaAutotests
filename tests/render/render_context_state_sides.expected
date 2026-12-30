@@ -1,0 +1,25 @@
+set up rendering: 0x00000000
+allocate the color surface: 0x00000000
+allocate the depth stencil surface: 0x00000000
+create the render target: 0x00000000
+set up the color surface: 0x00000000
+set up the depth stencil surface: 0x00000000
+make the first vertex program: 0x00000000
+make the second vertex program: 0x00000000
+make the program with a texture: 0x00000000
+make the program with a color: 0x00000000
+make the uniforms and textures: 0x00000000
+create the deferred context: 0x00000000
+front depth function: 0x00000000, A front back, B cd- ---, ABBA ABAB ABAB BABA BABA
+back depth function: 0x00000000, A front back, B --- cd-, ABBA ABAB ABAB BABA BABA
+front depth write: 0x00000000, A front back, B -d- ---, ABBA ABAB ABAB BABA BABA
+back depth write: 0x00000000, A front back, B --- -d-, ABBA ABAB ABAB BABA BABA
+front depth bias: 0x00000000, A front back, B -d- ---, ABBA ABAB ABAB BABA BABA
+back depth bias: 0x00000000, A front back, B --- -d-, ABBA ABAB ABAB BABA BABA
+front polygon mode: 0x00000000, A front back, B cd- ---, ABBA ABAB ABAB BABA BABA
+back polygon mode: 0x00000000, A front back, B --- cd-, ABBA ABAB ABAB BABA BABA
+front line width: 0x00000000, A front back, B cd- ---, ABBA ABAB ABAB BABA BABA
+back line width: 0x00000000, A front back, B --- cd-, ABBA ABAB ABAB BABA BABA
+front fragment program enable: 0x00000000, A front back, B c-- ---, ABBA ABAB ABAB BABA BABA
+back fragment program enable: 0x00000000, A front back, B --- c--, ABBA ABAB ABAB BABA BABA
+DONE
