@@ -1,0 +1,152 @@
+set up rendering: 0x00000000
+make the mask update program: 0x00000000
+the other programs are there: 0x00000001
+init a texture: 0x00000000
+init a texture with a palette: 0x00000000
+set the palette: 0x00000000
+init a YUV texture: 0x00000000
+vertex state, init, no state: 0x805B0004
+vertex state, init, no program: 0x805B0004
+vertex state, init, no memory: 0x805B0004
+vertex state, init, memory at 8: 0x805B0005
+vertex state, init: 0x00000000
+vertex state, no default uniforms yet: 0x00000001
+vertex state, default uniforms, no state: 0x805B0004
+vertex state, default uniforms, no buffer: 0x805B0004
+vertex state, default uniforms: 0x00000000
+vertex state, default uniforms are set: 0x00000001
+vertex state, buffer, no state: 0x805B0004
+vertex state, buffer, no buffer: 0x805B0004
+vertex state, buffer 14: 0x805B0003
+vertex state, buffer 14, no buffer: 0x805B0003
+vertex state, buffer 13, unused: 0x00000000
+vertex state, all buffers, no state: 0x805B0004
+vertex state, all buffers, no list: 0x805B0004
+vertex state, all buffers: 0x00000000
+vertex state, texture, no state: 0x805B0004
+vertex state, texture, no texture: 0x805B0004
+vertex state, texture 16: 0x805B0003
+vertex state, texture 16, no texture: 0x805B0004
+vertex state, texture 15, unused: 0x00000000
+vertex state, texture with a palette: 0x805B0009
+vertex state, YUV texture: 0x805B0009
+vertex state, texture 16 with a palette: 0x805B0003
+vertex state, all textures, no state: 0x805B0004
+vertex state, all textures, no list: 0x805B0004
+vertex state, all textures: 0x00000000
+vertex state, all textures with a palette, unused: 0x00000000
+vertex state, default uniforms are the same: 0x00000001
+vertex state, bytes changed behind its memory: 0x00000000
+state with a texture, init, no state: 0x805B0004
+state with a texture, init, no program: 0x805B0004
+state with a texture, init, no memory: 0x805B0004
+state with a texture, init, memory at 8: 0x805B0005
+state with a texture, init, mask update program: 0x805B0009
+state with a texture, init: 0x00000000
+state with a texture, no default uniforms yet: 0x00000001
+state with a texture, default uniforms, no state: 0x805B0004
+state with a texture, default uniforms, no buffer: 0x805B0004
+state with a texture, default uniforms: 0x00000000
+state with a texture, default uniforms are set: 0x00000001
+state with a texture, buffer, no state: 0x805B0004
+state with a texture, buffer, no buffer: 0x805B0004
+state with a texture, buffer 14: 0x805B0003
+state with a texture, buffer 14, no buffer: 0x805B0003
+state with a texture, buffer 13, unused: 0x00000000
+state with a texture, all buffers, no state: 0x805B0004
+state with a texture, all buffers, no list: 0x805B0004
+state with a texture, all buffers: 0x00000000
+state with a texture, texture, no state: 0x805B0004
+state with a texture, texture, no texture: 0x805B0004
+state with a texture, texture 16: 0x805B0003
+state with a texture, texture 16, no texture: 0x805B0003
+state with a texture, texture 15, unused: 0x00000000
+state with a texture, texture with a palette: 0x00000000
+state with a texture, YUV texture: 0x00000000
+state with a texture, all textures, no state: 0x805B0004
+state with a texture, all textures, no list: 0x805B0004
+state with a texture, all textures: 0x00000000
+state with a texture, default uniforms are the same: 0x00000001
+state with a texture, bytes changed behind its memory: 0x00000000
+state without inputs, init, no state: 0x805B0004
+state without inputs, init, no program: 0x805B0004
+state without inputs, init, no memory: 0x805B0004
+state without inputs, init, memory at 8: 0x805B0005
+state without inputs, init, mask update program: 0x805B0009
+state without inputs, init: 0x00000000
+state without inputs, no default uniforms yet: 0x00000001
+state without inputs, default uniforms, no state: 0x805B0004
+state without inputs, default uniforms, no buffer: 0x805B0004
+state without inputs, default uniforms: 0x00000000
+state without inputs, default uniforms are set: 0x00000001
+state without inputs, buffer, no state: 0x805B0004
+state without inputs, buffer, no buffer: 0x805B0004
+state without inputs, buffer 14: 0x805B0003
+state without inputs, buffer 14, no buffer: 0x805B0003
+state without inputs, buffer 13, unused: 0x00000000
+state without inputs, all buffers, no state: 0x805B0004
+state without inputs, all buffers, no list: 0x805B0004
+state without inputs, all buffers: 0x00000000
+state without inputs, texture, no state: 0x805B0004
+state without inputs, texture, no texture: 0x805B0004
+state without inputs, texture 16: 0x805B0003
+state without inputs, texture 16, no texture: 0x805B0003
+state without inputs, texture 15, unused: 0x00000000
+state without inputs, texture with a palette: 0x00000000
+state without inputs, YUV texture: 0x00000000
+state without inputs, all textures, no state: 0x805B0004
+state without inputs, all textures, no list: 0x805B0004
+state without inputs, all textures: 0x00000000
+state without inputs, default uniforms are the same: 0x00000001
+state without inputs, bytes changed behind its memory: 0x00000000
+draw, init, no draw: 0x805B0004
+draw, init, no program: 0x805B0004
+draw, init, no memory: 0x805B0004
+draw, init, memory at 8: 0x805B0005
+draw, init: 0x00000000
+draw, stream, no draw: 0x805B0004
+draw, stream, no vertices: 0x805B0004
+draw, stream 16: 0x805B0003
+draw, stream 16, no vertices: 0x805B0003
+draw, stream 0: 0x00000000
+draw, stream 1, unused: 0x00000000
+draw, stream 2, unused: 0x00000000
+draw, stream 3, unused: 0x00000000
+draw, stream 4, unused: 0x00000000
+draw, stream 5, unused: 0x00000000
+draw, stream 6, unused: 0x00000000
+draw, stream 7, unused: 0x00000000
+draw, stream 8, unused: 0x00000000
+draw, stream 9, unused: 0x00000000
+draw, stream 10, unused: 0x00000000
+draw, stream 11, unused: 0x00000000
+draw, stream 12, unused: 0x00000000
+draw, stream 13, unused: 0x00000000
+draw, stream 14, unused: 0x00000000
+draw, stream 15, unused: 0x00000000
+draw, all streams, no draw: 0x805B0004
+draw, all streams: 0x00000000
+draw, parameters, no draw: 0x805B0004
+draw, parameters, no indices: 0x805B0004
+draw, parameters: 0x00000000
+draw, instances, no draw: 0x805B0004
+draw, instances, no indices: 0x805B0004
+draw, instances: 0x00000000
+draw, bytes changed behind its memory: 0x00000000
+context, vertex texture with a palette: 0x805B0009
+context, YUV vertex texture: 0x805B0009
+context, vertex texture 16, YUV: 0x805B0003
+context, vertex texture: 0x00000000
+old setter, no context: 0x805B0004
+old setter, no texture: 0x805B0004
+old setter, texture with a palette: 0x00000000
+old setter, YUV texture: 0x805B0009
+old setter, texture 16, YUV: 0x805B0009
+old setter, texture 16: 0x805B0003
+old setter, texture: 0x00000000
+context, fragment texture with a palette: 0x00000000
+context, YUV fragment texture: 0x00000000
+draw, init again: 0x00000000
+draw, all streams, no list: 0x805B0004
+draw without a list, bytes changed behind its memory: 0x00000000
+DONE
