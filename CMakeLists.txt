@@ -50,6 +50,7 @@ function(vita_tests_vpk title_id)
 		string(REGEX REPLACE "(..)" "0x\\1," bytes "${hex}")
 		string(APPEND shaders "static const unsigned char ${name}_data[] __attribute__((aligned(16))) = { ${bytes} };\n")
 		string(APPEND shaders "const SceGxmProgram *const ${name}_gxp = (const SceGxmProgram *)${name}_data;\n")
+		string(APPEND shaders "const unsigned int ${name}_gxp_size = sizeof(${name}_data);\n")
 	endforeach()
 	file(CONFIGURE OUTPUT ${CMAKE_CURRENT_BINARY_DIR}/shaders.c CONTENT "${shaders}" @ONLY)
 

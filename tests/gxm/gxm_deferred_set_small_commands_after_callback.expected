@@ -1,0 +1,44 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the fragment program: 0x00000010
+create a context: 0x00000000
+before it: record a list: 0x00000000
+before it: vertex uniforms at the expected place: 0x00000001
+before it: fragment uniforms at the expected place: 0x00000001
+before it: get the commands memory after it: 0x00000000
+before it: the list used commands memory there: 0x00000001
+before it: get the vertex memory after it: 0x00000000
+before it: the list used vertex memory there: 0x00000001
+before it: get the fragment memory after it: 0x00000000
+before it: the list used fragment memory there: 0x00000001
+before it: calls of the commands callback: 0x00000001
+before it: calls of the vertex callback: 0x00000001
+before it: calls of the fragment callback: 0x00000001
+commands memory that is too small: 0x805B0003
+calls of the callbacks: 0x00000000
+after it: get the commands memory: 0x00000000
+after it: its free part starts at the expected place: 0x00000001
+after it: get the vertex memory: 0x00000000
+after it: its free part starts at the expected place: 0x00000001
+after it: get the fragment memory: 0x00000000
+after it: its free part starts at the expected place: 0x00000001
+after it: record a list: 0x00000000
+after it: vertex uniforms at the expected place: 0x00000001
+after it: fragment uniforms at the expected place: 0x00000001
+after it: get the commands memory after it: 0x00000000
+after it: the list used commands memory there: 0x00000001
+after it: get the vertex memory after it: 0x00000000
+after it: the list used vertex memory there: 0x00000001
+after it: get the fragment memory after it: 0x00000000
+after it: the list used fragment memory there: 0x00000001
+after it: calls of the commands callback: 0x00000000
+after it: calls of the vertex callback: 0x00000000
+after it: calls of the fragment callback: 0x00000000
+after this list: record more lists: 0x00000000
+after this list: calls of the commands callback: 0x00000000
+after this list: they used more than 1 KiB behind it: 0x00000001
+destroy the context: 0x00000000
+DONE

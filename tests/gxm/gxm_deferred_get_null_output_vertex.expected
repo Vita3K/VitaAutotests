@@ -1,0 +1,8 @@
+initialize libgxm: 0x00000000
+map the memory: 0x00000000
+create a context: 0x00000000
+get the vertex memory without an output: 0x805B0004
+get the vertex memory: 0x00000000
+it starts where the app gave it: 0x00000001
+destroy the context: 0x00000000
+DONE

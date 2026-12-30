@@ -1,0 +1,12 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the fragment program: 0x00000010
+create a context: 0x00000000
+reserve vertex uniforms without a list and a vertex program: 0x805B002D
+the output stays as it was: 0x00000001
+calls of the callbacks: 0x00000000
+destroy the context: 0x00000000
+DONE

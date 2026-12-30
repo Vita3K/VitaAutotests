@@ -1,0 +1,4 @@
+initialize libgxm: 0x00000000
+map the memory: 0x00000000
+set the commands memory of NULL: 0x805B0004
+DONE

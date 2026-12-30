@@ -1,0 +1,50 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the fragment program: 0x00000010
+create a context: 0x00000000
+created: get the commands memory: 0x00000000
+created: its free part starts at the expected place: 0x00000001
+created: get the vertex memory: 0x00000000
+created: its free part starts at the expected place: 0x00000001
+created: get the fragment memory: 0x00000000
+created: its free part starts at the expected place: 0x00000001
+created: begin a list: 0x00000000
+created: reserve vertex uniforms: 0x00000000
+created: vertex uniforms at the start of the memory: 0x00000001
+created: reserve fragment uniforms: 0x00000000
+created: fragment uniforms at the start of the memory: 0x00000001
+created: end it without a draw: 0x00000000
+created: get the commands memory after it: 0x00000000
+created: the list stayed in the commands memory: 0x00000001
+created: get the vertex memory after it: 0x00000000
+created: the list stayed in the vertex memory: 0x00000001
+created: get the fragment memory after it: 0x00000000
+created: the list stayed in the fragment memory: 0x00000001
+calls of the callbacks: 0x00000000
+set: set the commands memory: 0x00000000
+set: set the vertex memory: 0x00000000
+set: set the fragment memory: 0x00000000
+set: get the commands memory: 0x00000000
+set: its free part starts at the expected place: 0x00000001
+set: get the vertex memory: 0x00000000
+set: its free part starts at the expected place: 0x00000001
+set: get the fragment memory: 0x00000000
+set: its free part starts at the expected place: 0x00000001
+set: begin a list: 0x00000000
+set: reserve vertex uniforms: 0x00000000
+set: vertex uniforms at the start of the memory: 0x00000001
+set: reserve fragment uniforms: 0x00000000
+set: fragment uniforms at the start of the memory: 0x00000001
+set: end it without a draw: 0x00000000
+set: get the commands memory after it: 0x00000000
+set: the list stayed in the commands memory: 0x00000001
+set: get the vertex memory after it: 0x00000000
+set: the list stayed in the vertex memory: 0x00000001
+set: get the fragment memory after it: 0x00000000
+set: the list stayed in the fragment memory: 0x00000001
+calls of the callbacks: 0x00000000
+destroy the context: 0x00000000
+DONE

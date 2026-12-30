@@ -1,0 +1,4 @@
+initialize libgxm: 0x00000000
+terminate libgxm: 0x00000000
+destroy NULL: 0x805B0000
+DONE

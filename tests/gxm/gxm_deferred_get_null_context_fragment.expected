@@ -1,0 +1,4 @@
+initialize libgxm: 0x00000000
+get the fragment memory of NULL: 0x805B0004
+the output stays as it was: 0x00000001
+DONE

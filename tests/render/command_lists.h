@@ -8,6 +8,7 @@
 #include <psp2/kernel/sysmem.h>
 #include <stdlib.h>
 
+#include "../gxm/deferred_prototypes.h"
 #include "render.h"
 #include "test.h"
 
@@ -15,13 +16,12 @@
 #define LIST_CELLS 4
 #define LIST_SURFACE 64
 #define LIST_RING 4096u
+// Between two rings, so that the end of one isn't the start of the next one
+#define LIST_GAP 64u
 // Memory for lists, each place has a ring for commands, one for vertices and one for fragments
 #define LIST_PLACES 4
 
-int sceGxmSetDeferredContextVdmBuffer(SceGxmContext *context, void *mem, unsigned int size);
-int sceGxmSetDeferredContextVertexBuffer(SceGxmContext *context, void *mem, unsigned int size);
-int sceGxmSetDeferredContextFragmentBuffer(SceGxmContext *context, void *mem, unsigned int size);
-
+enum { LIST_COMMANDS, LIST_VERTEX, LIST_FRAGMENT, LIST_RINGS };
 enum { LIST_RED, LIST_GREEN, LIST_BLUE, LIST_COLORS };
 
 static const unsigned int list_pixels[LIST_COLORS] = { 0xFF0000FF, 0xFF00FF00, 0xFFFF0000 };
@@ -35,14 +35,16 @@ static struct {
     SceGxmFragmentProgram *fragment_program;
     const SceGxmProgramParameter *matrix, *color;
     char *rings;
+    // The context that got the memory of each place last
+    const SceGxmContext *users[LIST_PLACES];
     render_texture_vertex *vertices;
     unsigned short *indices;
 } lists;
 
-// Prints the result of a step that everything after it needs. The test ends when it fails
+// Prints the result of a step that everything after it needs. The test ends when it isn't 0
 static void list_step(const char *name, int error) {
     PRINT(name, error);
-    if (error < 0)
+    if (error != 0)
         test_exit();
 }
 
@@ -54,6 +56,14 @@ static void *no_list_memory(void *args, SceSize requested, SceSize *size) {
     return NULL;
 }
 
+// The context has the memory of no place any more
+static void forget_list_memory(const SceGxmContext *context) {
+    for (int i = 0; i < LIST_PLACES; i++)
+        if (lists.users[i] == context)
+            lists.users[i] = NULL;
+}
+
+// A creation that returns 0 has to give a context. It has no memory yet, also when it's where a destroyed one was
 static int create_list_context(void *host_memory, SceGxmContext **context) {
     const SceGxmDeferredContextParams params = {
         .hostMem = host_memory,
@@ -62,17 +72,37 @@ static int create_list_context(void *host_memory, SceGxmContext **context) {
         .vertexCallback = no_list_memory,
         .fragmentCallback = no_list_memory,
     };
-    return sceGxmCreateDeferredContext(&params, context);
+    *context = NULL;
+    const int error = sceGxmCreateDeferredContext(&params, context);
+    forget_list_memory(*context);
+    return error == 0 && *context == NULL ? -1 : error;
+}
+
+// The start of the ring of this kind of a place
+static char *list_ring(int place, int kind) {
+    return lists.rings + (place * LIST_RINGS + kind) * (LIST_RING + LIST_GAP);
 }
 
 static int set_list_memory(SceGxmContext *context, int place) {
-    char *const ring = lists.rings + place * 3 * LIST_RING;
-    int error = sceGxmSetDeferredContextVdmBuffer(context, ring, LIST_RING);
+    forget_list_memory(context);
+    lists.users[place] = context;
+    int error = sceGxmSetDeferredContextVdmBuffer(context, list_ring(place, LIST_COMMANDS), LIST_RING);
     if (error == 0)
-        error = sceGxmSetDeferredContextVertexBuffer(context, ring + LIST_RING, LIST_RING);
+        error = sceGxmSetDeferredContextVertexBuffer(context, list_ring(place, LIST_VERTEX), LIST_RING);
     if (error == 0)
-        error = sceGxmSetDeferredContextFragmentBuffer(context, ring + 2 * LIST_RING, LIST_RING);
+        error = sceGxmSetDeferredContextFragmentBuffer(context, list_ring(place, LIST_FRAGMENT), LIST_RING);
     return error;
+}
+
+// Whether a uniform buffer of this size is completely in the ring for its stage that the context has, at a multiple of
+// 4, so its floats can be written. A wrong one may be anywhere
+static int is_in_list_ring(const SceGxmContext *context, int kind, const void *uniforms, unsigned int size) {
+    for (int place = 0; place < LIST_PLACES; place++) {
+        const unsigned int offset = (unsigned int)uniforms - (unsigned int)list_ring(place, kind);
+        if (lists.users[place] == context)
+            return offset % 4 == 0 && offset <= LIST_RING && size <= LIST_RING - offset;
+    }
+    return 0;
 }
 
 // Sets everything that a draw of the list needs, a new deferred context has no viewport and a depth test. A scene must
@@ -87,42 +117,49 @@ static void set_list_state(SceGxmContext *context) {
     sceGxmSetFragmentProgram(context, lists.fragment_program);
 }
 
+// Reserves both uniform buffers and writes them. A reservation that returns 0 has to give a buffer in the right ring.
+// The default uniform buffers of these programs have nothing but the matrix and the color
 static int reserve_list_uniforms(SceGxmContext *context, int color) {
     const float scale = 2.0f / LIST_SURFACE;
     const float matrix[16] = { scale, 0, 0, 0, 0, -scale, 0, 0, 0, 0, 1, 0, -1, 1, 0, 1 };
     const float rgba[4] = { color == LIST_RED, color == LIST_GREEN, color == LIST_BLUE, 1 };
-    void *uniforms;
+    void *uniforms = NULL;
     int error = sceGxmReserveVertexDefaultUniformBuffer(context, &uniforms);
     if (error == 0)
-        error = sceGxmSetUniformDataF(uniforms, lists.matrix, 0, 16, matrix);
+        error = is_in_list_ring(context, LIST_VERTEX, uniforms, sizeof(matrix))
+                    ? sceGxmSetUniformDataF(uniforms, lists.matrix, 0, 16, matrix)
+                    : -1;
+    uniforms = NULL;
     if (error == 0)
         error = sceGxmReserveFragmentDefaultUniformBuffer(context, &uniforms);
     if (error == 0)
-        error = sceGxmSetUniformDataF(uniforms, lists.color, 0, 4, rgba);
+        error = is_in_list_ring(context, LIST_FRAGMENT, uniforms, sizeof(rgba))
+                    ? sceGxmSetUniformDataF(uniforms, lists.color, 0, 4, rgba)
+                    : -1;
     return error;
 }
 
 static int draw_list_vertices(SceGxmContext *context, int cell) {
     const int error = sceGxmSetVertexStream(context, 0, lists.vertices + cell * 4);
-    if (error < 0)
+    if (error != 0)
         return error;
     return sceGxmDraw(context, SCE_GXM_PRIMITIVE_TRIANGLE_STRIP, SCE_GXM_INDEX_FORMAT_U16, lists.indices, 4);
 }
 
 static int draw_list_cell(SceGxmContext *context, int cell, int color) {
     const int error = reserve_list_uniforms(context, color);
-    return error < 0 ? error : draw_list_vertices(context, cell);
+    return error != 0 ? error : draw_list_vertices(context, cell);
 }
 
 // Records a list of one cell, in the memory that the context has left
-static int record_list(SceGxmContext *context, int cell, int color, SceGxmCommandList *list) {
+static inline int record_list(SceGxmContext *context, int cell, int color, SceGxmCommandList *list) {
     int error = sceGxmBeginCommandList(context);
-    if (error < 0)
+    if (error != 0)
         return error;
     set_list_state(context);
     error = draw_list_cell(context, cell, color);
-    const int ended = sceGxmEndCommandList(context, list);
-    return error < 0 ? error : ended;
+    const int ended = render_end_list(context, list);
+    return error != 0 ? error : ended;
 }
 
 static const char *list_cell_color(int cell) {
@@ -151,6 +188,24 @@ static void clear_list_surface(void) {
         lists.pixels[i] = 0;
 }
 
+// Clears the surface and starts a scene for it, without the state that render_begin_surface() sets, because lists have
+// their own. When that fails, there is no scene to execute lists in or to end
+static inline int begin_list_scene(const SceGxmValidRegion *region, const SceGxmDepthStencilSurface *depth) {
+    clear_list_surface();
+    return sceGxmBeginScene(render_context, 0, lists.target, region, NULL, NULL, &lists.surface, depth);
+}
+
+// Ends the scene of a case and waits for the GPU. When that fails, the error is printed and the test ends, because the
+// scene may still be open and use the surface. So the errors of the lists have to be printed before that
+static inline void end_list_scene(const char *name) {
+    const int error = sceGxmEndScene(render_context, NULL, NULL);
+    if (error != 0) {
+        PRINTF(error, "%s: end the scene", name);
+        test_exit();
+    }
+    sceGxmFinish(render_context);
+}
+
 // The error of a scene and the colors of the four cells
 static void print_list_cells(const char *name, int error) {
     char line[160];
@@ -166,8 +221,8 @@ static void set_up_lists(void) {
     lists.pixels = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, LIST_SURFACE * LIST_SURFACE * 4,
                                          &error);
     list_step("allocate the surface", error);
-    lists.rings
-        = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, LIST_PLACES * 3 * LIST_RING, &error);
+    lists.rings = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE,
+                                        LIST_PLACES * LIST_RINGS * (LIST_RING + LIST_GAP), &error);
     list_step("allocate the memory of the lists", error);
     lists.vertices = render_surface_memory(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, 4096, &error);
     list_step("allocate the memory of the vertices", error);
@@ -178,7 +233,7 @@ static void set_up_lists(void) {
                                      LIST_SURFACE, LIST_SURFACE, LIST_SURFACE, (void *)lists.pixels));
 
     // The helpers have registered clear_f themselves already
-    const unsigned int size = sceGxmProgramGetSize(clear_f_gxp);
+    const unsigned int size = clear_f_gxp_size;
     SceGxmProgram *const shader = malloc(size);
     list_step("copy the fragment shader", shader == NULL ? -1 : 0);
     sceClibMemcpy(shader, clear_f_gxp, size);

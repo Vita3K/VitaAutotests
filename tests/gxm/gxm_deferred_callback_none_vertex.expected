@@ -1,0 +1,65 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the fragment program: 0x00000010
+copy the vertex program: 0x00000000
+make the large vertex program: 0x00000000
+default uniforms of the large vertex program: 0x00002000
+create a context: 0x00000000
+calls of the callbacks for the creation: 0x00000000
+begin: result: 0x00000000
+begin: calls of the commands callback: 0x00000001
+begin: bytes it was asked for: 0x00000400
+begin: calls of the other callbacks: 0x00000000
+set the vertex stream: 0x00000000
+calls of the callbacks for uniforms before the first reservation: 0x00000000
+vertex: result: 0x00000000
+vertex: calls of the vertex callback: 0x00000001
+vertex: bytes it was asked for: 0x00000400
+vertex: calls of the other callbacks: 0x00000000
+vertex: place in the memory: 0x00000000
+fragment: result: 0x00000000
+fragment: calls of the fragment callback: 0x00000001
+fragment: bytes it was asked for: 0x00000400
+fragment: calls of the other callbacks: 0x00000000
+fragment: place in the memory: 0x00000000
+draw: 0x00000000
+large: result: 0x00000000
+large: calls of the vertex callback: 0x00000001
+large: bytes it was asked for: 0x00002004
+large: calls of the other callbacks: 0x00000000
+large: place in the memory: 0x00000000
+vertex in the new memory: result: 0x00000000
+vertex in the new memory: calls of the vertex callback: 0x00000000
+vertex in the new memory: calls of the other callbacks: 0x00000000
+vertex in the new memory: place in the memory: 0x00000000
+fragment behind the last one: result: 0x00000000
+fragment behind the last one: calls of the fragment callback: 0x00000000
+fragment behind the last one: calls of the other callbacks: 0x00000000
+fragment behind the last one: behind the last buffer in the same memory: 0x00000001
+draw with the new memory: 0x00000000
+large without memory: result: 0x805B000B
+large without memory: the output stays as it was: 0x00000001
+large without memory: calls of the vertex callback: 0x00000001
+large without memory: bytes it was asked for: 0x00002004
+large without memory: calls of the other callbacks: 0x00000000
+next vertex: result: 0x00000000
+next vertex: calls of the vertex callback: 0x00000000
+next vertex: calls of the other callbacks: 0x00000000
+next vertex: behind the last buffer in the same memory: 0x00000001
+next fragment: result: 0x00000000
+next fragment: calls of the fragment callback: 0x00000000
+next fragment: calls of the other callbacks: 0x00000000
+next fragment: behind the last buffer in the same memory: 0x00000001
+draw again: 0x00000000
+end the command list: 0x00000000
+the list: get the commands memory after it: 0x00000000
+the list: the list used commands memory there: 0x00000001
+the list: get the vertex memory after it: 0x00000000
+the list: the list used vertex memory there: 0x00000001
+the list: get the fragment memory after it: 0x00000000
+the list: the list used fragment memory there: 0x00000001
+destroy the context: 0x00000000
+DONE

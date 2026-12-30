@@ -1,0 +1,18 @@
+initialize libgxm: 0x00000000
+map the memory: 0x00000000
+no vertex callback, host memory not aligned: 0x805B0005
+no vertex callback, host memory too small: 0x805B0003
+no vertex callback, host memory size no multiple of 4: 0x805B0005
+no vertex callback, commands memory not aligned: 0x805B0004
+no vertex callback, commands memory too small: 0x805B0004
+no vertex callback, commands memory size no multiple of 4: 0x805B0004
+no vertex callback, vertex memory not aligned: 0x805B0004
+no vertex callback, vertex memory too small: 0x805B0004
+no vertex callback, vertex memory size no multiple of 4: 0x805B0004
+no vertex callback, fragment memory not aligned: 0x805B0004
+no vertex callback, fragment memory too small: 0x805B0004
+no vertex callback, fragment memory size no multiple of 4: 0x805B0004
+no vertex callback, commands and vertex memory overlapping: 0x805B0004
+no vertex callback, commands and fragment memory overlapping: 0x805B0004
+no vertex callback, vertex and fragment memory overlapping: 0x805B0004
+DONE
