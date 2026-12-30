@@ -5,8 +5,9 @@
 //
 // A line has the bytes from the start of the uniform on, in groups of four. Those that the call didn't write are "--".
 // The first two parts write whole uniforms with 1.75, 2.75, 3.75 and so on, the third one writes parts of arrays, and
-// the fourth one has numbers that the type can't hold. The last part has the calls that give an error and write
-// nothing. The parameters are made by the test and are no part of a program.
+// the fourth one has numbers that most of the types can't hold, with NaN and infinity. The last part has the calls that
+// give an error and write nothing. The parameters are made by the test and are no part of a program.
+#include <math.h>
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 #include <string.h>
@@ -34,6 +35,9 @@ static const struct {
     { "S32", SCE_GXM_PARAMETER_TYPE_S32 }, { "U16", SCE_GXM_PARAMETER_TYPE_U16 }, { "S16", SCE_GXM_PARAMETER_TYPE_S16 },
     { "U8", SCE_GXM_PARAMETER_TYPE_U8 },   { "S8", SCE_GXM_PARAMETER_TYPE_S8 },
 };
+
+// A NaN with some of the bits set that a half has too
+#define NAN_WITH_BITS __builtin_nanf("0x12000")
 
 #define RESOURCE_INDEX 2
 #define VALUES 16
@@ -136,17 +140,27 @@ static void parts_of_arrays(void) {
 }
 
 static void numbers(void) {
-    // Fractions are cut. The 32 bit integer is clamped, and smaller types get the lower bits of it.
-    static const float integers[] = { 0.99f,  -0.99f, -1,     -1.75f, 127,   128,    200,    255.5f,
-                                      256,    300,    -128,   -129,   32768, 65535,  65536,  70000,
-                                      -32769, 3e9f,   4.5e9f, -3e9f,  1e20f, -1e20f, 16777216 };
-    // Halves are rounded to the nearest one, to an even one in the middle, and become infinite from 65520 on
-    static const float halves[] = { 0.1f,       1.0f / 3,          -2.0f / 3,         2049,     2051,     65504,
-                                    65519,      65520,             -65520,            1e10f,    -1e10f,   0x1p-14f,
-                                    0x1p-24f,   0x1p-25f,          0x1.8p-25f,        0x1p-30f, 0x1.8p-24f, -0.0f };
-    for (int t = 1; t < COUNT(types); t++) {
-        const float *const list = types[t].type == SCE_GXM_PARAMETER_TYPE_F16 ? halves : integers;
-        const int count = types[t].type == SCE_GXM_PARAMETER_TYPE_F16 ? COUNT(halves) : COUNT(integers);
+    // Floats are copied bit by bit, also a NaN and numbers that are too small for a normal float
+    static const float floats[] = { NAN_WITH_BITS, -NAN_WITH_BITS, 1e-40f, -1e-40f, INFINITY, -INFINITY, -0.0f };
+    // Fractions are cut. The 32 bit integer is clamped, and smaller types get the lower bits of it. NaN becomes 0.
+    static const float integers[] = { 0.99f, -0.99f, -1, -1.75f, 127, 128, 200, 255.5f, 256, 300, -128, -129, 32768,
+                                      65535, 65536, 70000, -32769, 3e9f, 4.5e9f, -3e9f, 1e20f, -1e20f, 16777216, NAN,
+                                      -NAN, INFINITY, -INFINITY };
+    // Halves are rounded to the nearest one, to an even one in the middle, and become infinite from 65520 on. Every NaN
+    // becomes the same positive one.
+    static const float halves[] = { 0.1f, 1.0f / 3, -2.0f / 3, 2049, 2051, 65504, 65519, 65520, -65520, 1e10f, -1e10f,
+                                    0x1p-14f, 0x1p-24f, 0x1p-25f, 0x1.8p-25f, 0x1p-30f, 0x1.8p-24f, -0.0f, INFINITY,
+                                    -INFINITY, NAN, -NAN, NAN_WITH_BITS };
+    for (int t = 0; t < COUNT(types); t++) {
+        const float *list = integers;
+        int count = COUNT(integers);
+        if (types[t].type == SCE_GXM_PARAMETER_TYPE_F32) {
+            list = floats;
+            count = COUNT(floats);
+        } else if (types[t].type == SCE_GXM_PARAMETER_TYPE_F16) {
+            list = halves;
+            count = COUNT(halves);
+        }
         const parameter p = make_parameter(SCE_GXM_PARAMETER_CATEGORY_UNIFORM, types[t].type, 4, 1);
         for (int first = 0; first < count; first += 4) {
             const int n = count - first < 4 ? count - first : 4;
