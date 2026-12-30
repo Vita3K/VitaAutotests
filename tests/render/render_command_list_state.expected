@@ -8,6 +8,7 @@ after a list, cull mode: 0x00000000, ff000000 ff40ff20, list ff181008
 after a list, depth function: 0x00000000, ff000000 ff40ff20, list ff181008
 after a list, stencil function: 0x00000000, ff2040ff ff40ff20, list ff181008
 after a list, two sided: 0x00000000, ff2040ff ff000000, list ff181008
+after a list, fragment program: 0x00000000, ff000000 ff000000, list ff181008
 after a list, viewport: 0x00000000, ff000000 ff2040ff, list ff181008
 after a list, viewport enable: 0x00000000, ff2040ff ff40ff20, list ff181008
 after a list, region clip: 0x00000000, ff2040ff ff000000, list ff181008
@@ -21,6 +22,7 @@ in the next list, cull mode: 0x00000000, ff000000 ff40ff20, list ff181008
 in the next list, depth function: 0x00000000, ff000000 ff40ff20, list ff181008
 in the next list, stencil function: 0x00000000, ff2040ff ff40ff20, list ff181008
 in the next list, two sided: 0x00000000, ff2040ff ff000000, list ff181008
+in the next list, fragment program: 0x00000000, ff000000 ff000000, list ff181008
 in the next list, viewport: 0x00000000, ff000000 ff2040ff, list ff181008
 in the next list, viewport enable: 0x00000000, ff2040ff ff40ff20, list ff181008
 in the next list, region clip: 0x00000000, ff2040ff ff000000, list ff181008
