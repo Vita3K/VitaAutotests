@@ -1185,6 +1185,7 @@ vita_test(gxm_begin_scene_scale_mode gxm/gxm_begin_scene_scale_mode.c)
 vita_test(gxm_render_target_create_checks gxm/gxm_render_target_create_checks.c)
 vita_test(gxm_draw_depth_stencil_parts gxm/gxm_draw_depth_stencil_parts.c)
 vita_test(gxm_program_queries gxm/gxm_program_queries.c)
+vita_test(gxm_precomputed_checks gxm/gxm_precomputed_checks.c)
 vita_test(gxm_set_uniform_data gxm/gxm_set_uniform_data.c)
 vita_test(gxm_shader_patcher_counts gxm/gxm_shader_patcher_counts.c)
 
