@@ -33,6 +33,7 @@ enum state {
     DEPTH,
     STENCIL,
     TWO_SIDED,
+    FRAGMENT_PROGRAM,
     VIEWPORT,
     VIEWPORT_ENABLE,
     REGION_CLIP,
@@ -41,9 +42,9 @@ enum state {
     STATES
 };
 
-static const char *const names[STATES] = { "cull mode",   "depth function", "stencil function",
-                                           "two sided",   "viewport",       "viewport enable",
-                                           "region clip", "no region clip", "visibility test" };
+static const char *const names[STATES] = { "cull mode",      "depth function", "stencil function", "two sided",
+                                           "fragment program", "viewport",     "viewport enable",  "region clip",
+                                           "no region clip", "visibility test" };
 
 static char deferred_host_mem[SCE_GXM_MINIMUM_CONTEXT_HOST_MEM_SIZE] __attribute__((aligned(16)));
 static SceGxmContext *deferred;
@@ -86,6 +87,11 @@ static void set_state(SceGxmContext *context, enum state state, int other) {
         sceGxmSetBackStencilFunc(context, other ? SCE_GXM_STENCIL_FUNC_ALWAYS : SCE_GXM_STENCIL_FUNC_NEVER,
                                  SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
         break;
+    case FRAGMENT_PROGRAM:
+        // This one lets both through, or none
+        sceGxmSetFrontFragmentProgramEnable(context, other ? SCE_GXM_FRAGMENT_PROGRAM_ENABLED
+                                                           : SCE_GXM_FRAGMENT_PROGRAM_DISABLED);
+        break;
     case VIEWPORT:
         // Moves the left rectangle to where the right one is, or the other way around
         sceGxmSetViewport(context, RENDER_WIDTH / 2.0f + (other ? -400 : 400), RENDER_WIDTH / 2.0f,
@@ -116,6 +122,7 @@ static void reset_state(SceGxmContext *context) {
     sceGxmSetRegionClip(context, SCE_GXM_REGION_CLIP_NONE, 0, 0, RENDER_WIDTH - 1, RENDER_HEIGHT - 1);
     sceGxmSetViewportEnable(context, SCE_GXM_VIEWPORT_ENABLED);
     sceGxmSetFrontVisibilityTestEnable(context, SCE_GXM_VISIBILITY_TEST_DISABLED);
+    sceGxmSetFrontFragmentProgramEnable(context, SCE_GXM_FRAGMENT_PROGRAM_ENABLED);
 }
 
 static void draw_both(void) {
