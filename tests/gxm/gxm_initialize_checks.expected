@@ -1,0 +1,70 @@
+flags 0x0: 0x00000000
+flags 0x0: terminate: 0x00000000
+flags 0x1: 0x805B0003
+flags 0x2: 0x805B0003
+flags 0x4: 0x805B0003
+flags 0x8: 0x805B0003
+flags 0x10: 0x805B0003
+flags 0x20: 0x805B0003
+flags 0x40: 0x805B0003
+flags 0x80: 0x805B0003
+flags 0x100: 0x805B0003
+flags 0x200: 0x805B0003
+flags 0x400: 0x805B0003
+flags 0x800: 0x805B0003
+flags 0x1000: 0x805B0003
+flags 0x2000: 0x805B0003
+flags 0x4000: 0x805B0003
+flags 0x8000: 0x805B0003
+flags 0x10000: 0x00000000
+flags 0x10000: terminate: 0x00000000
+flags 0x20000: 0x00000000
+flags 0x20000: terminate: 0x00000000
+flags 0x40000: 0x805B0003
+flags 0x80000: 0x805B0003
+flags 0x100000: 0x805B0003
+flags 0x200000: 0x805B0003
+flags 0x400000: 0x805B0003
+flags 0x800000: 0x805B0003
+flags 0x1000000: 0x805B0003
+flags 0x2000000: 0x805B0003
+flags 0x4000000: 0x805B0003
+flags 0x8000000: 0x805B0003
+flags 0x10000000: 0x805B0003
+flags 0x20000000: 0x805B0003
+flags 0x40000000: 0x805B0003
+flags 0x80000000: 0x805B0003
+flags 0x30000: 0x805B0003
+parameter buffer, 4 bytes more: 0x805B0003
+parameter buffer, 4 KiB more: 0x805B0003
+parameter buffer, 128 KiB more: 0x805B0003
+parameter buffer, 256 KiB more: 0x00000000
+parameter buffer, 256 KiB more: terminate: 0x00000000
+parameter buffer of size 0: 0x805B0002
+callback, entries: 0, bytes of each: 4: 0x805B0003
+callback, entries: 1, bytes of each: 4: 0x00000000
+callback, entries: 1, bytes of each: 4: terminate: 0x00000000
+callback, entries: 16, bytes of each: 4: 0x00000000
+callback, entries: 16, bytes of each: 4: terminate: 0x00000000
+callback, entries: 17, bytes of each: 4: 0x805B0003
+callback, entries: 2, bytes of each: 0: 0x805B0003
+callback, entries: 2, bytes of each: 1: 0x00000000
+callback, entries: 2, bytes of each: 1: terminate: 0x00000000
+callback, entries: 1, bytes of each: 512: 0x00000000
+callback, entries: 1, bytes of each: 512: terminate: 0x00000000
+callback, entries: 1, bytes of each: 516: 0x805B0003
+callback, entries: 2, bytes of each: 256: 0x00000000
+callback, entries: 2, bytes of each: 256: terminate: 0x00000000
+callback, entries: 2, bytes of each: 260: 0x805B0003
+callback, entries: 16, bytes of each: 32: 0x00000000
+callback, entries: 16, bytes of each: 32: terminate: 0x00000000
+callback, entries: 16, bytes of each: 36: 0x805B0003
+no callback, entries: 0, bytes of each: 0: 0x00000000
+no callback, entries: 0, bytes of each: 0: terminate: 0x00000000
+no callback, entries: 17, bytes of each: 4: 0x00000000
+no callback, entries: 17, bytes of each: 4: terminate: 0x00000000
+no callback, entries: 2, bytes of each: 260: 0x805B0003
+refused calls that left libgxm initialized: 0x00000000
+initialize: 0x00000000
+initialize again with NULL parameters: 0x805B0001
+DONE

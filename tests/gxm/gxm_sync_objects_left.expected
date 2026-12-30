@@ -1,0 +1,19 @@
+round 1: initialize: 0x00000000
+round 1: sync objects: 0x00000010
+round 1: terminate: 0x00000000
+round 2: initialize: 0x00000000
+round 2: sync objects: 0x00000010
+round 2: terminate: 0x00000000
+round 3: initialize: 0x00000000
+round 3: sync objects: 0x00000010
+round 3: terminate: 0x00000000
+round 4: initialize: 0x00000000
+round 4: sync objects: 0x00000010
+round 4: terminate: 0x00000000
+round 5: initialize: 0x00000000
+round 5: sync objects: 0x00000010
+round 5: terminate: 0x00000000
+round 6: initialize: 0x00000000
+round 6: sync objects: 0x00000010
+round 6: terminate: 0x00000000
+DONE
