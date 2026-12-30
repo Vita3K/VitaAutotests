@@ -1,0 +1,137 @@
+initialize libgxm: 0x00000000
+map the memory: 0x00000000
+the valid parameters: 0x00000000
+the valid parameters: destroy it: 0x00000000
+host memory not aligned, size 0: 0x805B0005
+host memory of size 0: 0x805B0003
+host memory of 2 KiB less 4 bytes: 0x805B0003
+host memory of 2 KiB less 2 bytes: 0x805B0003
+host memory of 2 KiB plus 1 byte: 0x805B0005
+host memory of 2 KiB plus 2 bytes: 0x805B0005
+host memory 1 byte in: 0x805B0005
+host memory 2 bytes in: 0x805B0005
+host memory 4 bytes in: 0x00000000
+host memory 4 bytes in: destroy it: 0x00000000
+host memory of 2 KiB plus 4 bytes: 0x00000000
+host memory of 2 KiB plus 4 bytes: destroy it: 0x00000000
+commands memory not aligned, size 0: 0x805B0005
+commands memory of size 0: 0x805B0003
+commands memory of 1 KiB less 4 bytes: 0x805B0003
+commands memory of 1 KiB less 2 bytes: 0x805B0003
+commands memory of 1 KiB plus 1 byte: 0x805B0005
+commands memory of 1 KiB plus 2 bytes: 0x805B0005
+commands memory of 1 KiB, 1 byte in: 0x805B0005
+commands memory of 1 KiB, 2 bytes in: 0x805B0005
+commands memory of 1 KiB: 0x00000000
+commands memory of 1 KiB: destroy it: 0x00000000
+commands memory of 1 KiB, 4 bytes in: 0x00000000
+commands memory of 1 KiB, 4 bytes in: destroy it: 0x00000000
+commands memory of 1 KiB plus 4 bytes: 0x00000000
+commands memory of 1 KiB plus 4 bytes: destroy it: 0x00000000
+vertex memory not aligned, size 0: 0x805B0005
+vertex memory of size 0: 0x805B0003
+vertex memory of 1 KiB less 4 bytes: 0x805B0003
+vertex memory of 1 KiB less 2 bytes: 0x805B0003
+vertex memory of 1 KiB plus 1 byte: 0x805B0005
+vertex memory of 1 KiB plus 2 bytes: 0x805B0005
+vertex memory of 1 KiB, 1 byte in: 0x805B0005
+vertex memory of 1 KiB, 2 bytes in: 0x805B0005
+vertex memory of 1 KiB: 0x00000000
+vertex memory of 1 KiB: destroy it: 0x00000000
+vertex memory of 1 KiB, 4 bytes in: 0x00000000
+vertex memory of 1 KiB, 4 bytes in: destroy it: 0x00000000
+vertex memory of 1 KiB plus 4 bytes: 0x00000000
+vertex memory of 1 KiB plus 4 bytes: destroy it: 0x00000000
+fragment memory not aligned, size 0: 0x805B0005
+fragment memory of size 0: 0x805B0003
+fragment memory of 1 KiB less 4 bytes: 0x805B0003
+fragment memory of 1 KiB less 2 bytes: 0x805B0003
+fragment memory of 1 KiB plus 1 byte: 0x805B0005
+fragment memory of 1 KiB plus 2 bytes: 0x805B0005
+fragment memory of 1 KiB, 1 byte in: 0x805B0005
+fragment memory of 1 KiB, 2 bytes in: 0x805B0005
+fragment memory of 1 KiB: 0x00000000
+fragment memory of 1 KiB: destroy it: 0x00000000
+fragment memory of 1 KiB, 4 bytes in: 0x00000000
+fragment memory of 1 KiB, 4 bytes in: destroy it: 0x00000000
+fragment memory of 1 KiB plus 4 bytes: 0x00000000
+fragment memory of 1 KiB plus 4 bytes: destroy it: 0x00000000
+commands and vertex memory in the same place: 0x805B0003
+commands and vertex memory touching: 0x00000000
+commands and vertex memory touching: destroy it: 0x00000000
+commands and vertex memory overlapping by 4 bytes: 0x805B0003
+commands and vertex memory touching, the first one of 3 KiB: 0x00000000
+commands and vertex memory touching, the first one of 3 KiB: destroy it: 0x00000000
+commands and vertex memory touching, the second one of 3 KiB: 0x00000000
+commands and vertex memory touching, the second one of 3 KiB: destroy it: 0x00000000
+commands and vertex memory in the middle of 3 KiB: 0x805B0003
+commands and fragment memory in the same place: 0x805B0003
+commands and fragment memory touching: 0x00000000
+commands and fragment memory touching: destroy it: 0x00000000
+commands and fragment memory overlapping by 4 bytes: 0x805B0003
+commands and fragment memory touching, the first one of 3 KiB: 0x00000000
+commands and fragment memory touching, the first one of 3 KiB: destroy it: 0x00000000
+commands and fragment memory touching, the second one of 3 KiB: 0x00000000
+commands and fragment memory touching, the second one of 3 KiB: destroy it: 0x00000000
+commands and fragment memory in the middle of 3 KiB: 0x805B0003
+vertex and commands memory in the same place: 0x805B0003
+vertex and commands memory touching: 0x00000000
+vertex and commands memory touching: destroy it: 0x00000000
+vertex and commands memory overlapping by 4 bytes: 0x805B0003
+vertex and commands memory touching, the first one of 3 KiB: 0x00000000
+vertex and commands memory touching, the first one of 3 KiB: destroy it: 0x00000000
+vertex and commands memory touching, the second one of 3 KiB: 0x00000000
+vertex and commands memory touching, the second one of 3 KiB: destroy it: 0x00000000
+vertex and commands memory in the middle of 3 KiB: 0x805B0003
+vertex and fragment memory in the same place: 0x805B0003
+vertex and fragment memory touching: 0x00000000
+vertex and fragment memory touching: destroy it: 0x00000000
+vertex and fragment memory overlapping by 4 bytes: 0x805B0003
+vertex and fragment memory touching, the first one of 3 KiB: 0x00000000
+vertex and fragment memory touching, the first one of 3 KiB: destroy it: 0x00000000
+vertex and fragment memory touching, the second one of 3 KiB: 0x00000000
+vertex and fragment memory touching, the second one of 3 KiB: destroy it: 0x00000000
+vertex and fragment memory in the middle of 3 KiB: 0x805B0003
+fragment and commands memory in the same place: 0x805B0003
+fragment and commands memory touching: 0x00000000
+fragment and commands memory touching: destroy it: 0x00000000
+fragment and commands memory overlapping by 4 bytes: 0x805B0003
+fragment and commands memory touching, the first one of 3 KiB: 0x00000000
+fragment and commands memory touching, the first one of 3 KiB: destroy it: 0x00000000
+fragment and commands memory touching, the second one of 3 KiB: 0x00000000
+fragment and commands memory touching, the second one of 3 KiB: destroy it: 0x00000000
+fragment and commands memory in the middle of 3 KiB: 0x805B0003
+fragment and vertex memory in the same place: 0x805B0003
+fragment and vertex memory touching: 0x00000000
+fragment and vertex memory touching: destroy it: 0x00000000
+fragment and vertex memory overlapping by 4 bytes: 0x805B0003
+fragment and vertex memory touching, the first one of 3 KiB: 0x00000000
+fragment and vertex memory touching, the first one of 3 KiB: destroy it: 0x00000000
+fragment and vertex memory touching, the second one of 3 KiB: 0x00000000
+fragment and vertex memory touching, the second one of 3 KiB: destroy it: 0x00000000
+fragment and vertex memory in the middle of 3 KiB: 0x805B0003
+all three memories, touching: 0x00000000
+all three memories, touching: destroy it: 0x00000000
+all three memories, touching in the reverse order: 0x00000000
+all three memories, touching in the reverse order: destroy it: 0x00000000
+vertex and fragment memory overlapping, commands memory apart: 0x805B0003
+commands and fragment memory overlapping, vertex memory apart: 0x805B0003
+commands and vertex memory overlapping, fragment memory apart: 0x805B0003
+all three memories, apart: 0x00000000
+all three memories, apart: destroy it: 0x00000000
+host memory not aligned: 5 5 5 5 5 5 5 5 5 5 5 5 5 5 5
+host memory too small: 5 3 3 3 3 3 3 3 3 3 3 3 3 3 3
+host memory size no multiple of 4: 5 3 5 5 5 5 5 5 5 5 5 5 5 5 5
+commands memory not aligned: 5 3 5 5 5 5 5 5 5 5 5 5 5 5 5
+commands memory too small: 5 3 5 5 3 3 3 3 3 3 3 3 3 3 3
+commands memory size no multiple of 4: 5 3 5 5 3 5 5 5 5 5 5 5 5 5 5
+vertex memory not aligned: 5 3 5 5 3 5 5 5 5 5 5 5 5 5 5
+vertex memory too small: 5 3 5 5 3 5 5 3 3 3 3 3 3 3 3
+vertex memory size no multiple of 4: 5 3 5 5 3 5 5 3 5 5 5 5 5 5 5
+fragment memory not aligned: 5 3 5 5 3 5 5 3 5 5 5 5 5 5 5
+fragment memory too small: 5 3 5 5 3 5 5 3 5 5 3 3 3 3 3
+fragment memory size no multiple of 4: 5 3 5 5 3 5 5 3 5 5 3 5 5 5 5
+commands and vertex memory overlapping: 5 3 5 5 3 5 5 3 5 5 3 5 3 - -
+commands and fragment memory overlapping: 5 3 5 5 3 5 5 3 5 5 3 5 - 3 -
+vertex and fragment memory overlapping: 5 3 5 5 3 5 5 3 5 5 3 5 - - 3
+DONE

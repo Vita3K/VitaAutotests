@@ -54,6 +54,25 @@ __attribute__((format(printf, 2, 3))) static inline void test_printf(int value, 
 
 #define PRINTF(value, ...) test_printf((int)(value), __VA_ARGS__)
 
+// Prints a value that has to be 0 for the rest of the test, like the result of a call that it needs, with a label like
+// PRINTF. The test ends when it isn't 0
+#define PRINT_NEEDED(result, ...)               \
+    do {                                        \
+        const int test_needed_ = (int)(result); \
+        PRINTF(test_needed_, __VA_ARGS__);      \
+        if (test_needed_ != 0)                  \
+            test_exit();                        \
+    } while (0)
+
+// The same for a call that has to be refused, when the test can't go on after it worked
+#define PRINT_REFUSED(result, ...)               \
+    do {                                         \
+        const int test_refused_ = (int)(result); \
+        PRINTF(test_refused_, __VA_ARGS__);      \
+        if (test_refused_ >= 0)                  \
+            test_exit();                         \
+    } while (0)
+
 // Returns 0 for the UID of a created object, or the error, so the output doesn't depend on UID values
 static inline int test_created(SceUID uid) {
     return uid < 0 ? uid : 0;

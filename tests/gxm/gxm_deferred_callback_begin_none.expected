@@ -1,0 +1,42 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the fragment program: 0x00000010
+create a context: 0x00000000
+before it: record a list: 0x00000000
+before it: vertex uniforms at the expected place: 0x00000001
+before it: fragment uniforms at the expected place: 0x00000001
+before it: get the commands memory after it: 0x00000000
+before it: the list used commands memory there: 0x00000001
+before it: get the vertex memory after it: 0x00000000
+before it: the list used vertex memory there: 0x00000001
+before it: get the fragment memory after it: 0x00000000
+before it: the list used fragment memory there: 0x00000001
+before it: calls of the commands callback: 0x00000001
+before it: calls of the vertex callback: 0x00000001
+before it: calls of the fragment callback: 0x00000001
+taken away: set the commands memory: 0x00000000
+begin: result: 0x805B000B
+begin: calls of the commands callback: 0x00000001
+begin: bytes it was asked for: 0x00000400
+begin: calls of the other callbacks: 0x00000000
+begin again: result: 0x00000000
+begin again: calls of the commands callback: 0x00000001
+begin again: bytes it was asked for: 0x00000400
+begin again: calls of the other callbacks: 0x00000000
+draw and end the list: 0x00000000
+list: vertex uniforms at the expected place: 0x00000001
+list: fragment uniforms at the expected place: 0x00000001
+list: get the commands memory after it: 0x00000000
+list: the list used commands memory there: 0x00000001
+list: get the vertex memory after it: 0x00000000
+list: the list used vertex memory there: 0x00000001
+list: get the fragment memory after it: 0x00000000
+list: the list used fragment memory there: 0x00000001
+list: calls of the commands callback: 0x00000001
+list: calls of the vertex callback: 0x00000000
+list: calls of the fragment callback: 0x00000000
+destroy the context: 0x00000000
+DONE

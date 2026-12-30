@@ -25,6 +25,9 @@ extern const SceGxmProgram *const texture_f_gxp;
 extern const SceGxmProgram *const discard_f_gxp;
 extern const SceGxmProgram *const value_v_gxp;
 extern const SceGxmProgram *const value_f_gxp;
+// Their sizes in bytes, for copies that don't depend on what sceGxmProgramGetSize() returns
+extern const unsigned int clear_v_gxp_size, clear_f_gxp_size, color_v_gxp_size, color_f_gxp_size, texture_v_gxp_size;
+extern const unsigned int texture_f_gxp_size, discard_f_gxp_size, value_v_gxp_size, value_f_gxp_size;
 
 // A color is 0xAABBGGRR, as A8B8G8R8 holds it
 typedef struct render_color_vertex {
@@ -125,6 +128,10 @@ int render_begin(void);
 // frame's context. render_begin() sends them back too.
 void render_draw_into(SceGxmContext *context);
 
+// Ends the command list that context records, and gives it. A result of 0 becomes -1 when the call didn't write the
+// list. *list stays as it was when that fails
+int render_end_list(SceGxmContext *context, SceGxmCommandList *list);
+
 // The draws after it map positions with matrix, 16 floats a row vector times it, until the next frame
 // or a call with NULL, which goes back to pixels. render_perspective takes a vertex (x * w, y * w, w),
 // where w is the clip space w, to the pixel (x, y) at a depth of 0.5, so a draw can give each vertex
@@ -151,7 +158,7 @@ void render_textured_rect(SceGxmFragmentProgram *program, const SceGxmTexture *t
                           float y1, float u0, float v0, float u1, float v1);
 
 // Ends the frame, waits for the GPU and shows the frame on the display. Returns 0, or the first error
-// of a call since the last render_end().
+// of a call since the last render_end(). When it can't be ended or shown, the test prints why and ends.
 int render_end(void);
 
 // The display queue calls callback instead of showing a frame, until a call with NULL. The entries a test
@@ -167,7 +174,8 @@ void render_set_display_callback(void (*callback)(void));
 // type needs. Returns NULL and sets *error when it can't be made.
 void *render_surface_memory(unsigned int type, unsigned int size, int *error);
 
-// Creates a render target of width by height pixels, for one scene a frame and no multisampling
+// Creates a render target of width by height pixels, for one scene a frame and no multisampling. *target is NULL when
+// that fails
 int render_create_target(unsigned int width, unsigned int height, SceGxmRenderTarget **target);
 
 // The same with the multisample mode, for width by height pixels of that many samples each
@@ -193,7 +201,9 @@ int sceGxmBeginSceneEx(SceGxmContext *context, unsigned int flags, const SceGxmR
                        const SceGxmDepthStencilSurface *storeDepthStencil);
 
 // Ends the scene of render_begin_surface() and waits until the GPU is done with sceGxmFinish().
-// Returns 0, or the first error of a call since the scene began.
+// Returns 0, or the first error of a call since the scene began, also when that is the error of
+// render_begin_surface() and there is no scene. When a scene can't be ended, the test prints why and ends,
+// because the GPU may still use its memory.
 int render_end_surface(void);
 
 // The same without the wait, with the notifications of the scene or NULL. The GPU has to be done with the scene

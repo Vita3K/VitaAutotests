@@ -1,0 +1,36 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the memory of the lists: 0x00000000
+allocate the memory of the vertices: 0x00000000
+create the render target: 0x00000000
+set up the surface: 0x00000000
+copy the fragment shader: 0x00000000
+make the fragment program: 0x00000000
+make the vertex program: 0x00000000
+find their uniforms: 0x00000000
+without refused calls: create a deferred context: 0x00000000
+without refused calls: set the memory: 0x00000000
+without refused calls: record a list: 0x00000000
+without refused calls: get the commands memory after it: 0x00000000
+without refused calls: the list used its commands memory: 0x00000001
+without refused calls: get the vertex memory after it: 0x00000000
+without refused calls: the list used its vertex memory: 0x00000001
+without refused calls: get the fragment memory after it: 0x00000000
+without refused calls: the list used its fragment memory: 0x00000001
+without refused calls: begin a scene: 0x00000000
+without refused calls: execute the list: 0x00000000
+without refused calls: 0x00000000, red green - -
+with refused calls: create a deferred context: 0x00000000
+with refused calls: set the memory: 0x00000000
+end it without a list: 0x805B0004
+with refused calls: record a list: 0x00000000
+with refused calls: get the commands memory after it: 0x00000000
+with refused calls: the list used its commands memory: 0x00000001
+with refused calls: get the vertex memory after it: 0x00000000
+with refused calls: the list used its vertex memory: 0x00000001
+with refused calls: get the fragment memory after it: 0x00000000
+with refused calls: the list used its fragment memory: 0x00000001
+with refused calls: begin a scene: 0x00000000
+with refused calls: execute the list: 0x00000000
+with refused calls: 0x00000000, green blue - -
+DONE

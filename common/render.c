@@ -37,6 +37,8 @@ static float *clear_vertices;
 static unsigned char *vertex_mem, *texture_mem;
 static unsigned int vertex_used, texture_used;
 static int render_error;
+// The result of the last render_begin_surface() until its scene ends, 0 before and after that
+static int begin_result;
 
 // Maps pixels to clip space, as a row vector times it, like vita2d's orthographic matrix: x from 0
 // to the width goes to -1 to 1, y from 0 to the height goes to 1 to -1, and z stays as it is
@@ -61,6 +63,8 @@ typedef struct display_data {
 } display_data;
 
 static void (*test_display_callback)(void);
+// Whether the display shows the frame that render_end() gave to the display queue, 0 or an error
+static int display_result;
 
 static void display_callback(const void *callback_data) {
     if (test_display_callback != NULL) {
@@ -70,13 +74,24 @@ static void display_callback(const void *callback_data) {
     const display_data *data = callback_data;
     SceDisplayFrameBuf fb = { sizeof(fb), data->address, STRIDE, SCE_DISPLAY_PIXELFORMAT_A8B8G8R8, RENDER_WIDTH,
                               RENDER_HEIGHT };
-    sceDisplaySetFrameBuf(&fb, SCE_DISPLAY_SETBUF_NEXTFRAME);
-    sceDisplayWaitSetFrameBuf();
+    display_result = sceDisplaySetFrameBuf(&fb, SCE_DISPLAY_SETBUF_NEXTFRAME);
+    if (display_result == 0)
+        display_result = sceDisplayWaitSetFrameBuf();
+}
+
+// Only 0 is a success. A positive result becomes -1, because many tests only look for negative ones
+static int error_of(int result) {
+    return result > 0 ? -1 : result;
+}
+
+// The same for a call that makes something, which has to be there after it
+static int made(int result, const void *object) {
+    return result == 0 && object == NULL ? -1 : error_of(result);
 }
 
 static void check(int result) {
-    if (result < 0 && render_error == 0)
-        render_error = result;
+    if (render_error == 0)
+        render_error = error_of(result);
 }
 
 // Allocates a memory block, rounded up to what its type needs, and returns its base, or NULL
@@ -86,15 +101,16 @@ static void *alloc_block(unsigned int type, unsigned int size, int *error) {
     const SceUID block = sceKernelAllocMemBlock("render", type, size, NULL);
     void *base = NULL;
     *error = block < 0 ? block : sceKernelGetMemBlockBase(block, &base);
-    return *error < 0 ? NULL : base;
+    *error = made(*error, base);
+    return *error != 0 ? NULL : base;
 }
 
 // Allocates a memory block the GPU uses, mapped with attribs
 static void *alloc_gpu(unsigned int type, unsigned int size, SceGxmMemoryAttribFlags attribs, int *error) {
     void *base = alloc_block(type, size, error);
     if (base != NULL)
-        *error = sceGxmMapMemory(base, (size + 4095) & ~4095u, attribs);
-    return *error < 0 ? NULL : base;
+        *error = error_of(sceGxmMapMemory(base, (size + 4095) & ~4095u, attribs));
+    return *error != 0 ? NULL : base;
 }
 
 static void *patcher_host_alloc(void *user_data, SceSize size) {
@@ -111,15 +127,26 @@ static void patcher_host_free(void *user_data, void *mem) {
 #define STEP(what, call)                                \
     do {                                                \
         const int step_result_ = (call);                \
-        if (step_result_ < 0) {                         \
+        if (step_result_ != 0) {                        \
             PRINT("render setup: " what, step_result_); \
-            return step_result_;                        \
+            return error_of(step_result_);              \
         }                                               \
     } while (0)
 
+// The same for a call that makes an object. It failed too when the object is still NULL after a result of 0
+#define STEP_MAKES(what, object, call)        \
+    do {                                      \
+        const int step_made_ = (call);        \
+        STEP(what, made(step_made_, object)); \
+    } while (0)
+
 static int register_program(const SceGxmProgram *program, SceGxmShaderPatcherId *id) {
-    const int checked = sceGxmProgramCheck(program);
-    return checked < 0 ? checked : sceGxmShaderPatcherRegisterProgram(patcher, program, id);
+    *id = NULL;
+    int result = sceGxmProgramCheck(program);
+    if (result != 0)
+        return error_of(result);
+    result = sceGxmShaderPatcherRegisterProgram(patcher, program, id);
+    return made(result, *id);
 }
 
 static int find_param(const SceGxmProgram *program, const char *name, const SceGxmProgramParameter **param) {
@@ -172,7 +199,7 @@ int render_init(void) {
     STEP("map the fragment USSE ring buffer",
          sceGxmMapFragmentUsseMemory(context.fragmentUsseRingBufferMem, SCE_GXM_DEFAULT_FRAGMENT_USSE_RING_BUFFER_SIZE,
                                      &context.fragmentUsseRingBufferOffset));
-    STEP("create a context", sceGxmCreateContext(&context, &render_context));
+    STEP_MAKES("create a context", render_context, sceGxmCreateContext(&context, &render_context));
 
     SceGxmRenderTargetParams target_params = { 0 };
     target_params.width = RENDER_WIDTH;
@@ -180,7 +207,7 @@ int render_init(void) {
     target_params.scenesPerFrame = 1;
     target_params.multisampleMode = SCE_GXM_MULTISAMPLE_NONE;
     target_params.driverMemBlock = -1;
-    STEP("create a render target", sceGxmCreateRenderTarget(&target_params, &target));
+    STEP_MAKES("create a render target", target, sceGxmCreateRenderTarget(&target_params, &target));
 
     for (int i = 0; i < BUFFER_COUNT; i++) {
         color_data[i] = alloc_gpu(SCE_KERNEL_MEMBLOCK_TYPE_USER_CDRAM_RW, STRIDE * RENDER_HEIGHT * 4,
@@ -191,7 +218,7 @@ int render_init(void) {
              sceGxmColorSurfaceInit(&color_surfaces[i], SCE_GXM_COLOR_FORMAT_A8B8G8R8, SCE_GXM_COLOR_SURFACE_LINEAR,
                                     SCE_GXM_COLOR_SURFACE_SCALE_NONE, SCE_GXM_OUTPUT_REGISTER_SIZE_32BIT, RENDER_WIDTH,
                                     RENDER_HEIGHT, STRIDE, color_data[i]));
-        STEP("create a sync object", sceGxmSyncObjectCreate(&syncs[i]));
+        STEP_MAKES("create a sync object", syncs[i], sceGxmSyncObjectCreate(&syncs[i]));
     }
 
     void *depth_data = alloc_gpu(SCE_KERNEL_MEMBLOCK_TYPE_USER_RW_UNCACHE, DEPTH_STRIDE * DEPTH_HEIGHT * 4,
@@ -221,7 +248,7 @@ int render_init(void) {
                                                                      PATCHER_MEM_SIZE,
                                                                      &patcher_params.fragmentUsseOffset));
     patcher_params.fragmentUsseMemSize = PATCHER_MEM_SIZE;
-    STEP("create the shader patcher", sceGxmShaderPatcherCreate(&patcher_params, &patcher));
+    STEP_MAKES("create the shader patcher", patcher, sceGxmShaderPatcherCreate(&patcher_params, &patcher));
 
     STEP("register clear_v", register_program(clear_v_gxp, &clear_v_id));
     STEP("register clear_f", register_program(clear_f_gxp, &clear_f_id));
@@ -237,23 +264,23 @@ int render_init(void) {
     SceGxmVertexStream stream = { 0, SCE_GXM_INDEX_SOURCE_INDEX_16BIT };
     STEP("find aPosition of clear_v", attribute(clear_v_gxp, "aPosition", 0, SCE_GXM_ATTRIBUTE_FORMAT_F32, 2, &attrs[0]));
     stream.stride = 2 * sizeof(float);
-    STEP("create the clear vertex program",
-         sceGxmShaderPatcherCreateVertexProgram(patcher, clear_v_id, attrs, 1, &stream, 1, &clear_vertex));
+    STEP_MAKES("create the clear vertex program", clear_vertex,
+               sceGxmShaderPatcherCreateVertexProgram(patcher, clear_v_id, attrs, 1, &stream, 1, &clear_vertex));
     STEP("find aPosition of color_v", attribute(color_v_gxp, "aPosition", 0, SCE_GXM_ATTRIBUTE_FORMAT_F32, 3, &attrs[0]));
     STEP("find aColor of color_v", attribute(color_v_gxp, "aColor", 12, SCE_GXM_ATTRIBUTE_FORMAT_U8N, 4, &attrs[1]));
     stream.stride = sizeof(render_color_vertex);
-    STEP("create the color vertex program",
-         sceGxmShaderPatcherCreateVertexProgram(patcher, color_v_id, attrs, 2, &stream, 1, &color_vertex));
+    STEP_MAKES("create the color vertex program", color_vertex,
+               sceGxmShaderPatcherCreateVertexProgram(patcher, color_v_id, attrs, 2, &stream, 1, &color_vertex));
     STEP("find aPosition of texture_v",
          attribute(texture_v_gxp, "aPosition", 0, SCE_GXM_ATTRIBUTE_FORMAT_F32, 3, &attrs[0]));
     STEP("find aTexcoord of texture_v",
          attribute(texture_v_gxp, "aTexcoord", 12, SCE_GXM_ATTRIBUTE_FORMAT_F32, 2, &attrs[1]));
     stream.stride = sizeof(render_texture_vertex);
-    STEP("create the texture vertex program",
-         sceGxmShaderPatcherCreateVertexProgram(patcher, texture_v_id, attrs, 2, &stream, 1, &texture_vertex));
-    STEP("create the clear fragment program",
-         sceGxmShaderPatcherCreateFragmentProgram(patcher, clear_f_id, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4,
-                                                  SCE_GXM_MULTISAMPLE_NONE, NULL, clear_v_gxp, &clear_fragment));
+    STEP_MAKES("create the texture vertex program", texture_vertex,
+               sceGxmShaderPatcherCreateVertexProgram(patcher, texture_v_id, attrs, 2, &stream, 1, &texture_vertex));
+    STEP_MAKES("create the clear fragment program", clear_fragment,
+               sceGxmShaderPatcherCreateFragmentProgram(patcher, clear_f_id, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4,
+                                                        SCE_GXM_MULTISAMPLE_NONE, NULL, clear_v_gxp, &clear_fragment));
     STEP("find uClearColor of clear_f", find_param(clear_f_gxp, "uClearColor", &clear_color_param));
     STEP("find wvp of color_v", find_param(color_v_gxp, "wvp", &color_wvp_param));
     STEP("find wvp of texture_v", find_param(texture_v_gxp, "wvp", &texture_wvp_param));
@@ -280,13 +307,13 @@ static SceGxmFragmentProgram *fragment_program(SceGxmShaderPatcherId id, const S
                                                const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
                                                SceGxmMultisampleMode multisample, int *error) {
     SceGxmFragmentProgram *program = NULL;
-    const int result = sceGxmShaderPatcherCreateFragmentProgram(patcher, id, output, multisample, blend, vertex,
-                                                                &program);
+    int result = sceGxmShaderPatcherCreateFragmentProgram(patcher, id, output, multisample, blend, vertex, &program);
+    result = made(result, program);
     if (error != NULL)
         *error = result;
     else
         check(result);
-    return program;
+    return result != 0 ? NULL : program;
 }
 
 SceGxmFragmentProgram *render_color_program(const SceGxmBlendInfo *blend) {
@@ -319,7 +346,7 @@ SceGxmFragmentProgram *render_program_from(const SceGxmProgram *fragment, const 
                                            int *error) {
     SceGxmShaderPatcherId id;
     *error = register_program(fragment, &id);
-    if (*error < 0)
+    if (*error != 0)
         return NULL;
     return fragment_program(id, vertex, NULL, output, multisample, error);
 }
@@ -338,7 +365,7 @@ SceGxmFragmentProgram *render_color_program_blend_from(const SceGxmProgram *frag
                                                        SceGxmOutputRegisterFormat output, int *error) {
     SceGxmShaderPatcherId id;
     *error = register_program(fragment, &id);
-    if (*error < 0)
+    if (*error != 0)
         return NULL;
     return fragment_program(id, color_v_gxp, blend, output, SCE_GXM_MULTISAMPLE_NONE, error);
 }
@@ -356,7 +383,8 @@ SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo 
 SceGxmFragmentProgram *render_mask_update_program(int *error) {
     SceGxmFragmentProgram *program = NULL;
     *error = sceGxmShaderPatcherCreateMaskUpdateFragmentProgram(patcher, &program);
-    return program;
+    *error = made(*error, program);
+    return *error != 0 ? NULL : program;
 }
 
 SceGxmVertexProgram *render_texture_vertex_program(void) {
@@ -372,7 +400,8 @@ SceGxmVertexProgram *render_vertex_program_from(const SceGxmProgram *vertex, con
     if (*error == 0)
         *error = sceGxmShaderPatcherCreateVertexProgram(patcher, id, attributes, attribute_count, streams,
                                                         stream_count, &program);
-    return program;
+    *error = made(*error, program);
+    return *error != 0 ? NULL : program;
 }
 
 SceGxmVertexProgram *render_value_vertex_program(const SceGxmVertexAttribute *attributes, int attribute_count,
@@ -380,7 +409,8 @@ SceGxmVertexProgram *render_value_vertex_program(const SceGxmVertexAttribute *at
     SceGxmVertexProgram *program = NULL;
     *error = sceGxmShaderPatcherCreateVertexProgram(patcher, value_v_id, attributes, attribute_count, streams,
                                                     stream_count, &program);
-    return program;
+    *error = made(*error, program);
+    return *error != 0 ? NULL : program;
 }
 
 SceGxmFragmentProgram *render_value_program_output(const SceGxmBlendInfo *blend, SceGxmOutputRegisterFormat output,
@@ -441,7 +471,7 @@ int render_begin(void) {
                                         &depth_surface);
     check(result);
     set_state(render_context, RENDER_WIDTH, RENDER_HEIGHT);
-    return result;
+    return error_of(result);
 }
 
 void render_draw_into(SceGxmContext *context) {
@@ -449,14 +479,28 @@ void render_draw_into(SceGxmContext *context) {
     set_state(draw_context, RENDER_WIDTH, RENDER_HEIGHT);
 }
 
+int render_end_list(SceGxmContext *context, SceGxmCommandList *list) {
+    SceGxmCommandList pattern;
+    sceClibMemset(&pattern, 0x55, sizeof(pattern));
+    SceGxmCommandList ended = pattern;
+    // The call has to refuse a NULL list, and the context still records then
+    int result = sceGxmEndCommandList(context, list != NULL ? &ended : NULL);
+    const int written = sceClibMemcmp(&ended, &pattern, sizeof(pattern)) != 0;
+    result = made(result, written ? list : NULL);
+    if (result == 0)
+        *list = ended;
+    return result;
+}
+
 void render_clear(unsigned int color) {
     sceGxmSetVertexProgram(draw_context, clear_vertex);
     sceGxmSetFragmentProgram(draw_context, clear_fragment);
-    void *uniforms;
-    const int reserved = sceGxmReserveFragmentDefaultUniformBuffer(draw_context, &uniforms);
+    void *uniforms = NULL;
+    int reserved = sceGxmReserveFragmentDefaultUniformBuffer(draw_context, &uniforms);
+    reserved = made(reserved, uniforms);
     check(reserved);
     // Without a buffer there is nowhere to put the uniforms, and render_end() reports the error
-    if (reserved < 0)
+    if (reserved != 0)
         return;
     const float rgba[4] = { (color & 0xFF) / 255.0f, ((color >> 8) & 0xFF) / 255.0f, ((color >> 16) & 0xFF) / 255.0f,
                             (color >> 24) / 255.0f };
@@ -478,11 +522,12 @@ static void draw(SceGxmVertexProgram *vertex, const SceGxmProgramParameter *wvp_
     sceClibMemcpy(data, vertices, count * size);
     sceGxmSetVertexProgram(draw_context, vertex);
     sceGxmSetFragmentProgram(draw_context, fragment);
-    void *uniforms;
-    const int reserved = sceGxmReserveVertexDefaultUniformBuffer(draw_context, &uniforms);
+    void *uniforms = NULL;
+    int reserved = sceGxmReserveVertexDefaultUniformBuffer(draw_context, &uniforms);
+    reserved = made(reserved, uniforms);
     check(reserved);
     // Without a buffer there is nowhere to put the uniforms, and render_end() reports the error
-    if (reserved < 0)
+    if (reserved != 0)
         return;
     check(sceGxmSetUniformDataF(uniforms, wvp_param, 0, 16, transform));
     check(sceGxmSetVertexStream(draw_context, 0, data));
@@ -521,12 +566,26 @@ void render_textured_rect(SceGxmFragmentProgram *program, const SceGxmTexture *t
     render_textured(program, texture, SCE_GXM_PRIMITIVE_TRIANGLE_STRIP, vertices, 4);
 }
 
+// Checks a call after which a test can look at what was drawn. When a scene can't be ended, the GPU may still use its
+// memory, and when a frame can't be shown, the display has an older one. The test prints the errors and ends then
+static void check_needed(const char *what, int result) {
+    check(result);
+    if (result == 0)
+        return;
+    PRINT("first error of the scene", render_error);
+    PRINT(what, result);
+    test_exit();
+}
+
 int render_end(void) {
-    check(sceGxmEndScene(render_context, NULL, NULL));
+    check_needed("end the scene", sceGxmEndScene(render_context, NULL, NULL));
     const display_data data = { color_data[back] };
-    check(sceGxmDisplayQueueAddEntry(syncs[back ^ 1], syncs[back], &data));
+    // Only the callback for frames sets it to 0, the one of a test shows no frame
+    display_result = test_display_callback == NULL ? -1 : 0;
+    check_needed("show the frame", sceGxmDisplayQueueAddEntry(syncs[back ^ 1], syncs[back], &data));
     // Until the display shows this frame
-    check(sceGxmDisplayQueueFinish());
+    check_needed("wait for the display queue", sceGxmDisplayQueueFinish());
+    check_needed("set the framebuffer", display_result);
     sceGxmFinish(render_context);
     back ^= 1;
     const int result = render_error;
@@ -550,7 +609,13 @@ int render_create_target_multisample(unsigned int width, unsigned int height, Sc
     params.scenesPerFrame = 1;
     params.multisampleMode = multisample;
     params.driverMemBlock = -1;
-    return sceGxmCreateRenderTarget(&params, surface_target);
+    SceGxmRenderTarget *created = NULL;
+    // The call has to refuse a NULL output
+    int result = sceGxmCreateRenderTarget(&params, surface_target != NULL ? &created : NULL);
+    result = made(result, created);
+    if (surface_target != NULL)
+        *surface_target = result == 0 ? created : NULL;
+    return result;
 }
 
 int render_create_target(unsigned int width, unsigned int height, SceGxmRenderTarget **surface_target) {
@@ -580,12 +645,17 @@ int render_begin_surface_load(SceGxmRenderTarget *surface_target, const SceGxmVa
         ? sceGxmBeginScene(render_context, 0, surface_target, region, NULL, NULL, color, store)
         : sceGxmBeginSceneEx(render_context, 0, surface_target, region, NULL, NULL, color, load, store);
     check(result);
+    begin_result = result;
     set_state(render_context, width, height);
-    return result;
+    return error_of(result);
 }
 
 int render_end_surface_notify(const SceGxmNotification *vertex, const SceGxmNotification *fragment) {
-    check(sceGxmEndScene(render_context, vertex, fragment));
+    const int ended = sceGxmEndScene(render_context, vertex, fragment);
+    // Tests also call this when the scene didn't start, for the error of its begin
+    if (begin_result == 0 || ended != (int)SCE_GXM_ERROR_NOT_WITHIN_SCENE)
+        check_needed("end the scene", ended);
+    begin_result = 0;
     transform = wvp;
     const int result = render_error;
     render_error = 0;

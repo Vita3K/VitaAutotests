@@ -1,0 +1,85 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the fragment program: 0x00000010
+create a context: 0x00000000
+before it: record a list: 0x00000000
+before it: vertex uniforms at the expected place: 0x00000001
+before it: fragment uniforms at the expected place: 0x00000001
+before it: get the commands memory after it: 0x00000000
+before it: the list used commands memory there: 0x00000001
+before it: get the vertex memory after it: 0x00000000
+before it: the list used vertex memory there: 0x00000001
+before it: get the fragment memory after it: 0x00000000
+before it: the list used fragment memory there: 0x00000001
+before it: calls of the commands callback: 0x00000001
+before it: calls of the vertex callback: 0x00000001
+before it: calls of the fragment callback: 0x00000001
+first list: set the commands memory: 0x00000000
+first list: begin: 0x00000000
+first list: set the vertex stream: 0x00000000
+first list: at least one draw works: 0x00000001
+first list: the uniforms of each draw are behind the ones before or in new memory: 0x00000001
+first list, draw without memory: result: 0x805B000B
+first list, draw without memory: calls of the commands callback: 0x00000001
+first list, draw without memory: bytes it was asked for: 0x00000400
+first list: end it: 0x00000000
+first list: get the commands memory after it: 0x00000000
+first list: it starts behind the last draw: 0x00000001
+first list: get the vertex memory after it: 0x00000000
+first list: it starts behind the last draw or in new memory: 0x00000001
+first list: get the fragment memory after it: 0x00000000
+first list: it starts behind the last draw or in new memory: 0x00000001
+first list: less is left for commands behind it than the callback was asked for: 0x00000001
+destroy the context: 0x00000000
+create a context: 0x00000000
+before it: record a list: 0x00000000
+before it: vertex uniforms at the expected place: 0x00000001
+before it: fragment uniforms at the expected place: 0x00000001
+before it: get the commands memory after it: 0x00000000
+before it: the list used commands memory there: 0x00000001
+before it: get the vertex memory after it: 0x00000000
+before it: the list used vertex memory there: 0x00000001
+before it: get the fragment memory after it: 0x00000000
+before it: the list used fragment memory there: 0x00000001
+before it: calls of the commands callback: 0x00000001
+before it: calls of the vertex callback: 0x00000001
+before it: calls of the fragment callback: 0x00000001
+without the failed draw: set the commands memory: 0x00000000
+without the failed draw: begin: 0x00000000
+without the failed draw: set the vertex stream: 0x00000000
+without the failed draw: at least one draw works: 0x00000001
+without the failed draw: the uniforms of each draw are behind the ones before or in new memory: 0x00000001
+without the failed draw: all other draws work: 0x00000000
+without the failed draw: reserve its uniforms: 0x00000000
+without the failed draw: end it: 0x00000000
+without the failed draw: get the commands memory after it: 0x00000000
+without the failed draw: it starts behind the last draw: 0x00000001
+without the failed draw: get the vertex memory after it: 0x00000000
+without the failed draw: it starts behind the last draw or in new memory: 0x00000001
+without the failed draw: get the fragment memory after it: 0x00000000
+without the failed draw: it starts behind the last draw or in new memory: 0x00000001
+the failed draw didn't move the end of the commands back: 0x00000001
+last list: set the commands memory: 0x00000000
+last list: begin: 0x00000000
+last list: set the vertex stream: 0x00000000
+last list: at least one draw works: 0x00000001
+last list: the uniforms of each draw are behind the ones before or in new memory: 0x00000001
+last list, draw without memory: result: 0x805B000B
+last list, draw without memory: calls of the commands callback: 0x00000001
+last list, draw without memory: bytes it was asked for: 0x00000400
+draw again: reserve the next uniforms: 0x00000000
+draw again: result: 0x00000000
+draw again: calls of the commands callback: 0x00000001
+draw again: bytes it was asked for: 0x00000400
+end the command list: 0x00000000
+the list: get the commands memory after it: 0x00000000
+the list: the list used commands memory there: 0x00000001
+the list: get the vertex memory after it: 0x00000000
+the list: the list used vertex memory there: 0x00000001
+the list: get the fragment memory after it: 0x00000000
+the list: the list used fragment memory there: 0x00000001
+destroy the context: 0x00000000
+DONE

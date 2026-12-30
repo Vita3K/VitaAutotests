@@ -1,0 +1,6 @@
+initialize libgxm: 0x00000000
+a context: 0x00000000
+a context: destroy it: 0x00000000
+terminate libgxm: 0x00000000
+a context after that: 0x805B0000
+DONE

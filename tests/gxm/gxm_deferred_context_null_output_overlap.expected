@@ -1,0 +1,4 @@
+initialize libgxm: 0x00000000
+map the memory: 0x00000000
+NULL output, vertex and fragment memory overlapping: 0x805B0003
+DONE

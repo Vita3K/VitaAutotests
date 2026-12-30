@@ -1,0 +1,5 @@
+initialize libgxm: 0x00000000
+create an immediate context: 0x00000000
+destroy it as a deferred one: 0x805B0003
+destroy it: 0x00000000
+DONE

@@ -1,0 +1,5 @@
+initialize libgxm: 0x00000000
+a context with too little host memory: 0x805B0003
+terminate libgxm: 0x00000000
+a context with too little host memory after that: 0x805B0000
+DONE

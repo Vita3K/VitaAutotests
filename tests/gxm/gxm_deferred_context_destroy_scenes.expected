@@ -1,0 +1,7 @@
+set up: 0x00000000
+scene: 0x00000000
+scene: pixels: 0x00000400
+destroy its context as a deferred one: 0x805B0003
+scene after that, with another color: 0x00000000
+scene after that, with another color: pixels: 0x00000400
+DONE

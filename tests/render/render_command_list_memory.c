@@ -14,12 +14,17 @@ static char host_memory[2][SCE_GXM_MINIMUM_CONTEXT_HOST_MEM_SIZE] __attribute__(
 static SceGxmContext *contexts[2];
 
 static void scene(const char *name, int count, SceGxmCommandList *const *executed) {
-    clear_list_surface();
-    int error = render_begin_surface(lists.target, NULL, &lists.surface, NULL, LIST_SURFACE, LIST_SURFACE);
-    for (int i = 0; i < count && error == 0; i++)
-        error = sceGxmExecuteCommandList(render_context, executed[i]);
-    const int ended = render_end_surface();
-    print_list_cells(name, error < 0 ? error : ended);
+    int error = begin_list_scene(NULL, NULL);
+    if (error == 0) {
+        for (int i = 0; i < count && error == 0; i++) {
+            error = sceGxmExecuteCommandList(render_context, executed[i]);
+            // The test ends when the end of the scene fails too
+            if (error != 0)
+                PRINTF(error, "%s: execute list %d of the scene", name, i + 1);
+        }
+        end_list_scene(name);
+    }
+    print_list_cells(name, error);
 }
 
 #define SCENE(name, ...)                                                                                               \
@@ -31,10 +36,10 @@ static void scene(const char *name, int count, SceGxmCommandList *const *execute
 // Lists that both contexts record at the same time
 static int record_both(SceGxmCommandList *first, SceGxmCommandList *second) {
     int error = sceGxmBeginCommandList(contexts[0]);
-    if (error < 0)
+    if (error != 0)
         return error;
     error = sceGxmBeginCommandList(contexts[1]);
-    if (error < 0) {
+    if (error != 0) {
         sceGxmEndCommandList(contexts[0], first);
         return error;
     }
@@ -45,9 +50,9 @@ static int record_both(SceGxmCommandList *first, SceGxmCommandList *second) {
         error = draw_list_cell(contexts[1], 2, LIST_BLUE);
     if (error == 0)
         error = draw_list_cell(contexts[0], 0, LIST_BLUE);
-    const int second_end = sceGxmEndCommandList(contexts[1], second);
-    const int first_end = sceGxmEndCommandList(contexts[0], first);
-    return error < 0 ? error : first_end < 0 ? first_end : second_end;
+    const int second_end = render_end_list(contexts[1], second);
+    const int first_end = render_end_list(contexts[0], first);
+    return error != 0 ? error : first_end != 0 ? first_end : second_end;
 }
 
 // Destroys a context and overwrites what libgxm keeps in its host memory, which the lists don't need

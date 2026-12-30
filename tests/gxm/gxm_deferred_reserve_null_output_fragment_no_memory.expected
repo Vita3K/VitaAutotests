@@ -1,0 +1,19 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+default uniforms of the vertex program: 0x00000040
+default uniforms of the fragment program: 0x00000010
+create a context: 0x00000000
+calls of the callbacks for the creation: 0x00000000
+begin: result: 0x00000000
+begin: calls of the commands callback: 0x00000001
+begin: bytes it was asked for: 0x00000400
+begin: calls of the other callbacks: 0x00000000
+set the vertex stream: 0x00000000
+calls of the callbacks for uniforms before the first reservation: 0x00000000
+reserve fragment uniforms without an output and memory: 0x805B0004
+calls of the callbacks: 0x00000000
+end the command list: 0x00000000
+destroy the context: 0x00000000
+DONE

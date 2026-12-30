@@ -1,0 +1,14 @@
+initialize libgxm: 0x00000000
+create an immediate context: 0x00000000
+allocate other memory for it: 0x00000000
+map this memory: 0x00000000
+set the commands memory: 0x805B0003
+get the commands memory: 0x805B0003
+the output stays as it was: 0x00000001
+set the vertex memory: 0x805B0003
+get the vertex memory: 0x805B0003
+the output stays as it was: 0x00000001
+set the fragment memory: 0x805B0003
+get the fragment memory: 0x805B0003
+the output stays as it was: 0x00000001
+DONE

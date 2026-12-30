@@ -89,14 +89,14 @@ static int begin_list(void) {
 
 // Returns the first error
 static int end_list(int error, SceGxmCommandList *list) {
-    const int ended = sceGxmEndCommandList(context, list);
-    return error < 0 ? error : ended;
+    const int ended = render_end_list(context, list);
+    return error != 0 ? error : ended;
 }
 
 // The tests pass for every sample, the surfaces start with a depth of 1 and a stencil of 0
 static int record_use(enum use use, SceGxmCommandList *list) {
     int error = begin_list();
-    if (error < 0)
+    if (error != 0)
         return error;
     const SceGxmDepthFunc depth = SCE_GXM_DEPTH_FUNC_LESS_EQUAL, no_depth = SCE_GXM_DEPTH_FUNC_ALWAYS;
     const SceGxmStencilFunc stencil = SCE_GXM_STENCIL_FUNC_EQUAL, no_stencil = SCE_GXM_STENCIL_FUNC_ALWAYS;
@@ -130,14 +130,35 @@ static int record_use(enum use use, SceGxmCommandList *list) {
     return end_list(error, list);
 }
 
-// Executes a list and then the green one, and returns what the first one returned, or the first error of the rest
-static int execute(SceGxmCommandList *list, const SceGxmValidRegion *region, const SceGxmDepthStencilSurface *depth) {
-    clear_list_surface();
-    const int begun = render_begin_surface(lists.target, region, &lists.surface, depth, LIST_SURFACE, LIST_SURFACE);
+// Executes a list and then the green one in a scene, and returns what the first one returned, or the error of a scene
+// that doesn't start. Nothing refuses the green one, so its error has a line of its own
+static int execute(const char *name, SceGxmCommandList *list, const SceGxmValidRegion *region,
+                   const SceGxmDepthStencilSurface *depth) {
+    const int begun = begin_list_scene(region, depth);
+    if (begun != 0)
+        return begun;
     const int result = sceGxmExecuteCommandList(render_context, list);
     const int after = sceGxmExecuteCommandList(render_context, &green);
-    const int ended = render_end_surface();
-    return begun < 0 ? begun : after < 0 ? after : ended < 0 ? ended : result;
+    if (after != 0)
+        PRINTF(after, "%s: execute the green list", name);
+    const int ended = sceGxmEndScene(render_context, NULL, NULL);
+    // The scene may still be open and use the surface
+    if (ended != 0) {
+        PRINTF(result, "%s: execute the list", name);
+        PRINTF(ended, "%s: end the scene", name);
+        test_exit();
+    }
+    sceGxmFinish(render_context);
+    return result;
+}
+
+// The same without a depth stencil surface, and prints the result and the cells. An error of the recording has a line
+// of its own, because the execution can return the same one
+static void print_execution(const char *name, int recorded, SceGxmCommandList *list, const SceGxmValidRegion *region) {
+    if (recorded != 0)
+        PRINTF(recorded, "%s: record the list", name);
+    else
+        print_list_cells(name, execute(name, list, region, NULL));
 }
 
 // Whether the list drew its cell, and the green one after it
@@ -159,15 +180,21 @@ static void test_uses(void *depth_memory, void *stencil_memory) {
             const int only_stencil = formats[i] == SCE_GXM_DEPTH_STENCIL_FORMAT_S8;
             const int has_stencil = only_stencil || formats[i] == SCE_GXM_DEPTH_STENCIL_FORMAT_DF32_S8
                 || formats[i] == SCE_GXM_DEPTH_STENCIL_FORMAT_DF32M_S8;
-            int result = 0;
+            int error = 0;
             if (formats[i] != 0)
-                result = sceGxmDepthStencilSurfaceInit(&depth, formats[i], SCE_GXM_DEPTH_STENCIL_SURFACE_TILED,
-                                                       LIST_SURFACE, only_stencil ? NULL : depth_memory,
-                                                       has_stencil ? stencil_memory : NULL);
-            if (result == 0)
-                result = record_use(use, &list);
-            if (result == 0)
-                result = execute(&list, NULL, formats[i] != 0 ? &depth : NULL);
+                error = sceGxmDepthStencilSurfaceInit(&depth, formats[i], SCE_GXM_DEPTH_STENCIL_SURFACE_TILED,
+                                                      LIST_SURFACE, only_stencil ? NULL : depth_memory,
+                                                      has_stencil ? stencil_memory : NULL);
+            if (error == 0)
+                error = record_use(use, &list);
+            char name[80];
+            sceClibSnprintf(name, sizeof(name), "%s, format 0x%08X", use_names[use], (unsigned int)formats[i]);
+            // Not a result of the line, because the execution can return the same error, and no scene has drawn
+            if (error != 0) {
+                PRINTF(error, "%s: set up the surface and record the list", name);
+                continue;
+            }
+            const int result = execute(name, &list, NULL, formats[i] != 0 ? &depth : NULL);
             length += sceClibSnprintf(line + length, sizeof(line) - length, " %X", (unsigned int)result);
 
             if (!has_drawn(result == 0 && use != MASK_UPDATE && use != WITHOUT_DRAW))
@@ -207,7 +234,7 @@ static void test_clips(void) {
             sceGxmSetRegionClip(context, clips[i].mode, 0, 0, clips[i].x_max, clips[i].y_max);
             result = end_list(draw_list_cell(context, 0, LIST_RED), &list);
         }
-        print_list_cells(clips[i].name, result < 0 ? result : execute(&list, &region, NULL));
+        print_execution(clips[i].name, result, &list, &region);
     }
 
     // The first of two draws, and a clip that no draw uses
@@ -223,8 +250,7 @@ static void test_clips(void) {
             sceGxmSetRegionClip(context, SCE_GXM_REGION_CLIP_OUTSIDE, 0, 0, 63, 64);
             result = end_list(result, &list);
         }
-        print_list_cells(with_draw ? "clip to 64 for the first draw" : "clip to 64 without a draw",
-                         result < 0 ? result : execute(&list, NULL, NULL));
+        print_execution(with_draw ? "clip to 64 for the first draw" : "clip to 64 without a draw", result, &list, NULL);
     }
 
     int result = begin_list();
@@ -233,7 +259,7 @@ static void test_clips(void) {
         sceGxmSetFrontDepthFunc(context, SCE_GXM_DEPTH_FUNC_LESS_EQUAL);
         result = end_list(draw_list_cell(context, 0, LIST_RED), &list);
     }
-    print_list_cells("clip to 64 and a depth test", result < 0 ? result : execute(&list, NULL, NULL));
+    print_execution("clip to 64 and a depth test", result, &list, NULL);
 }
 
 static void test_arguments(void) {
@@ -242,12 +268,12 @@ static void test_arguments(void) {
     list_step("record a list", record_use(NOTHING, &list));
     PRINT("outside of a scene", sceGxmExecuteCommandList(render_context, &list));
     PRINT("nothing recorded, outside of a scene", sceGxmExecuteCommandList(render_context, &nothing));
-    print_list_cells("nothing recorded", execute(&nothing, NULL, NULL));
+    print_execution("nothing recorded", 0, &nothing, NULL);
     PRINT("with a deferred context", sceGxmExecuteCommandList(context, &list));
-    print_list_cells("the list", execute(&list, NULL, NULL));
+    print_execution("the list", 0, &list, NULL);
 
     PRINT("NULL list, outside of a scene", sceGxmExecuteCommandList(render_context, NULL));
-    print_list_cells("NULL list", execute(NULL, NULL, NULL));
+    print_execution("NULL list", 0, NULL, NULL);
     PRINT("NULL list, with a deferred context", sceGxmExecuteCommandList(context, NULL));
     PRINT("NULL context", sceGxmExecuteCommandList(NULL, &list));
 }
