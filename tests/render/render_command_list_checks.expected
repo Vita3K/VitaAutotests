@@ -1,0 +1,50 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the memory of the lists: 0x00000000
+allocate the memory of the vertices: 0x00000000
+create the render target: 0x00000000
+set up the surface: 0x00000000
+copy the fragment shader: 0x00000000
+make the fragment program: 0x00000000
+make the vertex program: 0x00000000
+find their uniforms: 0x00000000
+allocate the depth: 0x00000000
+allocate the stencil: 0x00000000
+make the mask update program: 0x00000000
+create a deferred context: 0x00000000
+memory for the green list: 0x00000000
+record the green list: 0x00000000
+no tests: 0 0 0 0 0 0 0 0
+only writes: 0 0 0 0 0 0 0 0
+depth test: 805B001F 0 805B001F 0 0 0 0 0
+depth test of the back: 805B001F 0 805B001F 0 0 0 0 0
+depth test of the back, one sided: 0 0 0 0 0 0 0 0
+stencil test: 805B001F 805B001F 0 0 805B001F 0 0 805B001F
+stencil test of the back: 805B001F 805B001F 0 0 805B001F 0 0 805B001F
+stencil test of the back, one sided: 0 0 0 0 0 0 0 0
+mask update: 805B001F 805B001F 805B001F 805B001F 0 0 805B001F 805B001F
+depth and stencil test of the first draw: 805B001F 805B001F 805B001F 0 805B001F 0 0 805B001F
+depth and stencil test without a draw: 0 0 0 0 0 0 0 0
+rows 0 to 63, clip to 31: 0x00000000, red green - -
+rows 0 to 63, clip to 63: 0x00000000, red green - -
+rows 0 to 63, clip to 64: 0x805B002B, - green - -
+rows 0 to 63, clip to 63, 128 columns: 0x00000000, red green - -
+rows 0 to 63, clip to 64, mode NONE: 0x805B002B, - green - -
+rows 0 to 31, clip to 31: 0x00000000, red green - -
+rows 0 to 31, clip to 32: 0x805B002B, - green - -
+rows 0 to 32, clip to 63: 0x00000000, red green - -
+rows 0 to 32, clip to 64: 0x805B002B, - green - -
+clip to 64 for the first draw: 0x805B002B, - green - -
+clip to 64 without a draw: 0x00000000, red green - -
+clip to 64 and a depth test: 0x805B002B, - green - -
+record a list: 0x00000000
+outside of a scene: 0x805B0006
+nothing recorded, outside of a scene: 0x805B0006
+nothing recorded: 0x805B0003, - green - -
+with a deferred context: 0x805B0003
+the list: 0x00000000, red green - -
+NULL list, outside of a scene: 0x805B0004
+NULL list: 0x805B0004, - green - -
+NULL list, with a deferred context: 0x805B0003
+NULL context: 0x805B0004
+DONE
