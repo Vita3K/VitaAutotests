@@ -2,9 +2,9 @@
 //
 // A draw fails and draws nothing when one of its programs has default uniforms and no buffer for them.
 // - programs: a reserved buffer serves all draws until another program is set. The same program again
-//   changes nothing.
+//   changes nothing, unless no draw has used the buffer yet.
 // - flush: sceGxmMidSceneFlush drops the vertex buffer, unless it is told to preserve it.
-// - disabled: a fragment program that is switched off needs no buffer.
+// - disabled: a fragment program that is switched off needs no buffer, also when its blend info does that.
 // - next scene: the end of a scene drops both buffers.
 // - states: a precomputed state has a buffer of its own, which goes away with the state.
 // - own memory: a buffer that the app sets itself stays for other programs and for the next scene.
@@ -13,6 +13,8 @@
 
 static SceGxmVertexProgram *other_vertex_program;
 static SceGxmFragmentProgram *other_fragment_program;
+// Has uniforms too, but writes no channel
+static SceGxmFragmentProgram *no_channel_program;
 
 // Programs that do the same as the ones of the steps, but are made from copies of their shaders
 static void make_other_programs(void) {
@@ -31,19 +33,30 @@ static void make_other_programs(void) {
                                                  .regIndex = sceGxmProgramParameterGetResourceIndex(parameter) };
     }
     const SceGxmVertexStream stream = { sizeof(render_texture_vertex), SCE_GXM_INDEX_SOURCE_INDEX_16BIT };
-    int vertex_error = -1, fragment_error = -1;
-    void *const vertex = malloc(sceGxmProgramGetSize(texture_v_gxp));
-    void *const fragment = malloc(sceGxmProgramGetSize(clear_f_gxp));
-    if (vertex != NULL && fragment != NULL) {
-        sceClibMemcpy(vertex, texture_v_gxp, sceGxmProgramGetSize(texture_v_gxp));
-        sceClibMemcpy(fragment, clear_f_gxp, sceGxmProgramGetSize(clear_f_gxp));
-        other_vertex_program = render_vertex_program_from(vertex, attributes, 2, &stream, 1, &vertex_error);
+    static const SceGxmBlendInfo no_channel = { SCE_GXM_COLOR_MASK_NONE,   SCE_GXM_BLEND_FUNC_NONE,
+                                                SCE_GXM_BLEND_FUNC_NONE,   SCE_GXM_BLEND_FACTOR_ONE,
+                                                SCE_GXM_BLEND_FACTOR_ZERO, SCE_GXM_BLEND_FACTOR_ONE,
+                                                SCE_GXM_BLEND_FACTOR_ZERO };
+    const unsigned int vertex_size = sceGxmProgramGetSize(texture_v_gxp);
+    const unsigned int fragment_size = sceGxmProgramGetSize(clear_f_gxp);
+    int vertex_error = -1, fragment_error = -1, no_channel_error = -1;
+    unsigned char *const vertex = malloc(vertex_size);
+    void *const fragments[2] = { malloc(fragment_size), malloc(fragment_size) };
+    if (vertex != NULL && fragments[0] != NULL && fragments[1] != NULL) {
+        sceClibMemcpy(vertex, texture_v_gxp, vertex_size);
+        for (int i = 0; i < 2; i++)
+            sceClibMemcpy(fragments[i], clear_f_gxp, fragment_size);
+        other_vertex_program
+            = render_vertex_program_from((const SceGxmProgram *)vertex, attributes, 2, &stream, 1, &vertex_error);
         other_fragment_program
-            = render_texture_program_from(fragment, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, &fragment_error);
+            = render_texture_program_from(fragments[0], SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, &fragment_error);
+        no_channel_program = render_color_program_blend_from(
+            fragments[1], &no_channel, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, &no_channel_error);
     }
     PRINT("make the other vertex program", vertex_error);
     PRINT("make the other fragment program", fragment_error);
-    if (other_vertex_program == NULL || other_fragment_program == NULL)
+    PRINT("make the program that writes no channel", no_channel_error);
+    if (other_vertex_program == NULL || other_fragment_program == NULL || no_channel_program == NULL)
         test_exit();
 }
 
@@ -66,6 +79,16 @@ int main(void) {
     draw_step("both");
     set_programs();
     draw_step("the same programs again");
+    error |= reserve_vertex_uniforms();
+    sceGxmSetVertexProgram(render_context, step_vertex_program);
+    draw_step("vertex uniforms reserved, the same program again");
+    error |= reserve_vertex_uniforms();
+    draw_step("vertex uniforms reserved after that");
+    error |= reserve_fragment_uniforms();
+    sceGxmSetFragmentProgram(render_context, step_fragment_program);
+    draw_step("fragment uniforms reserved, the same program again");
+    error |= reserve_fragment_uniforms();
+    draw_step("fragment uniforms reserved after that");
     sceGxmSetVertexProgram(render_context, other_vertex_program);
     draw_step("another vertex program");
     error |= reserve_vertex_uniforms();
@@ -105,6 +128,10 @@ int main(void) {
     draw_step("fragment program enabled");
     error |= reserve_fragment_uniforms();
     draw_step("fragment program enabled, reserved");
+    sceGxmSetFragmentProgram(render_context, no_channel_program);
+    draw_step("fragment program that writes no channel");
+    sceGxmSetFragmentProgram(render_context, step_fragment_program);
+    draw_step("fragment program from before, nothing reserved");
     end_steps("disabled");
     PRINT("reserve and set the uniforms", error);
 

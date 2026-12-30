@@ -7,6 +7,7 @@ both programs have uniforms: 0x00000001
 initialize the surface: 0x00000000
 make the other vertex program: 0x00000000
 make the other fragment program: 0x00000000
+make the program that writes no channel: 0x00000000
 programs: begin: 0x00000000
 programs: end: 0x00000000
 nothing reserved, sceGxmDraw: 0x805B0011, nothing
@@ -21,6 +22,18 @@ both, sceGxmDrawPrecomputed: 0x00000000, yellow
 the same programs again, sceGxmDraw: 0x00000000, yellow
 the same programs again, sceGxmDrawInstanced: 0x00000000, yellow
 the same programs again, sceGxmDrawPrecomputed: 0x00000000, yellow
+vertex uniforms reserved, the same program again, sceGxmDraw: 0x805B0011, nothing
+vertex uniforms reserved, the same program again, sceGxmDrawInstanced: 0x805B0011, nothing
+vertex uniforms reserved, the same program again, sceGxmDrawPrecomputed: 0x805B0011, nothing
+vertex uniforms reserved after that, sceGxmDraw: 0x00000000, yellow
+vertex uniforms reserved after that, sceGxmDrawInstanced: 0x00000000, yellow
+vertex uniforms reserved after that, sceGxmDrawPrecomputed: 0x00000000, yellow
+fragment uniforms reserved, the same program again, sceGxmDraw: 0x805B0011, nothing
+fragment uniforms reserved, the same program again, sceGxmDrawInstanced: 0x805B0011, nothing
+fragment uniforms reserved, the same program again, sceGxmDrawPrecomputed: 0x805B0011, nothing
+fragment uniforms reserved after that, sceGxmDraw: 0x00000000, yellow
+fragment uniforms reserved after that, sceGxmDrawInstanced: 0x00000000, yellow
+fragment uniforms reserved after that, sceGxmDrawPrecomputed: 0x00000000, yellow
 another vertex program, sceGxmDraw: 0x805B0011, nothing
 another vertex program, sceGxmDrawInstanced: 0x805B0011, nothing
 another vertex program, sceGxmDrawPrecomputed: 0x805B0011, nothing
@@ -62,6 +75,12 @@ fragment program enabled, sceGxmDrawPrecomputed: 0x805B0011, nothing
 fragment program enabled, reserved, sceGxmDraw: 0x00000000, yellow
 fragment program enabled, reserved, sceGxmDrawInstanced: 0x00000000, yellow
 fragment program enabled, reserved, sceGxmDrawPrecomputed: 0x00000000, yellow
+fragment program that writes no channel, sceGxmDraw: 0x00000000, nothing
+fragment program that writes no channel, sceGxmDrawInstanced: 0x00000000, nothing
+fragment program that writes no channel, sceGxmDrawPrecomputed: 0x00000000, nothing
+fragment program from before, nothing reserved, sceGxmDraw: 0x805B0011, nothing
+fragment program from before, nothing reserved, sceGxmDrawInstanced: 0x805B0011, nothing
+fragment program from before, nothing reserved, sceGxmDrawPrecomputed: 0x805B0011, nothing
 reserve and set the uniforms: 0x00000000
 next scene: begin: 0x00000000
 next scene: end: 0x00000000
