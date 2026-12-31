@@ -1,0 +1,21 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+create the render target: 0x00000000
+init the color surface: 0x00000000
+find the attributes: 0x00000000
+make the vertex program: 0x00000000
+make the fragment program: 0x00000000
+find the uniforms: 0x00000000
+allocate the memory of the lists: 0x00000000
+create the deferred context: 0x00000000
+one list: first error: 0x00000000
+one list: cells that were drawn: 0x00001000
+one list: cells with their color: 0x00001000
+the same list: first error: 0x00000000
+the same list: cells that were drawn: 0x00001000
+the same list: cells with their color: 0x00001000
+used memory: first error: 0x00000000
+used memory: cells that were drawn: 0x00001000
+used memory: cells with their color: 0x00001000
+destroy the deferred context: 0x00000000
+DONE
