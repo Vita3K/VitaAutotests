@@ -33,6 +33,26 @@ levels, new: 0x00000000, ff77ef65 ff78f26c ff79f573 ff7af87a ff7bfb81 ff7cfe88
 levels, third changed: 0x00000000, ff77ef65 ff78f26c ff00aaaa ff7af87a ff7bfb81 ff7cfe88
 levels, last changed: 0x00000000, ff77ef65 ff78f26c ff00aaaa ff7af87a ff7bfb81 ff00bbbb
 levels, only two left: 0x00000000, ff77ef65 ff78f26c ff78f26c ff78f26c ff78f26c ff78f26c
+YVU420P2: init: 0x00000000
+YVU420P2, new: draw: 0x00000000
+YVU420P2, new: corners that were drawn: 0x0000000F
+YVU420P2, new: corners that look different: 0x0000000F
+YVU420P2, end of the last row changed: draw: 0x00000000
+YVU420P2, end of the last row changed: corners that were drawn: 0x0000000F
+YVU420P2, end of the last row changed: corners that look different: 0x00000008
+YVU420P2, end of the first row changed: draw: 0x00000000
+YVU420P2, end of the first row changed: corners that were drawn: 0x0000000F
+YVU420P2, end of the first row changed: corners that look different: 0x00000002
+YUV420P3: init: 0x00000000
+YUV420P3, new: draw: 0x00000000
+YUV420P3, new: corners that were drawn: 0x0000000F
+YUV420P3, new: corners that look different: 0x0000000F
+YUV420P3, end of the last row changed: draw: 0x00000000
+YUV420P3, end of the last row changed: corners that were drawn: 0x0000000F
+YUV420P3, end of the last row changed: corners that look different: 0x00000008
+YUV420P3, end of the first row changed: draw: 0x00000000
+YUV420P3, end of the first row changed: corners that were drawn: 0x0000000F
+YUV420P3, end of the first row changed: corners that look different: 0x00000002
 faces, new: 0x00000000, ffbc7831 ffc38d62 ffcaa293 ffd1b7c4 ffd8ccf5 ffdfe226
 faces, fourth changed: 0x00000000, ffbc7831 ffc38d62 ffcaa293 ffaa00aa ffd8ccf5 ffdfe226
 faces, last changed: 0x00000000, ffbc7831 ffc38d62 ffcaa293 ffaa00aa ffd8ccf5 ffbb00bb

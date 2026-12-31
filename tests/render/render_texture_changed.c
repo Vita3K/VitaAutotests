@@ -268,6 +268,69 @@ static void change_levels(void) {
     draw_levels(&texture, "levels, only two left");
 }
 
+// The planes of the two levels of a YUV420 texture, which are as far apart as in a texture whose sides are the next
+// powers of two. A plane has rows of stride bytes, and starts offset bytes into the texture.
+static const struct plane {
+    int offset, stride, rows;
+} yuv_planes[2][2][3] = {
+    { { { 0, 32, 20 }, { 1024, 32, 10 } }, { { 1536, 16, 10 }, { 1792, 16, 5 } } },
+    { { { 0, 32, 20 }, { 1024, 16, 10 }, { 1280, 16, 10 } }, { { 1536, 16, 10 }, { 1792, 8, 5 }, { 1856, 8, 5 } } },
+};
+
+// Draws the corners of the second level, and prints which of them were drawn and which have another color than before,
+// with one bit each: top left, top right, bottom left, bottom right. The colors of YUV textures are tested elsewhere.
+static void compare_yuv_corners(const SceGxmTexture *texture, unsigned int *before, const char *format,
+                                const char *step) {
+    begin();
+    // Without a scene there is nothing to draw to
+    for (int i = 0; i < 4 && first_error == 0; i++)
+        sample_level(texture, i % 2 * 15, i / 2 * 9, 16, 10);
+    keep_error(render_end_surface());
+    int visible = 0, different = 0;
+    for (int i = 0; i < 4; i++) {
+        visible |= (pixels[i] != NOT_DRAWN) << i;
+        different |= (pixels[i] != before[i]) << i;
+        before[i] = pixels[i];
+    }
+    PRINTF(first_error, "%s, %s: draw", format, step);
+    PRINTF(visible, "%s, %s: corners that were drawn", format, step);
+    PRINTF(different, "%s, %s: corners that look different", format, step);
+    first_error = 0;
+}
+
+// A YUV420 texture with two levels, where only single values in the last plane of the second one change
+static void change_yuv_level(void) {
+    static const char *const names[2] = { "YVU420P2", "YUV420P3" };
+    static const SceGxmTextureFormat formats[2] = { SCE_GXM_TEXTURE_FORMAT_YVU420P2_CSC0,
+                                                    SCE_GXM_TEXTURE_FORMAT_YUV420P3_CSC0 };
+    for (int i = 0; i < 2; i++) {
+        unsigned char *data = render_texture_memory(2048);
+        for (int level = 0; level < 2; level++)
+            for (int plane = 0; plane < 2 + i; plane++)
+                for (int j = 0; j < yuv_planes[i][level][plane].stride * yuv_planes[i][level][plane].rows; j++)
+                    data[yuv_planes[i][level][plane].offset + j] = 120;
+        SceGxmTexture texture;
+        int error = sceGxmTextureInitLinear(&texture, data, formats[i], 32, 20, 2);
+        if (error == 0)
+            error = sceGxmTextureSetMinFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);
+        if (error == 0)
+            error = sceGxmTextureSetMagFilter(&texture, SCE_GXM_TEXTURE_FILTER_POINT);
+        if (error == 0)
+            error = sceGxmTextureSetMipFilter(&texture, SCE_GXM_TEXTURE_MIP_FILTER_ENABLED);
+        PRINTF(error, "%s: init", names[i]);
+        if (error != 0)
+            continue;
+        unsigned int colors[4] = { NOT_DRAWN, NOT_DRAWN, NOT_DRAWN, NOT_DRAWN };
+        compare_yuv_corners(&texture, colors, names[i], "new");
+        // The last V of a row is a single byte with two planes too. The one of the last row is the end of the texture.
+        const struct plane *last = &yuv_planes[i][1][1 + i];
+        data[last->offset + last->rows * last->stride - 1] = 200;
+        compare_yuv_corners(&texture, colors, names[i], "end of the last row changed");
+        data[last->offset + last->stride - 1] = 200;
+        compare_yuv_corners(&texture, colors, names[i], "end of the first row changed");
+    }
+}
+
 // texture_f reads its texture at .xy of coordinate 0. This makes it a cube that is read at .xyz.
 static SceGxmFragmentProgram *make_cube_program(void) {
     static unsigned char shader[512] __attribute__((aligned(16)));
@@ -401,6 +464,7 @@ int main(void) {
     change_shared_memory();
     change_neighbors();
     change_levels();
+    change_yuv_level();
     change_faces();
     change_samplers();
     test_exit();
