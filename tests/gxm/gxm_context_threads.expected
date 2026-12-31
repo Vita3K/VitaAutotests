@@ -1,0 +1,19 @@
+initialize libgxm: 0x00000000
+create the semaphore: 0x00000000
+start thread 0: 0x00000000
+start thread 1: 0x00000000
+start thread 2: 0x00000000
+thread 0 waits for the semaphore: 0x00000000
+thread 1 waits for the semaphore: 0x00000000
+thread 2 waits for the semaphore: 0x00000000
+let them run: 0x00000000
+wait for thread 0: 0x00000000
+thread 0: rounds that failed: 0x00000000
+thread 0: first error: 0x00000000
+wait for thread 1: 0x00000000
+thread 1: rounds that failed: 0x00000000
+thread 1: first error: 0x00000000
+wait for thread 2: 0x00000000
+thread 2: rounds that failed: 0x00000000
+thread 2: first error: 0x00000000
+DONE
