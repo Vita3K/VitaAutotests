@@ -41,6 +41,10 @@ parameter buffer, 128 KiB more: 0x805B0003
 parameter buffer, 256 KiB more: 0x00000000
 parameter buffer, 256 KiB more: terminate: 0x00000000
 parameter buffer of size 0: 0x805B0002
+parameter buffer of 256 KiB: 0x805B0017
+parameter buffer of 512 KiB: 0x805B0017
+parameter buffer of 768 KiB: 0x00000000
+parameter buffer of 768 KiB: terminate: 0x00000000
 callback, entries: 0, bytes of each: 4: 0x805B0003
 callback, entries: 1, bytes of each: 4: 0x00000000
 callback, entries: 1, bytes of each: 4: terminate: 0x00000000

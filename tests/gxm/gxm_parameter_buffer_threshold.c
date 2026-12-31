@@ -1,6 +1,7 @@
 // sceGxmGetParameterBufferThreshold, which gives a size that is a bit smaller than the parameter buffer, for parameter
-// buffers of several sizes. It's also called before sceGxmInitialize and after sceGxmTerminate, where the output has to
-// stay as it was, and last with NULL.
+// buffers of several sizes. The first one is the smallest that sceGxmInitialize takes, see gxm_initialize_checks. It's
+// also called before sceGxmInitialize and after sceGxmTerminate, where the output has to stay as it was, and last with
+// NULL.
 #include <psp2/gxm.h>
 #include <psp2/kernel/clib.h>
 
@@ -45,8 +46,8 @@ int main(void) {
     get_threshold("not initialized");
 
     static const unsigned int sizes[] = {
-        2 * MIB, 4 * MIB, SCE_GXM_DEFAULT_PARAMETER_BUFFER_SIZE, SCE_GXM_DEFAULT_PARAMETER_BUFFER_SIZE + 256 * KIB,
-        32 * MIB,
+        768 * KIB, 2 * MIB, 4 * MIB, SCE_GXM_DEFAULT_PARAMETER_BUFFER_SIZE,
+        SCE_GXM_DEFAULT_PARAMETER_BUFFER_SIZE + 256 * KIB, 32 * MIB,
     };
     for (unsigned int i = 0; i < sizeof(sizes) / sizeof(*sizes); i++) {
         char name[32];

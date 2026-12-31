@@ -3,7 +3,8 @@
 // works, libgxm is terminated again, and a line at the end says whether libgxm stayed uninitialized after all the
 // others. The cases:
 // - flags: each bit alone, and bits 16 and 17 together
-// - a parameter buffer of the default size and 4 bytes, 4 KiB, 128 KiB or 256 KiB more, and one without a size
+// - a parameter buffer of the default size and 4 bytes, 4 KiB, 128 KiB or 256 KiB more
+// - small parameter buffers: one without a size, and ones of 256 KiB, 512 KiB and 768 KiB
 // - a display queue with no, one, 16 and 17 entries, with 0 and 1 bytes of data, and with 512 bytes of data and more
 //   for all of its entries together
 // - no callback, so no display queue: without entries and data, with 17 entries, and with more than 512 bytes of data
@@ -83,6 +84,9 @@ int main(void) {
     initialize_with_buffer("parameter buffer, 128 KiB more", SCE_GXM_DEFAULT_PARAMETER_BUFFER_SIZE + 128 * KIB);
     initialize_with_buffer("parameter buffer, 256 KiB more", SCE_GXM_DEFAULT_PARAMETER_BUFFER_SIZE + 256 * KIB);
     initialize_with_buffer("parameter buffer of size 0", 0);
+    initialize_with_buffer("parameter buffer of 256 KiB", 256 * KIB);
+    initialize_with_buffer("parameter buffer of 512 KiB", 512 * KIB);
+    initialize_with_buffer("parameter buffer of 768 KiB", 768 * KIB);
 
     static const struct {
         unsigned int entries, data_size;

@@ -1,5 +1,9 @@
 not initialized: get the threshold: 0x805B0000
 not initialized: threshold: 0x11111111
+buffer of 768 KiB: 0x00000000
+buffer of 768 KiB: get the threshold: 0x00000000
+buffer of 768 KiB: threshold: 0x00040000
+terminate: 0x00000000
 buffer of 2048 KiB: 0x00000000
 buffer of 2048 KiB: get the threshold: 0x00000000
 buffer of 2048 KiB: threshold: 0x00180000
