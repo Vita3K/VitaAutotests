@@ -1,0 +1,11 @@
+initialize: 0x00000000
+before: some render targets at once, but not 64: 0x00000001
+before: failed destroys: 0x00000000
+create one: 0x00000000
+destroy it: 0x00000000
+destroy it again: 0x805B0017
+after: some render targets at once, but not 64: 0x00000001
+after: failed destroys: 0x00000000
+as many at once as before: 0x00000001
+terminate: 0x00000000
+DONE
