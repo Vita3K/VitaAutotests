@@ -1,9 +1,11 @@
 // A 64 KiB memory block with no memory mapped right after it, for tests that give a system call an
-// out pointer near the end of the block. A Vita doesn't promise where blocks go, so
-// past_end_open makes 16 blocks of 64 KiB USER_RW, each followed by a 64 KiB spacer block it frees
-// after, and picks the first block with 64 KiB in no block right after it, as memblock_find_gaps
-// does. Whatever objects the test needs must be made before, so nothing takes the addresses after
-// the block. The app itself never touches the addresses after the block.
+// out pointer near the end of the block, or draw with a texture that ends there. A Vita doesn't
+// promise where blocks go, so past_end_open makes 16 blocks of 64 KiB, each followed by a 64 KiB
+// spacer block it frees after, and picks the first block with 64 KiB in no block right after it, as
+// memblock_find_gaps does. All of them have the type PAST_END_TYPE, which is USER_RW unless a test
+// defines it before it includes this file. Whatever objects the test needs must be made before, so
+// nothing takes the addresses after the block. The app itself never touches the addresses after the
+// block.
 #pragma once
 
 #include <psp2/kernel/sysmem.h>
@@ -14,6 +16,9 @@
 #define PAST_END_SIZE (64 * PAST_END_KIB)
 #define PAST_END_CANDIDATES 16
 #define PAST_END_AREA 0x100
+#ifndef PAST_END_TYPE
+#define PAST_END_TYPE SCE_KERNEL_MEMBLOCK_TYPE_USER_RW
+#endif
 
 typedef struct PastEndBlock {
     SceUID uid;
@@ -24,9 +29,9 @@ static PastEndBlock past_end_blocks[PAST_END_CANDIDATES];
 static const PastEndBlock *past_end_block;
 static SceUID past_end_gap_error;
 
-// Allocates 64 KiB of USER_RW into made, and returns whether it has a base
+// Allocates 64 KiB of PAST_END_TYPE into made, and returns whether it has a base
 static inline int past_end_make(PastEndBlock *made, const char *name) {
-    made->uid = sceKernelAllocMemBlock(name, SCE_KERNEL_MEMBLOCK_TYPE_USER_RW, PAST_END_SIZE, NULL);
+    made->uid = sceKernelAllocMemBlock(name, PAST_END_TYPE, PAST_END_SIZE, NULL);
     void *base = NULL;
     const int ok = made->uid >= 0 && sceKernelGetMemBlockBase(made->uid, &base) == 0 && base;
     made->base = base;
