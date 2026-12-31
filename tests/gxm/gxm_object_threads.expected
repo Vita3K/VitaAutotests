@@ -1,0 +1,25 @@
+initialize: 0x00000000
+create the semaphore that starts the threads: 0x00000000
+create the semaphore for the end of their work: 0x00000000
+start thread 0: 0x00000000
+start thread 1: 0x00000000
+start thread 2: 0x00000000
+render targets: one thread gets some, but not 64: 0x00000001
+render targets: its error: 0x805B0027
+render targets: its failed destroys: 0x00000000
+render targets: rounds in which all threads together got fewer: 0x00000000
+render targets: given out twice: 0x00000000
+render targets: threads with another error: 0x00000000
+render targets: failed destroys: 0x00000000
+sync objects: one thread gets some, but not 64: 0x00000001
+sync objects: its error: 0x805B0017
+sync objects: its failed destroys: 0x00000000
+sync objects: rounds in which all threads together got fewer: 0x00000000
+sync objects: given out twice: 0x00000000
+sync objects: threads with another error: 0x00000000
+sync objects: failed destroys: 0x00000000
+wait for thread 0: 0x00000000
+wait for thread 1: 0x00000000
+wait for thread 2: 0x00000000
+terminate: 0x00000000
+DONE
