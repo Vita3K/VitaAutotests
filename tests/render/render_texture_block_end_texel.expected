@@ -1,0 +1,17 @@
+find the base of a freed spacer: 0x80022007
+set up rendering: 0x00000000
+make the surface memory: 0x00000000
+make the fragment program: 0x00000000
+make the render target: 0x00000000
+make the surface: 0x00000000
+map the block: 0x00000000
+make the palette: 0x00000000
+make the texture: 0x00000000
+set the palette: 0x00000000
+set the filter: 0x00000000
+set the other filter: 0x00000000
+draw the first texel: 0x00000000
+the first texel: 0xFF4B4641
+draw the last texel: 0x00000000
+the last texel: 0xFF4B4641
+DONE
