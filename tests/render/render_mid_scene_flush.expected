@@ -1,0 +1,61 @@
+set up rendering: 0x00000000
+allocate the surfaces: 0x00000000
+init the depth surface: 0x00000000
+get the notifications: 0x00000000
+1x: create the render target: 0x00000000
+1x: make the color program: 0x00000000
+1x: init the color surface: 0x00000000
+1x, flushed: first error: 0x00000000
+1x, flushed: notification: 0x00000003
+1x, flushed: right pixels of draw 0: 0x00000400
+1x, flushed: right pixels of draw 1: 0x00000400
+1x, flushed: right pixels of draw 2: 0x00000400
+1x, flushed: right pixels of draw 3: 0x00000400
+1x, next scene: first error: 0x00000000
+1x, next scene: right pixels of draw 0: 0x00000400
+1x, next scene: right pixels of draw 1: 0x00000400
+1x, next scene: right pixels of draw 2: 0x00000400
+1x, next scene: right pixels of draw 3: 0x00000400
+2x downscale: create the render target: 0x00000000
+2x downscale: make the color program: 0x00000000
+2x downscale: init the color surface: 0x00000000
+2x downscale, flushed: first error: 0x00000000
+2x downscale, flushed: notification: 0x00000003
+2x downscale, flushed: right pixels of draw 0: 0x00000400
+2x downscale, flushed: right pixels of draw 1: 0x00000400
+2x downscale, flushed: right pixels of draw 2: 0x00000400
+2x downscale, flushed: right pixels of draw 3: 0x00000400
+2x downscale, next scene: first error: 0x00000000
+2x downscale, next scene: right pixels of draw 0: 0x00000400
+2x downscale, next scene: right pixels of draw 1: 0x00000400
+2x downscale, next scene: right pixels of draw 2: 0x00000400
+2x downscale, next scene: right pixels of draw 3: 0x00000400
+4x: create the render target: 0x00000000
+4x: make the color program: 0x00000000
+4x: init the color surface: 0x00000000
+4x, flushed: first error: 0x00000000
+4x, flushed: notification: 0x00000003
+4x, flushed: right pixels of draw 0: 0x00001000
+4x, flushed: right pixels of draw 1: 0x00001000
+4x, flushed: right pixels of draw 2: 0x00001000
+4x, flushed: right pixels of draw 3: 0x00001000
+4x, next scene: first error: 0x00000000
+4x, next scene: right pixels of draw 0: 0x00001000
+4x, next scene: right pixels of draw 1: 0x00001000
+4x, next scene: right pixels of draw 2: 0x00001000
+4x, next scene: right pixels of draw 3: 0x00001000
+4x downscale: create the render target: 0x00000000
+4x downscale: make the color program: 0x00000000
+4x downscale: init the color surface: 0x00000000
+4x downscale, flushed: first error: 0x00000000
+4x downscale, flushed: notification: 0x00000003
+4x downscale, flushed: right pixels of draw 0: 0x00000400
+4x downscale, flushed: right pixels of draw 1: 0x00000400
+4x downscale, flushed: right pixels of draw 2: 0x00000400
+4x downscale, flushed: right pixels of draw 3: 0x00000400
+4x downscale, next scene: first error: 0x00000000
+4x downscale, next scene: right pixels of draw 0: 0x00000400
+4x downscale, next scene: right pixels of draw 1: 0x00000400
+4x downscale, next scene: right pixels of draw 2: 0x00000400
+4x downscale, next scene: right pixels of draw 3: 0x00000400
+DONE
