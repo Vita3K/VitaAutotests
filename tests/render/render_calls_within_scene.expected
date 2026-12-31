@@ -1,0 +1,81 @@
+set up rendering: 0x00000000
+allocate the surfaces: 0x00000000
+init the color surface: 0x00000000
+init the surface of the earlier scene: 0x00000000
+init the depth surface: 0x00000000
+create the render target: 0x00000000
+init the texture: 0x00000000
+make the programs: 0x00000000
+get the notifications: 0x00000000
+create a sync object: 0x00000000
+create another sync object: 0x00000000
+allocate the frames: 0x00000000
+create the render target of the frames: 0x00000000
+init the surface of frame 0: 0x00000000
+draw frame 0: 0x00000000
+init the surface of frame 1: 0x00000000
+draw frame 1: 0x00000000
+allocate the ring buffers: 0x00000000
+allocate the USSE ring buffer: 0x00000000
+map the USSE ring buffer: 0x00000000
+no call: draw the earlier scene: 0x00000000
+no call: first error: 0x00000000
+no call: right pixels that the stencil test keeps: 0x00000200
+no call: right pixels that the depth test keeps: 0x00000200
+no call: right pixels of draw 1: 0x00000400
+no call: pixels outside of the clip: 0x00000800
+display queue: draw the earlier scene: 0x00000000
+display queue: first error: 0x00000000
+display queue: right pixels that the stencil test keeps: 0x00000200
+display queue: right pixels that the depth test keeps: 0x00000200
+display queue: right pixels of draw 1: 0x00000400
+display queue: pixels outside of the clip: 0x00000800
+frames: draw the earlier scene: 0x00000000
+frames: first error: 0x00000000
+frames: right pixels that the stencil test keeps: 0x00000200
+frames: right pixels that the depth test keeps: 0x00000200
+frames: right pixels of draw 1: 0x00000400
+frames: pixels outside of the clip: 0x00000800
+finish: draw the earlier scene: 0x00000000
+finish: first error: 0x00000000
+finish: right pixels that the stencil test keeps: 0x00000200
+finish: right pixels that the depth test keeps: 0x00000200
+finish: right pixels of draw 1: 0x00000400
+finish: pixels outside of the clip: 0x00000800
+read: draw the earlier scene: 0x00000000
+read: first error: 0x00000000
+read: right pixels that the stencil test keeps: 0x00000200
+read: right pixels that the depth test keeps: 0x00000200
+read: right pixels of draw 1: 0x00000400
+read: pixels outside of the clip: 0x00000800
+copy: draw the earlier scene: 0x00000000
+copy: first error: 0x00000000
+copy: right pixels that the stencil test keeps: 0x00000200
+copy: right pixels that the depth test keeps: 0x00000200
+copy: right pixels of draw 1: 0x00000400
+copy: pixels outside of the clip: 0x00000800
+target: draw the earlier scene: 0x00000000
+target: first error: 0x00000000
+target: right pixels that the stencil test keeps: 0x00000200
+target: right pixels that the depth test keeps: 0x00000200
+target: right pixels of draw 1: 0x00000400
+target: pixels outside of the clip: 0x00000800
+map: draw the earlier scene: 0x00000000
+map: first error: 0x00000000
+map: right pixels that the stencil test keeps: 0x00000200
+map: right pixels that the depth test keeps: 0x00000200
+map: right pixels of draw 1: 0x00000400
+map: pixels outside of the clip: 0x00000800
+context: draw the earlier scene: 0x00000000
+context: first error: 0x00000000
+context: right pixels that the stencil test keeps: 0x00000200
+context: right pixels that the depth test keeps: 0x00000200
+context: right pixels of draw 1: 0x00000400
+context: pixels outside of the clip: 0x00000800
+deferred context: draw the earlier scene: 0x00000000
+deferred context: first error: 0x00000000
+deferred context: right pixels that the stencil test keeps: 0x00000200
+deferred context: right pixels that the depth test keeps: 0x00000200
+deferred context: right pixels of draw 1: 0x00000400
+deferred context: pixels outside of the clip: 0x00000800
+DONE
