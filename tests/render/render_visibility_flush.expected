@@ -1,0 +1,28 @@
+set up rendering: 0x00000000
+allocate the surface and the counters: 0x00000000
+init the color surface: 0x00000000
+create the render target: 0x00000000
+make the color program: 0x00000000
+get the notifications: 0x00000000
+set the counters: 0x00000000
+not flushed: first error: 0x00000000
+not flushed: before: 0x00000400
+not flushed: both: 0x00000800
+not flushed: after: 0x00000400
+flushed: first error: 0x00000000
+flushed: before: 0x00000400
+flushed: both: 0x00000800
+flushed: after: 0x00000400
+flushed with a notification: first error: 0x00000000
+flushed with a notification: before: 0x00000400
+flushed with a notification: both: 0x00000800
+flushed with a notification: after: 0x00000400
+flushed with a wait: first error: 0x00000000
+flushed with a wait: before: 0x00000400
+flushed with a wait: both: 0x00000800
+flushed with a wait: after: 0x00000400
+flushed twice: first error: 0x00000000
+flushed twice: before: 0x00000400
+flushed twice: both: 0x00000800
+flushed twice: after: 0x00000400
+DONE
