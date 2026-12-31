@@ -10,8 +10,12 @@ long scene: notification: 0x00000001
 long scene: calls that failed: 0x00000000
 long scene: the GPU was still busy: 0x00000001
 long scene: few calls: 0x00000001
-short scenes: 0x00000000
-short scenes: last notification: 0x00000028
-short scenes: calls that failed: 0x00000000
-short scenes: less than a second: 0x00000001
+long scene: pixel: 0xFFFFFFFF
+short scenes, sceGxmNotificationWait: 0x00000000
+short scenes, sceGxmNotificationWait: last notification: 0x00000028
+short scenes, sceGxmNotificationWait: calls that failed: 0x00000000
+short scenes, sceGxmWaitEvent: 0x00000000
+short scenes, sceGxmWaitEvent: last notification: 0x00000028
+short scenes, sceGxmWaitEvent: calls that failed: 0x00000000
+short scenes: sceGxmWaitEvent is not much slower: 0x00000001
 DONE

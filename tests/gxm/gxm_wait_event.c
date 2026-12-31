@@ -7,7 +7,8 @@
 //   notification is there. The scene takes several milliseconds, so a function that returned right away would be called
 //   thousands of times.
 // - "short scenes": scenes with one draw, and calls until the notification of each is there before the next one starts.
-//   A function that did not notice the end of a scene would need several seconds for all of them.
+//   The same scenes with sceGxmNotificationWait() tell how long that takes on this machine. A function that did not
+//   notice the end of a scene would need several seconds more for all of them.
 #include <psp2/kernel/processmgr.h>
 #include <psp2/kernel/sysmem.h>
 
@@ -20,6 +21,8 @@
 #define FEW_CALLS 50
 #define SECOND 1000000
 #define TIMEOUT (5 * SECOND)
+// How much longer all short scenes together may take with sceGxmWaitEvent() than with sceGxmNotificationWait()
+#define MAX_EXTRA_TIME (2 * SECOND)
 
 // vitasdk has a stub for it but no prototype
 int sceGxmWaitEvent(void);
@@ -66,7 +69,9 @@ static void long_scene(void) {
     PRINT("long scene: few calls", calls <= FEW_CALLS);
 }
 
-static void short_scenes(void) {
+// Renders the short scenes and waits for each of them, with sceGxmWaitEvent() or with sceGxmNotificationWait(). Returns
+// how long all of them took
+static SceUInt64 short_scenes(const char *name, int with_events) {
     SceGxmNotification notification = { sceGxmGetNotificationRegion(), 0 };
     *notification.address = 0;
     int error = 0, failed_calls = 0;
@@ -74,14 +79,16 @@ static void short_scenes(void) {
     while (notification.value < SHORT_SCENES && error >= 0 && *notification.address == notification.value) {
         notification.value++;
         error = run_scene(1, &notification);
-        if (error >= 0)
+        if (error >= 0 && with_events)
             wait_for(&notification, &failed_calls);
+        else if (error >= 0 && sceGxmNotificationWait(&notification) != 0)
+            failed_calls++;
     }
     const SceUInt64 time = sceKernelGetProcessTimeWide() - start;
-    PRINT("short scenes", error);
-    PRINT("short scenes: last notification", *notification.address);
-    PRINT("short scenes: calls that failed", failed_calls);
-    PRINT("short scenes: less than a second", time < SECOND);
+    PRINTF(error, "short scenes, %s", name);
+    PRINTF(*notification.address, "short scenes, %s: last notification", name);
+    PRINTF(failed_calls, "short scenes, %s: calls that failed", name);
+    return time;
 }
 
 int main(void) {
@@ -117,10 +124,16 @@ int main(void) {
     PRINT("without work, first call", sceGxmWaitEvent());
     PRINT("without work, second call", sceGxmWaitEvent());
     long_scene();
-    // The short scenes use the same notification and the same memory for their vertices
+    // All scenes use the same notification and the same memory for their vertices
     sceGxmFinish(render_context);
-    short_scenes();
+    // Each draw added 1 to every channel, up to 255. An emulator that writes the notification before it has drawn
+    // everything has to do the rest here, and not while the short scenes run
+    PRINT("long scene: pixel", *(volatile unsigned int *)memory);
+    const SceUInt64 time_of_waits = short_scenes("sceGxmNotificationWait", 0);
     sceGxmFinish(render_context);
+    const SceUInt64 time_of_events = short_scenes("sceGxmWaitEvent", 1);
+    sceGxmFinish(render_context);
+    PRINT("short scenes: sceGxmWaitEvent is not much slower", time_of_events < time_of_waits + MAX_EXTRA_TIME);
     test_exit();
     return 0;
 }
