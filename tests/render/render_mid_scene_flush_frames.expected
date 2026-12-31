@@ -1,0 +1,144 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+init the color surface: 0x00000000
+create the render target: 0x00000000
+make the color program: 0x00000000
+get the notifications: 0x00000000
+create a sync object: 0x00000000
+create another sync object: 0x00000000
+notified, frame 0 with 3 draws: first error: 0x00000000
+notified, frame 0 with 3 draws: wrong pixels: 0x00000000
+notified, frame 0 with 3 draws: end the frame: 0x00000000
+notified, frame 1 with 3 draws: first error: 0x00000000
+notified, frame 1 with 3 draws: wrong pixels: 0x00000000
+notified, frame 1 with 3 draws: end the frame: 0x00000000
+notified, frame 2 with 3 draws: first error: 0x00000000
+notified, frame 2 with 3 draws: wrong pixels: 0x00000000
+notified, frame 2 with 3 draws: end the frame: 0x00000000
+notified, frame 3 with 4 draws: first error: 0x00000000
+notified, frame 3 with 4 draws: wrong pixels: 0x00000000
+notified, frame 3 with 4 draws: end the frame: 0x00000000
+notified, frame 4 with 3 draws: first error: 0x00000000
+notified, frame 4 with 3 draws: wrong pixels: 0x00000000
+notified, frame 4 with 3 draws: end the frame: 0x00000000
+notified, frame 5 with 3 draws: first error: 0x00000000
+notified, frame 5 with 3 draws: wrong pixels: 0x00000000
+notified, frame 5 with 3 draws: end the frame: 0x00000000
+notified, frame 6 with 3 draws: first error: 0x00000000
+notified, frame 6 with 3 draws: wrong pixels: 0x00000000
+notified, frame 6 with 3 draws: end the frame: 0x00000000
+notified, frame 7 with 8 draws: first error: 0x00000000
+notified, frame 7 with 8 draws: wrong pixels: 0x00000000
+notified, frame 7 with 8 draws: end the frame: 0x00000000
+notified, frame 8 with 3 draws: first error: 0x00000000
+notified, frame 8 with 3 draws: wrong pixels: 0x00000000
+notified, frame 8 with 3 draws: end the frame: 0x00000000
+notified, frame 9 with 3 draws: first error: 0x00000000
+notified, frame 9 with 3 draws: wrong pixels: 0x00000000
+notified, frame 9 with 3 draws: end the frame: 0x00000000
+notified, frame 10 with 3 draws: first error: 0x00000000
+notified, frame 10 with 3 draws: wrong pixels: 0x00000000
+notified, frame 10 with 3 draws: end the frame: 0x00000000
+notified, frame 11 with 16 draws: first error: 0x00000000
+notified, frame 11 with 16 draws: wrong pixels: 0x00000000
+notified, frame 11 with 16 draws: end the frame: 0x00000000
+notified, frame 12 with 3 draws: first error: 0x00000000
+notified, frame 12 with 3 draws: wrong pixels: 0x00000000
+notified, frame 12 with 3 draws: end the frame: 0x00000000
+notified, frame 13 with 3 draws: first error: 0x00000000
+notified, frame 13 with 3 draws: wrong pixels: 0x00000000
+notified, frame 13 with 3 draws: end the frame: 0x00000000
+notified, frame 14 with 3 draws: first error: 0x00000000
+notified, frame 14 with 3 draws: wrong pixels: 0x00000000
+notified, frame 14 with 3 draws: end the frame: 0x00000000
+not notified, frame 0 with 3 draws: first error: 0x00000000
+not notified, frame 0 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 0 with 3 draws: end the frame: 0x00000000
+not notified, frame 1 with 3 draws: first error: 0x00000000
+not notified, frame 1 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 1 with 3 draws: end the frame: 0x00000000
+not notified, frame 2 with 3 draws: first error: 0x00000000
+not notified, frame 2 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 2 with 3 draws: end the frame: 0x00000000
+not notified, frame 3 with 4 draws: first error: 0x00000000
+not notified, frame 3 with 4 draws: wrong pixels: 0x00000000
+not notified, frame 3 with 4 draws: end the frame: 0x00000000
+not notified, frame 4 with 3 draws: first error: 0x00000000
+not notified, frame 4 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 4 with 3 draws: end the frame: 0x00000000
+not notified, frame 5 with 3 draws: first error: 0x00000000
+not notified, frame 5 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 5 with 3 draws: end the frame: 0x00000000
+not notified, frame 6 with 3 draws: first error: 0x00000000
+not notified, frame 6 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 6 with 3 draws: end the frame: 0x00000000
+not notified, frame 7 with 8 draws: first error: 0x00000000
+not notified, frame 7 with 8 draws: wrong pixels: 0x00000000
+not notified, frame 7 with 8 draws: end the frame: 0x00000000
+not notified, frame 8 with 3 draws: first error: 0x00000000
+not notified, frame 8 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 8 with 3 draws: end the frame: 0x00000000
+not notified, frame 9 with 3 draws: first error: 0x00000000
+not notified, frame 9 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 9 with 3 draws: end the frame: 0x00000000
+not notified, frame 10 with 3 draws: first error: 0x00000000
+not notified, frame 10 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 10 with 3 draws: end the frame: 0x00000000
+not notified, frame 11 with 16 draws: first error: 0x00000000
+not notified, frame 11 with 16 draws: wrong pixels: 0x00000000
+not notified, frame 11 with 16 draws: end the frame: 0x00000000
+not notified, frame 12 with 3 draws: first error: 0x00000000
+not notified, frame 12 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 12 with 3 draws: end the frame: 0x00000000
+not notified, frame 13 with 3 draws: first error: 0x00000000
+not notified, frame 13 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 13 with 3 draws: end the frame: 0x00000000
+not notified, frame 14 with 3 draws: first error: 0x00000000
+not notified, frame 14 with 3 draws: wrong pixels: 0x00000000
+not notified, frame 14 with 3 draws: end the frame: 0x00000000
+mixed, frame 0 with 3 draws: first error: 0x00000000
+mixed, frame 0 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 0 with 3 draws: end the frame: 0x00000000
+mixed, frame 1 with 3 draws: first error: 0x00000000
+mixed, frame 1 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 1 with 3 draws: end the frame: 0x00000000
+mixed, frame 2 with 3 draws: first error: 0x00000000
+mixed, frame 2 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 2 with 3 draws: end the frame: 0x00000000
+mixed, frame 3 with 4 draws: first error: 0x00000000
+mixed, frame 3 with 4 draws: wrong pixels: 0x00000000
+mixed, frame 3 with 4 draws: end the frame: 0x00000000
+mixed, frame 4 with 3 draws: first error: 0x00000000
+mixed, frame 4 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 4 with 3 draws: end the frame: 0x00000000
+mixed, frame 5 with 3 draws: first error: 0x00000000
+mixed, frame 5 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 5 with 3 draws: end the frame: 0x00000000
+mixed, frame 6 with 3 draws: first error: 0x00000000
+mixed, frame 6 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 6 with 3 draws: end the frame: 0x00000000
+mixed, frame 7 with 8 draws: first error: 0x00000000
+mixed, frame 7 with 8 draws: wrong pixels: 0x00000000
+mixed, frame 7 with 8 draws: end the frame: 0x00000000
+mixed, frame 8 with 3 draws: first error: 0x00000000
+mixed, frame 8 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 8 with 3 draws: end the frame: 0x00000000
+mixed, frame 9 with 3 draws: first error: 0x00000000
+mixed, frame 9 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 9 with 3 draws: end the frame: 0x00000000
+mixed, frame 10 with 3 draws: first error: 0x00000000
+mixed, frame 10 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 10 with 3 draws: end the frame: 0x00000000
+mixed, frame 11 with 16 draws: first error: 0x00000000
+mixed, frame 11 with 16 draws: wrong pixels: 0x00000000
+mixed, frame 11 with 16 draws: end the frame: 0x00000000
+mixed, frame 12 with 3 draws: first error: 0x00000000
+mixed, frame 12 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 12 with 3 draws: end the frame: 0x00000000
+mixed, frame 13 with 3 draws: first error: 0x00000000
+mixed, frame 13 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 13 with 3 draws: end the frame: 0x00000000
+mixed, frame 14 with 3 draws: first error: 0x00000000
+mixed, frame 14 with 3 draws: wrong pixels: 0x00000000
+mixed, frame 14 with 3 draws: end the frame: 0x00000000
+DONE
