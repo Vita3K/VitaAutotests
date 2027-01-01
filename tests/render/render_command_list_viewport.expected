@@ -1,0 +1,18 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the memory of the lists: 0x00000000
+allocate the memory of the vertices: 0x00000000
+create the render target: 0x00000000
+set up the surface: 0x00000000
+copy the fragment shader: 0x00000000
+make the fragment program: 0x00000000
+make the vertex program: 0x00000000
+find their uniforms: 0x00000000
+nothing: 0x00000000, - blue - -
+region clip: 0x00000000, - blue - -
+viewport: 0x00000000, - blue - green
+default region clip and viewport: 0x00000000, - blue - green
+viewport without a width: 0x00000000, - blue - -
+viewport without a height: 0x00000000, - blue - -
+disabled viewport: 0x00000000, - blue - green
+DONE
