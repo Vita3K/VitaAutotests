@@ -1,0 +1,256 @@
+set up rendering: 0x00000000
+color, NONE, ZERO: oooooooooooo
+color, NONE, ONE: oooooooooooo
+color, NONE, SRC_COLOR: oooooooooooo
+color, NONE, ONE_MINUS_SRC_COLOR: oooooooooooo
+color, NONE, SRC_ALPHA: oooooooooooo
+color, NONE, ONE_MINUS_SRC_ALPHA: oooooooooooo
+color, NONE, DST_COLOR: oooooooooooo
+color, NONE, ONE_MINUS_DST_COLOR: oooooooooooo
+color, NONE, DST_ALPHA: oooooooooooo
+color, NONE, ONE_MINUS_DST_ALPHA: oooooooooooo
+color, NONE, SRC_ALPHA_SATURATE: oooooooooooo
+color, NONE, DST_ALPHA_SATURATE: oooooooooooo
+color, ADD, ZERO: ottttttttttt
+color, ADD, ONE: ottttttttttt
+color, ADD, SRC_COLOR: ottttttttttt
+color, ADD, ONE_MINUS_SRC_COLOR: ottttttttttt
+color, ADD, SRC_ALPHA: ottttttttttt
+color, ADD, ONE_MINUS_SRC_ALPHA: ottttttttttt
+color, ADD, DST_COLOR: tttttttttttt
+color, ADD, ONE_MINUS_DST_COLOR: tttttttttttt
+color, ADD, DST_ALPHA: tttttttttttt
+color, ADD, ONE_MINUS_DST_ALPHA: tttttttttttt
+color, ADD, SRC_ALPHA_SATURATE: tttttttttttt
+color, ADD, DST_ALPHA_SATURATE: tttttttttttt
+color, SUBTRACT, ZERO: ottttttttttt
+color, SUBTRACT, ONE: ottttttttttt
+color, SUBTRACT, SRC_COLOR: ottttttttttt
+color, SUBTRACT, ONE_MINUS_SRC_COLOR: ottttttttttt
+color, SUBTRACT, SRC_ALPHA: ottttttttttt
+color, SUBTRACT, ONE_MINUS_SRC_ALPHA: ottttttttttt
+color, SUBTRACT, DST_COLOR: tttttttttttt
+color, SUBTRACT, ONE_MINUS_DST_COLOR: tttttttttttt
+color, SUBTRACT, DST_ALPHA: tttttttttttt
+color, SUBTRACT, ONE_MINUS_DST_ALPHA: tttttttttttt
+color, SUBTRACT, SRC_ALPHA_SATURATE: tttttttttttt
+color, SUBTRACT, DST_ALPHA_SATURATE: tttttttttttt
+color, REVERSE_SUBTRACT, ZERO: ottttttttttt
+color, REVERSE_SUBTRACT, ONE: ottttttttttt
+color, REVERSE_SUBTRACT, SRC_COLOR: ottttttttttt
+color, REVERSE_SUBTRACT, ONE_MINUS_SRC_COLOR: ottttttttttt
+color, REVERSE_SUBTRACT, SRC_ALPHA: ottttttttttt
+color, REVERSE_SUBTRACT, ONE_MINUS_SRC_ALPHA: ottttttttttt
+color, REVERSE_SUBTRACT, DST_COLOR: tttttttttttt
+color, REVERSE_SUBTRACT, ONE_MINUS_DST_COLOR: tttttttttttt
+color, REVERSE_SUBTRACT, DST_ALPHA: tttttttttttt
+color, REVERSE_SUBTRACT, ONE_MINUS_DST_ALPHA: tttttttttttt
+color, REVERSE_SUBTRACT, SRC_ALPHA_SATURATE: tttttttttttt
+color, REVERSE_SUBTRACT, DST_ALPHA_SATURATE: tttttttttttt
+color, MIN, ZERO: ------------
+color, MIN, ONE: -t----------
+color, MIN, SRC_COLOR: ------------
+color, MIN, ONE_MINUS_SRC_COLOR: ------------
+color, MIN, SRC_ALPHA: ------------
+color, MIN, ONE_MINUS_SRC_ALPHA: ------------
+color, MIN, DST_COLOR: ------------
+color, MIN, ONE_MINUS_DST_COLOR: ------------
+color, MIN, DST_ALPHA: ------------
+color, MIN, ONE_MINUS_DST_ALPHA: ------------
+color, MIN, SRC_ALPHA_SATURATE: ------------
+color, MIN, DST_ALPHA_SATURATE: ------------
+color, MAX, ZERO: ------------
+color, MAX, ONE: -t----------
+color, MAX, SRC_COLOR: ------------
+color, MAX, ONE_MINUS_SRC_COLOR: ------------
+color, MAX, SRC_ALPHA: ------------
+color, MAX, ONE_MINUS_SRC_ALPHA: ------------
+color, MAX, DST_COLOR: ------------
+color, MAX, ONE_MINUS_DST_COLOR: ------------
+color, MAX, DST_ALPHA: ------------
+color, MAX, ONE_MINUS_DST_ALPHA: ------------
+color, MAX, SRC_ALPHA_SATURATE: ------------
+color, MAX, DST_ALPHA_SATURATE: ------------
+alpha, NONE, ZERO: oooooooooooo
+alpha, NONE, ONE: oooooooooooo
+alpha, NONE, SRC_COLOR: oooooooooooo
+alpha, NONE, ONE_MINUS_SRC_COLOR: oooooooooooo
+alpha, NONE, SRC_ALPHA: oooooooooooo
+alpha, NONE, ONE_MINUS_SRC_ALPHA: oooooooooooo
+alpha, NONE, DST_COLOR: oooooooooooo
+alpha, NONE, ONE_MINUS_DST_COLOR: oooooooooooo
+alpha, NONE, DST_ALPHA: oooooooooooo
+alpha, NONE, ONE_MINUS_DST_ALPHA: oooooooooooo
+alpha, NONE, SRC_ALPHA_SATURATE: oooooooooooo
+alpha, NONE, DST_ALPHA_SATURATE: oooooooooooo
+alpha, ADD, ZERO: ottttttttttt
+alpha, ADD, ONE: ottttttttttt
+alpha, ADD, SRC_COLOR: ottttttttttt
+alpha, ADD, ONE_MINUS_SRC_COLOR: ottttttttttt
+alpha, ADD, SRC_ALPHA: ottttttttttt
+alpha, ADD, ONE_MINUS_SRC_ALPHA: ottttttttttt
+alpha, ADD, DST_COLOR: tttttttttttt
+alpha, ADD, ONE_MINUS_DST_COLOR: tttttttttttt
+alpha, ADD, DST_ALPHA: tttttttttttt
+alpha, ADD, ONE_MINUS_DST_ALPHA: tttttttttttt
+alpha, ADD, SRC_ALPHA_SATURATE: tttttttttttt
+alpha, ADD, DST_ALPHA_SATURATE: tttttttttttt
+alpha, SUBTRACT, ZERO: ottttttttttt
+alpha, SUBTRACT, ONE: ottttttttttt
+alpha, SUBTRACT, SRC_COLOR: ottttttttttt
+alpha, SUBTRACT, ONE_MINUS_SRC_COLOR: ottttttttttt
+alpha, SUBTRACT, SRC_ALPHA: ottttttttttt
+alpha, SUBTRACT, ONE_MINUS_SRC_ALPHA: ottttttttttt
+alpha, SUBTRACT, DST_COLOR: tttttttttttt
+alpha, SUBTRACT, ONE_MINUS_DST_COLOR: tttttttttttt
+alpha, SUBTRACT, DST_ALPHA: tttttttttttt
+alpha, SUBTRACT, ONE_MINUS_DST_ALPHA: tttttttttttt
+alpha, SUBTRACT, SRC_ALPHA_SATURATE: tttttttttttt
+alpha, SUBTRACT, DST_ALPHA_SATURATE: tttttttttttt
+alpha, REVERSE_SUBTRACT, ZERO: ottttttttttt
+alpha, REVERSE_SUBTRACT, ONE: ottttttttttt
+alpha, REVERSE_SUBTRACT, SRC_COLOR: ottttttttttt
+alpha, REVERSE_SUBTRACT, ONE_MINUS_SRC_COLOR: ottttttttttt
+alpha, REVERSE_SUBTRACT, SRC_ALPHA: ottttttttttt
+alpha, REVERSE_SUBTRACT, ONE_MINUS_SRC_ALPHA: ottttttttttt
+alpha, REVERSE_SUBTRACT, DST_COLOR: tttttttttttt
+alpha, REVERSE_SUBTRACT, ONE_MINUS_DST_COLOR: tttttttttttt
+alpha, REVERSE_SUBTRACT, DST_ALPHA: tttttttttttt
+alpha, REVERSE_SUBTRACT, ONE_MINUS_DST_ALPHA: tttttttttttt
+alpha, REVERSE_SUBTRACT, SRC_ALPHA_SATURATE: tttttttttttt
+alpha, REVERSE_SUBTRACT, DST_ALPHA_SATURATE: tttttttttttt
+alpha, MIN, ZERO: ------------
+alpha, MIN, ONE: -t----------
+alpha, MIN, SRC_COLOR: ------------
+alpha, MIN, ONE_MINUS_SRC_COLOR: ------------
+alpha, MIN, SRC_ALPHA: ------------
+alpha, MIN, ONE_MINUS_SRC_ALPHA: ------------
+alpha, MIN, DST_COLOR: ------------
+alpha, MIN, ONE_MINUS_DST_COLOR: ------------
+alpha, MIN, DST_ALPHA: ------------
+alpha, MIN, ONE_MINUS_DST_ALPHA: ------------
+alpha, MIN, SRC_ALPHA_SATURATE: ------------
+alpha, MIN, DST_ALPHA_SATURATE: ------------
+alpha, MAX, ZERO: ------------
+alpha, MAX, ONE: -t----------
+alpha, MAX, SRC_COLOR: ------------
+alpha, MAX, ONE_MINUS_SRC_COLOR: ------------
+alpha, MAX, SRC_ALPHA: ------------
+alpha, MAX, ONE_MINUS_SRC_ALPHA: ------------
+alpha, MAX, DST_COLOR: ------------
+alpha, MAX, ONE_MINUS_DST_COLOR: ------------
+alpha, MAX, DST_ALPHA: ------------
+alpha, MAX, ONE_MINUS_DST_ALPHA: ------------
+alpha, MAX, SRC_ALPHA_SATURATE: ------------
+alpha, MAX, DST_ALPHA_SATURATE: ------------
+both, NONE, ZERO: oooooooooooo
+both, NONE, ONE: oooooooooooo
+both, NONE, SRC_COLOR: oooooooooooo
+both, NONE, ONE_MINUS_SRC_COLOR: oooooooooooo
+both, NONE, SRC_ALPHA: oooooooooooo
+both, NONE, ONE_MINUS_SRC_ALPHA: oooooooooooo
+both, NONE, DST_COLOR: oooooooooooo
+both, NONE, ONE_MINUS_DST_COLOR: oooooooooooo
+both, NONE, DST_ALPHA: oooooooooooo
+both, NONE, ONE_MINUS_DST_ALPHA: oooooooooooo
+both, NONE, SRC_ALPHA_SATURATE: oooooooooooo
+both, NONE, DST_ALPHA_SATURATE: oooooooooooo
+both, ADD, ZERO: oTtttttttttt
+both, ADD, ONE: ottttttttttt
+both, ADD, SRC_COLOR: ottttttttttt
+both, ADD, ONE_MINUS_SRC_COLOR: ottttttttttt
+both, ADD, SRC_ALPHA: ottttttttttt
+both, ADD, ONE_MINUS_SRC_ALPHA: ottttttttttt
+both, ADD, DST_COLOR: tttttttttttt
+both, ADD, ONE_MINUS_DST_COLOR: tttttttttttt
+both, ADD, DST_ALPHA: tttttttttttt
+both, ADD, ONE_MINUS_DST_ALPHA: tttttttttttt
+both, ADD, SRC_ALPHA_SATURATE: tttttttttttt
+both, ADD, DST_ALPHA_SATURATE: tttttttttttt
+both, SUBTRACT, ZERO: ottttttttttt
+both, SUBTRACT, ONE: ottttttttttt
+both, SUBTRACT, SRC_COLOR: ottttttttttt
+both, SUBTRACT, ONE_MINUS_SRC_COLOR: ottttttttttt
+both, SUBTRACT, SRC_ALPHA: ottttttttttt
+both, SUBTRACT, ONE_MINUS_SRC_ALPHA: ottttttttttt
+both, SUBTRACT, DST_COLOR: tttttttttttt
+both, SUBTRACT, ONE_MINUS_DST_COLOR: tttttttttttt
+both, SUBTRACT, DST_ALPHA: tttttttttttt
+both, SUBTRACT, ONE_MINUS_DST_ALPHA: tttttttttttt
+both, SUBTRACT, SRC_ALPHA_SATURATE: tttttttttttt
+both, SUBTRACT, DST_ALPHA_SATURATE: tttttttttttt
+both, REVERSE_SUBTRACT, ZERO: oTtttttttttt
+both, REVERSE_SUBTRACT, ONE: ottttttttttt
+both, REVERSE_SUBTRACT, SRC_COLOR: ottttttttttt
+both, REVERSE_SUBTRACT, ONE_MINUS_SRC_COLOR: ottttttttttt
+both, REVERSE_SUBTRACT, SRC_ALPHA: ottttttttttt
+both, REVERSE_SUBTRACT, ONE_MINUS_SRC_ALPHA: ottttttttttt
+both, REVERSE_SUBTRACT, DST_COLOR: tttttttttttt
+both, REVERSE_SUBTRACT, ONE_MINUS_DST_COLOR: tttttttttttt
+both, REVERSE_SUBTRACT, DST_ALPHA: tttttttttttt
+both, REVERSE_SUBTRACT, ONE_MINUS_DST_ALPHA: tttttttttttt
+both, REVERSE_SUBTRACT, SRC_ALPHA_SATURATE: tttttttttttt
+both, REVERSE_SUBTRACT, DST_ALPHA_SATURATE: tttttttttttt
+both, MIN, ZERO: ------------
+both, MIN, ONE: -t----------
+both, MIN, SRC_COLOR: ------------
+both, MIN, ONE_MINUS_SRC_COLOR: ------------
+both, MIN, SRC_ALPHA: ------------
+both, MIN, ONE_MINUS_SRC_ALPHA: ------------
+both, MIN, DST_COLOR: ------------
+both, MIN, ONE_MINUS_DST_COLOR: ------------
+both, MIN, DST_ALPHA: ------------
+both, MIN, ONE_MINUS_DST_ALPHA: ------------
+both, MIN, SRC_ALPHA_SATURATE: ------------
+both, MIN, DST_ALPHA_SATURATE: ------------
+both, MAX, ZERO: ------------
+both, MAX, ONE: -t----------
+both, MAX, SRC_COLOR: ------------
+both, MAX, ONE_MINUS_SRC_COLOR: ------------
+both, MAX, SRC_ALPHA: ------------
+both, MAX, ONE_MINUS_SRC_ALPHA: ------------
+both, MAX, DST_COLOR: ------------
+both, MAX, ONE_MINUS_DST_COLOR: ------------
+both, MAX, DST_ALPHA: ------------
+both, MAX, ONE_MINUS_DST_ALPHA: ------------
+both, MAX, SRC_ALPHA_SATURATE: ------------
+both, MAX, DST_ALPHA_SATURATE: ------------
+masks, not blended: Ttttttttttttttto
+masks, the same with ADD: Ttttttttttttttto
+masks, squared: Ttttttttttttttto
+masks, added: Tttttttttttttttt
+masks, the smallest: Tttttttttttttttt
+masks, kept: TTTTTTTTTTTTTTTT
+masks, only the color is kept: TtTtTtTtTtTtTtTt
+masks, only alpha is kept: TTtttttttttttttt
+mask 0x10, not blended and added: --
+mask 0x20, not blended and added: --
+mask 0x40, not blended and added: --
+mask 0x80, not blended and added: --
+color function from 6 on, added: ----------
+alpha function from 6 on, added: ----------
+color source factor from 12 on, added: ----
+color source factor from 12 on, not blended: oooo
+color source factor from 12 on, not blended, only red: ----
+color source factor from 12 on, only alpha added: ----
+color surface factor from 12 on, added: ----
+color surface factor from 12 on, not blended: oooo
+color surface factor from 12 on, not blended, only red: ----
+color surface factor from 12 on, only alpha added: ----
+alpha source factor from 12 on, added: ----
+alpha source factor from 12 on, not blended: oooo
+alpha source factor from 12 on, not blended, only red: ----
+alpha source factor from 12 on, only the color added: ----
+alpha surface factor from 12 on, added: ----
+alpha surface factor from 12 on, not blended: oooo
+alpha surface factor from 12 on, not blended, only red: ----
+alpha surface factor from 12 on, only the color added: ----
+discards, masks, not blended: xxxxxxxxxxxxxxxx
+discards, masks, the same with ADD: xxxxxxxxxxxxxxxx
+discards, masks, squared: xxxxxxxxxxxxxxxx
+discards, masks, added: xxxxxxxxxxxxxxxx
+discards, masks, the smallest: xxxxxxxxxxxxxxxx
+discards, masks, kept: xxxxxxxxxxxxxxxx
+discards, masks, only the color is kept: xxxxxxxxxxxxxxxx
+discards, masks, only alpha is kept: xxxxxxxxxxxxxxxx
+DONE

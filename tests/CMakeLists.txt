@@ -1287,6 +1287,7 @@ vita_test(gxm_deferred_set_null_fragment_after_callback gxm/gxm_deferred_set_nul
 vita_test(gxm_texture_strided gxm/gxm_texture_strided.c)
 vita_test(gxm_texture_set_checks gxm/gxm_texture_set_checks.c)
 vita_test(gxm_fragment_program_cache gxm/gxm_fragment_program_cache.c)
+vita_test(gxm_blend_infos gxm/gxm_blend_infos.c)
 vita_test(gxm_color_surface_init_checks gxm/gxm_color_surface_init_checks.c)
 vita_test(gxm_color_surface_set_checks gxm/gxm_color_surface_set_checks.c)
 vita_test(gxm_color_surface_wide_stride gxm/gxm_color_surface_wide_stride.c)

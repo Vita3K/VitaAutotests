@@ -380,6 +380,10 @@ SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo 
     return fragment_program(discard_f_id, color_v_gxp, blend, SCE_GXM_OUTPUT_REGISTER_FORMAT_UCHAR4, multisample, error);
 }
 
+int render_release_program(SceGxmFragmentProgram *program) {
+    return sceGxmShaderPatcherReleaseFragmentProgram(patcher, program);
+}
+
 SceGxmFragmentProgram *render_mask_update_program(int *error) {
     SceGxmFragmentProgram *program = NULL;
     *error = sceGxmShaderPatcherCreateMaskUpdateFragmentProgram(patcher, &program);
