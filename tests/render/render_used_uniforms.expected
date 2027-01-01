@@ -1,0 +1,95 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the memory of the draws: 0x00000000
+create the render target: 0x00000000
+make the fragment program: 0x00000000
+both programs have uniforms: 0x00000001
+initialize the surface: 0x00000000
+make the states: 0x00000000
+both: begin: 0x00000000
+both: end: 0x00000000
+both, sceGxmDraw: 0x00000000, yellow
+both, sceGxmDrawInstanced: 0x00000000, yellow
+both, sceGxmDrawPrecomputed: 0x00000000, yellow
+both, again, sceGxmDraw: 0x00000000, yellow
+both, again, sceGxmDrawInstanced: 0x00000000, yellow
+both, again, sceGxmDrawPrecomputed: 0x00000000, yellow
+no fragment uniforms: begin: 0x00000000
+no fragment uniforms: end: 0x00000000
+no fragment uniforms, sceGxmDraw: 0x805B0011, nothing
+no fragment uniforms, sceGxmDrawInstanced: 0x805B0011, nothing
+no fragment uniforms, sceGxmDrawPrecomputed: 0x805B0011, nothing
+no fragment uniforms, again with some, sceGxmDraw: 0x805B0011, nothing
+no fragment uniforms, again with some, sceGxmDrawInstanced: 0x805B0011, nothing
+no fragment uniforms, again with some, sceGxmDrawPrecomputed: 0x805B0011, nothing
+no fragment uniforms, again with both, sceGxmDraw: 0x00000000, yellow
+no fragment uniforms, again with both, sceGxmDrawInstanced: 0x00000000, yellow
+no fragment uniforms, again with both, sceGxmDrawPrecomputed: 0x00000000, yellow
+no vertex uniforms: begin: 0x00000000
+no vertex uniforms: end: 0x00000000
+no vertex uniforms, sceGxmDraw: 0x805B0011, nothing
+no vertex uniforms, sceGxmDrawInstanced: 0x805B0011, nothing
+no vertex uniforms, sceGxmDrawPrecomputed: 0x805B0011, nothing
+no vertex uniforms, again with some, sceGxmDraw: 0x00000000, yellow
+no vertex uniforms, again with some, sceGxmDrawInstanced: 0x00000000, yellow
+no vertex uniforms, again with some, sceGxmDrawPrecomputed: 0x00000000, yellow
+no fragment program: begin: 0x00000000
+no fragment program: end: 0x00000000
+no fragment program, sceGxmDraw: 0x805B0008, nothing
+no fragment program, sceGxmDrawInstanced: 0x805B0008, nothing
+no fragment program, sceGxmDrawPrecomputed: 0x805B0008, nothing
+no fragment program, again with fragment uniforms, sceGxmDraw: 0x805B0011, nothing
+no fragment program, again with fragment uniforms, sceGxmDrawInstanced: 0x805B0011, nothing
+no fragment program, again with fragment uniforms, sceGxmDrawPrecomputed: 0x805B0011, nothing
+no fragment program, again with both, sceGxmDraw: 0x00000000, yellow
+no fragment program, again with both, sceGxmDrawInstanced: 0x00000000, yellow
+no fragment program, again with both, sceGxmDrawPrecomputed: 0x00000000, yellow
+stencil test: begin: 0x00000000
+stencil test: end: 0x00000000
+stencil test, sceGxmDraw: 0x805B001F, nothing
+stencil test, sceGxmDrawInstanced: 0x805B001F, nothing
+stencil test, sceGxmDrawPrecomputed: 0x805B001F, nothing
+stencil test, again without it, sceGxmDraw: 0x805B0011, nothing
+stencil test, again without it, sceGxmDrawInstanced: 0x805B0011, nothing
+stencil test, again without it, sceGxmDrawPrecomputed: 0x805B0011, nothing
+stencil test, again with fragment uniforms, sceGxmDraw: 0x805B0011, nothing
+stencil test, again with fragment uniforms, sceGxmDrawInstanced: 0x805B0011, nothing
+stencil test, again with fragment uniforms, sceGxmDrawPrecomputed: 0x805B0011, nothing
+stencil test, again with both, sceGxmDraw: 0x00000000, yellow
+stencil test, again with both, sceGxmDrawInstanced: 0x00000000, yellow
+stencil test, again with both, sceGxmDrawPrecomputed: 0x00000000, yellow
+switched off: begin: 0x00000000
+switched off: end: 0x00000000
+switched off, sceGxmDraw: 0x00000000, nothing
+switched off, sceGxmDrawInstanced: 0x00000000, nothing
+switched off, sceGxmDrawPrecomputed: 0x00000000, nothing
+switched off, again and on, sceGxmDraw: 0x805B0011, nothing
+switched off, again and on, sceGxmDrawInstanced: 0x805B0011, nothing
+switched off, again and on, sceGxmDrawPrecomputed: 0x805B0011, nothing
+switched off, again with fragment uniforms, sceGxmDraw: 0x00000000, yellow
+switched off, again with fragment uniforms, sceGxmDrawInstanced: 0x00000000, yellow
+switched off, again with fragment uniforms, sceGxmDrawPrecomputed: 0x00000000, yellow
+fragment state: begin: 0x00000000
+fragment state: end: 0x00000000
+fragment state, sceGxmDraw: 0x00000000, green
+fragment state, sceGxmDrawInstanced: 0x00000000, green
+fragment state, sceGxmDrawPrecomputed: 0x00000000, green
+fragment state, again without it, sceGxmDraw: 0x805B0011, nothing
+fragment state, again without it, sceGxmDrawInstanced: 0x805B0011, nothing
+fragment state, again without it, sceGxmDrawPrecomputed: 0x805B0011, nothing
+fragment state, again with fragment uniforms, sceGxmDraw: 0x00000000, yellow
+fragment state, again with fragment uniforms, sceGxmDrawInstanced: 0x00000000, yellow
+fragment state, again with fragment uniforms, sceGxmDrawPrecomputed: 0x00000000, yellow
+vertex state: begin: 0x00000000
+vertex state: end: 0x00000000
+vertex state, sceGxmDraw: 0x00000000, yellow
+vertex state, sceGxmDrawInstanced: 0x00000000, yellow
+vertex state, sceGxmDrawPrecomputed: 0x00000000, yellow
+vertex state, again without it, sceGxmDraw: 0x805B0011, nothing
+vertex state, again without it, sceGxmDrawInstanced: 0x805B0011, nothing
+vertex state, again without it, sceGxmDrawPrecomputed: 0x805B0011, nothing
+vertex state, again with vertex uniforms, sceGxmDraw: 0x00000000, yellow
+vertex state, again with vertex uniforms, sceGxmDrawInstanced: 0x00000000, yellow
+vertex state, again with vertex uniforms, sceGxmDrawPrecomputed: 0x00000000, yellow
+reserve and set the uniforms: 0x00000000
+DONE
