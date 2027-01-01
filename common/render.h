@@ -87,6 +87,9 @@ SceGxmFragmentProgram *render_color_program_multisample(const SceGxmBlendInfo *b
 SceGxmFragmentProgram *render_discard_program_multisample(const SceGxmBlendInfo *blend,
                                                           SceGxmMultisampleMode multisample, int *error);
 
+// Gives back a program that one of these functions made, for tests that make more than the patcher has memory for
+int render_release_program(SceGxmFragmentProgram *program);
+
 // A program that sets the mask bit of the samples it covers, to 0 with the stencil function NEVER and to 1 with ALWAYS.
 // It returns NULL and sets *error when the program can't be made.
 SceGxmFragmentProgram *render_mask_update_program(int *error);
