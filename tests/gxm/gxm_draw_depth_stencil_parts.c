@@ -1,7 +1,7 @@
 // What a draw returns when it uses a part that the depth stencil surface of the scene doesn't have:
 // - depth functions other than NEVER and ALWAYS need a format with depth
 // - stencil functions other than NEVER and ALWAYS need a format with stencil
-// - mask updates need a format with a mask bit, DF32M or DF32M_S8
+// - mask updates need a format with a mask bit, DF32M or DF32M_S8, and their functions count as for other draws
 // Otherwise the draw is refused with 0x805B001F. Depth writes and stencil operations are not checked. The functions of
 // the back only count while two sided drawing is on.
 // Each draw has a scene of its own, on a linear A8B8G8R8 surface of 32 by 32 pixels and a depth stencil surface that is
@@ -30,9 +30,9 @@ static const struct {
     { "D16", SCE_GXM_DEPTH_STENCIL_FORMAT_D16 },
 };
 
-enum side { FRONT, BACK, BACK_ONE_SIDED };
+enum side { FRONT, BACK, BACK_ONE_SIDED, MASK_UPDATE_FRONT, SIDES };
 
-static const char *const side_names[] = { "front", "back", "back, one sided" };
+static const char *const side_names[SIDES] = { "front", "back", "back, one sided", "front, mask update" };
 
 static SceGxmRenderTarget *target;
 static SceGxmColorSurface surface;
@@ -51,28 +51,36 @@ static void set_side(enum side side) {
     sceGxmSetTwoSidedEnable(render_context, side == BACK ? SCE_GXM_TWO_SIDED_ENABLED : SCE_GXM_TWO_SIDED_DISABLED);
 }
 
+static int is_back(enum side side) {
+    return side == BACK || side == BACK_ONE_SIDED;
+}
+
+static SceGxmFragmentProgram *program_of(enum side side) {
+    return side == MASK_UPDATE_FRONT ? mask_program : program;
+}
+
 static int depth_function(const SceGxmDepthStencilSurface *depth, enum side side, int i) {
     const SceGxmDepthFunc func = (SceGxmDepthFunc)(SCE_GXM_DEPTH_FUNC_LESS * i);
     begin(depth);
     set_side(side);
-    if (side == FRONT)
-        sceGxmSetFrontDepthFunc(render_context, func);
-    else
+    if (is_back(side))
         sceGxmSetBackDepthFunc(render_context, func);
-    return draw(program);
+    else
+        sceGxmSetFrontDepthFunc(render_context, func);
+    return draw(program_of(side));
 }
 
 static int stencil_function(const SceGxmDepthStencilSurface *depth, enum side side, int i) {
     const SceGxmStencilFunc func = (SceGxmStencilFunc)(SCE_GXM_STENCIL_FUNC_LESS * i);
     begin(depth);
     set_side(side);
-    if (side == FRONT)
-        sceGxmSetFrontStencilFunc(render_context, func, SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP,
-                                  SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
-    else
+    if (is_back(side))
         sceGxmSetBackStencilFunc(render_context, func, SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP,
                                  SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
-    return draw(program);
+    else
+        sceGxmSetFrontStencilFunc(render_context, func, SCE_GXM_STENCIL_OP_KEEP, SCE_GXM_STENCIL_OP_KEEP,
+                                  SCE_GXM_STENCIL_OP_KEEP, 0xFF, 0xFF);
+    return draw(program_of(side));
 }
 
 static int only_writes(const SceGxmDepthStencilSurface *depth) {
@@ -139,7 +147,7 @@ int main(void) {
                 continue;
             depth = &depth_stencil;
         }
-        for (int side = FRONT; side <= BACK_ONE_SIDED; side++) {
+        for (int side = FRONT; side < SIDES; side++) {
             print_functions(name, "depth", side, depth, depth_function);
             print_functions(name, "stencil", side, depth, stencil_function);
         }
