@@ -167,16 +167,20 @@ static inline int record_list(SceGxmContext *context, int cell, int color, SceGx
     return error != 0 ? error : ended;
 }
 
+static const char *list_color_name(unsigned int pixel) {
+    for (int color = 0; color < LIST_COLORS; color++)
+        if (pixel == list_pixels[color])
+            return list_color_names[color];
+    return pixel == 0 ? "-" : "another color";
+}
+
 static const char *list_cell_color(int cell) {
     const volatile unsigned int *const first = &lists.pixels[cell * LIST_CELL];
     for (int y = 0; y < LIST_SURFACE; y++)
         for (int x = 0; x < LIST_CELL; x++)
             if (first[y * LIST_SURFACE + x] != (y < LIST_CELL ? first[0] : 0))
                 return "not one color";
-    for (int color = 0; color < LIST_COLORS; color++)
-        if (first[0] == list_pixels[color])
-            return list_color_names[color];
-    return first[0] == 0 ? "-" : "another color";
+    return list_color_name(first[0]);
 }
 
 // Whether nothing was drawn next to the cells
