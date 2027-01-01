@@ -1,0 +1,13 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+create the render target: 0x00000000
+create the programs: 0x00000000
+sampled: scenes: 0x00000000
+sampled: counted samples: 0x00000400
+sampled: green pixels: 0x00000000
+sampled: other pixels that aren't 0: 0x00000000
+drawn to again: scenes: 0x00000000
+drawn to again: counted samples: 0x00000400
+drawn to again: green pixels: 0x00000800
+drawn to again: other pixels that aren't 0: 0x00000000
+DONE
