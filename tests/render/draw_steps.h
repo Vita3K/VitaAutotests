@@ -72,7 +72,7 @@ static int reserve_fragment_uniforms(void) {
 }
 
 // Precomputed states with uniforms of their own, with green
-static int make_step_states(SceGxmPrecomputedVertexState *vertex, SceGxmPrecomputedFragmentState *fragment) {
+static inline int make_step_states(SceGxmPrecomputedVertexState *vertex, SceGxmPrecomputedFragmentState *fragment) {
     int result = sceGxmPrecomputedVertexStateInit(
         vertex, step_vertex_program, step_memory(sceGxmGetPrecomputedVertexStateSize(step_vertex_program)));
     if (result < 0)

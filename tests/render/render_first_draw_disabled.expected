@@ -1,0 +1,22 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the memory of the draws: 0x00000000
+create the render target: 0x00000000
+make the fragment program: 0x00000000
+both programs have uniforms: 0x00000001
+initialize the surface: 0x00000000
+copy the shader: 0x00000000
+make the program that writes no channel: 0x00000000
+scene: begin: 0x00000000
+scene: end: 0x00000000
+writes no channel, no uniforms, sceGxmDraw: 0x00000000, nothing
+writes no channel, no uniforms, sceGxmDrawInstanced: 0x00000000, nothing
+writes no channel, no uniforms, sceGxmDrawPrecomputed: 0x00000000, nothing
+writes no channel, with uniforms, sceGxmDraw: 0x00000000, nothing
+writes no channel, with uniforms, sceGxmDrawInstanced: 0x00000000, nothing
+writes no channel, with uniforms, sceGxmDrawPrecomputed: 0x00000000, nothing
+writes all channels, with uniforms, sceGxmDraw: 0x00000000, yellow
+writes all channels, with uniforms, sceGxmDrawInstanced: 0x00000000, yellow
+writes all channels, with uniforms, sceGxmDrawPrecomputed: 0x00000000, yellow
+reserve and set the uniforms: 0x00000000
+DONE
