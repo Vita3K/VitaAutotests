@@ -15,11 +15,16 @@
 #define LIST_CELL 8
 #define LIST_CELLS 4
 #define LIST_SURFACE 64
+// Memory for lists, each place has a ring for commands, one for vertices and one for fragments. A test can define its
+// own size of the rings and its own number of places
+#ifndef LIST_RING
 #define LIST_RING 4096u
+#endif
+#ifndef LIST_PLACES
+#define LIST_PLACES 4
+#endif
 // Between two rings, so that the end of one isn't the start of the next one
 #define LIST_GAP 64u
-// Memory for lists, each place has a ring for commands, one for vertices and one for fragments
-#define LIST_PLACES 4
 
 enum { LIST_COMMANDS, LIST_VERTEX, LIST_FRAGMENT, LIST_RINGS };
 enum { LIST_RED, LIST_GREEN, LIST_BLUE, LIST_COLORS };
