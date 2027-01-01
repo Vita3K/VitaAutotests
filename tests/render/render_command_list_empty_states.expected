@@ -1,0 +1,47 @@
+set up rendering: 0x00000000
+allocate the surface: 0x00000000
+allocate the memory of the lists: 0x00000000
+allocate the memory of the vertices: 0x00000000
+create the render target: 0x00000000
+set up the surface: 0x00000000
+copy the fragment shader: 0x00000000
+make the fragment program: 0x00000000
+make the vertex program: 0x00000000
+find their uniforms: 0x00000000
+create a deferred context: 0x00000000
+set its memory: 0x00000000
+allocate the memory of the states: 0x00000000
+make a vertex state: 0x00000000
+make a fragment state: 0x00000000
+allocate the memory of the precomputed draw: 0x00000000
+make the precomputed draw: 0x00000000
+set its vertices: 0x00000000
+the vertex state has no default uniforms: 0x00000001
+the fragment state has no default uniforms: 0x00000001
+begin a list: 0x00000000
+set the vertices: 0x00000000
+nothing, sceGxmDraw: 0x805B0011
+nothing, sceGxmDrawInstanced: 0x805B0011
+nothing, sceGxmDrawPrecomputed: 0x805B0011
+vertex state, sceGxmDraw: 0x805B0011
+vertex state, sceGxmDrawInstanced: 0x805B0011
+vertex state, sceGxmDrawPrecomputed: 0x805B0011
+both states, sceGxmDraw: 0x00000000
+both states, sceGxmDrawInstanced: 0x00000000
+both states, sceGxmDrawPrecomputed: 0x00000000
+fragment state, sceGxmDraw: 0x805B0011
+fragment state, sceGxmDrawInstanced: 0x805B0011
+fragment state, sceGxmDrawPrecomputed: 0x805B0011
+reserve vertex uniforms: 0x00000000
+fragment state and vertex uniforms, sceGxmDraw: 0x00000000
+fragment state and vertex uniforms, sceGxmDrawInstanced: 0x00000000
+fragment state and vertex uniforms, sceGxmDrawPrecomputed: 0x00000000
+vertex uniforms, sceGxmDraw: 0x805B0011
+vertex uniforms, sceGxmDrawInstanced: 0x805B0011
+vertex uniforms, sceGxmDrawPrecomputed: 0x805B0011
+reserve fragment uniforms: 0x00000000
+vertex and fragment uniforms, sceGxmDraw: 0x00000000
+vertex and fragment uniforms, sceGxmDrawInstanced: 0x00000000
+vertex and fragment uniforms, sceGxmDrawPrecomputed: 0x00000000
+end the list: 0x00000000
+DONE

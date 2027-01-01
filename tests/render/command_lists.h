@@ -207,7 +207,7 @@ static inline void end_list_scene(const char *name) {
 }
 
 // The error of a scene and the colors of the four cells
-static void print_list_cells(const char *name, int error) {
+static inline void print_list_cells(const char *name, int error) {
     char line[160];
     const int length = sceClibSnprintf(line, sizeof(line), "%s: 0x%08X, %s %s %s %s%s\n", name, error,
                                        list_cell_color(0), list_cell_color(1), list_cell_color(2), list_cell_color(3),
