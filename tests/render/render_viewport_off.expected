@@ -1,0 +1,13 @@
+set up rendering: 0x00000000
+allocate the memory: 0x00000000
+no multisampling, viewport on: 64 drawn, columns 4 to 19, rows 8 to 11, 960 others gray
+no multisampling, viewport off: 64 drawn, columns 4 to 19, rows 8 to 11, 960 others gray
+2x downscaled, viewport on: 64 drawn, columns 4 to 19, rows 8 to 11, 960 others gray
+2x downscaled, viewport off: 64 drawn, columns 4 to 19, rows 8 to 11, 960 others gray
+4x downscaled, viewport on: 64 drawn, columns 4 to 19, rows 8 to 11, 960 others gray
+4x downscaled, viewport off: 64 drawn, columns 4 to 19, rows 8 to 11, 960 others gray
+no color surface, viewport on: 192 drawn, columns 4 to 51, rows 8 to 11, 1856 others with a depth of 0.75
+no color surface, viewport off: 192 drawn, columns 4 to 51, rows 8 to 11, 1856 others with a depth of 0.75
+4x, a pixel per sample, viewport on: 256 drawn, columns 8 to 39, rows 16 to 23, 3840 others gray
+4x, a pixel per sample, viewport off: 256 drawn, columns 8 to 39, rows 16 to 23, 3840 others gray
+DONE
