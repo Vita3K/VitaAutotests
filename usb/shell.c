@@ -26,8 +26,8 @@
 #define LOG_PATH "ur0:tai/vita-autotests-usb.log"
 
 #define POLL_US 10000
-// How often the Vita's idle timers are reset while a test runs, so a run longer than Auto Standby's
-// time doesn't put it to standby, after which it wakes on the lock screen
+// How often the idle timers are reset. A tick only while a test ran let a rebuild longer than Auto
+// Standby sleep the Vita, and the next launch then woke it on the lock screen.
 #define POWER_TICK_US 1000000
 // How long the test app has to start after a launch before it's launched again, how many times,
 // and how long it has to close after it's destroyed
@@ -276,6 +276,17 @@ static int handle(char *line) {
     return send_str("unknown command\n");
 }
 
+// Runs for as long as this plugin is loaded, including the gap while the host rebuilds.
+static int power_thread(SceSize args, void *argp) {
+    (void)args;
+    (void)argp;
+    for (;;) {
+        sceKernelPowerTick(SCE_KERNEL_POWER_TICK_DEFAULT);
+        sceKernelDelayThread(POWER_TICK_US);
+    }
+    return 0;
+}
+
 static int link_thread(SceSize args, void *argp) {
     (void)args;
     (void)argp;
@@ -310,11 +321,26 @@ int module_start(SceSize args, void *argp) {
     const SceUID thread = sceKernelCreateThread("vita_autotests_usb", link_thread, 0x10000100, 0x4000, 0, 0, NULL);
     if (thread < 0)
         return SCE_KERNEL_START_FAILED;
-    sceKernelStartThread(thread, 0, NULL);
+    if (sceKernelStartThread(thread, 0, NULL) < 0) {
+        sceKernelDeleteThread(thread);
+        return SCE_KERNEL_START_FAILED;
+    }
+
+    // The link still ticks during tests if the optional between-run worker cannot start.
+    const SceUID power = sceKernelCreateThread("vita_autotests_power", power_thread, 0x10000100, 0x1000, 0, 0, NULL);
+    if (power < 0) {
+        log_line("power thread create: 0x%08X\n", power);
+    } else {
+        const int result = sceKernelStartThread(power, 0, NULL);
+        if (result < 0) {
+            sceKernelDeleteThread(power);
+            log_line("power thread start: 0x%08X\n", result);
+        }
+    }
     return SCE_KERNEL_START_SUCCESS;
 }
 
-// The thread waits on the host and can't be stopped, so the plugin stays loaded
+// The link thread waits on the host and can't be stopped, so the plugin stays loaded
 int module_stop(SceSize args, void *argp) {
     (void)args;
     (void)argp;
