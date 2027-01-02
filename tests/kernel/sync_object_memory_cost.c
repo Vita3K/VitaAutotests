@@ -8,6 +8,11 @@
 //   the KiB still taken after the deletes
 // Everything is measured first and printed after, so the output file doesn't take memory in
 // between.
+//
+// The UID table of the process grows with the most UIDs it held at once, so the test holds as many
+// UIDs as it will first, and the numbers leave the table out. On a PS Vita TV on firmware 3.65 the
+// semaphores then take 128 bytes each, which their deletes don't give back and the second round
+// takes again.
 #include <psp2/kernel/sysmem.h>
 #include <psp2/kernel/threadmgr.h>
 
@@ -79,7 +84,18 @@ static int mutex_round(int *created) {
     return with;
 }
 
+// The UID table of the process takes a page of main memory for each 128 UIDs the most it held at
+// once need, and keeps it, so where its pages come depends on the UIDs the app already holds. So
+// that the creates and probes take none of its pages, as many UIDs as they hold at once are held
+// once first, as 4 KiB blocks.
+#define WARM (SEMAS + PROBES + 2)
+static SceUID warm_blocks[WARM];
+
 int main(void) {
+    for (int i = 0; i < WARM; i++)
+        warm_blocks[i] = sceKernelAllocMemBlock("warm", SCE_KERNEL_MEMBLOCK_TYPE_USER_RW, 4 * KIB, NULL);
+    for (int i = 0; i < WARM; i++)
+        sceKernelFreeMemBlock(warm_blocks[i]);
     measure();
     const SceUID warm = sceKernelCreateSema("warm", 0, 0, 1, NULL);
     sceKernelDeleteSema(warm);
