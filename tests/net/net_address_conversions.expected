@@ -1,0 +1,113 @@
+load the net module: 0x00000000
+pton 2 [1.2.3.4]: [01020304 eeeeeeee]: 0x00000001
+pton 2 [1.2.3.4]: errno: 0x0000004D
+ntostr len 18: [###############################]: 0x804101C8
+strton [01:23:45:67:89:ab]: [eeeeeeeeeeee]: 0x804101C8
+strton [01:23:45:67:89:ab]: errno: 0x000000C8
+init: 0x00000000
+pton 2 [1.2.3.4]: [01020304 eeeeeeee]: 0x00000001
+pton 2 [1.2.3.4]: errno: 0x0000004D
+pton 2 [0.0.0.0]: [00000000 eeeeeeee]: 0x00000001
+pton 2 [0.0.0.0]: errno: 0x0000004D
+pton 2 [255.255.255.255]: [ffffffff eeeeeeee]: 0x00000001
+pton 2 [255.255.255.255]: errno: 0x0000004D
+pton 2 [1.2.3.0]: [01020300 eeeeeeee]: 0x00000001
+pton 2 [1.2.3.0]: errno: 0x0000004D
+pton 2 [256.1.1.1]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [256.1.1.1]: errno: 0x0000004D
+pton 2 [1.2.3]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [1.2.3]: errno: 0x0000004D
+pton 2 [01.2.3.4]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [01.2.3.4]: errno: 0x0000004D
+pton 2 [1.2.3.04]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [1.2.3.04]: errno: 0x0000004D
+pton 2 [ 1.2.3.4]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [ 1.2.3.4]: errno: 0x0000004D
+pton 2 [1.2.3.4 ]: [01020304 eeeeeeee]: 0x00000001
+pton 2 [1.2.3.4 ]: errno: 0x0000004D
+pton 2 [1.2.3.4  ]: [01020304 eeeeeeee]: 0x00000001
+pton 2 [1.2.3.4  ]: errno: 0x0000004D
+pton 2 [1.2.3.4	]: [01020304 eeeeeeee]: 0x00000001
+pton 2 [1.2.3.4	]: errno: 0x0000004D
+pton 2 [1.2.3.4
+]: [01020304 eeeeeeee]: 0x00000001
+pton 2 [1.2.3.4
+]: errno: 0x0000004D
+pton 2 [1.2.3.4 5]: [01020304 eeeeeeee]: 0x00000001
+pton 2 [1.2.3.4 5]: errno: 0x0000004D
+pton 2 [1.2.3.4x]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [1.2.3.4x]: errno: 0x0000004D
+pton 2 [1.2.3.4.5]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [1.2.3.4.5]: errno: 0x0000004D
+pton 2 [0x1.2.3.4]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [0x1.2.3.4]: errno: 0x0000004D
+pton 2 [1..3.4]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [1..3.4]: errno: 0x0000004D
+pton 2 [1.2.3.]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [1.2.3.]: errno: 0x0000004D
+pton 2 [.1.2.3]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [.1.2.3]: errno: 0x0000004D
+pton 2 [1.2.3.1234]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [1.2.3.1234]: errno: 0x0000004D
+pton 2 [4294967295]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [4294967295]: errno: 0x0000004D
+pton 2 [-1.2.3.4]: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 [-1.2.3.4]: errno: 0x0000004D
+pton 2 []: [eeeeeeee eeeeeeee]: 0x00000000
+pton 2 []: errno: 0x0000004D
+pton 24 [::1]: [eeeeeeee eeeeeeee]: 0x8041012F
+pton 24 [::1]: errno: 0x0000002F
+pton 24 [::ffff:1.2.3.4]: [eeeeeeee eeeeeeee]: 0x8041012F
+pton 24 [::ffff:1.2.3.4]: errno: 0x0000002F
+pton 30 [::1]: [eeeeeeee eeeeeeee]: 0x8041012F
+pton 30 [::1]: errno: 0x0000002F
+pton 10 [::1]: [eeeeeeee eeeeeeee]: 0x8041012F
+pton 10 [::1]: errno: 0x0000002F
+pton 99 [1.2.3.4]: [eeeeeeee eeeeeeee]: 0x8041012F
+pton 99 [1.2.3.4]: errno: 0x0000002F
+ntop 2 192.168.0.1 size 64: [192.168.0.1]: 0x00000001
+ntop 2 192.168.0.1 size 64: errno: 0x0000004D
+ntop 2 192.168.0.1 size 12: [192.168.0.1]: 0x00000001
+ntop 2 192.168.0.1 size 12: errno: 0x0000004D
+ntop 2 192.168.0.1 size 11: [###############################################################]: 0x00000000
+ntop 2 192.168.0.1 size 11: errno: 0x0000001C
+ntop 2 255.255.255.255 size 16: [255.255.255.255]: 0x00000001
+ntop 2 255.255.255.255 size 16: errno: 0x0000004D
+ntop 2 255.255.255.255 size 15: [###############################################################]: 0x00000000
+ntop 2 255.255.255.255 size 15: errno: 0x0000001C
+ntop 24 ::1 size 64: [###############################################################]: 0x00000000
+ntop 24 ::1 size 64: errno: 0x0000002F
+ntop 30 ::1 size 64: [###############################################################]: 0x00000000
+ntop 30 ::1 size 64: errno: 0x0000002F
+ntop 10 ::1 size 64: [###############################################################]: 0x00000000
+ntop 10 ::1 size 64: errno: 0x0000002F
+ntop 99 192.168.0.1 size 64: [###############################################################]: 0x00000000
+ntop 99 192.168.0.1 size 64: errno: 0x0000002F
+strton [01:23:45:67:89:ab]: [0123456789ab]: 0x00000000
+strton [01:23:45:67:89:ab]: errno: 0x0000004D
+strton [01:23:45:67:89:AB]: [0123456789ab]: 0x00000000
+strton [01:23:45:67:89:AB]: errno: 0x0000004D
+strton [0A:0B:0C:0D:0E:0F]: [0a0b0c0d0e0f]: 0x00000000
+strton [0A:0B:0C:0D:0E:0F]: errno: 0x0000004D
+strton [ff:ff:ff:ff:ff:ff]: [ffffffffffff]: 0x00000000
+strton [ff:ff:ff:ff:ff:ff]: errno: 0x0000004D
+strton [01-23-45-67-89-ab]: [0123456789ab]: 0x00000000
+strton [01-23-45-67-89-ab]: errno: 0x0000004D
+strton [01.23.45.67.89.ab]: [0123456789ab]: 0x00000000
+strton [01.23.45.67.89.ab]: errno: 0x0000004D
+strton [01 23 45 67 89 ab]: [0123456789ab]: 0x00000000
+strton [01 23 45 67 89 ab]: errno: 0x0000004D
+strton [01x23y45z67w89vab]: [0123456789ab]: 0x00000000
+strton [01x23y45z67w89vab]: errno: 0x0000004D
+strton [01:23:45:67:89:abcd]: [0123456789ab]: 0x00000000
+strton [01:23:45:67:89:abcd]: errno: 0x0000004D
+strton [g1:23:45:67:89:ab]: [0123456789ab]: 0x00000000
+strton [g1:23:45:67:89:ab]: errno: 0x0000004D
+strton [zz:23:45:67:89:ab]: [5323456789ab]: 0x00000000
+strton [zz:23:45:67:89:ab]: errno: 0x0000004D
+ntostr len 18: [01:23:45:67:89:ab]: 0x00000000
+ntostr len 17: [###############################]: 0x80410116
+ntostr len 32: [01:23:45:67:89:ab]: 0x00000000
+ntostr len 0: [###############################]: 0x80410116
+term: 0x00000000
+DONE
