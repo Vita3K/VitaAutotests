@@ -1,0 +1,166 @@
+at start: arm: 0x0000014D
+at start: bus: 0x000000DE
+at start: gpu: 0x00000029
+at start: xbar: 0x0000006F
+set arm 0: 0x802B0000
+set arm 0: reads: 0x0000014D
+set arm -1: 0x802B0000
+set arm -1: reads: 0x0000014D
+set arm 1: 0x00000000
+set arm 1: reads: 0x0000014D
+set arm 41: 0x00000000
+set arm 41: reads: 0x0000014D
+set arm 222: 0x00000000
+set arm 222: reads: 0x0000014D
+set arm 333: 0x00000000
+set arm 333: reads: 0x0000014D
+set arm 334: 0x00000000
+set arm 334: reads: 0x0000014E
+set arm 364: 0x00000000
+set arm 364: reads: 0x0000016C
+set arm 399: 0x00000000
+set arm 399: reads: 0x0000018F
+set arm 400: 0x00000000
+set arm 400: reads: 0x00000190
+set arm 443: 0x00000000
+set arm 443: reads: 0x000001BB
+set arm 444: 0x00000000
+set arm 444: reads: 0x000001BC
+set arm 445: 0x802B0000
+set arm 445: reads: 0x000001BC
+set arm 10000: 0x802B0000
+set arm 10000: reads: 0x000001BC
+set arm 333: 0x00000000
+set arm 333: reads: 0x0000014D
+after the arm sweep: arm: 0x0000014D
+after the arm sweep: bus: 0x000000DE
+after the arm sweep: gpu: 0x00000029
+after the arm sweep: xbar: 0x0000006F
+set bus 0: 0x802B0000
+set bus 0: reads: 0x000000DE
+set bus -1: 0x802B0000
+set bus -1: reads: 0x000000DE
+set bus 1: 0x00000000
+set bus 1: reads: 0x000000DE
+set bus 111: 0x00000000
+set bus 111: reads: 0x000000DE
+set bus 222: 0x00000000
+set bus 222: reads: 0x000000DE
+set bus 223: 0x802B0000
+set bus 223: reads: 0x000000DE
+set bus 222: 0x00000000
+set bus 222: reads: 0x000000DE
+after the bus sweep: arm: 0x0000014D
+after the bus sweep: bus: 0x000000DE
+after the bus sweep: gpu: 0x00000029
+after the bus sweep: xbar: 0x0000006F
+set gpu 0: 0x802B0000
+set gpu 0: reads: 0x00000029
+set gpu -1: 0x802B0000
+set gpu -1: reads: 0x00000029
+set gpu 1: 0x00000000
+set gpu 1: reads: 0x00000029
+set gpu 41: 0x00000000
+set gpu 41: reads: 0x00000029
+set gpu 42: 0x00000000
+set gpu 42: reads: 0x00000037
+set gpu 55: 0x00000000
+set gpu 55: reads: 0x00000037
+set gpu 56: 0x00000000
+set gpu 56: reads: 0x00000053
+set gpu 83: 0x00000000
+set gpu 83: reads: 0x00000053
+set gpu 84: 0x00000000
+set gpu 84: reads: 0x0000006F
+set gpu 111: 0x00000000
+set gpu 111: reads: 0x0000006F
+set gpu 112: 0x00000000
+set gpu 112: reads: 0x000000A6
+set gpu 166: 0x00000000
+set gpu 166: reads: 0x000000A6
+set gpu 167: 0x00000000
+set gpu 167: reads: 0x000000DE
+set gpu 221: 0x00000000
+set gpu 221: reads: 0x000000DE
+set gpu 222: 0x00000000
+set gpu 222: reads: 0x000000DE
+set gpu 223: 0x802B0000
+set gpu 223: reads: 0x000000DE
+set gpu 111: 0x00000000
+set gpu 111: reads: 0x0000006F
+after the gpu sweep: arm: 0x0000014D
+after the gpu sweep: bus: 0x000000DE
+after the gpu sweep: gpu: 0x0000006F
+after the gpu sweep: xbar: 0x0000006F
+set xbar 0: 0x802B0000
+set xbar 0: reads: 0x0000006F
+set xbar -1: 0x802B0000
+set xbar -1: reads: 0x0000006F
+set xbar 1: 0x00000000
+set xbar 1: reads: 0x0000006F
+set xbar 110: 0x00000000
+set xbar 110: reads: 0x0000006F
+set xbar 111: 0x00000000
+set xbar 111: reads: 0x0000006F
+set xbar 112: 0x00000000
+set xbar 112: reads: 0x00000070
+set xbar 165: 0x00000000
+set xbar 165: reads: 0x000000A5
+set xbar 166: 0x00000000
+set xbar 166: reads: 0x000000A6
+set xbar 167: 0x802B0000
+set xbar 167: reads: 0x000000A6
+set xbar 111: 0x00000000
+set xbar 111: reads: 0x0000006F
+after the xbar sweep: arm: 0x0000014D
+after the xbar sweep: bus: 0x000000DE
+after the xbar sweep: gpu: 0x0000006F
+after the xbar sweep: xbar: 0x0000006F
+set arm 444: 0x00000000
+set gpu 41: 0x00000000
+configuration mode 0x80: 0x00000000
+configuration mode 0x80: arm: 0x0000014D
+configuration mode 0x80: bus: 0x000000DE
+configuration mode 0x80: gpu: 0x0000006F
+configuration mode 0x80: xbar: 0x0000006F
+configuration mode 0x800: 0x00000000
+configuration mode 0x800: arm: 0x0000014D
+configuration mode 0x800: bus: 0x000000DE
+configuration mode 0x800: gpu: 0x000000A6
+configuration mode 0x800: xbar: 0x000000A6
+set gpu 41 in mode 0x800: 0x00000000
+after gpu 41 in mode 0x800: arm: 0x0000014D
+after gpu 41 in mode 0x800: bus: 0x000000DE
+after gpu 41 in mode 0x800: gpu: 0x00000029
+after gpu 41 in mode 0x800: xbar: 0x000000A6
+configuration mode 0x10880: 0x00000000
+configuration mode 0x10880: arm: 0x0000014D
+configuration mode 0x10880: bus: 0x000000DE
+configuration mode 0x10880: gpu: 0x000000A6
+configuration mode 0x10880: xbar: 0x000000A6
+configuration mode 0x0: 0x802B0000
+configuration mode 0x0: arm: 0x0000014D
+configuration mode 0x0: bus: 0x000000DE
+configuration mode 0x0: gpu: 0x000000A6
+configuration mode 0x0: xbar: 0x000000A6
+configuration mode 0x1: 0x802B0000
+configuration mode 0x1: arm: 0x0000014D
+configuration mode 0x1: bus: 0x000000DE
+configuration mode 0x1: gpu: 0x000000A6
+configuration mode 0x1: xbar: 0x000000A6
+configuration mode 0x880: 0x802B0000
+configuration mode 0x880: arm: 0x0000014D
+configuration mode 0x880: bus: 0x000000DE
+configuration mode 0x880: gpu: 0x000000A6
+configuration mode 0x880: xbar: 0x000000A6
+configuration mode 0x10800: 0x802B0000
+configuration mode 0x10800: arm: 0x0000014D
+configuration mode 0x10800: bus: 0x000000DE
+configuration mode 0x10800: gpu: 0x000000A6
+configuration mode 0x10800: xbar: 0x000000A6
+configuration mode 0x80: 0x00000000
+configuration mode 0x80: arm: 0x0000014D
+configuration mode 0x80: bus: 0x000000DE
+configuration mode 0x80: gpu: 0x0000006F
+configuration mode 0x80: xbar: 0x0000006F
+DONE
